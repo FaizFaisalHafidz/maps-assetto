@@ -1,0 +1,246 @@
+{
+ "_readme": [
+  "bank bjb Kantor Cabang Utama Bandung, SE corner of Jl. Braga / Jl. Naripan (OSM w421572126, no height).",
+  "References (visual only): user Street View screenshots 2024-05: '23 Jl. Braga' (heading 143), '19 Jl. Braga' (heading 133), '5 Jl. Braga' (heading 115), '1 Jl. Braga' (heading 106), '13 Jl. Braga' (heading 145).",
+  "Edges (OSM ring): 0-2 = west front on the BRAGA plaza (rounded corner simplified), 12/14 = Naripan side."
+ ],
+ "status": "RECONSTRUCTED: brown-grey concrete block, ground floor + seven storeys of continuous rounded balcony bands with dark window strips, slim service tower with a blue crown, 'bank bjb' roof letters; heights ESTIMATED (3.4 m storeys)",
+ "buildings": [
+  "w421572126"
+ ],
+ "materials": {
+  "wall": "plaster_grey",
+  "frame": "metal_dark",
+  "gold": "sign_blue",
+  "extra_1": "sign_blue",
+  "extra_2": "gold",
+  "extra_0": "logo_bjb"
+ },
+ "weathering": {
+  "base_m": 1.0,
+  "streaks_m": 1.4,
+  "sill_streaks_m": 0.0,
+  "soot_m": 1.2,
+  "blotches_per_10m": 2.0,
+  "status": "Stained raw concrete bands (screenshots 2024-05)"
+ },
+ "parts": [
+  {
+   "name": "main",
+   "building_id": "w421572126",
+   "height_m": 21.0,
+   "facade": "bjb_bands"
+  },
+  {
+   "name": "tower",
+   "building_id": "w421572126",
+   "rect": {
+    "center": [
+     126.6,
+     109.0
+    ],
+    "size": [
+     3.6,
+     3.6
+    ],
+    "align_to_edge": 2
+   },
+   "height_m": 36.0,
+   "facade": "bjb_tower",
+   "status": "OBSERVED slim pole-like tower with a blue crown in the inner corner between the curved block and the 'prioritas' wing (user screenshot '14 Jl. Braga' 2024-05); position / height ESTIMATED"
+  }
+ ],
+ "facades": {
+  "bjb_bands": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.5,
+   "bay_m": 2.4,
+   "min_edge_m": 2.0,
+   "floors": [
+    {
+     "z": [
+      0.5,
+      4.2
+     ],
+     "window": {
+      "w": 2.2,
+      "h": 2.8,
+      "sill_m": 0.3,
+      "lights": 3
+     }
+    },
+    {
+     "z": [
+      4.2,
+      7.0
+     ],
+     "window": {
+      "w": 2.0,
+      "h": 1.2,
+      "sill_m": 0.8,
+      "lights": 3
+     }
+    },
+    {
+     "z": [
+      7.0,
+      9.8
+     ],
+     "window": {
+      "w": 2.0,
+      "h": 1.2,
+      "sill_m": 0.8,
+      "lights": 3
+     }
+    },
+    {
+     "z": [
+      9.8,
+      12.6
+     ],
+     "window": {
+      "w": 2.0,
+      "h": 1.2,
+      "sill_m": 0.8,
+      "lights": 3
+     }
+    },
+    {
+     "z": [
+      12.6,
+      15.4
+     ],
+     "window": {
+      "w": 2.0,
+      "h": 1.2,
+      "sill_m": 0.8,
+      "lights": 3
+     }
+    },
+    {
+     "z": [
+      15.4,
+      18.2
+     ],
+     "window": {
+      "w": 2.0,
+      "h": 1.2,
+      "sill_m": 0.8,
+      "lights": 3
+     }
+    },
+    {
+     "z": [
+      18.2,
+      21.0
+     ],
+     "window": {
+      "w": 2.0,
+      "h": 1.2,
+      "sill_m": 0.8,
+      "lights": 3
+     }
+    }
+   ],
+   "pilaster": null,
+   "cornices_z": [
+    4.2,
+    7.0,
+    9.8,
+    12.6,
+    15.4,
+    18.2,
+    20.9
+   ],
+   "cornice_height_m": 0.95,
+   "cornice_depth_m": 0.9,
+   "parapet_m": 0.4,
+   "features": [
+    {
+     "edge": 2,
+     "type": "image_panel",
+     "u_m": 1.6,
+     "w_m": 2.2,
+     "z0_m": 21.4,
+     "z1_m": 23.6,
+     "d_m": 0.3,
+     "slot": "extra_0"
+    }
+   ]
+  },
+  "bjb_tower": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.0,
+   "bay_m": 99,
+   "min_edge_m": 1.0,
+   "floors": [],
+   "pilaster": null,
+   "bands_every_m": 3.4,
+   "band_height_m": 0.2,
+   "band_material": "frame",
+   "cornices_z": [],
+   "parapet_m": 0.0,
+   "features": [
+    {
+     "edge": "*",
+     "type": "box",
+     "u_frac": 0.5,
+     "w_m": 3.7,
+     "z0_m": 29.5,
+     "z1_m": 36.0,
+     "d0_m": 0.0,
+     "d1_m": 0.12,
+     "slot": "extra_1"
+    },
+    {
+     "edge": "*",
+     "type": "box",
+     "u_frac": 0.5,
+     "w_m": 0.9,
+     "z0_m": 5.0,
+     "z1_m": 29.0,
+     "d0_m": 0.0,
+     "d1_m": 0.06,
+     "slot": "glass"
+    }
+   ]
+  }
+ },
+ "letterings": [
+  {
+   "building_id": "w421572126",
+   "edge": 2,
+   "u_m": 9.5,
+   "z_m": 21.3,
+   "height_m": 2.0,
+   "width_m": 11.5,
+   "depth_m": 0.25,
+   "offset_m": 0.3,
+   "text": "bank bjb",
+   "material": "sign_blue",
+   "status": "OBSERVED roof letters facing the plaza (screenshots '14 / 21 Jl. Braga'); font approximated"
+  },
+  {
+   "building_id": "w421572126",
+   "edge": 5,
+   "u_m": 3.2,
+   "z_m": 7.8,
+   "height_m": 0.85,
+   "width_m": 5.2,
+   "depth_m": 0.08,
+   "offset_m": 0.1,
+   "text": "bjb prioritas",
+   "material": "gold",
+   "status": "OBSERVED gold letters on the SW wing (screenshot '14 Jl. Braga'); position ESTIMATED"
+  }
+ ],
+ "lod": {
+  "visible_to_m": 0
+ }
+}

@@ -1,0 +1,154 @@
+{
+  "_readme": [
+    "Measured / referenced building values that override OSM data and defaults.",
+    "Keys are building ids from the GeoJSON: w<way id> or r<relation id>.",
+    "Height priority: height_m here > levels here x level_height_m > OSM height > OSM building:levels x level_height_m > placeholder.",
+    "Every override should have source, reference_date and confidence.",
+    "landmark: true forces a building into the LANDMARKS collection.",
+    "align_to_sidewalk: true pushes the footprint straight away from the road until it no longer overlaps",
+    "the sidewalk (facade_gap_m extra space, default 0). The original OSM position is kept in the metadata."
+  ],
+  "defaults": {
+    "level_height_m": 3.5,
+    "level_height_note": "ESTIMATE used to turn a level count into a height. Colonial-era buildings often have taller floors.",
+    "placeholder_levels": 2,
+    "placeholder_note": "Used when OSM has neither height nor building:levels. Result is PLACEHOLDER - REQUIRES_REFERENCE.",
+    "foundation_depth_m": 1.0,
+    "detail_tier_high_max_m": 25.0,
+    "detail_tier_medium_max_m": 80.0,
+    "visibility_cull": {
+      "frontage_m": 15.0,
+      "tall_min_height_m": 14.0,
+      "tall_max_dist_m": 150.0,
+      "note": "user 2026-10-04: delete buildings a driver cannot see (inner blocks, alleys). Kept: footprint within frontage_m of a modelled road edge, or tall (>= tall_min_height_m) within tall_max_dist_m. Landmarks / spec buildings always kept."
+    }
+  },
+  "buildings": {
+    "w166968558": {
+      "_name": "Gedung Merdeka",
+      "landmark": true,
+      "landmark_note": "First reference landmark (OSM way 166968558, wikidata Q2622475, historic=building).",
+      "height_m": null,
+      "levels": null,
+      "source": null,
+      "reference_date": null,
+      "confidence": null
+    },
+    "w1160536547": {
+      "_name": "JPO Asia Afrika (bridge building over the road)",
+      "min_height_m": 5.0,
+      "height_m": 11.0,
+      "note": "Confirmed by user photos 25/26: white bridge building spans the road, a ~3 m box truck passes underneath. Clearance 5.0 m and top 11.0 m ESTIMATED from photo 26 - REQUIRES_REFERENCE.",
+      "source": "user photos 25/26 (2026-10-02, photo date UNKNOWN)",
+      "reference_date": "UNKNOWN",
+      "confidence": "low (estimated from photos)"
+    },
+    "w185228018": {
+      "_name": "Unnamed building east of Jl. Braga, north side",
+      "align_to_sidewalk": true,
+      "facade_gap_m": 0.0,
+      "note": "OSM footprint reaches into the north sidewalk; measurement M002 puts its canopy 4.51 m from the curb. Pushed back to the sidewalk edge by user decision 2026-10-02.",
+      "source": "user decision 2026-10-02 + Google Earth measurement M002",
+      "reference_date": "imagery 2026-07-09",
+      "confidence": "medium"
+    },
+    "w1082802848": {
+      "_name": "Unnamed building on a side street",
+      "align_to_sidewalk": true,
+      "facade_gap_m": 0.0,
+      "note": "OSM footprint overlaps the side-street carriageway fitted by fit_side_streets.py; pushed back to the sidewalk edge (same user rule as w185228018).",
+      "source": "pipeline decision 2026-10-02 (user rule: move buildings back to the sidewalk)",
+      "reference_date": "2026-10-02",
+      "confidence": "low"
+    },
+    "w1358671293": {
+      "_name": "Unnamed building on a side street",
+      "align_to_sidewalk": true,
+      "facade_gap_m": 0.0,
+      "note": "OSM footprint overlaps the side-street carriageway fitted by fit_side_streets.py; pushed back to the sidewalk edge (same user rule as w185228018).",
+      "source": "pipeline decision 2026-10-02 (user rule: move buildings back to the sidewalk)",
+      "reference_date": "2026-10-02",
+      "confidence": "low"
+    },
+    "w513523680": {
+      "_name": "Unnamed building on a side street",
+      "align_to_sidewalk": true,
+      "facade_gap_m": 0.0,
+      "note": "OSM footprint overlaps the side-street carriageway fitted by fit_side_streets.py; pushed back to the sidewalk edge (same user rule as w185228018).",
+      "source": "pipeline decision 2026-10-02 (user rule: move buildings back to the sidewalk)",
+      "reference_date": "2026-10-02",
+      "confidence": "low"
+    },
+    "w517375953": {
+      "_name": "Unnamed building on a side street",
+      "align_to_sidewalk": true,
+      "facade_gap_m": 0.0,
+      "note": "OSM footprint overlaps the side-street carriageway fitted by fit_side_streets.py; pushed back to the sidewalk edge (same user rule as w185228018).",
+      "source": "pipeline decision 2026-10-02 (user rule: move buildings back to the sidewalk)",
+      "reference_date": "2026-10-02",
+      "confidence": "low"
+    },
+    "w517376075": {
+      "_name": "Unnamed building on a side street",
+      "align_to_sidewalk": true,
+      "facade_gap_m": 0.0,
+      "note": "OSM footprint overlaps the side-street carriageway fitted by fit_side_streets.py; pushed back to the sidewalk edge (same user rule as w185228018).",
+      "source": "pipeline decision 2026-10-02 (user rule: move buildings back to the sidewalk)",
+      "reference_date": "2026-10-02",
+      "confidence": "low"
+    },
+    "w1343920423": {
+      "_name": "Masjid Al-Imtizaj",
+      "align_to_sidewalk": true,
+      "facade_gap_m": 0.0,
+      "note": "Footprint reaches into Jl. ABC after the carriageway was widened to 8.5 m; pushed back to the sidewalk edge (user rule).",
+      "source": "pipeline decision 2026-10-02",
+      "reference_date": "2026-10-02",
+      "confidence": "low"
+    },
+    "w519672939": {
+      "skip": true,
+      "skip_note": "2026-10-06: modelled in detail by the Braga slice (braga_row.json group BRAGA_SOUTH3)"
+    },
+    "w519672940": {
+      "skip": true,
+      "skip_note": "2026-10-06: modelled in detail by the Braga slice (braga_row.json group BRAGA_SOUTH3)"
+    },
+    "w517806352": {
+      "skip": true,
+      "skip_note": "2026-10-06: modelled in detail by the Braga slice (braga_row.json group BRAGA_SOUTH3)"
+    },
+    "w519673028": {
+      "skip": true,
+      "skip_note": "2026-10-06: modelled in detail by the Braga slice (braga_row.json group BRAGA_SOUTH3)"
+    },
+    "w519672929": {
+      "skip": true,
+      "skip_note": "2026-10-06: modelled in detail by the Braga slice (braga_row.json group BRAGA_SOUTH3)"
+    },
+    "w519672930": {
+      "skip": true,
+      "skip_note": "2026-10-06: modelled in detail by the Braga slice (braga_row.json group BRAGA_SOUTH3)"
+    },
+    "w519672925": {
+      "skip": true,
+      "skip_note": "2026-10-06: modelled in detail by the Braga slice (braga_row.json group BRAGA_SOUTH3)"
+    },
+    "w519673029": {
+      "skip": true,
+      "skip_note": "2026-10-06: modelled in detail by the Braga slice (braga_row.json group BRAGA_SOUTH3)"
+    },
+    "w519672924": {
+      "skip": true,
+      "skip_note": "2026-10-06: modelled in detail by the Braga slice (braga_row.json group BRAGA_SOUTH3)"
+    },
+    "w519672918": {
+      "skip": true,
+      "skip_note": "2026-10-06: modelled in detail by the Braga slice (braga_row.json group BRAGA_SOUTH3)"
+    },
+    "w519673037": {
+      "skip": true,
+      "skip_note": "2026-10-06: modelled in detail by the Braga slice (braga_row.json group BRAGA_SOUTH3)"
+    }
+  }
+}

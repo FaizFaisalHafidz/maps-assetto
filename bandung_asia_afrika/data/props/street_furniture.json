@@ -1,0 +1,278 @@
+{
+  "_readme": [
+    "Street furniture of Jl. Asia Afrika modelled from the user's photos (USERPHOTOS_20261002).",
+    "Sizes are ESTIMATED from the photos (no measurements yet).",
+    "patterns: objects seen in rows along the curb but NOT mapped individually anywhere. They are placed",
+    "at a regular spacing (PATTERN placement) so the street looks right; exact positions REQUIRES_REFERENCE."
+  ],
+  "assets": {
+    "stone_sphere": {
+      "diameter_m": 0.6,
+      "sink_m": 0.03,
+      "roughness_m": 0.012,
+      "status": "MODELLED from photos 21, 23, 26, 27 (size ESTIMATED; engraved letters not modelled)",
+      "lod": {
+        "LOD0": {
+          "visible_to_m": 80
+        },
+        "LOD1": {
+          "visible_from_m": 80,
+          "visible_to_m": 300
+        }
+      }
+    },
+    "bowl_planter": {
+      "pedestal_size_m": 0.7,
+      "pedestal_height_m": 0.55,
+      "turtle_height_m": 0.12,
+      "bowl_radius_m": 0.6,
+      "bowl_depth_m": 0.32,
+      "variants": 3,
+      "plants": {
+        "green_shrub": {
+          "leaf": "green",
+          "stems": 48,
+          "height_m": [
+            0.2,
+            0.38
+          ],
+          "lean_deg": 30,
+          "leaves_per_stem": [
+            10,
+            14
+          ],
+          "leaf_length_m": [
+            0.055,
+            0.08
+          ],
+          "leaf_width_ratio": 0.34,
+          "leaf_pitch_deg": [
+            -5,
+            40
+          ],
+          "branches": [
+            2,
+            4
+          ],
+          "branch_len_ratio": [
+            0.35,
+            0.6
+          ],
+          "leaves_per_branch": [
+            6,
+            9
+          ],
+          "area": "all"
+        },
+        "red_plant": {
+          "leaf": "red",
+          "stems": 14,
+          "height_m": [
+            0.3,
+            0.45
+          ],
+          "lean_deg": 18,
+          "leaves_per_stem": [
+            7,
+            10
+          ],
+          "leaf_length_m": [
+            0.07,
+            0.1
+          ],
+          "leaf_width_ratio": 0.4,
+          "leaf_pitch_deg": [
+            5,
+            50
+          ],
+          "branches": [
+            1,
+            2
+          ],
+          "branch_len_ratio": [
+            0.3,
+            0.45
+          ],
+          "leaves_per_branch": [
+            4,
+            6
+          ],
+          "area": "back"
+        }
+      },
+      "plants_status": "MODELLED from photo 28: dense small-leaved green shrub + burgundy-leaved plant at the back; species UNKNOWN; planting differs per pot in reality",
+      "status": "MODELLED from photos 18, 19, 22, 25, 28 (size ESTIMATED; turtles stylized)",
+      "lod": {
+        "LOD0": {
+          "visible_to_m": 40
+        },
+        "LOD1": {
+          "visible_from_m": 40,
+          "visible_to_m": 250
+        },
+        "LOD2": {
+          "visible_from_m": 250,
+          "visible_to_m": 500
+        }
+      }
+    },
+    "bench": {
+      "length_m": 1.6,
+      "depth_m": 0.5,
+      "seat_height_m": 0.45,
+      "back_height_m": 0.4,
+      "seat_slats": 5,
+      "back_slats": 3,
+      "status": "MODELLED from photos 18, 21 (bjb-style slat bench; size ESTIMATED; logo not modelled)",
+      "lod": {
+        "LOD0": {
+          "visible_to_m": 60
+        },
+        "LOD1": {
+          "visible_from_m": 60,
+          "visible_to_m": 150
+        }
+      }
+    },
+    "street_lamp_braga": {
+      "pole_height_m": 4.3,
+      "arm_reach_m": 0.62,
+      "maung_height_m": 0.6,
+      "status": "MODELLED from the user's photo (Jl. Braga, 2026-10-03): pole with two scroll arms, three square lanterns, rearing maung on top; sizes ESTIMATED",
+      "lod": {
+        "LOD0": {
+          "visible_to_m": 70
+        },
+        "LOD1": {
+          "visible_from_m": 70,
+          "visible_to_m": 200
+        },
+        "LOD2": {
+          "visible_from_m": 200,
+          "visible_to_m": 500
+        }
+      }
+    }
+  },
+  "patterns": {
+    "stone_sphere": {
+      "roads": [
+        "OSM_1232501589"
+      ],
+      "sides": [
+        "L",
+        "R"
+      ],
+      "spacing_m": 6.0,
+      "offset_from_curb_m": 0.45,
+      "clearance_m": 1.2,
+      "status": "PATTERN - spacing ESTIMATED from photos 26/27; real positions REQUIRES_REFERENCE",
+      "exclude_boxes": [
+        [
+          116.0,
+          -76.0,
+          122.5,
+          -58.0,
+          "Savoy Homann exit driveway (user screenshot 75 Jl. Asia Afrika)"
+        ],
+        [
+          172.5,
+          -76.0,
+          178.5,
+          -58.0,
+          "Savoy Homann entry driveway (user screenshot 77 Jl. Asia Afrika)"
+        ]
+      ]
+    },
+    "bowl_planter": {
+      "roads": [
+        "OSM_1232501589"
+      ],
+      "sides": [
+        "L",
+        "R"
+      ],
+      "spacing_m": 24.0,
+      "start_offset_m": 9.0,
+      "offset_from_curb_m": 1.1,
+      "clearance_m": 1.6,
+      "status": "PATTERN - spacing ESTIMATED from photos 19/25/27; real positions REQUIRES_REFERENCE",
+      "exclude_boxes": [
+        [
+          116.0,
+          -76.0,
+          122.5,
+          -58.0,
+          "Savoy Homann exit driveway (user screenshot 75 Jl. Asia Afrika)"
+        ],
+        [
+          172.5,
+          -76.0,
+          178.5,
+          -58.0,
+          "Savoy Homann entry driveway (user screenshot 77 Jl. Asia Afrika)"
+        ]
+      ]
+    },
+    "bench": {
+      "roads": [
+        "OSM_1232501589"
+      ],
+      "sides": [
+        "L",
+        "R"
+      ],
+      "spacing_m": 30.0,
+      "start_offset_m": 16.0,
+      "offset_from_curb_m": 2.0,
+      "clearance_m": 2.2,
+      "status": "PATTERN - benches seen on the sidewalks in photos 18/21/22 (facing the road); spacing ESTIMATED, real positions REQUIRES_REFERENCE",
+      "exclude_boxes": [
+        [
+          116.0,
+          -76.0,
+          122.5,
+          -58.0,
+          "Savoy Homann exit driveway (user screenshot 75 Jl. Asia Afrika)"
+        ],
+        [
+          172.5,
+          -76.0,
+          178.5,
+          -58.0,
+          "Savoy Homann entry driveway (user screenshot 77 Jl. Asia Afrika)"
+        ],
+        [
+          100.0,
+          -76.0,
+          135.0,
+          -58.0,
+          "user 2026-10-02: no bench in front of the Savoy Homann exit"
+        ]
+      ]
+    },
+    "street_lamp_braga": {
+      "roads": [
+        "OSM_359307915",
+        "OSM_4569034"
+      ],
+      "sides": [
+        "L",
+        "R"
+      ],
+      "spacing_m": 22.0,
+      "start_offset_m": 11.0,
+      "offset_from_curb_m": 0.45,
+      "clearance_m": 1.5,
+      "status": "PATTERN - Braga lamps on both sidewalks (user photo / screenshots 2024-05); spacing ESTIMATED, real positions REQUIRES_REFERENCE"
+    }
+  },
+  "remove_osm_nodes": {
+    "n10801664752": "modern street light on Jl. Braga south; the real street has only the ornate Braga lamps (pattern street_lamp_braga) - Street View lmI9h4GA7x-8S78YOSx7ng 2024, user 2026-10-08",
+    "n10801664753": "modern street light on Jl. Braga south; the real street has only the ornate Braga lamps (pattern street_lamp_braga) - Street View lmI9h4GA7x-8S78YOSx7ng 2024, user 2026-10-08",
+    "n10801664754": "modern street light on Jl. Braga south; the real street has only the ornate Braga lamps (pattern street_lamp_braga) - Street View lmI9h4GA7x-8S78YOSx7ng 2024, user 2026-10-08",
+    "n10801664755": "modern street light on Jl. Braga south; the real street has only the ornate Braga lamps (pattern street_lamp_braga) - Street View lmI9h4GA7x-8S78YOSx7ng 2024, user 2026-10-08",
+    "n10801664763": "modern street light on Jl. Braga south; the real street has only the ornate Braga lamps (pattern street_lamp_braga) - Street View lmI9h4GA7x-8S78YOSx7ng 2024, user 2026-10-08",
+    "n10801664765": "modern street light on Jl. Braga south; the real street has only the ornate Braga lamps (pattern street_lamp_braga) - Street View lmI9h4GA7x-8S78YOSx7ng 2024, user 2026-10-08"
+  }
+}

@@ -1,0 +1,672 @@
+{
+ "_readme": [
+  "R6 street details for bandung_braga_crossing (scripts/build_braga_crossing.py, section 'R6 DETAILS').",
+  "References: the user's Street View screenshots 2024-05 in data/references/photos/braga/ (sv2024_*.webp).",
+  "Positions are local project metres (X east, Y north); heights are metres above the road surface.",
+  "Everything not measured is PROVISIONAL (read off the photos)."
+ ],
+ "building_panels": [
+  {
+   "name": "SIGN_MANDIRI_LOGO_N",
+   "building": "119880915",
+   "facing": [
+    0,
+    1
+   ],
+   "material": "braga_mandiri_logo",
+   "z": [
+    15.3,
+    18.2
+   ],
+   "width": 6.0,
+   "offset_out": 1.68,
+   "source": "sv2024_mandiri_ne.webp (logo on two faces, on the roof fascia 1.6 m out)"
+  },
+  {
+   "name": "SIGN_MANDIRI_LOGO_E",
+   "building": "119880915",
+   "facing": [
+    1,
+    0
+   ],
+   "material": "braga_mandiri_logo",
+   "z": [
+    15.3,
+    18.2
+   ],
+   "width": 6.0,
+   "offset_out": 1.68,
+   "source": "sv2024_mandiri_viaduct.webp"
+  },
+  {
+   "name": "SIGN_MANDIRI_BAND_E",
+   "building": "119880915",
+   "facing": [
+    1,
+    0
+   ],
+   "material": "braga_mandiri_band",
+   "z": [
+    3.4,
+    4.6
+   ],
+   "width": 19.0,
+   "offset_out": 0.86,
+   "source": "sv2024_mandiri_viaduct.webp: whole canopy band (user 2026-10-03: the old crop looked stretched)"
+  },
+  {
+   "name": "SIGN_BJBS_ROOF",
+   "building": "513325729",
+   "facing": [
+    1,
+    0
+   ],
+   "material": "braga_bjbs_roof_sign",
+   "z": [
+    9.6,
+    11.2
+   ],
+   "width": 4.4,
+   "offset_out": -3.0,
+   "box_depth": 0.6,
+   "source": "sv2024_bjbsyariah_facade.webp: red sign box on the roof"
+  },
+  {
+   "name": "SIGN_BJBS_GROUND",
+   "building": "513325729",
+   "facing": [
+    1,
+    0
+   ],
+   "material": "braga_bjbs_ground_sign",
+   "z": [
+    0.55,
+    1.75
+   ],
+   "width": 7.5,
+   "offset_out": 5.5,
+   "box_depth": 0.5,
+   "source": "sv2024_bjbsyariah_facade.webp: black sign wall in the forecourt"
+  },
+  {
+   "name": "SIGN_MANDIRI_BLUE",
+   "building": "519673109",
+   "facing": [
+    0,
+    1
+   ],
+   "center_xy": [
+    -12.4,
+    609.9
+   ],
+   "material": "braga_mandiri_sign_blue",
+   "z": [
+    3.0,
+    4.2
+   ],
+   "width": 2.4,
+   "offset_out": 0.12,
+   "box_depth": 0.2,
+   "source": "user screenshot '133 Jl. Braga' 2026-10-03: blue mandiri box sign on the wall south of the bank (PROVISIONAL)"
+  },
+  {
+   "name": "SIGN_KERTA_MUKTI",
+   "building": "492625679",
+   "facing": [
+    1,
+    0
+   ],
+   "center_xy": [
+    -17.2,
+    747.0
+   ],
+   "material": "braga_kertamukti_name",
+   "z": [
+    4.1,
+    4.9
+   ],
+   "width": 9.5,
+   "offset_out": 0.9,
+   "box_depth": 0.3,
+   "source": "sv2024_kertamukti_close.webp: name board over the entrance (PROVISIONAL)"
+  },
+  {
+   "name": "BILLBOARD_ASTON",
+   "building": "519673109",
+   "facing": [
+    0,
+    1
+   ],
+   "center_xy": [
+    -15.6,
+    609.9
+   ],
+   "material": "braga_aston_billboard",
+   "z": [
+    3.6,
+    8.4
+   ],
+   "width": 2.9,
+   "offset_out": 0.1,
+   "box_depth": 0.12,
+   "source": "user crop 2026-10-03: on the north wall of Gedung Landmark"
+  },
+  {
+   "name": "BANNER_STEVAN",
+   "building": "519673109",
+   "facing": [
+    0,
+    1
+   ],
+   "center_xy": [
+    -15.4,
+    609.9
+   ],
+   "material": "braga_stevan_banner",
+   "z": [
+    2.2,
+    3.1
+   ],
+   "width": 3.6,
+   "offset_out": 0.14,
+   "box_depth": 0.06,
+   "source": "user crop 2026-10-03"
+  },
+  {
+   "name": "FACADE_LANDMARK",
+   "building": "519673109",
+   "facing": [
+    1,
+    0
+   ],
+   "center_xy": [
+    -10.8,
+    598.0
+   ],
+   "material": "braga_landmark_letters",
+   "z": [
+    7.0,
+    8.1
+   ],
+   "width": 9.0,
+   "offset_out": 0.15,
+   "ground_floor": {
+    "canopy_z": [
+     4.1,
+     4.5
+    ],
+    "canopy_depth": 1.2,
+    "canopy_material": "concrete",
+    "shutter_z": [
+     0.15,
+     3.6
+    ],
+    "shutter_material": "shutter_metal",
+    "pillar_every_m": 3.6
+   },
+   "source": "sv2024_landmark.webp: Gedung Landmark (104 Jl. Braga), LANDMARK letters, colonnade (pillars simplified)"
+  }
+ ],
+ "freestanding_boards": [
+  {
+   "name": "VIDEOTRON_BJBS",
+   "xy": [
+    -13.6,
+    688.0
+   ],
+   "facing": [
+    0.82,
+    0.58
+   ],
+   "material": "braga_bjbs_videotron",
+   "width": 6.2,
+   "height": 3.4,
+   "z_bottom": 2.4,
+   "posts": 2,
+   "frame": 0.12,
+   "night_emissive": true,
+   "source": "sv2024_bjbsyariah_facade.webp (left part: the lamp hides the right half)"
+  },
+  {
+   "name": "BOARD_PERHATIAN",
+   "xy": [
+    -12.0,
+    640.5
+   ],
+   "facing": [
+    0.6,
+    0.8
+   ],
+   "material": "braga_perhatian_board",
+   "width": 1.0,
+   "height": 1.05,
+   "z_bottom": 0.9,
+   "posts": 1,
+   "frame": 0.03,
+   "source": "sv2024_mandiri_ne.webp"
+  },
+  {
+   "name": "PYLON_ATM_MANDIRI",
+   "xy": [
+    -12.3,
+    623.1
+   ],
+   "facing": [
+    1,
+    0.25
+   ],
+   "material": "braga_atm_pylon",
+   "width": 0.9,
+   "height": 6.0,
+   "z_bottom": 0.3,
+   "posts": 0,
+   "frame": 0.06,
+   "box_depth": 0.45,
+   "night_emissive": true,
+   "source": "sv2024_mandiri_ne.webp + user screenshot '133 Jl. Braga': position from the camera geometry (PROVISIONAL)"
+  },
+  {
+   "name": "SIGN_DSDA_ARCH",
+   "xy": [
+    -13.4,
+    753.5
+   ],
+   "facing": [
+    1,
+    0.1
+   ],
+   "material": "braga_dsda_arch_sign",
+   "width": 7.5,
+   "height": 3.3,
+   "z_bottom": 0.3,
+   "posts": 0,
+   "frame": 0.0,
+   "box_depth": 0.4,
+   "source": "sv2024_kertamukti_front / _close: arch sign wall behind the fence in front of Gedung Kerta Mukti (PROVISIONAL position)",
+   "box_height": 2.25,
+   "frame_material": "plaster_white_aged",
+   "modelled": "dsda",
+   "note": "2026-10-06 round 3: modelled (arched wall, 3D letters, emblem) instead of the photo panel (user: jangan tempelan)"
+  },
+  {
+   "name": "VIDEOTRON_KERTAMUKTI",
+   "xy": [
+    -14.2,
+    732.6
+   ],
+   "facing": [
+    0.75,
+    0.66
+   ],
+   "material": "braga_bjbs_videotron",
+   "width": 4.6,
+   "height": 3.0,
+   "z_bottom": 3.0,
+   "posts": 2,
+   "frame": 0.25,
+   "frame_material": "sign_blue",
+   "box_depth": 0.5,
+   "night_emissive": true,
+   "source": "sv2024_kertamukti_oblique / _gatehouse: blue-framed screen between bjb syariah and Kerta Mukti; screen content reused (PROVISIONAL)"
+  },
+  {
+   "name": "SIGN_IMPERIAL",
+   "xy": [
+    -10.0,
+    610.9
+   ],
+   "facing": [
+    0.05,
+    1
+   ],
+   "material": "braga_imperial_sign",
+   "width": 3.4,
+   "height": 1.0,
+   "z_bottom": 7.7,
+   "posts": 1,
+   "post_height": 8.8,
+   "frame": 0.08,
+   "night_emissive": true,
+   "source": "user crop 2026-10-03 + sv2024_south_view_f3x: on a frame at the NE corner of Gedung Landmark, facing the crossing (fix: was inside the wall)"
+  },
+  {
+   "name": "BILLBOARD_F3X",
+   "xy": [
+    -10.0,
+    610.9
+   ],
+   "facing": [
+    0.05,
+    1
+   ],
+   "material": "braga_f3x_billboard",
+   "width": 2.4,
+   "height": 3.2,
+   "z_bottom": 4.2,
+   "posts": 0,
+   "frame": 0.1,
+   "box_depth": 0.35,
+   "night_emissive": true,
+   "source": "user crop 2026-10-03"
+  },
+  {
+   "name": "PYLON_ATM_BJB",
+   "xy": [
+    -12.8,
+    675.6
+   ],
+   "facing": [
+    1,
+    0
+   ],
+   "material": "braga_atm_bjb_pylon",
+   "width": 1.2,
+   "height": 6.2,
+   "z_bottom": 0.2,
+   "posts": 0,
+   "frame": 0.04,
+   "box_depth": 0.5,
+   "night_emissive": true,
+   "source": "sv2024_atm_bjb_lot.webp (PROVISIONAL position)"
+  },
+  {
+   "name": "SIGN_CIRCLEK_BLADE",
+   "xy": [
+    5.2,
+    561.0
+   ],
+   "facing": [
+    0,
+    1
+   ],
+   "material": "braga_circlek_blade",
+   "width": 0.8,
+   "height": 1.2,
+   "z_bottom": 6.0,
+   "posts": 0,
+   "frame": 0.03,
+   "box_depth": 0.12,
+   "double_sided": true,
+   "night_emissive": true,
+   "source": "sv2024_circlek_tugu.webp"
+  },
+  {
+   "name": "SIGN_SHOOTERS",
+   "xy": [
+    -11.6,
+    580.5
+   ],
+   "facing": [
+    0,
+    1
+   ],
+   "material": "braga_shooters_sign",
+   "width": 1.8,
+   "height": 0.95,
+   "z_bottom": 4.6,
+   "posts": 0,
+   "frame": 0.04,
+   "box_depth": 0.06,
+   "double_sided": true,
+   "source": "user crop 2026-10-03 (OSM Shooters Pool & Cafe)"
+  },
+  {
+   "name": "SIGN_DIRECTION_GREEN",
+   "xy": [
+    8.3,
+    566.0
+   ],
+   "facing": [
+    -0.1,
+    1
+   ],
+   "material": "braga_green_sign",
+   "width": 2.6,
+   "height": 1.75,
+   "z_bottom": 4.0,
+   "posts": 1,
+   "frame": 0.04,
+   "box_depth": 0.06,
+   "source": "user crop 2026-10-03 + sv2024_south_view_f3x (east side before the Lembong junction)"
+  },
+  {
+   "name": "SIGN_PRIMA",
+   "xy": [
+    -10.3,
+    551.5
+   ],
+   "facing": [
+    0,
+    1
+   ],
+   "material": "braga_prima_sign",
+   "width": 0.7,
+   "height": 3.6,
+   "z_bottom": 3.6,
+   "posts": 0,
+   "frame": 0.04,
+   "box_depth": 0.15,
+   "double_sided": true,
+   "night_emissive": true,
+   "source": "sv2024_prima.webp (PROVISIONAL)"
+  }
+ ],
+ "fences": [
+  {
+   "name": "FENCE_BI_FRONT",
+   "side": "east",
+   "y": [
+    662.0,
+    778.0
+   ],
+   "gaps_y": [
+    [
+     687.0,
+     694.0
+    ],
+    [
+     752.0,
+     760.0
+    ]
+   ],
+   "offset_from_sidewalk_m": 0.25,
+   "source": "sv2024_bi_facade.webp / sv2024_bi_gate_guardhouse.webp: white pillars, low white wall, black iron bars, hedge"
+  },
+  {
+   "name": "FENCE_BJBS_FRONT",
+   "side": "west",
+   "y": [
+    664.0,
+    740.0
+   ],
+   "gaps_y": [
+    [
+     679.0,
+     685.0
+    ],
+    [
+     719.0,
+     725.0
+    ]
+   ],
+   "offset_from_sidewalk_m": 0.25,
+   "source": "sv2024_bjbsyariah_facade.webp / sv2024_west_bjb_parking.webp"
+  }
+ ],
+ "fence_style": {
+  "pillar": [
+   0.45,
+   1.55
+  ],
+  "pillar_every_m": 3.6,
+  "wall_h": 0.45,
+  "bars_top": 1.4,
+  "hedge": [
+   0.7,
+   1.15
+  ],
+  "materials": {
+   "pillar": "plaster_white_aged",
+   "bars": "iron_fence",
+   "hedge": "hedge_leaves",
+   "hedge_core": "hedge_core"
+  }
+ },
+ "zebra": [
+  {
+   "name": "ZEBRA_BI_GATE",
+   "y": 692.5,
+   "length": 3.0,
+   "stripe": 0.5,
+   "gap": 0.5,
+   "source": "sv2024_bi_facade.webp: zebra crossing in front of the Bank Indonesia gate"
+  }
+ ],
+ "bike_symbols": {
+  "every_m": 24.0,
+  "size": [
+   1.1,
+   1.7
+  ],
+  "material": "bike_symbol",
+  "source": "SV 2024 / 2026: white bicycle symbols in the green bike lane"
+ },
+ "street_vendors": [
+  {
+   "name": "VENDOR_CART_VIADUCT",
+   "kind": "cart",
+   "xy": [
+    -9.6,
+    633.0
+   ],
+   "yaw_deg": 200,
+   "source": "sv2024_mandiri_viaduct.webp (cart 'Basu Tahu Siomay')"
+  },
+  {
+   "name": "VENDOR_TARP_WEST",
+   "kind": "tarp",
+   "xy": [
+    -16.0,
+    648.8
+   ],
+   "yaw_deg": 90,
+   "size": [
+    4.0,
+    3.0
+   ],
+   "source": "sv2024_mandiri_ne.webp: blue tarps beside the tracks; 2026-10-06 moved north of the Jl. Viaduct carriageway"
+  },
+  {
+   "name": "VENDOR_TARP_NORTH",
+   "kind": "tarp",
+   "xy": [
+    -13.0,
+    657.5
+   ],
+   "yaw_deg": 0,
+   "size": [
+    3.5,
+    2.6
+   ],
+   "source": "SV 2024 south view: blue tarp stalls west of the road"
+  }
+ ],
+ "hedges": [
+  {
+   "name": "HEDGE_MANDIRI_FRONT",
+   "segments": [
+    [
+     [
+      -11.5,
+      612.6
+     ],
+     [
+      -11.5,
+      617.0
+     ]
+    ],
+    [
+     [
+      -11.5,
+      618.4
+     ],
+     [
+      -11.5,
+      622.4
+     ]
+    ],
+    [
+     [
+      -11.5,
+      623.9
+     ],
+     [
+      -11.5,
+      629.2
+     ]
+    ]
+   ],
+   "h": 0.9,
+   "d": 1.0,
+   "kerb": 0.25,
+   "source": "user screenshots 2026-10-03: clipped box hedges behind the kerb in front of Bank Mandiri, gaps at the drives / pylon (PROVISIONAL)"
+  }
+ ],
+ "flags": [
+  {
+   "name": "FLAG_MANDIRI",
+   "xy": [
+    -13.5,
+    620.0
+   ],
+   "pole_h": 15.0,
+   "flag": [
+    1.8,
+    1.2
+   ],
+   "fly_dir": [
+    0.6,
+    0.8
+   ],
+   "source": "sv2024_mandiri_viaduct.webp / '133 Jl. Braga': flagpole south-east of the entrance, height ~15-17 m from the elevation angle (ESTIMATED)"
+  }
+ ],
+ "towers": [
+  {
+   "name": "BUILDING_TOWER_GINO_FERUCI",
+   "center": [
+    -1.0,
+    346.0
+   ],
+   "size": [
+    46.0,
+    24.0
+   ],
+   "height": 50.0,
+   "kind": "office_ribbon",
+   "wall": "plaster_white_aged",
+   "sign": {
+    "material": "braga_gino_feruci_sign",
+    "from_top": 2.0,
+    "w": 12.0,
+    "h": 1.9
+   },
+   "source": "sv2024_circlek_tugu / sv2024_tugu_lembong: tall tower due south of the junction, 'GINO FERUCI' on top; position / height ESTIMATED; 2026-10-06 moved onto the OSM footprint w421572129 (was 100 m too close, user)"
+  },
+  {
+   "name": "BUILDING_TOWER_CITYWALK",
+   "center": [
+    -62.0,
+    432.0
+   ],
+   "size": [
+    26.0,
+    22.0
+   ],
+   "height": 62.0,
+   "kind": "office_ribbon",
+   "wall": "plaster_cream_aged",
+   "source": "sv2024_tugu_lembong / south view: second tall tower SSW (Braga Citywalk); ESTIMATED; 2026-10-06 moved to the OSM 'Braga Citywalk' node (-57, 437) (was too close, user)"
+  }
+ ]
+}

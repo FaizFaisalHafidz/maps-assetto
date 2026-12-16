@@ -1,0 +1,68 @@
+{
+  "_readme": [
+    "Gedung PLN (Perusahaan Listrik Negara), Jl. Asia Afrika west of the Cikapundung river. OSM r10552696 (building=office,",
+    "building:levels=6 - the street view shows 4 storeys under a big hipped roof).",
+    "References (visual only): Google Street View pano BVf8hw2NpvNW1rVoLiKqLA ('92 Jl. Asia Afrika' = the user's photo 2026-10-02),",
+    "yaw 297 thumbfov 45. NOTE this pano's heading is ~10 deg off (checked on two building corners).",
+    "Heights from that pano (corner ~45 m away): ground floor to ~4.3 m, eave ~13.5 m, ridge ~20 m (+-1.5 m).",
+    "Edges: 18 = south front on Jl. Asia Afrika (49 m), 1 / 3 / 5 = east front on the river side."
+  ],
+  "status": "RECONSTRUCTED: white 4-storey block, streamline balcony slabs on the south front, regular windows on the east front, corner block with tall window strip, round windows and blue PLN lettering, big grey hipped roof with deep eaves, tiered fountain in front. Rear facades, the exact roof shape and the shop fronts SIMPLIFIED; temporary banners not modelled.",
+  "buildings": ["r10552696"],
+  "materials": {"wall": "plaster_white_aged", "frame": "window_frame_white", "tile": "roof_grey_slate",
+                "gold": "sign_blue", "pole": "mural_bandoeng",
+                "extra_0": "mural_pln_photo", "extra_1": "logo_pln"},
+  "weathering": {"base_m": 1.0, "streaks_m": 0.8, "sill_streaks_m": 0.7, "soot_m": 0.8, "blotches_per_10m": 1.2},
+  "parts": [
+    {"name": "main", "building_id": "r10552696", "height_m": 13.5, "facade": "pln_east",
+     "roof": {"type": "hip", "rise_m": 6.5, "overhang_m": 1.5, "top_inset_m": 11.0, "rafters_every_m": 0.0}},
+    {"name": "corner_block", "building_id": "r10552696",
+     "rect": {"center": [-44.23, -25.97], "size": [7.0, 5.0], "align_to_edge": 18},
+     "height_m": 13.9, "facade": "pln_corner",
+     "status": "OBSERVED corner block with a tall window strip, round windows and the PLN sign (pano yaw 297)"},
+    {"name": "fountain", "building_id": "r10552696", "materials": {"wall": "stone_trim"},
+     "lathe": {"center": [-36.2, -28.0], "segments": 28, "sections": [
+        {"slot": "wall", "profile": [[2.7, -0.2], [2.7, 0.35], [2.25, 0.4], [2.25, 0.72], [1.95, 0.75], [1.95, 0.8], [0.0, 0.8]]},
+        {"slot": "wall", "profile": [[0.3, 0.8], [0.3, 1.2], [0.75, 1.25], [0.75, 1.36], [0.3, 1.42], [0.32, 1.65], [0.85, 1.7],
+                                     [0.85, 1.82], [0.34, 1.88], [0.36, 2.1], [0.95, 2.15], [0.95, 2.28], [0.38, 2.34], [0.38, 2.55],
+                                     [1.0, 2.6], [1.0, 2.73], [0.38, 2.79], [0.36, 3.0], [0.92, 3.05], [0.92, 3.18], [0.34, 3.24],
+                                     [0.3, 3.45], [0.8, 3.5], [0.8, 3.62], [0.28, 3.68], [0.25, 3.9], [0.62, 3.95], [0.62, 4.06],
+                                     [0.0, 4.12]]}],
+      "finial": {"z0": 4.0, "z1": 4.45, "r": 0.1, "slot": "wall", "balls": [4.5], "ball_r": 0.26}},
+     "status": "OBSERVED tiered fountain on a two-step round base at the corner between Gedung PLN and the Cikapundung river (Google Earth Street View '90 Jl. Asia Afrika' 2024-05, user screenshot); stacked dishes approximated, the cluster of five top balls simplified to one; size ESTIMATED"}
+  ],
+  "facades": {
+    "pln_east": {"bearing_range": [60, 120], "plinth_m": 0.5, "bay_m": 3.4, "min_edge_m": 6.0,
+                 "floors": [{"z": [0.5, 4.3], "window": {"w": 2.4, "h": 3.0, "sill_m": 0.2, "lights": 2}},
+                            {"z": [4.3, 7.3], "window": {"w": 1.4, "h": 1.9, "sill_m": 0.8, "lights": 2}},
+                            {"z": [7.3, 10.3], "window": {"w": 1.4, "h": 1.9, "sill_m": 0.8, "lights": 2}},
+                            {"z": [10.3, 13.3], "window": {"w": 1.4, "h": 1.9, "sill_m": 0.8, "lights": 2}}],
+                 "pilaster": null, "cornices_z": [4.3], "cornice_depth_m": 0.3, "parapet_m": 0.0,
+                 "also": [{"bearing_range": [150, 230], "plinth_m": 0.5, "bay_m": 2.6, "min_edge_m": 20.0,
+                           "floors": [{"z": [0.5, 4.3], "window": {"w": 2.2, "h": 3.0, "sill_m": 0.2, "lights": 2}},
+                                      {"z": [4.55, 7.3], "window": {"w": 2.3, "h": 1.7, "sill_m": 0.5, "lights": 3}},
+                                      {"z": [7.55, 10.3], "window": {"w": 2.3, "h": 1.7, "sill_m": 0.5, "lights": 3}},
+                                      {"z": [10.55, 13.3], "window": {"w": 2.3, "h": 1.7, "sill_m": 0.5, "lights": 3}}],
+                           "pilaster": null, "cornices_z": [4.3, 7.3, 10.3], "cornice_height_m": 0.25, "cornice_depth_m": 1.0,
+                           "features": [
+                             {"edge": 18, "type": "box", "u_m": 22.5, "w_m": 37.0, "z0_m": 0.0, "z1_m": 3.4, "d0_m": 0.3, "d1_m": 0.42, "slot": "wall"},
+                             {"edge": 18, "type": "image_panel", "u_m": 22.5, "w_m": 37.0, "z0_m": 0.0, "z1_m": 3.4, "d_m": 0.425, "slot": "extra_0"},
+                             {"edge": 18, "type": "box", "u_m": 43.2, "w_m": 3.2, "z0_m": 0.0, "z1_m": 3.4, "d0_m": 0.3, "d1_m": 0.42, "slot": "plinth"},
+                             {"edge": 18, "type": "box", "u_m": 13.6, "w_m": 9.4, "z0_m": 10.45, "z1_m": 11.6, "d0_m": 1.0, "d1_m": 1.12, "slot": "gold"},
+                             {"edge": 18, "type": "box", "u_m": 19.4, "w_m": 2.0, "z0_m": 10.45, "z1_m": 11.6, "d0_m": 1.0, "d1_m": 1.12, "slot": "frame"},
+                             {"edge": 18, "type": "image_panel", "u_m": 19.4, "w_m": 0.78, "z0_m": 10.48, "z1_m": 11.57, "d_m": 1.125, "slot": "extra_1"}],
+                           "status": "OBSERVED streamline south front: continuous balcony slabs on every floor (pano yaw 297)"}]},
+    "pln_corner": {"bearing_range": [60, 230], "features": [
+                     {"edge": 1, "type": "image_panel", "u_frac": 0.5, "w_m": 0.66, "z0_m": 12.5, "z1_m": 13.4, "d_m": 0.03, "slot": "extra_1"}], "plinth_m": 0.5, "bay_m": 99, "min_edge_m": 4.0,
+                   "floors": [{"z": [4.3, 12.4], "window": {"w": 2.2, "h": 7.6, "sill_m": 0.2, "lights": 3}}],
+                   "portholes": {"bearing_range": [60, 230], "min_edge_m": 4.0, "count": 1, "z0_m": 12.95, "dz_m": 1.0,
+                                 "radius_m": 0.42},
+                   "pilaster": null, "cornices_z": [4.3, 13.5], "cornice_depth_m": 0.3, "parapet_m": 0.0}
+  },
+  "letterings": [
+    {"building_id": "r10552696", "edge": 18, "u_m": 13.6, "offset_m": 1.13, "z_m": 10.82, "height_m": 0.42, "width_m": 8.6,
+     "depth_m": 0.03, "text": "KANTOR DISTRIBUSI JAWA BARAT", "material": "window_frame_white",
+     "status": "OBSERVED sign on the top-floor balcony of the Asia Afrika front (Street View 2024-05, user screenshot); recreated as text, position ESTIMATED"}
+  ],
+  "lod": {"visible_to_m": 0}
+}

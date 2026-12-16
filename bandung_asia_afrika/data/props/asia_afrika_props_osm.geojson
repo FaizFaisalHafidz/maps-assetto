@@ -1,0 +1,6695 @@
+{
+ "type": "FeatureCollection",
+ "description": "Phase 4: street furniture / signals / crossings mapped in OSM inside the terrain area.",
+ "osm_data_timestamp": "2026-10-01T17:13:36Z",
+ "attribution": "(c) OpenStreetMap contributors, ODbL 1.0",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10047168673",
+    "osm_id": 10047168673,
+    "osm_version": 2,
+    "osm_timestamp": "2022-11-04T20:08:54Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.61125,
+     -6.9215415
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10047168674",
+    "osm_id": 10047168674,
+    "osm_version": 2,
+    "osm_timestamp": "2022-11-04T20:08:54Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6108543,
+     -6.9214969
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10047168681",
+    "osm_id": 10047168681,
+    "osm_version": 1,
+    "osm_timestamp": "2022-09-23T11:49:12Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "artwork_subject": "Mas Soetardjo Kertohadikusumo",
+     "artwork_type": "bust",
+     "material": "bronze",
+     "name": "Mas Soetardjo Kertohadikusumo",
+     "tourism": "artwork"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6109914,
+     -6.9215236
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10047168682",
+    "osm_id": 10047168682,
+    "osm_version": 1,
+    "osm_timestamp": "2022-09-23T11:49:12Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "artwork_subject": "Soekarno",
+     "artwork_type": "bust",
+     "material": "bronze",
+     "name": "Soekarno",
+     "tourism": "artwork"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6109606,
+     -6.9215289
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10047168683",
+    "osm_id": 10047168683,
+    "osm_version": 1,
+    "osm_timestamp": "2022-09-23T11:49:12Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "artwork_subject": "Raden Agung Wiranatakusumah II",
+     "artwork_type": "bust",
+     "material": "bronze",
+     "name": "R. A. Wiranatakusumah II",
+     "tourism": "artwork"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6110753,
+     -6.9215422
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10047168684",
+    "osm_id": 10047168684,
+    "osm_version": 1,
+    "osm_timestamp": "2022-09-23T11:49:12Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "artwork_subject": "Herman Willem Daendels",
+     "artwork_type": "bust",
+     "material": "bronze",
+     "name": "H. W. Daendels",
+     "tourism": "artwork"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6110525,
+     -6.9215276
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n1013421519",
+    "osm_id": 1013421519,
+    "osm_version": 18,
+    "osm_timestamp": "2025-10-11T13:34:24Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "bench": "yes",
+     "bin": "yes",
+     "bus": "yes",
+     "highway": "bus_stop",
+     "lit": "yes",
+     "name": "Alun-alun Bandung",
+     "pole": "totem",
+     "public_transport": "platform",
+     "route_ref": "2;3",
+     "shelter": "yes"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.607149,
+     -6.9212854
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10142027780",
+    "osm_id": 10142027780,
+    "osm_version": 1,
+    "osm_timestamp": "2022-10-31T04:25:10Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "barrier": "bollard",
+     "motorcycle": "yes"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6027471,
+     -6.9198457
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10157814849",
+    "osm_id": 10157814849,
+    "osm_version": 3,
+    "osm_timestamp": "2023-12-22T15:28:02Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "private",
+     "barrier": "lift_gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.611489,
+     -6.9217685
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10157814852",
+    "osm_id": 10157814852,
+    "osm_version": 1,
+    "osm_timestamp": "2022-11-04T19:31:49Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6127174,
+     -6.9218977
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10157814853",
+    "osm_id": 10157814853,
+    "osm_version": 1,
+    "osm_timestamp": "2022-11-04T19:31:49Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6124866,
+     -6.9218741
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10157814858",
+    "osm_id": 10157814858,
+    "osm_version": 3,
+    "osm_timestamp": "2023-04-10T14:50:55Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "lift_gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6123969,
+     -6.9218624
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10157814859",
+    "osm_id": 10157814859,
+    "osm_version": 2,
+    "osm_timestamp": "2022-11-11T16:35:37Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "lift_gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6120546,
+     -6.9221099
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10157894365",
+    "osm_id": 10157894365,
+    "osm_version": 2,
+    "osm_timestamp": "2024-05-12T15:42:13Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6075851,
+     -6.9210857
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10157894366",
+    "osm_id": 10157894366,
+    "osm_version": 1,
+    "osm_timestamp": "2022-11-04T20:08:53Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6072583,
+     -6.9210446
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10157894367",
+    "osm_id": 10157894367,
+    "osm_version": 1,
+    "osm_timestamp": "2022-11-04T20:08:53Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6077311,
+     -6.9218743
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10157894368",
+    "osm_id": 10157894368,
+    "osm_version": 1,
+    "osm_timestamp": "2022-11-04T20:08:53Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6076223,
+     -6.9218665
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10157894376",
+    "osm_id": 10157894376,
+    "osm_version": 2,
+    "osm_timestamp": "2022-11-11T16:35:37Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "lift_gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6101372,
+     -6.9215762
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10157979517",
+    "osm_id": 10157979517,
+    "osm_version": 1,
+    "osm_timestamp": "2022-11-04T20:45:20Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6114434,
+     -6.9200618
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10173883526",
+    "osm_id": 10173883526,
+    "osm_version": 4,
+    "osm_timestamp": "2025-10-28T02:45:58Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "barrier": "lift_gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.615901,
+     -6.9221048
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10184118869",
+    "osm_id": 10184118869,
+    "osm_version": 3,
+    "osm_timestamp": "2025-02-21T04:36:25Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "barrier": "bollard",
+     "motorcycle": "yes"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6159914,
+     -6.9223936
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10186084482",
+    "osm_id": 10186084482,
+    "osm_version": 1,
+    "osm_timestamp": "2022-11-15T14:43:16Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6034696,
+     -6.9208212
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10200594808",
+    "osm_id": 10200594808,
+    "osm_version": 3,
+    "osm_timestamp": "2026-07-28T05:15:26Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing:markings": "yes",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6063912,
+     -6.9225658
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10778288303",
+    "osm_id": 10778288303,
+    "osm_version": 9,
+    "osm_timestamp": "2026-02-14T04:05:45Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "bench": "yes",
+     "bin": "no",
+     "bus": "yes",
+     "highway": "bus_stop",
+     "lit": "no",
+     "name": "Kantor Pos Banceuy",
+     "pole": "traffic_sign",
+     "public_transport": "platform",
+     "shelter": "yes",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6064724,
+     -6.9205635
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793585058",
+    "osm_id": 10793585058,
+    "osm_version": 2,
+    "osm_timestamp": "2024-01-29T11:11:52Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6099002,
+     -6.9202882
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793585062",
+    "osm_id": 10793585062,
+    "osm_version": 2,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing_ref": "zebra",
+     "highway": "crossing",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6099795,
+     -6.920004
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588321",
+    "osm_id": 10793588321,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-07T18:21:29Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.610007,
+     -6.9206304
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588322",
+    "osm_id": 10793588322,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-07T18:21:29Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.609974,
+     -6.9209036
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588323",
+    "osm_id": 10793588323,
+    "osm_version": 2,
+    "osm_timestamp": "2024-07-31T08:03:15Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing:island": "no",
+     "crossing:markings": "surface",
+     "highway": "crossing",
+     "tactile_paving": "yes",
+     "traffic_calming": "table"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.610219,
+     -6.9214727
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588324",
+    "osm_id": 10793588324,
+    "osm_version": 2,
+    "osm_timestamp": "2024-07-31T08:03:15Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing:island": "no",
+     "crossing:markings": "surface",
+     "highway": "crossing",
+     "tactile_paving": "yes",
+     "traffic_calming": "table"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6104323,
+     -6.9214939
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588325",
+    "osm_id": 10793588325,
+    "osm_version": 2,
+    "osm_timestamp": "2024-07-31T08:03:15Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing:island": "no",
+     "crossing:markings": "surface",
+     "highway": "crossing",
+     "tactile_paving": "yes",
+     "traffic_calming": "table"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6108492,
+     -6.9215441
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588326",
+    "osm_id": 10793588326,
+    "osm_version": 2,
+    "osm_timestamp": "2024-07-31T08:03:15Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing:island": "no",
+     "crossing:markings": "surface",
+     "highway": "crossing",
+     "tactile_paving": "yes",
+     "traffic_calming": "table"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6112436,
+     -6.921592
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588327",
+    "osm_id": 10793588327,
+    "osm_version": 2,
+    "osm_timestamp": "2024-07-31T08:03:15Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing:island": "no",
+     "crossing:markings": "surface",
+     "highway": "crossing",
+     "tactile_paving": "yes",
+     "traffic_calming": "table"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6114248,
+     -6.921614
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588328",
+    "osm_id": 10793588328,
+    "osm_version": 2,
+    "osm_timestamp": "2024-07-31T08:03:15Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing:island": "no",
+     "crossing:markings": "surface",
+     "highway": "crossing",
+     "tactile_paving": "yes",
+     "traffic_calming": "table"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.611823,
+     -6.9216623
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588329",
+    "osm_id": 10793588329,
+    "osm_version": 5,
+    "osm_timestamp": "2026-07-28T13:53:54Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "button_operated": "yes",
+     "crossing": "traffic_signals",
+     "crossing:island": "no",
+     "crossing:markings": "yes",
+     "crossing_ref": "zebra",
+     "highway": "crossing",
+     "source": "POI_WRI_Survey_2023",
+     "tactile_paving": "no"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6098389,
+     -6.9213864
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588330",
+    "osm_id": 10793588330,
+    "osm_version": 3,
+    "osm_timestamp": "2023-12-16T06:43:53Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing_ref": "zebra",
+     "highway": "crossing",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6099352,
+     -6.9195836
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588332",
+    "osm_id": 10793588332,
+    "osm_version": 4,
+    "osm_timestamp": "2025-12-25T06:12:34Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing_ref": "zebra",
+     "highway": "crossing",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6098858,
+     -6.9197125
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588336",
+    "osm_id": 10793588336,
+    "osm_version": 2,
+    "osm_timestamp": "2026-07-28T06:35:06Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6088911,
+     -6.921347
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588345",
+    "osm_id": 10793588345,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-07T18:21:29Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing:markings": "yes",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6077318,
+     -6.9225519
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588350",
+    "osm_id": 10793588350,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-07T18:21:29Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6076364,
+     -6.9214042
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588351",
+    "osm_id": 10793588351,
+    "osm_version": 2,
+    "osm_timestamp": "2025-10-26T09:59:11Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6077674,
+     -6.9214098
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588357",
+    "osm_id": 10793588357,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-07T18:21:29Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6076839,
+     -6.9224622
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588368",
+    "osm_id": 10793588368,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-07T18:21:29Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6074434,
+     -6.9224346
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588369",
+    "osm_id": 10793588369,
+    "osm_version": 3,
+    "osm_timestamp": "2026-02-14T04:04:54Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing:markings": "no",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6075591,
+     -6.9213622
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588382",
+    "osm_id": 10793588382,
+    "osm_version": 9,
+    "osm_timestamp": "2026-07-28T06:35:06Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "button_operated": "yes",
+     "crossing": "traffic_signals",
+     "crossing:island": "yes",
+     "crossing:markings": "yes",
+     "crossing_ref": "zebra",
+     "highway": "crossing",
+     "source": "POI_WRI_Survey_2023",
+     "tactile_paving": "yes",
+     "traffic_signals:sound": "yes",
+     "traffic_signals:vibration": "no"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6066769,
+     -6.9210774
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588393",
+    "osm_id": 10793588393,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-07T18:21:29Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6072504,
+     -6.9210993
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588394",
+    "osm_id": 10793588394,
+    "osm_version": 2,
+    "osm_timestamp": "2024-05-12T15:42:13Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6075804,
+     -6.9211409
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588395",
+    "osm_id": 10793588395,
+    "osm_version": 2,
+    "osm_timestamp": "2023-04-12T11:43:16Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing:markings": "yes",
+     "crossing_ref": "zebra",
+     "highway": "crossing",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6080614,
+     -6.9211551
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588423",
+    "osm_id": 10793588423,
+    "osm_version": 2,
+    "osm_timestamp": "2026-07-28T05:15:26Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6062093,
+     -6.9233628
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588424",
+    "osm_id": 10793588424,
+    "osm_version": 3,
+    "osm_timestamp": "2026-08-06T01:11:41Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6045669,
+     -6.923138
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588425",
+    "osm_id": 10793588425,
+    "osm_version": 2,
+    "osm_timestamp": "2026-07-28T05:15:26Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6040628,
+     -6.9231098
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588426",
+    "osm_id": 10793588426,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-07T18:21:29Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6040601,
+     -6.9231521
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588429",
+    "osm_id": 10793588429,
+    "osm_version": 2,
+    "osm_timestamp": "2026-07-28T05:15:26Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6046993,
+     -6.9231817
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588430",
+    "osm_id": 10793588430,
+    "osm_version": 2,
+    "osm_timestamp": "2026-07-28T05:15:26Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6046944,
+     -6.9232265
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588437",
+    "osm_id": 10793588437,
+    "osm_version": 5,
+    "osm_timestamp": "2025-03-23T00:56:46Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing:island": "no",
+     "crossing:markings": "surface",
+     "highway": "crossing",
+     "tactile_paving": "yes",
+     "traffic_calming": "table"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6092723,
+     -6.9214761
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588438",
+    "osm_id": 10793588438,
+    "osm_version": 2,
+    "osm_timestamp": "2024-07-31T08:03:15Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing:island": "no",
+     "crossing:markings": "surface",
+     "highway": "crossing",
+     "tactile_paving": "yes",
+     "traffic_calming": "table"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6094515,
+     -6.9214907
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588439",
+    "osm_id": 10793588439,
+    "osm_version": 3,
+    "osm_timestamp": "2025-05-22T19:17:50Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing:island": "no",
+     "crossing:markings": "yes",
+     "crossing:signals": "no",
+     "highway": "crossing",
+     "tactile_paving": "no"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6099738,
+     -6.9215481
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588440",
+    "osm_id": 10793588440,
+    "osm_version": 2,
+    "osm_timestamp": "2024-07-31T08:03:15Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing:island": "no",
+     "crossing:markings": "surface",
+     "highway": "crossing",
+     "tactile_paving": "yes",
+     "traffic_calming": "table"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6101381,
+     -6.9215692
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588441",
+    "osm_id": 10793588441,
+    "osm_version": 2,
+    "osm_timestamp": "2024-07-31T08:03:15Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing:island": "no",
+     "crossing:markings": "surface",
+     "highway": "crossing",
+     "tactile_paving": "yes",
+     "traffic_calming": "table"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.610623,
+     -6.9216314
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588442",
+    "osm_id": 10793588442,
+    "osm_version": 2,
+    "osm_timestamp": "2024-07-31T08:03:15Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing:island": "no",
+     "crossing:markings": "surface",
+     "highway": "crossing",
+     "tactile_paving": "yes",
+     "traffic_calming": "table"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6108355,
+     -6.9216586
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588443",
+    "osm_id": 10793588443,
+    "osm_version": 2,
+    "osm_timestamp": "2024-07-31T08:03:15Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing:island": "no",
+     "crossing:markings": "surface",
+     "highway": "crossing",
+     "tactile_paving": "yes",
+     "traffic_calming": "table"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6114915,
+     -6.9217428
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588447",
+    "osm_id": 10793588447,
+    "osm_version": 3,
+    "osm_timestamp": "2025-10-26T09:59:11Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing:markings": "yes",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6120004,
+     -6.9218318
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588451",
+    "osm_id": 10793588451,
+    "osm_version": 3,
+    "osm_timestamp": "2025-05-10T15:10:17Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing:markings": "yes",
+     "crossing_ref": "zebra",
+     "highway": "crossing",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6120281,
+     -6.9216096
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10793588459",
+    "osm_id": 10793588459,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-07T18:21:29Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.604633,
+     -6.9232522
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799293281",
+    "osm_id": 10799293281,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T13:17:28Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6116057,
+     -6.9200698
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799293282",
+    "osm_id": 10799293282,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T13:17:28Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6112154,
+     -6.9199952
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799293283",
+    "osm_id": 10799293283,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T13:17:28Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6108392,
+     -6.9199433
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799293284",
+    "osm_id": 10799293284,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T13:17:28Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6104483,
+     -6.9198674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799293285",
+    "osm_id": 10799293285,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T13:17:28Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6119745,
+     -6.920143
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799295648",
+    "osm_id": 10799295648,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T12:56:41Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "marked",
+     "crossing_ref": "zebra",
+     "highway": "crossing",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6122183,
+     -6.920038
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799295649",
+    "osm_id": 10799295649,
+    "osm_version": 4,
+    "osm_timestamp": "2026-01-24T00:50:56Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "marked",
+     "crossing:island": "no",
+     "crossing:markings": "yes",
+     "crossing_ref": "zebra",
+     "highway": "crossing",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6121015,
+     -6.9200907
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799295650",
+    "osm_id": 10799295650,
+    "osm_version": 2,
+    "osm_timestamp": "2023-08-11T14:59:50Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "marked",
+     "crossing:markings": "yes",
+     "crossing_ref": "zebra",
+     "highway": "crossing",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6121953,
+     -6.9202135
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799295651",
+    "osm_id": 10799295651,
+    "osm_version": 2,
+    "osm_timestamp": "2026-01-24T00:50:56Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "marked",
+     "crossing:island": "no",
+     "crossing_ref": "zebra",
+     "highway": "crossing",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6123095,
+     -6.9201283
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799474751",
+    "osm_id": 10799474751,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T14:34:59Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6121161,
+     -6.9212854
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799474752",
+    "osm_id": 10799474752,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T14:34:59Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6121542,
+     -6.9209523
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799474753",
+    "osm_id": 10799474753,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T14:34:59Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6121887,
+     -6.9206622
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799474754",
+    "osm_id": 10799474754,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T14:34:59Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6122259,
+     -6.9203773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799474755",
+    "osm_id": 10799474755,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T14:34:59Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6120834,
+     -6.9215981
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799474756",
+    "osm_id": 10799474756,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T14:34:59Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6121287,
+     -6.9203706
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799474757",
+    "osm_id": 10799474757,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T14:34:59Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6120938,
+     -6.9206516
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799474758",
+    "osm_id": 10799474758,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T14:34:59Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.612059,
+     -6.9209464
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799474759",
+    "osm_id": 10799474759,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T14:34:59Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6120221,
+     -6.9212733
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799474760",
+    "osm_id": 10799474760,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T14:34:59Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6119762,
+     -6.9215805
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799485880",
+    "osm_id": 10799485880,
+    "osm_version": 4,
+    "osm_timestamp": "2026-02-14T04:01:17Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing:markings": "no",
+     "crossing:signals": "no",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6139073,
+     -6.9220273
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799548604",
+    "osm_id": 10799548604,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T15:26:30Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6119155,
+     -6.9217985
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799579905",
+    "osm_id": 10799579905,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T15:26:30Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6117666,
+     -6.9217679
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799579906",
+    "osm_id": 10799579906,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T15:26:30Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.61144,
+     -6.9217259
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799579907",
+    "osm_id": 10799579907,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T15:26:30Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6112134,
+     -6.9216953
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799579908",
+    "osm_id": 10799579908,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T15:26:30Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6110391,
+     -6.9216767
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799579909",
+    "osm_id": 10799579909,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T15:26:30Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6108526,
+     -6.9216487
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799579910",
+    "osm_id": 10799579910,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T15:26:30Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6106649,
+     -6.9216281
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799579911",
+    "osm_id": 10799579911,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T15:26:30Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6104879,
+     -6.9216061
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799579912",
+    "osm_id": 10799579912,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T15:26:30Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6103196,
+     -6.9215848
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799579913",
+    "osm_id": 10799579913,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T15:26:30Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6101023,
+     -6.9215569
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799579914",
+    "osm_id": 10799579914,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T15:26:30Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6119349,
+     -6.9216687
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799579915",
+    "osm_id": 10799579915,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T15:26:30Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6117763,
+     -6.92166
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799579916",
+    "osm_id": 10799579916,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T15:26:30Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6114521,
+     -6.9216221
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799579917",
+    "osm_id": 10799579917,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T15:26:30Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6112194,
+     -6.9215941
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799579918",
+    "osm_id": 10799579918,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T15:26:30Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6110679,
+     -6.9215742
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799579919",
+    "osm_id": 10799579919,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T15:26:30Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6106786,
+     -6.9215276
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799579920",
+    "osm_id": 10799579920,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T15:26:30Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6108682,
+     -6.9215522
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799579921",
+    "osm_id": 10799579921,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T15:26:30Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6104852,
+     -6.9215023
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799579922",
+    "osm_id": 10799579922,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T15:26:30Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6103363,
+     -6.9214916
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799579923",
+    "osm_id": 10799579923,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T15:26:30Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.610112,
+     -6.921466
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799579924",
+    "osm_id": 10799579924,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-10T15:26:30Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6099072,
+     -6.9214251
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10799579926",
+    "osm_id": 10799579926,
+    "osm_version": 4,
+    "osm_timestamp": "2026-07-28T06:35:06Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "button_operated": "yes",
+     "crossing": "traffic_signals",
+     "crossing:island": "no",
+     "crossing:markings": "yes",
+     "crossing_ref": "zebra",
+     "highway": "crossing",
+     "source": "POI_WRI_Survey_2023",
+     "tactile_paving": "no"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6099373,
+     -6.9214762
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664738",
+    "osm_id": 10801664738,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6097596,
+     -6.9190966
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664739",
+    "osm_id": 10801664739,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6097992,
+     -6.9192383
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664740",
+    "osm_id": 10801664740,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6098448,
+     -6.9194021
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664741",
+    "osm_id": 10801664741,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6098703,
+     -6.9194986
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664742",
+    "osm_id": 10801664742,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6098756,
+     -6.9196491
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664747",
+    "osm_id": 10801664747,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6098153,
+     -6.9190859
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664748",
+    "osm_id": 10801664748,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6098582,
+     -6.9192224
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664749",
+    "osm_id": 10801664749,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6099088,
+     -6.9193801
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664750",
+    "osm_id": 10801664750,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6099367,
+     -6.919482
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664751",
+    "osm_id": 10801664751,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6100205,
+     -6.9196491
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664752",
+    "osm_id": 10801664752,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6098917,
+     -6.9214011
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664753",
+    "osm_id": 10801664753,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6099098,
+     -6.921272
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664754",
+    "osm_id": 10801664754,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6099347,
+     -6.9211215
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664755",
+    "osm_id": 10801664755,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6099507,
+     -6.920995
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664756",
+    "osm_id": 10801664756,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6099709,
+     -6.9208779
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664757",
+    "osm_id": 10801664757,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6100179,
+     -6.9204071
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664758",
+    "osm_id": 10801664758,
+    "osm_version": 2,
+    "osm_timestamp": "2025-12-22T12:14:50Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6088323,
+     -6.9206582
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664759",
+    "osm_id": 10801664759,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6100245,
+     -6.9202775
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664760",
+    "osm_id": 10801664760,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6100259,
+     -6.9201683
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664761",
+    "osm_id": 10801664761,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6100356,
+     -6.9200005
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664762",
+    "osm_id": 10801664762,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6098642,
+     -6.9208885
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664763",
+    "osm_id": 10801664763,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6098005,
+     -6.921248
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664764",
+    "osm_id": 10801664764,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6097389,
+     -6.9213838
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664765",
+    "osm_id": 10801664765,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6098247,
+     -6.9210896
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664766",
+    "osm_id": 10801664766,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.609887,
+     -6.9207381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664767",
+    "osm_id": 10801664767,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6099025,
+     -6.9206183
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664768",
+    "osm_id": 10801664768,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6099119,
+     -6.9204891
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664769",
+    "osm_id": 10801664769,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6099226,
+     -6.9203374
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664770",
+    "osm_id": 10801664770,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6099293,
+     -6.9201723
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664771",
+    "osm_id": 10801664771,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.609944,
+     -6.9199899
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664772",
+    "osm_id": 10801664772,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6099373,
+     -6.9197875
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664773",
+    "osm_id": 10801664773,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6088162,
+     -6.9196184
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664774",
+    "osm_id": 10801664774,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6091622,
+     -6.9196837
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664775",
+    "osm_id": 10801664775,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6095685,
+     -6.919667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10801664776",
+    "osm_id": 10801664776,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6098463,
+     -6.9196559
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10802060255",
+    "osm_id": 10802060255,
+    "osm_version": 2,
+    "osm_timestamp": "2024-01-29T11:11:52Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing_ref": "zebra",
+     "highway": "crossing",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6080647,
+     -6.9193303
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10802060271",
+    "osm_id": 10802060271,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T15:56:50Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6076642,
+     -6.9191631
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10802060272",
+    "osm_id": 10802060272,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T15:56:50Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6079404,
+     -6.9192803
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10802060273",
+    "osm_id": 10802060273,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T15:56:50Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6081201,
+     -6.9194108
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10802060285",
+    "osm_id": 10802060285,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T15:56:50Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.608088,
+     -6.9205504
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10802060286",
+    "osm_id": 10802060286,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T15:56:50Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6080397,
+     -6.9208672
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10802060287",
+    "osm_id": 10802060287,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T15:56:50Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6079968,
+     -6.9210909
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10802060288",
+    "osm_id": 10802060288,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T15:56:50Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6081201,
+     -6.920332
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10802060289",
+    "osm_id": 10802060289,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T15:56:50Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6081496,
+     -6.9201057
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10802060290",
+    "osm_id": 10802060290,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T15:56:50Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6082194,
+     -6.9198102
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10802060291",
+    "osm_id": 10802060291,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T15:56:50Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6082462,
+     -6.9195386
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10802113794",
+    "osm_id": 10802113794,
+    "osm_version": 5,
+    "osm_timestamp": "2026-02-14T04:08:24Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "button_operated": "no",
+     "crossing": "traffic_signals",
+     "crossing:markings": "yes",
+     "highway": "crossing",
+     "source": "POI_WRI_Survey_2023",
+     "traffic_signals:sound": "no",
+     "traffic_signals:vibration": "no"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6065164,
+     -6.9190052
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10802113796",
+    "osm_id": 10802113796,
+    "osm_version": 2,
+    "osm_timestamp": "2026-02-14T04:08:20Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "barrier": "kerb",
+     "kerb": "raised"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6065095,
+     -6.9190313
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10802141411",
+    "osm_id": 10802141411,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T16:31:09Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6075046,
+     -6.9190819
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10802141412",
+    "osm_id": 10802141412,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T16:31:09Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6073282,
+     -6.9190273
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10802141437",
+    "osm_id": 10802141437,
+    "osm_version": 5,
+    "osm_timestamp": "2026-07-28T13:53:54Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "button_operated": "no",
+     "crossing": "traffic_signals",
+     "crossing:markings": "yes",
+     "highway": "crossing",
+     "source": "POI_WRI_Survey_2023",
+     "traffic_signals:sound": "no",
+     "traffic_signals:vibration": "no"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6066715,
+     -6.9190952
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10802141438",
+    "osm_id": 10802141438,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T16:31:09Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6066771,
+     -6.9195892
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10802141439",
+    "osm_id": 10802141439,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-11T16:31:09Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6067039,
+     -6.9191764
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804308155",
+    "osm_id": 10804308155,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:19:38Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.606606,
+     -6.9191139
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804308156",
+    "osm_id": 10804308156,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:19:38Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6065873,
+     -6.9194187
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804308157",
+    "osm_id": 10804308157,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:19:38Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6065537,
+     -6.9197928
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804308158",
+    "osm_id": 10804308158,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:19:38Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6065148,
+     -6.920139
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804308159",
+    "osm_id": 10804308159,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:19:38Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6064672,
+     -6.9206662
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804308160",
+    "osm_id": 10804308160,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:19:38Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6064451,
+     -6.9208699
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804308162",
+    "osm_id": 10804308162,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:19:38Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing_ref": "zebra",
+     "highway": "crossing",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6064789,
+     -6.9208813
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804308163",
+    "osm_id": 10804308163,
+    "osm_version": 4,
+    "osm_timestamp": "2026-02-14T04:06:05Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing:signals": "no",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6066332,
+     -6.9200208
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804308167",
+    "osm_id": 10804308167,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:19:38Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6078989,
+     -6.9211868
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804308168",
+    "osm_id": 10804308168,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:19:38Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6076373,
+     -6.9211501
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804308169",
+    "osm_id": 10804308169,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:19:38Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6074281,
+     -6.9211255
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804308170",
+    "osm_id": 10804308170,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:19:38Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6072337,
+     -6.9211002
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804308171",
+    "osm_id": 10804308171,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:19:38Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6069735,
+     -6.9210756
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804308172",
+    "osm_id": 10804308172,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:19:38Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6068008,
+     -6.921052
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804308173",
+    "osm_id": 10804308173,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:19:38Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6065621,
+     -6.9210233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804314462",
+    "osm_id": 10804314462,
+    "osm_version": 2,
+    "osm_timestamp": "2024-01-29T11:11:52Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "no",
+     "highway": "traffic_signals",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6099005,
+     -6.9197134
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804353789",
+    "osm_id": 10804353789,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:43:16Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6085922,
+     -6.9212813
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804353790",
+    "osm_id": 10804353790,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:43:16Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6084192,
+     -6.92126
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804353791",
+    "osm_id": 10804353791,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:43:16Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6082757,
+     -6.921244
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804353792",
+    "osm_id": 10804353792,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:43:16Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6085305,
+     -6.919693
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804353793",
+    "osm_id": 10804353793,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:43:16Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.608383,
+     -6.9198208
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804353794",
+    "osm_id": 10804353794,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:43:16Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6082945,
+     -6.9200445
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804353795",
+    "osm_id": 10804353795,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:43:16Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6082663,
+     -6.9202721
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804353796",
+    "osm_id": 10804353796,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:43:16Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6082241,
+     -6.9204525
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804353797",
+    "osm_id": 10804353797,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:43:16Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6081906,
+     -6.920812
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804353798",
+    "osm_id": 10804353798,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:43:16Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.608161,
+     -6.921051
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804353800",
+    "osm_id": 10804353800,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:43:16Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.608149,
+     -6.9211934
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804370510",
+    "osm_id": 10804370510,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:52:55Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing:markings": "yes",
+     "crossing_ref": "zebra",
+     "highway": "crossing",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6088034,
+     -6.9212299
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804370515",
+    "osm_id": 10804370515,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:52:55Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6089355,
+     -6.9198661
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804370516",
+    "osm_id": 10804370516,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:52:55Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6088671,
+     -6.9203826
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804370517",
+    "osm_id": 10804370517,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:52:55Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6088524,
+     -6.9205224
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804370519",
+    "osm_id": 10804370519,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:52:55Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6088162,
+     -6.9207874
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804370520",
+    "osm_id": 10804370520,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:52:55Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6087961,
+     -6.9209338
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n10804370521",
+    "osm_id": 10804370521,
+    "osm_version": 1,
+    "osm_timestamp": "2023-04-12T11:52:55Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "street_lamp",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6087719,
+     -6.9210816
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11107827261",
+    "osm_id": 11107827261,
+    "osm_version": 2,
+    "osm_timestamp": "2023-11-28T17:25:55Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "no",
+     "highway": "traffic_signals",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6120861,
+     -6.9200879
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11107827263",
+    "osm_id": 11107827263,
+    "osm_version": 2,
+    "osm_timestamp": "2026-01-24T00:53:58Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "amenity": "bench",
+     "backrest": "yes",
+     "bench": "yes",
+     "bin": "yes",
+     "covered": "yes",
+     "name": "Alun-Alun Bandung",
+     "shelter": "yes"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6076013,
+     -6.9215165
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11107827264",
+    "osm_id": 11107827264,
+    "osm_version": 4,
+    "osm_timestamp": "2025-08-25T08:06:00Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "bench": "yes",
+     "bus": "yes",
+     "highway": "bus_stop",
+     "name": "Bandros Alun-alun",
+     "pole": "no",
+     "public_transport": "platform",
+     "shelter": "yes"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6072114,
+     -6.9224368
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11149279746",
+    "osm_id": 11149279746,
+    "osm_version": 2,
+    "osm_timestamp": "2023-11-27T20:37:14Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "private",
+     "barrier": "swing_gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6027954,
+     -6.9237228
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11346470613",
+    "osm_id": 11346470613,
+    "osm_version": 8,
+    "osm_timestamp": "2025-08-25T08:06:31Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "bench": "no",
+     "bin": "no",
+     "bus": "yes",
+     "description": "Tidak terdapat bangunan halte Tidak terdapat plang bus stop",
+     "highway": "bus_stop",
+     "image": "https://commons.wikimedia.org/wiki/File:Halte_Jalan_Dalem_Kaum_Alun-Alun.jpg",
+     "lit": "no",
+     "name": "Dalem Kaum",
+     "pole": "no",
+     "public_transport": "platform",
+     "ramp": "no",
+     "route_ref": "4",
+     "shelter": "no",
+     "tactile_paving": "yes",
+     "wheelchair": "no"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6040641,
+     -6.9219917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11346470619",
+    "osm_id": 11346470619,
+    "osm_version": 3,
+    "osm_timestamp": "2026-07-28T06:35:06Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing:markings": "yes",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6042276,
+     -6.9208008
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11346470620",
+    "osm_id": 11346470620,
+    "osm_version": 5,
+    "osm_timestamp": "2026-07-31T14:36:14Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing:markings": "yes",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6041173,
+     -6.9206576
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11346470621",
+    "osm_id": 11346470621,
+    "osm_version": 3,
+    "osm_timestamp": "2026-07-28T06:35:06Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "traffic_signals",
+     "traffic_signals": "signal",
+     "traffic_signals:direction": "forward"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6042658,
+     -6.9208061
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11357244907",
+    "osm_id": 11357244907,
+    "osm_version": 3,
+    "osm_timestamp": "2024-02-26T06:22:36Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "swing_gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.614146,
+     -6.9190977
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11367186531",
+    "osm_id": 11367186531,
+    "osm_version": 3,
+    "osm_timestamp": "2026-07-31T14:36:14Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing:signals": "no",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6040989,
+     -6.920927
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11382507642",
+    "osm_id": 11382507642,
+    "osm_version": 2,
+    "osm_timestamp": "2024-05-20T04:30:12Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6151992,
+     -6.9234646
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11402769150",
+    "osm_id": 11402769150,
+    "osm_version": 2,
+    "osm_timestamp": "2026-07-31T14:36:14Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "traffic_signals",
+     "traffic_signals": "signal",
+     "traffic_signals:direction": "forward"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6041133,
+     -6.9207078
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11563864094",
+    "osm_id": 11563864094,
+    "osm_version": 1,
+    "osm_timestamp": "2024-01-29T11:11:52Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "unmarked",
+     "crossing:markings": "no",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6089663,
+     -6.9198881
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11735248709",
+    "osm_id": 11735248709,
+    "osm_version": 6,
+    "osm_timestamp": "2026-02-14T04:00:41Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "bench": "yes",
+     "bin": "no",
+     "bus": "yes",
+     "highway": "bus_stop",
+     "lit": "no",
+     "name": "Simpang Lima Asia Afrika",
+     "pole": "traffic_sign",
+     "public_transport": "platform",
+     "shelter": "no"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6162145,
+     -6.9223111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11735248712",
+    "osm_id": 11735248712,
+    "osm_version": 3,
+    "osm_timestamp": "2026-01-24T00:54:39Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "bench": "no",
+     "bin": "no",
+     "bus": "yes",
+     "highway": "bus_stop",
+     "lit": "no",
+     "name": "Simpang Sudirman",
+     "pole": "no",
+     "public_transport": "platform",
+     "shelter": "no"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.603822,
+     -6.920813
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11739021638",
+    "osm_id": 11739021638,
+    "osm_version": 4,
+    "osm_timestamp": "2025-08-25T08:07:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "bench": "no",
+     "bus": "yes",
+     "highway": "bus_stop",
+     "lit": "no",
+     "name": "Toko Mas ABC",
+     "pole": "no",
+     "public_transport": "platform",
+     "route_ref": "3",
+     "shelter": "no"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6040007,
+     -6.9230321
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11801879821",
+    "osm_id": 11801879821,
+    "osm_version": 1,
+    "osm_timestamp": "2024-04-08T11:22:27Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "swing_gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.60718,
+     -6.9210589
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11801879832",
+    "osm_id": 11801879832,
+    "osm_version": 1,
+    "osm_timestamp": "2024-04-08T11:22:27Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6076829,
+     -6.92114
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11801879836",
+    "osm_id": 11801879836,
+    "osm_version": 2,
+    "osm_timestamp": "2025-12-25T06:12:34Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6082643,
+     -6.9213705
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11801879851",
+    "osm_id": 11801879851,
+    "osm_version": 3,
+    "osm_timestamp": "2024-05-12T15:26:33Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6092657,
+     -6.9215216
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11801879852",
+    "osm_id": 11801879852,
+    "osm_version": 1,
+    "osm_timestamp": "2024-04-08T11:22:27Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6094492,
+     -6.9215043
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11802068028",
+    "osm_id": 11802068028,
+    "osm_version": 1,
+    "osm_timestamp": "2024-04-08T13:03:50Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6081973,
+     -6.9204738
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11802068029",
+    "osm_id": 11802068029,
+    "osm_version": 1,
+    "osm_timestamp": "2024-04-08T13:03:50Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6040566,
+     -6.9198261
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11802224028",
+    "osm_id": 11802224028,
+    "osm_version": 1,
+    "osm_timestamp": "2024-04-08T14:18:36Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6033673,
+     -6.9219343
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11802224029",
+    "osm_id": 11802224029,
+    "osm_version": 2,
+    "osm_timestamp": "2024-04-10T13:28:56Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6070486,
+     -6.9226213
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11802636649",
+    "osm_id": 11802636649,
+    "osm_version": 1,
+    "osm_timestamp": "2024-04-08T17:58:13Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6083964,
+     -6.923687
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11812324796",
+    "osm_id": 11812324796,
+    "osm_version": 1,
+    "osm_timestamp": "2024-04-12T17:45:16Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "swing_gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6141296,
+     -6.9234207
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11871900165",
+    "osm_id": 11871900165,
+    "osm_version": 7,
+    "osm_timestamp": "2025-12-13T12:12:30Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "bench": "no",
+     "bin": "no",
+     "bus": "yes",
+     "highway": "bus_stop",
+     "lit": "no",
+     "name": "Grand Yogya Kepatihan",
+     "pole": "no",
+     "public_transport": "platform",
+     "route_ref": "3",
+     "shelter": "no"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6062023,
+     -6.923845
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11954552764",
+    "osm_id": 11954552764,
+    "osm_version": 2,
+    "osm_timestamp": "2026-01-24T00:54:41Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing:signals": "no",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6034723,
+     -6.9207804
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11954573575",
+    "osm_id": 11954573575,
+    "osm_version": 2,
+    "osm_timestamp": "2026-01-24T00:54:42Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing:signals": "no",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6031453,
+     -6.9206226
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11954573583",
+    "osm_id": 11954573583,
+    "osm_version": 1,
+    "osm_timestamp": "2024-06-03T20:49:37Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.604269,
+     -6.9196748
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n11954573586",
+    "osm_id": 11954573586,
+    "osm_version": 1,
+    "osm_timestamp": "2024-06-03T20:49:37Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6042989,
+     -6.9192303
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n12084485162",
+    "osm_id": 12084485162,
+    "osm_version": 1,
+    "osm_timestamp": "2024-07-31T08:03:15Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "lift_gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6106225,
+     -6.921638
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n12084599870",
+    "osm_id": 12084599870,
+    "osm_version": 2,
+    "osm_timestamp": "2025-10-26T09:59:11Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6120205,
+     -6.9221064
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n12084599871",
+    "osm_id": 12084599871,
+    "osm_version": 1,
+    "osm_timestamp": "2024-07-31T08:03:15Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6119794,
+     -6.9224122
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n12084599872",
+    "osm_id": 12084599872,
+    "osm_version": 1,
+    "osm_timestamp": "2024-07-31T08:03:15Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6119646,
+     -6.9225442
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n12090548597",
+    "osm_id": 12090548597,
+    "osm_version": 1,
+    "osm_timestamp": "2024-08-03T15:25:15Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "historic": "monument",
+     "name": "Gong"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6069163,
+     -6.9234612
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n12823636733",
+    "osm_id": 12823636733,
+    "osm_version": 8,
+    "osm_timestamp": "2025-10-19T05:19:16Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "bench": "no",
+     "bin": "no",
+     "bus": "yes",
+     "highway": "bus_stop",
+     "lit": "no",
+     "name": "Rumah Sakit Murni Teguh Naripan",
+     "pole": "totem",
+     "public_transport": "platform",
+     "shelter": "no"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6160069,
+     -6.9207627
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n13122143965",
+    "osm_id": 13122143965,
+    "osm_version": 3,
+    "osm_timestamp": "2026-02-14T04:01:05Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "bench": "no",
+     "bin": "no",
+     "bus": "yes",
+     "highway": "bus_stop",
+     "lit": "no",
+     "name": "Jalan Kasim",
+     "pole": "totem",
+     "public_transport": "platform",
+     "shelter": "no"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6141767,
+     -6.9220491
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n13178984120",
+    "osm_id": 13178984120,
+    "osm_version": 7,
+    "osm_timestamp": "2025-11-08T22:21:03Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "bench": "no",
+     "bin": "no",
+     "bus": "yes",
+     "highway": "bus_stop",
+     "lit": "yes",
+     "name": "Simpang Embong - Veteran",
+     "pole": "traffic_sign",
+     "public_transport": "platform",
+     "shelter": "no"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6155793,
+     -6.919936
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n13194799239",
+    "osm_id": 13194799239,
+    "osm_version": 1,
+    "osm_timestamp": "2025-10-05T02:10:38Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "bus": "yes",
+     "highway": "bus_stop",
+     "name": "Simpang Naripan Tamblong",
+     "pole": "totem",
+     "public_transport": "platform",
+     "shelter": "no"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6128122,
+     -6.9201897
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n13257395297",
+    "osm_id": 13257395297,
+    "osm_version": 1,
+    "osm_timestamp": "2025-10-26T09:59:11Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6149384,
+     -6.9220272
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n13257407202",
+    "osm_id": 13257407202,
+    "osm_version": 1,
+    "osm_timestamp": "2025-10-26T09:59:11Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6170271,
+     -6.9222707
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n13257407203",
+    "osm_id": 13257407203,
+    "osm_version": 2,
+    "osm_timestamp": "2026-07-28T06:35:06Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing:markings": "yes",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6121197,
+     -6.9217395
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n13257407204",
+    "osm_id": 13257407204,
+    "osm_version": 4,
+    "osm_timestamp": "2026-02-14T04:03:04Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "bench": "yes",
+     "bin": "no",
+     "bus": "yes",
+     "highway": "bus_stop",
+     "lit": "yes",
+     "name": "Gedung Merdeka",
+     "pole": "no",
+     "public_transport": "platform",
+     "shelter": "no"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6090687,
+     -6.921434
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n13261248383",
+    "osm_id": 13261248383,
+    "osm_version": 1,
+    "osm_timestamp": "2025-10-27T10:50:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "bus": "yes",
+     "highway": "bus_stop",
+     "name": "Taman Braga",
+     "pole": "no",
+     "public_transport": "platform",
+     "shelter": "no"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6100205,
+     -6.9200613
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n13261248385",
+    "osm_id": 13261248385,
+    "osm_version": 3,
+    "osm_timestamp": "2026-01-24T00:54:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "bench": "no",
+     "bin": "no",
+     "bus": "yes",
+     "highway": "bus_stop",
+     "name": "Jalan Alun-alun Timur",
+     "pole": "no",
+     "public_transport": "platform",
+     "shelter": "no"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6077447,
+     -6.9219561
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n13264239111",
+    "osm_id": 13264239111,
+    "osm_version": 1,
+    "osm_timestamp": "2025-10-28T02:45:58Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "private",
+     "barrier": "sliding_gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6158935,
+     -6.9221757
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n13264239112",
+    "osm_id": 13264239112,
+    "osm_version": 1,
+    "osm_timestamp": "2025-10-28T02:45:58Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "private",
+     "barrier": "sliding_gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6162622,
+     -6.9222199
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n13264239116",
+    "osm_id": 13264239116,
+    "osm_version": 1,
+    "osm_timestamp": "2025-10-28T02:45:58Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "barrier": "lift_gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6162821,
+     -6.9220767
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n13366627008",
+    "osm_id": 13366627008,
+    "osm_version": 1,
+    "osm_timestamp": "2025-12-10T10:19:13Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "covered": "no",
+     "emergency": "phone",
+     "indoor": "no"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6078009,
+     -6.9213233
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n13460109880",
+    "osm_id": 13460109880,
+    "osm_version": 1,
+    "osm_timestamp": "2026-01-16T11:00:09Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "bench": "no",
+     "bus": "yes",
+     "highway": "bus_stop",
+     "name": "Gang Kaum Tengah",
+     "pole": "traffic_sign",
+     "public_transport": "platform",
+     "shelter": "no",
+     "tactile_paving": "no"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6041101,
+     -6.9214387
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n14233013623",
+    "osm_id": 14233013623,
+    "osm_version": 1,
+    "osm_timestamp": "2026-09-30T01:05:46Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6096688,
+     -6.92129
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n1700852205",
+    "osm_id": 1700852205,
+    "osm_version": 6,
+    "osm_timestamp": "2022-09-23T11:49:12Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "historic": "memorial",
+     "inscription": "Monumen KM BDG 0+00",
+     "material": "concrete",
+     "memorial": "stele",
+     "name": "BDG 0"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6110228,
+     -6.9215253
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n1849525885",
+    "osm_id": 1849525885,
+    "osm_version": 11,
+    "osm_timestamp": "2026-07-28T06:35:06Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "no",
+     "highway": "traffic_signals",
+     "junction": "yes",
+     "name": "Gedung Merdeka",
+     "source": "POI_WRI_Survey_2023",
+     "traffic_signals": "pedestrian_crossing",
+     "traffic_signals:direction": "forward"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6098267,
+     -6.921461
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n1849525915",
+    "osm_id": 1849525915,
+    "osm_version": 5,
+    "osm_timestamp": "2023-08-11T14:59:50Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "no",
+     "highway": "traffic_signals",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6122212,
+     -6.9200158
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n1849525974",
+    "osm_id": 1849525974,
+    "osm_version": 9,
+    "osm_timestamp": "2025-05-10T15:10:17Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "traffic_signals",
+     "highway": "traffic_signals",
+     "junction": "yes",
+     "name": "Lengkong Kecil",
+     "traffic_signals": "signal",
+     "traffic_signals:direction": "forward",
+     "traffic_signals:sound": "no"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6118585,
+     -6.9230332
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n2051071361",
+    "osm_id": 2051071361,
+    "osm_version": 3,
+    "osm_timestamp": "2024-04-10T13:28:56Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "swing_gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6031734,
+     -6.9204902
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n2051071688",
+    "osm_id": 2051071688,
+    "osm_version": 4,
+    "osm_timestamp": "2023-04-11T12:16:32Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "barrier": "height_restrictor",
+     "motorcar": "yes"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6032661,
+     -6.9229927
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n3348135338",
+    "osm_id": 3348135338,
+    "osm_version": 2,
+    "osm_timestamp": "2023-04-11T15:56:50Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "historic": "monument",
+     "name": "Monumen Penjara Bung Karno"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6077252,
+     -6.9191554
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n3374033502",
+    "osm_id": 3374033502,
+    "osm_version": 10,
+    "osm_timestamp": "2026-07-28T06:35:06Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "no",
+     "highway": "traffic_signals",
+     "junction": "yes",
+     "name": "Tamblong",
+     "source": "POI_WRI_Survey_2023",
+     "traffic_signals": "signal",
+     "traffic_signals:direction": "forward"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6120154,
+     -6.9217245
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n3431378604",
+    "osm_id": 3431378604,
+    "osm_version": 3,
+    "osm_timestamp": "2022-01-12T17:58:18Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "historic": "tomb",
+     "name": "Makam Pendiri Kota Bandung"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.605588,
+     -6.921634
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n4058092295",
+    "osm_id": 4058092295,
+    "osm_version": 1,
+    "osm_timestamp": "2016-03-13T12:44:08Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "name": "Tourist information centre",
+     "tourism": "information"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6065483,
+     -6.9213167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n5332668954",
+    "osm_id": 5332668954,
+    "osm_version": 5,
+    "osm_timestamp": "2023-04-11T12:56:01Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing_ref": "zebra",
+     "highway": "crossing",
+     "source": "POI_WRI_Survey_2023"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.61015,
+     -6.9197383
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n5358212374",
+    "osm_id": 5358212374,
+    "osm_version": 11,
+    "osm_timestamp": "2026-02-14T04:02:35Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "bench": "yes",
+     "bin": "no",
+     "bus": "yes",
+     "highway": "bus_stop",
+     "lit": "yes",
+     "name": "Monumen 0 KM Kota Bandung",
+     "pole": "totem",
+     "public_transport": "platform",
+     "shelter": "no"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6110208,
+     -6.9216731
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n5360155457",
+    "osm_id": 5360155457,
+    "osm_version": 2,
+    "osm_timestamp": "2023-11-16T22:42:52Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6154703,
+     -6.9198339
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n5852997992",
+    "osm_id": 5852997992,
+    "osm_version": 2,
+    "osm_timestamp": "2021-10-21T07:14:30Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "barrier": "lift_gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6117626,
+     -6.9234527
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n5852998018",
+    "osm_id": 5852998018,
+    "osm_version": 5,
+    "osm_timestamp": "2025-05-10T15:10:17Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "barrier": "lift_gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6117141,
+     -6.9237262
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n5852998025",
+    "osm_id": 5852998025,
+    "osm_version": 8,
+    "osm_timestamp": "2023-12-22T15:28:02Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "private",
+     "barrier": "lift_gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6108346,
+     -6.921666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n5852998029",
+    "osm_id": 5852998029,
+    "osm_version": 3,
+    "osm_timestamp": "2022-11-04T19:31:49Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6114287,
+     -6.9215697
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n6443062124",
+    "osm_id": 6443062124,
+    "osm_version": 2,
+    "osm_timestamp": "2021-10-21T05:02:32Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6063398,
+     -6.9201273
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n6465193851",
+    "osm_id": 6465193851,
+    "osm_version": 3,
+    "osm_timestamp": "2024-06-21T03:25:13Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "swing_gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6139716,
+     -6.9197723
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n6789622229",
+    "osm_id": 6789622229,
+    "osm_version": 1,
+    "osm_timestamp": "2019-09-12T04:12:59Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "yes",
+     "barrier": "swing_gate",
+     "swing_gate:type": "double"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6145244,
+     -6.9234029
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n6994564205",
+    "osm_id": 6994564205,
+    "osm_version": 7,
+    "osm_timestamp": "2026-08-06T01:11:41Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "barrier": "jersey_barrier",
+     "foot": "yes"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6040864,
+     -6.9220682
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n7132769732",
+    "osm_id": 7132769732,
+    "osm_version": 2,
+    "osm_timestamp": "2022-06-15T11:51:27Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "swing_gate",
+     "swing_gate:type": "single"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6136474,
+     -6.9233492
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n7187727369",
+    "osm_id": 7187727369,
+    "osm_version": 4,
+    "osm_timestamp": "2024-04-10T13:28:56Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6070513,
+     -6.92258
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n7856163850",
+    "osm_id": 7856163850,
+    "osm_version": 4,
+    "osm_timestamp": "2026-07-28T05:15:26Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6062354,
+     -6.9234421
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n7856163859",
+    "osm_id": 7856163859,
+    "osm_version": 5,
+    "osm_timestamp": "2026-07-28T05:15:26Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "crossing:markings": "yes",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6063426,
+     -6.9225633
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n8069299111",
+    "osm_id": 8069299111,
+    "osm_version": 2,
+    "osm_timestamp": "2026-02-08T01:00:52Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "man_made": "surveillance"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6100759,
+     -6.9198615
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n8069299141",
+    "osm_id": 8069299141,
+    "osm_version": 1,
+    "osm_timestamp": "2020-10-31T17:27:22Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "man_made": "surveillance"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.607433,
+     -6.9212964
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n8874204484",
+    "osm_id": 8874204484,
+    "osm_version": 3,
+    "osm_timestamp": "2024-04-08T14:18:36Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6028448,
+     -6.9229406
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9186810207",
+    "osm_id": 9186810207,
+    "osm_version": 2,
+    "osm_timestamp": "2022-11-15T18:00:34Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6150939,
+     -6.9213638
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9186810208",
+    "osm_id": 9186810208,
+    "osm_version": 2,
+    "osm_timestamp": "2022-07-04T04:12:02Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6166308,
+     -6.9197735
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9187130791",
+    "osm_id": 9187130791,
+    "osm_version": 1,
+    "osm_timestamp": "2021-10-20T12:07:03Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6026992,
+     -6.9219668
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9187228638",
+    "osm_id": 9187228638,
+    "osm_version": 3,
+    "osm_timestamp": "2024-04-10T14:10:53Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6027461,
+     -6.9213542
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9189140315",
+    "osm_id": 9189140315,
+    "osm_version": 2,
+    "osm_timestamp": "2022-11-15T18:00:34Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6103846,
+     -6.922797
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9189160062",
+    "osm_id": 9189160062,
+    "osm_version": 2,
+    "osm_timestamp": "2023-04-07T18:21:29Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "crossing": "uncontrolled",
+     "highway": "crossing"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6075645,
+     -6.9224452
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9189201211",
+    "osm_id": 9189201211,
+    "osm_version": 3,
+    "osm_timestamp": "2022-11-04T20:08:53Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6066268,
+     -6.920368
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9189361540",
+    "osm_id": 9189361540,
+    "osm_version": 4,
+    "osm_timestamp": "2023-01-28T04:19:26Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6108621,
+     -6.9197469
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9189405896",
+    "osm_id": 9189405896,
+    "osm_version": 4,
+    "osm_timestamp": "2022-11-10T15:09:32Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6119839,
+     -6.9224129
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9189405897",
+    "osm_id": 9189405897,
+    "osm_version": 4,
+    "osm_timestamp": "2022-11-10T15:09:32Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6119758,
+     -6.9225454
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9189445490",
+    "osm_id": 9189445490,
+    "osm_version": 3,
+    "osm_timestamp": "2025-10-26T09:59:11Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6131346,
+     -6.9217532
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9189447194",
+    "osm_id": 9189447194,
+    "osm_version": 5,
+    "osm_timestamp": "2025-08-13T03:48:08Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "no",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6113864,
+     -6.9228822
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9189483975",
+    "osm_id": 9189483975,
+    "osm_version": 4,
+    "osm_timestamp": "2022-11-11T16:35:37Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6118279,
+     -6.9216007
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9189985776",
+    "osm_id": 9189985776,
+    "osm_version": 3,
+    "osm_timestamp": "2025-10-26T09:59:11Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6168685,
+     -6.922237
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9189985777",
+    "osm_id": 9189985777,
+    "osm_version": 4,
+    "osm_timestamp": "2025-10-26T09:59:11Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "barrier": "lift_gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6168715,
+     -6.9222185
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9189988563",
+    "osm_id": 9189988563,
+    "osm_version": 2,
+    "osm_timestamp": "2022-11-04T19:31:50Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "barrier": "lift_gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6120663,
+     -6.9205138
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9189988564",
+    "osm_id": 9189988564,
+    "osm_version": 4,
+    "osm_timestamp": "2024-09-17T04:01:26Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "no",
+     "barrier": "lift_gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6119845,
+     -6.9212971
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9189995833",
+    "osm_id": 9189995833,
+    "osm_version": 5,
+    "osm_timestamp": "2023-04-07T18:21:29Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6109304,
+     -6.9199676
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9189995834",
+    "osm_id": 9189995834,
+    "osm_version": 5,
+    "osm_timestamp": "2023-04-07T18:21:29Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6108628,
+     -6.9199428
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9190053193",
+    "osm_id": 9190053193,
+    "osm_version": 3,
+    "osm_timestamp": "2025-10-26T09:59:11Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6150451,
+     -6.9220177
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9190199279",
+    "osm_id": 9190199279,
+    "osm_version": 2,
+    "osm_timestamp": "2022-11-11T16:35:37Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "lift_gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6128227,
+     -6.9219256
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9190199280",
+    "osm_id": 9190199280,
+    "osm_version": 3,
+    "osm_timestamp": "2023-04-10T14:50:55Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.612825,
+     -6.9219091
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9190199281",
+    "osm_id": 9190199281,
+    "osm_version": 2,
+    "osm_timestamp": "2022-11-10T15:55:49Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6130293,
+     -6.9219426
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9234234908",
+    "osm_id": 9234234908,
+    "osm_version": 3,
+    "osm_timestamp": "2024-04-10T13:28:56Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6073534,
+     -6.9201796
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9413412790",
+    "osm_id": 9413412790,
+    "osm_version": 2,
+    "osm_timestamp": "2023-08-11T14:59:50Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "amenity": "bench",
+     "bench": "yes",
+     "bin": "yes",
+     "covered": "yes",
+     "name": "Alun-Alun Bandung",
+     "shelter": "yes"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6075457,
+     -6.9219093
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9673281456",
+    "osm_id": 9673281456,
+    "osm_version": 3,
+    "osm_timestamp": "2024-04-08T17:58:13Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6084473,
+     -6.9233542
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9748975416",
+    "osm_id": 9748975416,
+    "osm_version": 2,
+    "osm_timestamp": "2022-11-11T17:58:06Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "lift_gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6041216,
+     -6.919454
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9784539643",
+    "osm_id": 9784539643,
+    "osm_version": 3,
+    "osm_timestamp": "2023-09-27T18:11:33Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6059386,
+     -6.920927
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9784539644",
+    "osm_id": 9784539644,
+    "osm_version": 3,
+    "osm_timestamp": "2023-09-27T18:11:33Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6064167,
+     -6.9208902
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9858062854",
+    "osm_id": 9858062854,
+    "osm_version": 2,
+    "osm_timestamp": "2022-11-04T22:00:54Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6163982,
+     -6.9223955
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9859631732",
+    "osm_id": 9859631732,
+    "osm_version": 2,
+    "osm_timestamp": "2022-07-04T04:52:22Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.614941,
+     -6.9233608
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "n9864978817",
+    "osm_id": 9864978817,
+    "osm_version": 2,
+    "osm_timestamp": "2025-10-26T09:59:11Z",
+    "osm_data_timestamp": "2026-10-01T17:13:36Z",
+    "osm_tags": {
+     "access": "permissive",
+     "barrier": "gate"
+    }
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     107.6164108,
+     -6.9221879
+    ]
+   }
+  }
+ ]
+}

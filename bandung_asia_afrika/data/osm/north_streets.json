@@ -1,0 +1,7 @@
+{
+  "name": "north_streets",
+  "description": "Streets north of Jl. Asia Afrika up to the terrain edge (user 2026-10-02: connect Jl. ABC, Jl. Naripan and the small Braga street). Filtered by name afterwards.",
+  "bbox_south_west_north_east": [-6.9212, 107.6080, -6.9192, 107.6140],
+  "way_filter": "[\"highway\"~\"^(primary|secondary|tertiary|unclassified|residential|living_street|service|pedestrian)$\"][\"name\"][\"name\"!=\"Jalan Asia Afrika\"]",
+  "output_geojson": "data/roads/north_streets_osm.geojson"
+}

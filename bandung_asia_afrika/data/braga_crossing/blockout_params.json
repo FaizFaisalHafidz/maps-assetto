@@ -1,0 +1,1649 @@
+{
+  "_readme": [
+    "Phase R3 blockout parameters for track bandung_braga_crossing. Every uncertain dimension lives here (value / status / source).",
+    "Change a value and re-run scripts/build_braga_crossing.py; no mesh is edited by hand.",
+    "Coordinates: project frame of data/project.json (same origin as bandung_asia_afrika). X = East, Y = North, Z = elevation - 700 m.",
+    "status: VERIFIED | OBSERVED (seen in references, size estimated) | PROVISIONAL (placeholder, replace when measured) | HEIGHT_PROVISIONAL | REFERENCE_REQUIRED"
+  ],
+  "osm_file": "data/references/osm/braga_crossing_20261003.osm",
+  "reference_point": {
+    "osm_node": "2628273466",
+    "name": "JPL 162, north track x Jl. Braga",
+    "status": "VERIFIED",
+    "source": "OSM 2026-05-10 edit"
+  },
+  "terrain": {
+    "BASE_ELEVATION_M": {
+      "value": 709.0,
+      "status": "PROVISIONAL",
+      "source": "Copernicus GLO-30 DSM window around JPL 162 (cells 706-715 m, lower envelope ~709 m; DSM includes roofs/trees, low confidence). Slice treated as FLAT in R3"
+    }
+  },
+  "slice": {
+    "CORE_X": {
+      "value": [
+        -30,
+        30
+      ],
+      "status": "VERIFIED",
+      "source": "R2 section H"
+    },
+    "CORE_Y": {
+      "value": [
+        600,
+        720
+      ],
+      "status": "VERIFIED",
+      "source": "R2 section H"
+    },
+    "BACKGROUND_X": {
+      "value": [
+        -360,
+        95
+      ],
+      "status": "VERIFIED",
+      "source": "R2 section H; R6 (user 2026-10-03): extended north to the tugu roundabout (Perintis Kemerdekaan / Wastukancana); 2026-10-06: west to the Viaduk / Kantor Pusat KAI (Viaduct loop)"
+    },
+    "BACKGROUND_Y": {
+      "value": [
+        200,
+        860
+      ],
+      "status": "VERIFIED",
+      "source": "R2 section H; R6 (user 2026-10-03): extended north to the tugu roundabout (Perintis Kemerdekaan / Wastukancana); R6 (user 2026-10-03): south to the Braga / Lembong tugu junction and the towers behind it; 2026-10-04: south to the Asia Afrika map's Braga end (y 202) - user: connect to the Naripan Pertamina"
+    },
+    "RAIL_CORRIDOR_X": {
+      "value": [
+        -350,
+        350
+      ],
+      "status": "VERIFIED",
+      "source": "R2 section H (train spawn/despawn out of view)"
+    },
+    "RAIL_CORRIDOR_HALF_WIDTH_M": {
+      "value": 15.0,
+      "status": "VERIFIED",
+      "source": "R2 section H"
+    }
+  },
+  "road": {
+    "OSM_WAYS": {
+      "value": [
+        "4569035",
+        "1211325656"
+      ],
+      "status": "VERIFIED",
+      "source": "OSM Jalan Braga"
+    },
+    "ROAD_WIDTH_SOUTH": {
+      "value": 11.0,
+      "status": "PROVISIONAL",
+      "source": "R2 Esri z19 measurement (low-medium)"
+    },
+    "ROAD_WIDTH_NORTH": {
+      "value": 14.5,
+      "status": "PROVISIONAL",
+      "source": "R2 Esri z19 measurement (low, canopy)"
+    },
+    "CROSSING_NARROWING_ENABLED": {
+      "value": false,
+      "status": "VERIFIED",
+      "source": "user 2026-10-03 + SV 2024 (data/references/photos/braga/sv2024_crossing_south_near.webp): the street keeps its width over JPL 162; the ANDAL 6 m figure is not the carriageway width here"
+    },
+    "ROAD_WIDTH_AT_CROSSING": {
+      "value": 6.0,
+      "status": "NOT USED (CROSSING_NARROWING_ENABLED = false)",
+      "source": "ANDAL Elektrifikasi Padalarang-Cicalengka: JPL 162, KM 155+849, Jl. Braga, lebar jalan 6 m, 2 gates (user R3.1)"
+    },
+    "CROSSING_NARROW_ZONE_FROM_TRACK_01": {
+      "value": [
+        -6.0,
+        5.0
+      ],
+      "status": "PROVISIONAL",
+      "source": "zone at full 6 m width, distances along the track normal from track 01 (covers the crossing plate and the gate posts)"
+    },
+    "CROSSING_WIDTH_TAPER_M": {
+      "value": 8.0,
+      "status": "PROVISIONAL",
+      "source": "taper from 6 m to the provisional street width; not measured"
+    },
+    "ROAD_WIDTH_TRANSITION_Y": {
+      "value": [
+        640,
+        665
+      ],
+      "status": "PROVISIONAL",
+      "source": "assumption: width changes across the crossing; REFERENCE_REQUIRED"
+    },
+    "ROAD_CENTERLINE_OFFSET_X": {
+      "value": 0.0,
+      "status": "PROVISIONAL",
+      "source": "OSM centreline used as road centre; Esri hints at asymmetry (R2), unresolved"
+    },
+    "LANE_COUNT": {
+      "value": 3,
+      "status": "VERIFIED",
+      "source": "OSM lanes=3 + SV 2024/2026"
+    },
+    "BIKE_LANE_WIDTH": {
+      "value": 1.5,
+      "status": "PROVISIONAL",
+      "source": "R2 SV visual"
+    },
+    "BIKE_LANE_SIDE_NORTH": {
+      "value": "west",
+      "status": "OBSERVED",
+      "source": "SV uVMM6fX2v4URb12VXZUkTw 2026"
+    },
+    "BIKE_LANE_SIDE_SOUTH": {
+      "value": "east",
+      "status": "OBSERVED",
+      "source": "SV S_53NnNaOCTcCpduVxHzOg 2024-05"
+    },
+    "KERB_HEIGHT": {
+      "value": 0.15,
+      "status": "PROVISIONAL",
+      "source": "not measured"
+    },
+    "KERB_WIDTH": {
+      "value": 0.25,
+      "status": "PROVISIONAL",
+      "source": "not measured"
+    },
+    "SIDEWALK_WIDTH_WEST_NORTH": {
+      "value": 5.0,
+      "status": "PROVISIONAL",
+      "source": "R2 Esri (incl. planter row)"
+    },
+    "SIDEWALK_WIDTH_EAST_NORTH": {
+      "value": 3.0,
+      "status": "PROVISIONAL",
+      "source": "R2 Esri"
+    },
+    "SIDEWALK_WIDTH_WEST_SOUTH": {
+      "value": 5.0,
+      "status": "PROVISIONAL",
+      "source": "R2 Esri (Bank Mandiri forecourt)"
+    },
+    "SIDEWALK_WIDTH_EAST_SOUTH": {
+      "value": 3.0,
+      "status": "PROVISIONAL",
+      "source": "R2 Esri"
+    },
+    "VIADUCT_MOUTH": {
+      "value": null,
+      "status": "REMOVED 2026-10-06 (user: Jl. Viaduct is a motorbike lane, not a car road - yellow dot on user_viaduct_barrier_points.webp); Braga sidewalk runs through",
+      "source": "OSM way 426568580 position; width not measured"
+    },
+    "Y_END_SOUTH": {
+      "value": 556.0,
+      "status": "VERIFIED",
+      "source": "R6: Braga runs into the Lembong junction plaza (OSM node 364365556 'Braga Lembong' y 559.5)"
+    },
+    "Y_END_NORTH": {
+      "value": 782.0,
+      "status": "VERIFIED",
+      "source": "R6: Braga runs on to the roundabout ring (OSM 873379467, south point y 782.5)"
+    }
+  },
+  "markings": {
+    "STOP_LINE_OFFSET_FROM_TRACK_01": {
+      "value": 7.0,
+      "status": "PROVISIONAL",
+      "source": "R2: 6-8 m north of the north rail (SV 2026)"
+    },
+    "STOP_LINE_WIDTH": {
+      "value": 0.3,
+      "status": "PROVISIONAL",
+      "source": "typical Indonesian stop line; not measured"
+    },
+    "LINE_WIDTH": {
+      "value": 0.12,
+      "status": "PROVISIONAL",
+      "source": "typical lane line width; not measured"
+    },
+    "DASH_LENGTH": {
+      "value": 3.0,
+      "status": "PROVISIONAL",
+      "source": "typical urban dash; not measured"
+    },
+    "DASH_GAP": {
+      "value": 5.0,
+      "status": "PROVISIONAL",
+      "source": "typical urban gap; not measured"
+    },
+    "SOLID_LANE_LINES_BEFORE_STOP_M": {
+      "value": 15.0,
+      "status": "PROVISIONAL",
+      "source": "SV 2026 shows a solid longitudinal line at the stop line; length not measured"
+    },
+    "EDGE_LINES": {
+      "value": true,
+      "status": "OBSERVED",
+      "source": "SV 2026 solid white edge lines near the kerbs"
+    }
+  },
+  "rail": {
+    "OSM_WAYS_TRACK_01": {
+      "value": [
+        "1149566327",
+        "321027466",
+        "321027467"
+      ],
+      "status": "VERIFIED",
+      "source": "OSM north track chain west->east (hero, eastbound per R2, medium confidence)"
+    },
+    "TRACK_GAUGE": {
+      "value": 1.067,
+      "status": "VERIFIED",
+      "source": "OSM gauge=1067"
+    },
+    "TRACK_CENTER_DISTANCE": {
+      "value": 3.5,
+      "status": "PROVISIONAL",
+      "source": "OSM node offset; below typical double-track spacing (R2)"
+    },
+    "RAIL_HEIGHT": {
+      "value": 0.159,
+      "status": "PROVISIONAL",
+      "source": "R54 rail profile (assumed)"
+    },
+    "RAIL_HEAD_WIDTH": {
+      "value": 0.07,
+      "status": "PROVISIONAL",
+      "source": "R54 rail head (assumed)"
+    },
+    "SLEEPER_SPACING": {
+      "value": 0.6,
+      "status": "OBSERVED",
+      "source": "PM 60/2012 (R2, secondary)"
+    },
+    "SLEEPER_SIZE": {
+      "value": [
+        2.0,
+        0.22,
+        0.2
+      ],
+      "status": "PROVISIONAL",
+      "source": "concrete sleeper L x W x H, not measured"
+    },
+    "SLEEPERS_ONLY_WITHIN_X": {
+      "value": [
+        -60,
+        60
+      ],
+      "status": "VERIFIED",
+      "source": "R2 budget: sleepers beyond ~60-120 m become texture"
+    },
+    "BALLAST_TOP_WIDTH": {
+      "value": 3.0,
+      "status": "PROVISIONAL",
+      "source": "per track, not measured"
+    },
+    "BALLAST_HEIGHT": {
+      "value": 0.35,
+      "status": "PROVISIONAL",
+      "source": "not measured"
+    },
+    "CROSSING_SURFACE_MARGIN": {
+      "value": 1.5,
+      "status": "PROVISIONAL",
+      "source": "asphalt plate beyond the outer rails (R2 estimate)"
+    },
+    "CROSSING_SURFACE_EXTRA_EACH_SIDE": {
+      "value": 0.5,
+      "status": "PROVISIONAL",
+      "source": "crossing plate = 6 m carriageway + kerb strip each side (R3.1)"
+    },
+    "RAIL_TOP_Z": {
+      "value": 0.0,
+      "status": "PROVISIONAL",
+      "source": "rail top flush with the road at the crossing (SV 2024-05); relative to BASE_ELEVATION"
+    }
+  },
+  "crossing": {
+    "POLE_OFFSET_FROM_TRACK_01": {
+      "value": 3.0,
+      "status": "PROVISIONAL",
+      "source": "SV: posts just north of the north track; distance not measured"
+    },
+    "POLE_SETBACK_FROM_KERB": {
+      "value": 1.0,
+      "status": "OBSERVED",
+      "source": "R2 F (~1 m behind each kerb)"
+    },
+    "POLE_HEIGHT": {
+      "value": 4.6,
+      "status": "PROVISIONAL",
+      "source": "SV proportion (speaker on top); not measured"
+    },
+    "POLE_DIAMETER": {
+      "value": 0.14,
+      "status": "PROVISIONAL",
+      "source": "SV proportion"
+    },
+    "PIVOT_HEIGHT": {
+      "value": 1.1,
+      "status": "PROVISIONAL",
+      "source": "R2 F (1.0-1.2 m)"
+    },
+    "MECHANISM_BOX": {
+      "value": [
+        0.45,
+        0.4,
+        0.9
+      ],
+      "status": "PROVISIONAL",
+      "source": "SV proportion (grey box at boom base)"
+    },
+    "BARRIER_LENGTH": {
+      "value": 7.0,
+      "status": "PROVISIONAL",
+      "source": "R6: two long booms over the full-width street (SV 2024 photos: raised booms are very tall); hinge to hinge ~14.3 m"
+    },
+    "BARRIER_LENGTH_STATUS": {
+      "value": "PROVISIONAL",
+      "status": "PROVISIONAL",
+      "source": "R3.1"
+    },
+    "MAX_TIP_GAP_M": {
+      "value": 0.5,
+      "status": "PROVISIONAL",
+      "source": "acceptance limit for the gap between lowered gate tips"
+    },
+    "BARRIER_SECTION": {
+      "value": 0.14,
+      "status": "PROVISIONAL",
+      "source": "R2 F estimate"
+    },
+    "CROSSBUCK_ARM": {
+      "value": [
+        1.2,
+        0.18
+      ],
+      "status": "PROVISIONAL",
+      "source": "SV proportion; double X stacked"
+    },
+    "CROSSBUCK_Z": {
+      "value": [
+        3.15,
+        3.75
+      ],
+      "status": "PROVISIONAL",
+      "source": "SV proportion (centres of the two X)"
+    },
+    "LIGHT_DIAMETER": {
+      "value": 0.3,
+      "status": "PROVISIONAL",
+      "source": "R2 F estimate"
+    },
+    "LIGHT_SPACING": {
+      "value": 0.7,
+      "status": "PROVISIONAL",
+      "source": "SV proportion"
+    },
+    "LIGHT_Z": {
+      "value": 2.55,
+      "status": "PROVISIONAL",
+      "source": "SV proportion"
+    },
+    "SPEAKER_Z": {
+      "value": 4.35,
+      "status": "PROVISIONAL",
+      "source": "SV proportion (top of pole)"
+    },
+    "PLINTH": {
+      "value": [
+        2.2,
+        1.8,
+        0.2
+      ],
+      "status": "PROVISIONAL",
+      "source": "SV: low red brick plinth"
+    },
+    "PLINTH_BOLLARDS": {
+      "value": {
+        "count": 9,
+        "height": 0.9,
+        "diameter": 0.12
+      },
+      "status": "OBSERVED",
+      "source": "SV 2026: 8-10 yellow/black bollards"
+    },
+    "STOP_SIGN": {
+      "value": {
+        "diameter": 0.75,
+        "z_center": 2.1,
+        "side": "west"
+      },
+      "status": "PROVISIONAL",
+      "source": "SV 2026 west post only; size not measured"
+    },
+    "WARNING_BOARD": {
+      "value": {
+        "width": 2.4,
+        "height": 1.3,
+        "z_bottom": 1.6,
+        "offset_xy_from_west_pole": [
+          -3.0,
+          3.5
+        ]
+      },
+      "status": "PROVISIONAL",
+      "source": "SV 2026 west side behind the sidewalk; size and position estimated"
+    },
+    "TRAIN_CLEARANCE_HALF_WIDTH": {
+      "value": 2.0,
+      "status": "PROVISIONAL",
+      "source": "obstacle-free half width from track centre used for checks (body half width 1.495 + margin)"
+    }
+  },
+  "guard_house": {
+    "OSM_WAY": {
+      "value": "1511658239",
+      "status": "VERIFIED",
+      "source": "OSM 'JPL Jalan Braga' (north-east)"
+    },
+    "WALL_HEIGHT": {
+      "value": 2.6,
+      "status": "HEIGHT_PROVISIONAL",
+      "source": "SV 2026 proportion"
+    },
+    "ROOF_TIERS": {
+      "value": [
+        [
+          0.6,
+          0.9
+        ],
+        [
+          0.3,
+          0.8
+        ]
+      ],
+      "status": "HEIGHT_PROVISIONAL",
+      "source": "SV 2026: tiered pagoda roof; [overhang, tier height]"
+    },
+    "SE_BOX_OSM_WAY": {
+      "value": "1511658238",
+      "status": "VERIFIED",
+      "source": "OSM 'JPL 162' crossing box (shape REFERENCE_REQUIRED)"
+    },
+    "SE_BOX_HEIGHT": {
+      "value": 2.6,
+      "status": "HEIGHT_PROVISIONAL",
+      "source": "not observed"
+    }
+  },
+  "buildings": {
+    "LEVEL_HEIGHT_M": {
+      "value": 3.5,
+      "status": "PROVISIONAL",
+      "source": "project convention"
+    },
+    "DEFAULT_LEVELS": {
+      "value": 2,
+      "status": "HEIGHT_PROVISIONAL",
+      "source": "no OSM levels"
+    },
+    "HIGH": {
+      "value": [
+        "119880915",
+        "513325730"
+      ],
+      "status": "VERIFIED",
+      "source": "R2 J (Bank Mandiri, yellow block SE)"
+    },
+    "LANDMARK": {
+      "value": [
+        "32388795",
+        "513325733",
+        "119880472"
+      ],
+      "status": "VERIFIED",
+      "source": "R2 J (Bank Indonesia)"
+    },
+    "MEDIUM_MAX_DIST_FROM_ROAD_M": {
+      "value": 25.0,
+      "status": "PROVISIONAL",
+      "source": "near-road rule"
+    },
+    "HEIGHT_OVERRIDES_LEVELS": {
+      "value": {
+        "513325730": 3,
+        "513325729": 3
+      },
+      "status": "HEIGHT_PROVISIONAL",
+      "source": "SV 2026: yellow block 3 storeys; bank bjb syariah 3 storeys (sv2024_bjbsyariah_facade.webp)"
+    },
+    "SKIP": {
+      "value": [
+        "1511658238",
+        "1511658239",
+        "513325730",
+        "519673110",
+        "194735559",
+        "1081794783",
+        "519673103",
+        "519673105",
+        "519673106",
+        "519673107",
+        "1145013048",
+        "421572129",
+        "1409926105",
+        "1409926108",
+        "1409926110",
+        "1409926111",
+        "1409926112",
+        "1409926113",
+        "1409926114",
+        "1409926115",
+        "1409926116",
+        "1409926117",
+        "1409926120",
+        "1411162464",
+        "168567654",
+        "413427325",
+        "421572136",
+        "519672859",
+        "519672860",
+        "519672870",
+        "519672871",
+        "519672878",
+        "519673023",
+        "519673021",
+        "519672899",
+        "519672900",
+        "519672889",
+        "519672896",
+        "519672885",
+        "519672886",
+        "519672881",
+        "519672877",
+        "1477776012",
+        "519672882",
+        "519672876",
+        "517806356",
+        "517806354",
+        "519672901",
+        "519672910",
+        "519672909",
+        "519672911",
+        "519672912",
+        "519673085",
+        "1145013046",
+        "1411443698",
+        "1411443699",
+        "519673095",
+        "519673094",
+        "519673098",
+        "519673101"
+      ],
+      "status": "VERIFIED",
+      "source": "built as guard houses; 2026-10-06: modelled in data/braga_crossing/braga_row.json"
+    }
+  },
+  "vegetation": {
+    "TREES": {
+      "value": [
+        {
+          "id": "TREE_01",
+          "trunk": [
+            10.5,
+            676
+          ],
+          "canopy_r": 7.0,
+          "height": 14.0,
+          "preset": "shade_round"
+        },
+        {
+          "id": "TREE_02",
+          "trunk": [
+            24,
+            668
+          ],
+          "canopy_r": 11.0,
+          "height": 18.0,
+          "preset": "shade_spreading"
+        },
+        {
+          "id": "TREE_03",
+          "trunk": [
+            -24,
+            666
+          ],
+          "canopy_r": 9.0,
+          "height": 15.0,
+          "preset": "shade_spreading"
+        },
+        {
+          "id": "TREE_04",
+          "trunk": [
+            -11,
+            690
+          ],
+          "canopy_r": 5.0,
+          "height": 10.0,
+          "preset": "shade_round"
+        },
+        {
+          "id": "TREE_06",
+          "trunk": [
+            12,
+            700
+          ],
+          "canopy_r": 6.0,
+          "height": 12.0,
+          "preset": "shade_round"
+        },
+        {
+          "id": "CYPRESS_MANDIRI_01",
+          "trunk": [
+            -15.6,
+            616.0
+          ],
+          "canopy_r": 0.9,
+          "height": 9.0,
+          "preset": "cypress"
+        },
+        {
+          "id": "CYPRESS_MANDIRI_02",
+          "trunk": [
+            -15.6,
+            619.9
+          ],
+          "canopy_r": 0.9,
+          "height": 6.0,
+          "preset": "cypress"
+        },
+        {
+          "id": "CYPRESS_MANDIRI_03",
+          "trunk": [
+            -15.6,
+            623.1
+          ],
+          "canopy_r": 0.9,
+          "height": 6.5,
+          "preset": "cypress"
+        },
+        {
+          "id": "CYPRESS_MANDIRI_04",
+          "trunk": [
+            -15.6,
+            626.6
+          ],
+          "canopy_r": 0.9,
+          "height": 5.5,
+          "preset": "cypress"
+        },
+        {
+          "id": "CYPRESS_MANDIRI_05",
+          "trunk": [
+            -15.6,
+            628.0
+          ],
+          "canopy_r": 0.9,
+          "height": 5.0,
+          "preset": "cypress"
+        },
+        {
+          "id": "TREE_BANYAN_E1",
+          "trunk": [
+            8.8,
+            732.0
+          ],
+          "canopy_r": 9.0,
+          "height": 18.0,
+          "preset": "shade_spreading"
+        },
+        {
+          "id": "TREE_E2",
+          "trunk": [
+            9.2,
+            752.0
+          ],
+          "canopy_r": 7.5,
+          "height": 16.0,
+          "preset": "shade_round"
+        },
+        {
+          "id": "TREE_E3",
+          "trunk": [
+            9.6,
+            768.0
+          ],
+          "canopy_r": 8.0,
+          "height": 17.0,
+          "preset": "shade_spreading"
+        },
+        {
+          "id": "PINE_BI_N1",
+          "trunk": [
+            24.0,
+            771.0
+          ],
+          "canopy_r": 3.0,
+          "height": 24.0,
+          "preset": "cypress"
+        },
+        {
+          "id": "PINE_BI_N2",
+          "trunk": [
+            29.0,
+            774.0
+          ],
+          "canopy_r": 3.0,
+          "height": 22.0,
+          "preset": "cypress"
+        },
+        {
+          "id": "TREE_W1",
+          "trunk": [
+            -12.6,
+            742.0
+          ],
+          "canopy_r": 6.0,
+          "height": 13.0,
+          "preset": "shade_round"
+        },
+        {
+          "id": "TREE_W2",
+          "trunk": [
+            -14.0,
+            771.0
+          ],
+          "canopy_r": 8.5,
+          "height": 18.0,
+          "preset": "shade_spreading"
+        },
+        {
+          "id": "PINE_W1",
+          "trunk": [
+            -30.0,
+            727.5
+          ],
+          "canopy_r": 4.5,
+          "height": 21.0,
+          "preset": "tall_slender"
+        },
+        {
+          "id": "TREE_NE_TAMAN",
+          "trunk": [
+            26.0,
+            800.0
+          ],
+          "canopy_r": 9.0,
+          "height": 17.0,
+          "preset": "shade_spreading"
+        },
+        {
+          "id": "TREE_NW_GEREJA",
+          "trunk": [
+            -24.0,
+            803.0
+          ],
+          "canopy_r": 7.0,
+          "height": 15.0,
+          "preset": "shade_round"
+        },
+        {
+          "id": "TREE_WASTU_W1",
+          "trunk": [
+            -4.5,
+            830.0
+          ],
+          "canopy_r": 6.0,
+          "height": 14.0,
+          "preset": "shade_round"
+        },
+        {
+          "id": "TREE_WASTU_E1",
+          "trunk": [
+            14.0,
+            834.0
+          ],
+          "canopy_r": 6.0,
+          "height": 14.0,
+          "preset": "shade_round"
+        },
+        {
+          "id": "TREE_WASTU_W2",
+          "trunk": [
+            -4.0,
+            855.0
+          ],
+          "canopy_r": 6.0,
+          "height": 14.0,
+          "preset": "shade_round"
+        },
+        {
+          "id": "TREE_WASTU_E2",
+          "trunk": [
+            14.5,
+            857.0
+          ],
+          "canopy_r": 6.0,
+          "height": 14.0,
+          "preset": "shade_round"
+        }
+      ],
+      "status": "PROVISIONAL",
+      "source": "canopy positions read from Esri z19 (R2 grid) + SV 2024/2026; trunks placed on sidewalks/verges, sizes estimated; R6 (user 2026-10-03): no shade tree in front of Bank Mandiri, small cypress there (positions from the photo, PROVISIONAL); R6 north (user 2026-10-03 'pohon besar di tepi jalan'): big banyan on the BI side (sv2024_big_tree_east), araucaria pair at the BI north corner (sv2024_bi_north_gate), trees in front of Kerta Mukti, OSM tree_rows on Wastukancana; positions from the camera geometry, PROVISIONAL"
+    }
+  },
+  "street_furniture": {
+    "LAMP_SPACING_M": {
+      "value": 22.0,
+      "status": "PROVISIONAL",
+      "source": "existing Braga pattern (data/props/street_furniture.json)"
+    },
+    "LAMP_OFFSET_FROM_KERB_M": {
+      "value": 0.45,
+      "status": "PROVISIONAL",
+      "source": "existing Braga pattern"
+    },
+    "SPHERE_SPACING_M": {
+      "value": 6.0,
+      "status": "PROVISIONAL",
+      "source": "existing pattern; SV 2026 shows spheres on both north sidewalks"
+    },
+    "SPHERE_OFFSET_FROM_KERB_M": {
+      "value": 0.45,
+      "status": "PROVISIONAL",
+      "source": "existing pattern"
+    },
+    "EXCLUDE_AROUND_TRACKS_M": {
+      "value": 9.0,
+      "status": "PROVISIONAL",
+      "source": "no furniture on the track/plinth zone"
+    },
+    "RAISED_PLANTERS": {
+      "value": [
+        {
+          "xy": [
+            -9.5,
+            678
+          ],
+          "size": [
+            3.0,
+            1.4,
+            0.6
+          ]
+        },
+        {
+          "xy": [
+            9.0,
+            672
+          ],
+          "size": [
+            2.5,
+            1.2,
+            0.6
+          ]
+        }
+      ],
+      "status": "PROVISIONAL",
+      "source": "SV 2026 (positions estimated)"
+    },
+    "UTILITY_POLES": {
+      "value": [
+        [
+          -9.5,
+          643
+        ],
+        [
+          -10.5,
+          641
+        ],
+        [
+          10.0,
+          643
+        ],
+        [
+          -12.0,
+          700
+        ]
+      ],
+      "status": "PROVISIONAL",
+      "source": "SV 2024/2026 clusters of poles beside the tracks; positions estimated"
+    },
+    "UTILITY_POLE_HEIGHT": {
+      "value": 9.0,
+      "status": "PROVISIONAL",
+      "source": "not measured"
+    }
+  },
+  "train": {
+    "CONSIST": {
+      "value": [
+        "CC206",
+        "POWER_CAR",
+        "PANORAMIC",
+        "EXECUTIVE",
+        "EXECUTIVE",
+        "EXECUTIVE",
+        "EXECUTIVE",
+        "EXECUTIVE",
+        "EXECUTIVE",
+        "EXECUTIVE",
+        "EXECUTIVE"
+      ],
+      "status": "PROVISIONAL",
+      "source": "front 3 vehicles: Commons C61329ArgoWilis.jpg 2026-08-31 (VERIFIED order); executive count CONSIST_REFERENCE_REQUIRED (secondary: 7 K1 + 1 M1, the M1 slot is EXECUTIVE_04)"
+    },
+    "REFERENCE_COMBINATION": {
+      "value": "CINEMATIC_REFERENCE_COMBINATION: formation 2026-08-31, executive livery 2026-01-18",
+      "status": "VERIFIED",
+      "source": "user decision R3"
+    },
+    "TRAIN_TOTAL_LENGTH_PROVISIONAL": {
+      "value": 225.0,
+      "status": "PROVISIONAL",
+      "source": "R2 (check only; real length = sum of vehicle lengths)"
+    },
+    "TRACK": {
+      "value": "RAIL_TRACK_01",
+      "status": "PROVISIONAL",
+      "source": "eastbound on the north track (left-hand running), R2 medium"
+    },
+    "BLOCKOUT_FRONT_S_FROM_CROSSING": {
+      "value": 47.2,
+      "status": "VERIFIED",
+      "source": "blockout pose: panoramic centre on the road centreline (panoramic passing shot)"
+    },
+    "BODY_FLOOR_Z": {
+      "value": 0.9,
+      "status": "PROVISIONAL",
+      "source": "underframe bottom above rail top, blockout"
+    },
+    "UNDERFRAME_BOTTOM_Z": {
+      "value": 0.15,
+      "status": "PROVISIONAL",
+      "source": "bogie/underbody envelope bottom above rail top"
+    },
+    "VEHICLES": {
+      "value": {
+        "CC206": {
+          "length": 15.849,
+          "width": 2.743,
+          "height": 3.695,
+          "status": "OBSERVED",
+          "source": "R1 (secondary dimensions)"
+        },
+        "POWER_CAR": {
+          "length": 20.92,
+          "width": 2.99,
+          "height": 3.815,
+          "status": "PROVISIONAL",
+          "source": "dimensions REFERENCE_REQUIRED; K1 size assumed"
+        },
+        "PANORAMIC": {
+          "length": 20.92,
+          "width": 2.99,
+          "height": 3.81,
+          "status": "VERIFIED",
+          "source": "Wikipedia Panoramic coach (R1)"
+        },
+        "EXECUTIVE": {
+          "length": 20.92,
+          "width": 2.99,
+          "height": 3.815,
+          "status": "VERIFIED",
+          "source": "INKA SS New Generation spec (R1)"
+        }
+      },
+      "status": "MIXED",
+      "source": "see per vehicle"
+    }
+  },
+  "cameras": {
+    "LIST": {
+      "value": [
+        {
+          "name": "CAMERA_01_PLAYER_APPROACH",
+          "pos": [
+            -3.0,
+            700.0,
+            1.2
+          ],
+          "look_at": [
+            0.0,
+            650.0,
+            1.5
+          ],
+          "hfov_deg": 35
+        },
+        {
+          "name": "CAMERA_02_CROSSING_STATIC",
+          "pos": [
+            -9.5,
+            661.0,
+            1.6
+          ],
+          "look_at": [
+            8.0,
+            653.0,
+            1.8
+          ],
+          "hfov_deg": 50
+        },
+        {
+          "name": "CAMERA_03_TRAIN_SIDE",
+          "pos": [
+            -9.0,
+            633.0,
+            1.0
+          ],
+          "look_at": [
+            10.0,
+            651.0,
+            2.5
+          ],
+          "hfov_deg": 60
+        },
+        {
+          "name": "CAMERA_04_TRAIN_REAR",
+          "pos": [
+            18.0,
+            654.5,
+            1.4
+          ],
+          "look_at": [
+            90.0,
+            640.0,
+            2.0
+          ],
+          "hfov_deg": 35
+        },
+        {
+          "name": "CAMERA_05_BRAGA_ESTABLISHING",
+          "pos": [
+            1.0,
+            742.0,
+            14.0
+          ],
+          "look_at": [
+            0.0,
+            630.0,
+            0.0
+          ],
+          "hfov_deg": 50
+        },
+        {
+          "name": "CAMERA_06_BRAGA_DIRECTION",
+          "pos": [
+            2.0,
+            668.0,
+            1.3
+          ],
+          "look_at": [
+            0.0,
+            600.0,
+            1.3
+          ],
+          "hfov_deg": 45
+        }
+      ],
+      "status": "PROVISIONAL",
+      "source": "R2 section I; heights above the road surface"
+    },
+    "MIN_CLEARANCE_M": {
+      "value": 0.5,
+      "status": "PROVISIONAL",
+      "source": "camera to train envelope / poles / trunks"
+    }
+  },
+  "r4": {
+    "MATERIAL_MODE": {
+      "value": "pbr",
+      "status": "VERIFIED",
+      "source": "R4: procedural PBR catalog materials ('blockout' = R3 flat colours)"
+    },
+    "FACADE_TEMPLATES": {
+      "value": {
+        "office_ribbon": {
+          "plinth_m": 0.5,
+          "bay_m": 3.0,
+          "parapet_m": 0.8,
+          "ground": {
+            "floor_h": 4.0,
+            "window": {
+              "w": 2.6,
+              "h": 3.0,
+              "sill_m": 0.3,
+              "lights": 2
+            }
+          },
+          "upper": {
+            "floor_h": 3.4,
+            "window": {
+              "w": 2.6,
+              "h": 1.7,
+              "sill_m": 0.9,
+              "lights": 2
+            }
+          }
+        },
+        "ribbon_block": {
+          "plinth_m": 0.3,
+          "bay_m": 2.6,
+          "parapet_m": 0.5,
+          "ground": {
+            "floor_h": 3.5,
+            "window": {
+              "w": 2.2,
+              "h": 1.6,
+              "sill_m": 0.9,
+              "lights": 2
+            }
+          },
+          "upper": {
+            "floor_h": 3.4,
+            "window": {
+              "w": 2.2,
+              "h": 1.6,
+              "sill_m": 0.9,
+              "lights": 2
+            }
+          }
+        },
+        "shophouse": {
+          "plinth_m": 0.3,
+          "bay_m": 3.5,
+          "parapet_m": 0.6,
+          "ground": {
+            "floor_h": 3.8,
+            "window": {
+              "w": 2.8,
+              "h": 2.6,
+              "sill_m": 0.15,
+              "lights": 3
+            }
+          },
+          "upper": {
+            "floor_h": 3.2,
+            "window": {
+              "w": 1.2,
+              "h": 1.6,
+              "sill_m": 0.9,
+              "lights": 1
+            }
+          }
+        },
+        "colonial": {
+          "plinth_m": 0.8,
+          "bay_m": 3.6,
+          "parapet_m": 1.0,
+          "ground": {
+            "floor_h": 5.0,
+            "window": {
+              "w": 1.4,
+              "h": 2.8,
+              "sill_m": 0.8,
+              "lights": 2
+            }
+          },
+          "upper": {
+            "floor_h": 4.4,
+            "window": {
+              "w": 1.4,
+              "h": 2.4,
+              "sill_m": 0.9,
+              "lights": 2
+            }
+          }
+        },
+        "guard_house": {
+          "plinth_m": 0.3,
+          "bay_m": 1.6,
+          "min_edge_m": 1.5,
+          "ground": {
+            "floor_h": 2.5,
+            "window": {
+              "w": 0.8,
+              "h": 0.9,
+              "sill_m": 1.0,
+              "lights": 1
+            }
+          }
+        },
+        "plain": {
+          "plinth_m": 0.3,
+          "bay_m": 3.0,
+          "parapet_m": 0.6
+        }
+      },
+      "status": "PROVISIONAL",
+      "source": "R4 facade grammar per building type; window sizes estimated from SV 2024/2026, interiors none"
+    },
+    "BUILDING_FACADES": {
+      "value": {
+        "119880915": "office_ribbon",
+        "513325730": "plain",
+        "32388795": "colonial",
+        "_HIGH": "office_ribbon",
+        "_MEDIUM": "shophouse",
+        "_LOW": "shophouse",
+        "_LANDMARK": "colonial",
+        "513325729": "colonial"
+      },
+      "status": "PROVISIONAL",
+      "source": "Bank Mandiri = white office with ribbon windows, yellow block = ribbon windows (SV 2026); others generic; R6: yellow block = plain walls, its west facade is the photo panel (details.json)"
+    },
+    "BUILDING_WALLS": {
+      "value": {
+        "119880915": "plaster_white_aged",
+        "513325730": "plaster_yellow_aged",
+        "32388795": "plaster_cream_aged",
+        "_default": [
+          "plaster_white_aged",
+          "plaster_cream_aged",
+          "plaster_grey",
+          "wall_plaster_1",
+          "wall_plaster_2",
+          "wall_plaster_3"
+        ],
+        "513325729": "plaster_white_aged",
+        "1409926120": "zinc_corrugated",
+        "1409926119": "zinc_corrugated"
+      },
+      "status": "PROVISIONAL",
+      "source": "wall paint per building (SV 2026 for the named ones), faded / dirty on purpose (user R4)"
+    },
+    "WEATHERING": {
+      "value": {
+        "base_m": 0.9,
+        "streaks_m": 1.4,
+        "sill_streaks_m": 0.8,
+        "soot_m": 0.7,
+        "blotches_per_10m": 1.6
+      },
+      "status": "PROVISIONAL",
+      "source": "grime decals (facade_generator.weathering_geometry): user wants a worn look like the reference photo"
+    },
+    "CABLE_SPANS": {
+      "value": [
+        {
+          "from": 1,
+          "to": 3,
+          "wires": 3,
+          "sag": 0.45
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "wires": 2,
+          "sag": 0.6,
+          "low": true
+        },
+        {
+          "from": 1,
+          "to": 4,
+          "wires": 3,
+          "sag": 0.9
+        },
+        {
+          "from": 3,
+          "to": [
+            45.0,
+            639.0,
+            8.5
+          ],
+          "wires": 3,
+          "sag": 0.8
+        },
+        {
+          "from": 2,
+          "to": [
+            -50.0,
+            646.0,
+            8.5
+          ],
+          "wires": 2,
+          "sag": 0.9,
+          "low": true
+        }
+      ],
+      "status": "PROVISIONAL",
+      "source": "SV 2024/2026 show dense overhead wires around the crossing; routing approximated"
+    },
+    "RENDER": {
+      "value": {
+        "engine": "BLENDER_EEVEE",
+        "samples": 64,
+        "resolution": [
+          1280,
+          720
+        ],
+        "sun_azimuth_deg": 95.0,
+        "sun_elevation_deg": 22.0,
+        "sun_strength": 5.0,
+        "sky_strength": 0.08,
+        "time_note": "~07:37 local, early October (CINEMATIC_TEST T01)"
+      },
+      "status": "PROVISIONAL",
+      "source": "preview renders only (Blender), not the AC lighting"
+    },
+    "LANDMARK_SPECS": {
+      "value": {
+        "119880915": "data/braga_crossing/landmarks/braga_mandiri.json",
+        "32388795": "data/braga_crossing/landmarks/braga_bank_indonesia.json",
+        "513325729": "data/braga_crossing/landmarks/braga_bjb_syariah.json",
+        "492625679": "data/braga_crossing/landmarks/braga_kerta_mukti.json",
+        "513325733": "data/braga_crossing/landmarks/suniaraja_kedaton.json",
+        "119880472": "data/braga_crossing/landmarks/perintis_bni.json"
+      },
+      "status": "RECONSTRUCTED (R6)",
+      "source": "user Street View screenshots 2024-05; spec format = data/buildings/landmarks (facade_generator.build_landmark)"
+    },
+    "GENERIC_LIT_WINDOWS": {
+      "value": {
+        "fraction": 0.25,
+        "slot": "extra_3",
+        "min_z_m": 3.5
+      },
+      "status": "ESTIMATED",
+      "source": "user 2026-10-03: the map must not look dark / empty at night"
+    },
+    "UTILITY_NETWORK": {
+      "value": {
+        "seed": 1625,
+        "spacing_m": 26.0,
+        "kerb_offset_m": 0.45,
+        "clear_m": 2.2,
+        "rail_clear_m": 9.0,
+        "max_span_m": 48.0,
+        "kind_weights": {
+          "steel": 4,
+          "concrete": 3,
+          "telecom": 2,
+          "transformer": 1
+        },
+        "bundle_wires": [
+          10,
+          22
+        ],
+        "cross_prob": 0.85,
+        "drops_per_pole": [
+          2,
+          4
+        ],
+        "drop_max_m": 16.0,
+        "coil_prob": 0.55,
+        "loose_prob": 0.3
+      },
+      "status": "PROCEDURAL pattern (positions / counts NOT measured); look matched to the user's Street View screenshots",
+      "source": "user 2026-10-03: messy cables + rusty poles; SV screenshots"
+    }
+  },
+  "osm_files_extra": [
+    "data/references/osm/braga_north_20261003.osm",
+    "data/references/osm/braga_south_20261003.osm",
+    "data/references/osm/braga_gap_20261004.osm",
+    "data/references/osm/naripan_east_20261004.osm",
+    "data/references/osm/braga_viaduct_west_20261006.osm"
+  ],
+  "junctions": [
+    {
+      "name": "NORTH",
+      "_source": "OSM 2026-10-03 (api.openstreetmap.org map call, data/references/osm/braga_north_20261003.osm) + user screenshots sv2024_north_to_tugu / bi_north_gate",
+      "monument_node": "9944380449",
+      "loop_ways": [
+        "873379467",
+        "873379468",
+        "318896304",
+        "873379466"
+      ],
+      "plaza_offset_m": 5.5,
+      "island_inset_m": 3.8,
+      "legs": [
+        {
+          "name": "PERINTIS_WEST",
+          "ways": [
+            "4623315",
+            "223676276",
+            "552308516"
+          ],
+          "width_m": 10.5,
+          "clip_x": [
+            -200,
+            95
+          ],
+          "clip_y": [
+            588,
+            858
+          ],
+          "width_profile": [
+            [
+              0,
+              10.5
+            ],
+            [
+              148,
+              10.5
+            ],
+            [
+              178,
+              8.0
+            ]
+          ],
+          "sidewalk_lr": [
+            3.0,
+            3.0
+          ],
+          "note": "2026-10-06: continues round the bend and south under the Viaduk (Perintis Kemerdekaan northbound, OSM lanes 2) to Suniaraja; 2026-10-06 Braga Culture: starts at the Suniaraja junction (OSM node at -155.2, 595.4)"
+        },
+        {
+          "name": "PERINTIS_EAST",
+          "ways": [
+            "32388798"
+          ],
+          "width_m": 10.5,
+          "clip_x": [
+            -95,
+            95
+          ],
+          "clip_y": [
+            700,
+            858
+          ]
+        },
+        {
+          "name": "WASTUKANCANA",
+          "ways": [
+            "318479413"
+          ],
+          "width_m": 10.5,
+          "clip_x": [
+            -95,
+            95
+          ],
+          "clip_y": [
+            700,
+            858
+          ]
+        },
+        {
+          "name": "PERINTIS_SB",
+          "ways": [
+            "1232501592",
+            "4623313",
+            "318670707",
+            "193081855"
+          ],
+          "width_m": 7.0,
+          "clip_x": [
+            -260,
+            95
+          ],
+          "clip_y": [
+            598,
+            858
+          ],
+          "sidewalk_lr": [
+            2.0,
+            2.5
+          ],
+          "note": "Perintis Kemerdekaan southbound carriageway west of the river (not drivable in the loop layout)",
+          "no_fill": true
+        },
+        {
+          "name": "KEBON_JUKUT",
+          "ways": [
+            "32388789",
+            "331559927"
+          ],
+          "width_m": 7.0,
+          "clip_x": [
+            -300,
+            95
+          ],
+          "clip_y": [
+            598,
+            858
+          ],
+          "sidewalk_lr": [
+            2.0,
+            2.0
+          ],
+          "note": "Jl. Kebon Jukut (not drivable in the loop layout)"
+        }
+      ],
+      "sidewalk_width_m": 3.5,
+      "lamp_every_m": 26.0,
+      "plaza_lamps": true,
+      "island_material": "ground_dirt_grass",
+      "status": "Leg widths = 3 lanes x 3.5 m (OSM lanes=3); sidewalk widths PROVISIONAL; island radius from the ring centreline (r ~7.8 m) minus one lane",
+      "removed_legs": [
+        {
+          "name": "VIADUCT",
+          "ways": [
+            "426568580"
+          ],
+          "why": "2026-10-06 user: motorbike lane only, not needed (yellow dot)"
+        }
+      ]
+    },
+    {
+      "name": "SOUTH",
+      "_source": "OSM 2026-10-03 (api map call, data/references/osm/braga_south_20261003.osm) + sv2024_circlek_tugu / sv2024_tugu_lembong",
+      "monument_node": "6725583856",
+      "loop_ways": [
+        "786136444",
+        "555346589",
+        "235829197",
+        "1110338247"
+      ],
+      "plaza_offset_m": 4.2,
+      "island_inset_m": 5.2,
+      "legs": [
+        {
+          "name": "SUNIARAJA",
+          "ways": [
+            "235829199",
+            "1110338248",
+            "1112059321",
+            "1112059322"
+          ],
+          "width_m": 8.0,
+          "clip_x": [
+            -265,
+            95
+          ],
+          "clip_y": [
+            382,
+            858
+          ],
+          "note": "2026-10-06 Braga Culture: runs west down the Cikapundung valley to Perintis Kemerdekaan (loop: Braga S - Suniaraja - Perintis under the Viaduk); user: 'jalan terpotong' | 2026-10-07 user: continue west toward Pasar Baru past the barrier (buildings + trees, barrier stays)",
+          "sidewalk_lr": [
+            2.0,
+            1.6
+          ],
+          "end_extend_m": 70.0
+        },
+        {
+          "name": "LEMBONG",
+          "ways": [
+            "4257863"
+          ],
+          "width_m": 8.0,
+          "clip_x": [
+            -95,
+            95
+          ],
+          "clip_y": [
+            382,
+            858
+          ]
+        },
+        {
+          "name": "BRAGA_S",
+          "ways": [
+            "955508063",
+            "1434393602",
+            "1434393601",
+            "1434393600",
+            "4569034"
+          ],
+          "width_m": 8.5,
+          "clip_x": [
+            -95,
+            95
+          ],
+          "clip_y": [
+            203,
+            858
+          ],
+          "end_xy": [
+            89.05,
+            202.0
+          ],
+          "note": "2026-10-04: runs on to the AA map's Braga end (OSM_4569034, width 8.5 incl. its 1.25 m centre offset)",
+          "surface": "braga_road_pavers",
+          "end_extend_m": 3.0,
+          "lamp_every_m": 12.0,
+          "street_tree_h": [
+            4.5,
+            6.5
+          ],
+          "no_lamps": true,
+          "lamps_trees_note": "2026-10-16: lamps + street trees come from the Braga lots (Street View positions)"
+        }
+      ],
+      "sidewalk_width_m": 3.0,
+      "lamp_every_m": 24.0,
+      "plaza_lamps": false,
+      "island_material": "sidewalk_braga_striped",
+      "lions_axis": [
+        0.79,
+        0.62
+      ],
+      "high_mast": [
+        8.0,
+        537.0
+      ],
+      "tent": [
+        2.9,
+        536.6
+      ],
+      "status": "Leg widths 2 lanes (OSM lanes=2) x 4 m; one-way triangle loop paved as one plaza; lion statues = the AA maung model (sculpt ESTIMATED); high mast / tent positions from the camera geometry (PROVISIONAL)",
+      "tugu_style": "clock",
+      "tent_axis": [
+        0.79,
+        0.62
+      ],
+      "tent_note": "2026-10-06 user: put the tent on the tugu island pavement (NW side of the tugu, clear of the base and wing walls)",
+      "tent_on_sidewalk": true,
+      "island_note": "2026-10-06 round 3: island smaller (user: road beside the tugu too narrow)",
+      "round_corners": true
+    }
+  ],
+  "aa_connector": {
+    "y0": 202.0,
+    "z0": 5.86,
+    "y1": 384.0,
+    "ground_from_y": 221.0,
+    "source": "Asia Afrika map (output/phase5_test.blend): ROAD_OSM_4569034 ends at y 202.0, x 84.7..93.4, z 5.86 (DEM); AA terrain AOI ends at lat -6.919 (y ~221). Ramp = smoothstep 5.86 -> Z0 over y 202..384 (~1.7 %)",
+    "status": "ESTIMATED profile (DEM north of the AA AOI not sampled)"
+  }
+}

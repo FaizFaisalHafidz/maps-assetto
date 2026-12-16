@@ -1,0 +1,184 @@
+---
+name: braga-rail-crossing
+description: Braga railway crossing (JPL 162) + KAI hero train slice — R1-R5 done, R6 details + night lights done 2026-10-03, real building forms next
+metadata:
+  node_type: memory
+  type: project
+  originSessionId: 8917fca0-b6f0-4573-9da9-456d34363a73
+  modified: 2026-10-03T10:56:16.165Z
+---
+
+New sub-project inside D:\PROJECT\KAI\bandung_asia_afrika (see [[bandung-ac-map]]): cinematic slice around level crossing JPL 162 on north Jl. Braga (local X 0, Y ~647-651; ~330 m north of the existing Asia Afrika data), with animated barriers and a KAI train. User works phase by phase (R1 research, then R2...) and wants approval gates.
+
+- R1 delivered 2026-10-03: data/railway/R1_reference_report.md (sections A-R, Indonesian) + data/railway/r1_references.json (per-object source/confidence).
+- Key findings: Braga here is oneway SOUTHBOUND, 3 lanes + bike lane; double track; Parahyangan Panoramic does NOT pass this crossing (terminates at Bandung from the west); Argo Wilis / Turangga Panoramic do (since 2025-12-01 on INKA Stainless Steel New Generation + CC206). Panoramic cars are rebuilt light-steel cars painted navy, not stainless. Panoramic may be second-from-rear before the power car, which conflicts with the user's "panoramic last" requirement, so that is left as an open decision.
+- Open decisions asked of the user: panoramic position or CINEMATIC_CONSIST; separate AC track (recommended) or extend the Asia Afrika map; plus reference photos (barrier close-ups, consist tail, livery).
+- CSP track-script API verified in the local SDK (ac_track_script/lib.lua, CSP 0.2.11 build 3465): [SCRIPT_...] in ext_config, ac.findNodes + setPosition/setOrientation, ac.getSim().timeHours, ac.AudioEvent.fromFile, physics.setGentleStop. Example on disk: content/tracks/hw_hiroshima/extension/lua/tolls.lua.
+- Street View thumbnails need header `-e https://www.google.com/` with curl, or they return 403.
+
+- R2 delivered 2026-10-03: data/railway/R2_verification_report.md (A-R), r2_references.json, road_measurement_report.md. User decisions in R2: one hero train asset only (not every Bandung service); panoramic-last dropped in favour of the real formation; separate track bandung_braga_crossing using the same origin. Hero = KA 10 Argo Wilis eastbound: CC206, P, PANORAMIC, K1... (Commons C61329ArgoWilis.jpg, 2026-08-31). Tail is CONSIST_REFERENCE_REQUIRED. Proposed K1 livery = plain, from the 2026-01-18 photo (sets often carry temporary thematic wraps).
+- Correction vs R1: all crossing equipment (booms, double-X crossbuck, twin lights, horn speaker, STOP on the west post only) is on the NORTH side of the tracks. Road ~11 m south, ~14.5 m north (low confidence); the user still needs to measure in Google Earth Pro.
+- Use ac.getSim().timeTotalSeconds (fractional) for train position; timeHours/Minutes/Seconds are rounded. Replay behaviour is untested and is the first CSP test in R3.
+- R3 blockout done 2026-10-03: scripts/build_braga_crossing.py (one script, ~10 s including Workbench previews) driven by data/braga_crossing/blockout_params.json (value/status/source per parameter). Outputs go to output/braga_crossing/ (blend, r3_validation.json, previews/). Report: data/braga_crossing/R3_blockout_report.md. Base elevation 709 m (road Z = 9.0), flat. Barriers: origin at the hinge, rest pose = raised, lowering = local Y +90 deg.
+- R3.1 (2026-10-03): the user supplied ANDAL data (JPL 162 KM 155+849, road width 6 m, 2 gates). ROAD_WIDTH_AT_CROSSING = 6 m with a narrow zone and taper; sidewalk outer edges, furniture and buildings keep the old base_width. BARRIER_LENGTH = 3.6 m (provisional), hinges 7.44 m apart, tip gap 0.24 m. Gates swing in the pole line, parallel to the track. Fixed an R3 bug that put the mechanism box on the outer side of the post. The output is now bandung_braga_crossing_R3_1.blend. Report: data/braga_crossing/R3_1_crossing_correction_report.md. Awaiting approval; R4 not started.
+- R4 (2026-10-03): the user said "lanjut, se real mungkin, karat, CSP, kereta mengkilap stainless". Work so far:
+  - New modules: scripts/braga_geo.py (helpers moved out of the build), scripts/asset_kai_train.py (vehicle LOD0 + bogies), scripts/asset_rail_crossing.py (post, crossbuck, lights, speaker, mechanism, tapered boom, R54 rails, sleepers + clips, utility pole, cables).
+  - 34 PBR catalog materials; new texture generators brushed_metal and ballast. Facades and weathering decals come from facade_generator, trees from tree_generator, road_wear is reused.
+  - Params group "r4" in blockout_params.json. Eevee previews render with sky + sun at 07:37; car/person proxies are render-only.
+  - Output: bandung_braga_crossing_R4.blend and r4_validation.json. Report: data/braga_crossing/R4_detail_report.md.
+  - Next is R5: export + CSP + Lua.
+- R5 (2026-10-03): the user exports the KN5 from ksEditor; I only provide the FBX. scripts/tools/export_braga_fbx.py (run on the R4 blend) writes output/ac_export_braga/bandung_braga_crossing.fbx (+.fbx.ini, texture/) and the track folder output/ac_track/bandung_braga_crossing (ext_config, Lua from the template scripts/lua/braga_crossing.lua), then copies the folder into the AC tracks folder.
+  - Animated parts are empties with identity rotation: TRAIN_* (forward baked to AC +Z) and XING_GATE_*. Lamps are XING_LAMP_* with their own materials.
+  - Lua flags look_sign / gate_angle_sign exist in case an orientation comes out wrong.
+  - scripts/tools/kn5_io.py reads KN5 files (format checked against the user's AA kn5: v6 + extra int; AC = (x, z, -y), CCW winding, uv v negated). Use it to check the user's saved KN5 (node hierarchy). Report: data/braga_crossing/R5_export_report.md. Awaiting the in-game test.
+- R5 trees (2026-10-03, user request "kayak Asia Afrika, pakai CSP"): the exporter drops the VEGETATION mesh trees and writes extension/trees/trees.txt plus the perum .bin models (same rules as ac_track_package; local test only), with [TREES] in ext_config. CSP trees do not show in ksEditor, only in game.
+- First in-game test 2026-10-03: no train and no gate movement. Cause: ksEditor drops FBX empties that have children (empties without children, like AC_*, survive) and leaves their meshes loose under the root with world-baked vertices.
+  - Fix: the Lua creates its own nodes (createNode with keepAlive, reused across reloads) and calls setParent on the meshes, found by exact names *_SUBn.
+  - Train meshes are baked at a park pose (AC x ~ -900, identity rotation, forward +Z). Placement uses world = R*v + (target - R*park).
+- Timing (user): barriers close 60 s before the train, lamps + bell 70 s before, horn at tau -12.
+- Sounds (assets/sfx_braga, scripts/tools/make_braga_sfx.py, copied to extension/sfx):
+  - Commons CC BY-SA: crossing_bell.wav is an Italian electronic bell, not JPL 162; train_horn.wav is the KAI CC203 horn.
+  - Synthesised: diesel loop, rumble loop, wheel_clack (fired per axle over the crossing joints).
+- The user's CSP shows 0.2.9-preview1 in Pure Planner. Debug through custom_shaders_patch.log, grep "braga:".
+- (Superseded by R3.1) Open R3 finding: with a provisional road width of ~12.9 m at the pole line and 6.5 m booms there is a 2.67 m gap between the tips; this needs a measurement, so it was not tweaked silently. Provisional sidewalks overlap 11 OSM footprints. Awaiting approval for R4 (detail geometry + cinematic proportion check).
+
+**Why:** the user wants no invented train composition, schedule, or crossing design.
+**How to apply:** do not model before R2 approval. Plan the train position as a pure function of sim time, so replays stay consistent.
+- R6 (2026-10-03), user request "lampu malam kayak AA, jalan jangan mengerucut, detail banner/karat/marka/rambu/pagar, boleh crop foto saya (pribadi)":
+  - Road narrowing is off (CROSSING_NARROWING_ENABLED false) and BARRIER_LENGTH is 7 m.
+  - 13 photo textures were cropped from the user's 9 Street View screenshots (data/references/photos/braga/sv2024_*.webp, data/materials/photo_textures.json, make_photo_textures.py).
+  - data/braga_crossing/details.json drives the R6 details block in build_braga_crossing.py: panels, boards, fences, zebra, bike symbols, vendors.
+  - uv="mixed" box-projects everything except photo / fence_bars / bike_icon faces.
+  - The yellow block uses the 'plain' facade template, so window frames no longer poke through the photo.
+  - Exporter: one CSP [LIGHT_n] per STREET_LAMP_BRAGA (18 lights) and MATERIAL_ADJUSTMENT emissive copied from AA, plus videotron and sign boxes. ac_wall_box objects get 1WALL prisms.
+  - The user must re-save the KN5 from the new FBX.
+  - Still to do: real building forms (Mandiri tiered white with blue ribbon windows, BI colonial facade, bjb syariah). They are still generic facade_generator boxes.
+- R6 point 3 finished 2026-10-03:
+  - Landmark specs live in data/braga_crossing/landmarks/ (Mandiri tiered ribbon, BI with tower, bjbs with porticos). They are wired through r4.LANDMARK_SPECS and facade_generator.build_landmark (objects named BUILDING_<wid>_<label>_<PART>).
+  - Kerb black/white: the curb UVs are swapped on vertical faces, and a painted top strip was added.
+  - Yellow tactile strip uses the new catalog material tactile_yellow.
+  - Report: data/braga_crossing/R6_details_report.md.
+  - Ad-hoc preview cameras live in scratch views.py (not in the repo).
+- 2026-10-03 in-game fixes and details:
+  - See-through buildings: export_braga_fbx flagged a whole object as alpha-blend whenever it had an UNUSED grime_decals slot. Now only used slots count.
+  - Invisible train: static track meshes are culled by their load-time park bounds. The Lua now moves the train meshes under carsRoot:createBoundingSphereNode plus an inner node.
+  - Silent bells: loop events now use inAutoLoopMode with volume gating, not start/stop.
+  - Mandiri front: TREE_05 removed, 5 cypress added, hedges, flag, ATM pylon, blue mandiri sign; full canopy band texture braga_mandiri_band.
+  - BI: 4 hipped roof rects. Sidewalk: sidewalk_braga_striped, a pavers material with a 'stripes' option.
+  - The user cancelled one export run, possibly because AC was open. Ask before exporting, since the export writes into the game folder.
+- 2026-10-03 north extension: the slice now runs to the tugu roundabout.
+  - Data: OSM node 9944380449 ~(0.9, 790.2); extra OSM file data/references/osm/braga_north_20261003.osm, loaded via osm_files_extra.
+  - Params: north_junction (legs Perintis W/E + Wastukancana, lamps, tugu uplights via the csp_lights prop).
+  - Kerta Mukti landmark (w492625679), DSDA arch sign, second blue videotron.
+  - 14 extra big trees; GENERIC_LIT_WINDOWS 25% for generic facades.
+  - Export: 38 street lights + 4 flood lights.
+  - New user screenshots are saved as data/references/photos/braga/sv2024_*.webp (kertamukti, tugu, bi_north_gate, big_tree_east).
+- 2026-10-03 (late):
+  - TRAIN: the user confirmed the train was invisible even with the bounding-sphere node, although the Lua timeline ran (warn, horn and clack all logged).
+    - New approach: the exporter writes extension/lua/braga_train.kn5 (write_train_kn5 + kn5_io; one dummy BRT_<vehicle> per car, vehicle-local, forward AC +Z) and removes the train from the track FBX. The Lua does trackRoot:createNode("BRAGA_TRAIN_ROOT"):loadKN5 and moves the BRT_ nodes.
+    - Also fixed a stale-transform bug: bogies and LAMPS were baked from matrix_world read after the body had moved.
+  - South end: params "junctions" (list; north roundabout + south Lembong triangle with the lion tugu, OSM 6725583856). The extra file braga_south_20261003.osm gives BACKGROUND_Y [380, 860].
+  - Signs come from user crops: Imperial/F3X moved out of the Landmark wall (NE-corner frame); Aston + Stevan sit on Landmark's north wall; CCB facade, Circle K, Momoyo, Venetian, Shooters, the green direction sign, PRIMA, Indische Cafe + MLD screen, the red bjb ATM pylon.
+  - Mixue + Gino Feruci signs come from scripts/tools/make_text_signs.py (data/materials/text_signs.json). The Mixue position is a guess.
+  - Night emissive was lowered to 0.22 (screens) / 0.12 (signs): 0.9 burned to plain white.
+- 2026-10-03 (latest): Mixue removed (the user corrected it: the shop is Momoyo, next to Circle K); Momoyo storefront + sign come from sv2024_momoyo_front.webp, plus an infill shophouse in the OSM gap.
+  - Utility tangle: r4.UTILITY_NETWORK (seeded) auto-places poles along Braga + the junction legs.
+  - Pole kinds: steel / concrete / telecom / transformer (asset_rail_crossing.utility_pole_variant). Rust materials: utility_rust_heavy, concrete_pole.
+  - Wiring: bundles of 10-22 wires, cross-street spans, service drops to facades, coils and loose ends (cable_bundle_geo + catenary).
+  - Export ~700k tris.
+- 2026-10-03 CONFIRMED in game by the user ("gilaa keren bet", 18:45 night rain): the train is visible, passes at the scheduled time, barriers come down. So the separate braga_train.kn5 loaded by Lua works; keep this approach for any moving objects.
+  - Possible next tweaks seen in the screenshot: lit windows read as pure white squares (window_lit_warm emissive may be too strong).
+- 2026-10-03 lamps/bell fix:
+  - setMaterialProperty on track (static) meshes did nothing, and looped AudioEvents stayed silent, while one-shots (horn) played.
+  - Lamp lenses now live in braga_train.kn5 (group BRT_XING_LAMPS, world coords), plus an ac.LightSource red light per lamp.
+  - The bell is re-fired as a one-shot every bell_len_s.
+  - crossing_bell.wav is normalised and compressed (rms was 1/5 of the horn).
+  - Rule: anything Lua animates (move / emissive) goes in the dynamic KN5, not the track FBX.
+- 2026-10-04 connector to the Asia Afrika map:
+  - The south leg BRAGA_S runs on to the AA map's Braga end. AA ROAD_OSM_4569034 ends at y 202, x 84.7-93.4, z 5.86; the AA blend is output/phase5_test.blend.
+  - Params aa_connector: z_road(y) smoothstep from 5.86 at y 202 to Z0 at y 384. Buildings, poles, lamps and ground follow z_road.
+  - Pertamina 'Naripan x Tamblong' (OSM way 426568894) sits inside the AA map on Naripan (x 303-348, y 109-139). It is not modelled yet (only trees there).
+  - Merge plan (user asked): same origin; one AC track folder with models.ini listing both KN5s + merged ext_config/Lua/surfaces. Not done yet.
+  - The build scripts now run from the Blender Text Editor too (_script_path).
+- 2026-10-04 combined track (user priority: drive from the Braga roundabout to the Naripan Pertamina):
+  - scripts/tools/pack_combined_track.py builds content/tracks/bandung_kota from the two track folders: models.ini with both KN5s; braga KN5 AC_* spawns byte-renamed to XC_*; ext_config merged (LIGHT/MATERIAL_ADJUSTMENT renumbered, RAIN_FX union, TREES LIST_2 = trees_braga); lua track_id patched.
+  - Run the packer after the user re-saves BOTH KN5s.
+  - The braga build skips building ids already in data/buildings/asia_afrika_buildings_osm.geojson (no duplicates on the overlap).
+- 2026-10-04 SPBU Pertamina Naripan x Tamblong (34-40127):
+  - Built in the BRAGA build (section SPBU) although it lies in the AA map area.
+  - Config: data/braga_crossing/spbu_naripan.json (lot frame u/v, canopy, islands, pumps, pylon, wall + trees + flagpoles, back building, west shop, LPG cage, kiosk, signs, Tamblong stub y 103-200).
+  - Heights from data/braga_crossing/aa_ground_naripan.json (AA top surface sampled 1 m).
+  - Exporter: wall_rings prop, per-object csp_light_cfg, tree_height_m, ac_wall_box uses the object's own z.
+  - The packer drops AA trees inside clear_trees_box; the tree_config zone covers future AA rebuilds.
+  - make_text_signs: ortho_scale = max(aspect, 1) fix, evaluated text dims.
+  - User photos: sv*_spbu_*.webp.
+- 2026-10-04 SPBU redesign (user photos 49-54):
+  - The back is a boundary WALL (rough grey concrete bays, white frame, photo texture braga_spbu_wall_bay with desaturate/gain), not a building; the main canopy roof joins it.
+  - Motorbike canopy with island 3 on the west.
+  - Yard: Dex tank, LPG cage with Bright Gas panels, lane sign on a striped pole (curb_painted), info board.
+  - The pylon uses the user's full-face photo (user_spbu_pylon.png).
+  - make_photo_textures supports desaturate/gain.
+- 2026-10-04 SPBU detail pass (user photos user_spbu_55..66):
+  - Dispensers: photo face (tera sticker, displays, keypad), Hak Konsumen plate, product labels, pump numbers 1-5, holsters, nozzles, hoses, side labels.
+  - Island sign boxes 1/2/3; stainless columns with red rings + stickers.
+  - Motorbike canopy (island 3, one pump) against the wall; 2-storey office at the west end.
+  - Night: LED strip under the fascia (MAT_spbu_led_white emissive 2.2), downlights, CSP spot lights (flood light cfg 'spot' -> SPOT + DIRECTION in the exporter).
+- 2026-10-04 fixes after the first drive on bandung_kota:
+  - The TUGU ac_wall_box (whole-object bbox) blocked the left turn round the south island. The tugu now uses wall_rings = the island hull only.
+  - The packer now merges both minimaps (combine_maps, 1 px/m) into bandung_kota map.png / outline.png / data/map.ini.
+  - The AA/Braga seam at y 202 is checked: AA terrain sits 1-6 cm under the connector road.
+- 2026-10-04 SPBU iteration 4: main canopy widened to u 21-35.8, parking bays along the wall, Enduro motor-service kiosk (tambal ban), yard props (pots, beds, APAR, cones, chairs, bike stand-ins); exit lane u 9-17 kept clear (user).
+  - Office ground floor v 4.6-24.6; BNI ATM booth at the street front (u 0.3-4.3, v 0.3-4.6) with a satellite dish; banner, oil rack, notice boards.
+  - Naripan poles + wires (spbu_naripan.json naripan_wiring); add_pole now takes gz.
+  - New coarse asphalt: generator asphalt_coarse, 4096 px over 6 m (applies to AA + Braga).
+  - Night toned down in both ac_track jsons: window_lit 0.12, shop_glass 0.18, lamp_glass 0.7, street lamp intensity 3.2.
+  - AA landmark spec naripan_spbu_neighbour.json (w513238293: 4 storeys with tile skirts).
+  - AA export does NOT auto-copy to the game: copy output/ac_track/bandung_asia_afrika/{extension,data,ui,map.png} manually.
+  - Never pass --python-expr save after build_map without checking success: a failed build saved an empty blend (fixed with an object-count guard).
+- 2026-10-04 SPBU iteration 5 (user in-game review):
+  - ATM rewritten. A stale x, y made its signs float at the pole; it now has a through-wall machine face + door.
+  - Banner moved below the office canopy band. Office glass = procedural spbu_shop_interior (shelves of oil bottles).
+  - Pots, beds and planters use AA vegetation_generator shrubs (LOD0, bigger leaves). Place with uv="mixed"; "leaf" is added to EXPLICIT_UV_GENERATORS, because box UV made the leaves invisible.
+  - Motorbike stand-ins removed; bed next to the kiosk removed.
+  - Tamblong entrance v 3-21: asphalt ramp + 2 long rubber strips; stub corners lifted above the AA terrain (pavers poked through).
+  - Night: LED 0.15, spot 1.3, own spbu_downlight 0.35.
+  - asphalt is 2048/4 m: 4096 crashed ksEditor (32-bit). Keep textures at 2048 or less.
+  - The user wants real assets (logos, banners) from the internet: ask per file before downloading.
+- 2026-10-04 SPBU iteration 6:
+  - The office ground floor is a real interior behind the transparent glass_clear (alpha blend, object SPBU_OFFICE_GLASS).
+  - Bays come from the photo: posters, WC door, plain glass, and glass with oil shelves (product photos user_oil_*.png, key_white mask).
+  - Enduro Express booth rebuilt from the user photo: open front, top sign, menu column, nitrogen machine, chevron floor (gen_chevron), two standing boards.
+  - The banners list on the office is now empty; 'Berkah Energi' stays on office_front.
+- 2026-10-04/05 SPBU night + front:
+  - Night: light now comes from CSP lights (spots 4, aisle fill lights in spbu_naripan.json fill_lights_uv); emissives are only a faint glow (signs 0.035, dispenser faces 0.015, soffit 0.05). High emissive washed out under the night auto-exposure.
+  - Shop glass is single-sided (the double face flickered).
+  - naripan_front.json (Braga build, section NARIPAN FRONT): the Tamblong east row has photo facades from the user SV screenshots (36/38 Tamblong). The bodies enclose the AA box, so no AA rebuild is needed.
+  - Hotel New Naripan cover body + hedge, billboards LA ice / wedding / SPACE AVAILABLE, a palm, Tamblong rusty poles + wiring.
+  - Open: the user dislikes skewed facade crops ('jangan miring'). Their straight-on screenshots arrived only inline, not as files: ask them to save them to data/references/photos/braga/ and re-crop.
+- 2026-10-05 preview workflow + entrances + modelled row:
+  - User rule: NO FBX export / pack until the user gives the signal. Preview in Blender with scripts/tools/preview_scene.py (`-- day|night [render] [noaa] [cams=A,B]`; renders to output/preview_renders/). ground_z uses the lowest ray hit (cameras no longer land on roofs).
+  - The Tamblong row is now modelled shophouses (styles hooded_corner/hooded_dark/hooded_stained/balcony/roofed/green_ribbon), grime decals, lit windows. Photo-panel facades are gone (the user found them ugly).
+  - The AA box w513238301 pokes 0.5-0.7 m out of the row line at y 106-118. naripan_front.json `out_m` (A 0.85, B 0.6) moves those faces forward. Without it the AA wall hid the lower windows.
+  - Naripan motorbike exit: a driveway ramp over the AA kerb. The kerb line was probed on the AA map (exit_ramp.kerb_line). Gratings are offsets before the kerb.
+  - Tamblong entrance: the ramp runs from the road edge to the pad edge (u = Lu), so the 2 m dip of bare AA terrain is gone. Flush gratings; rubber humps removed.
+- 2026-10-05 SPBU pylon modelled (user photos 97-99): it faces Naripan (normal = -LV), not Tamblong. Logo parallelograms are geometry; text signs braga_spbu_pyl_*; LED price boxes; running text mesh SPBU_PYLON_TICKER, scrolled in game by braga_crossing.lua (ui.ExtraCanvas + setMaterialTexture). Prices are ESTIMATED. Untextured glowing materials need their own coloured night_emissive value (a white value turns red panels white).
+- 2026-10-05 1994 Coffee (Jl. Naripan 59) added: data/braga_crossing/cafe_1994.json + section "1994 COFFEE" in build_braga_crossing.py. Position is ESTIMATED (north side of Naripan, about 40 m east of Tamblong; move with origin_xy). Layout: bar block forward (FOOD·DRINK·TALKS), set-back "1994 COFFEE" storefront, glass gable roof with a steel grid and hanging bulbs, rug photo in the middle of the car bay, helmet rack, mural, AC units, hex-paver ramp from the road. aa_ground_naripan.json extended to x 420. Also: SPACE billboard is now a gantry (posts on each sidewalk), SPBU paint +2 cm (flicker), motorbike ramp runs to the pad edge, SPBU night lights lowered.
+- Images pasted mid-turn are not saved; the user drops them into data/references/photos/braga as image-<n>.* - identify them by pixel size and rename.
+- 2026-10-05 Separate track "1994 Creative Space Bandung" (content/tracks/bandung_1994_creative_space). Pack it with scripts/tools/pack_1994_track.py (run in Blender with the R4 blend). Layout data: data/braga_crossing/track_1994.json. The script writes bandung_1994_extras.kn5 itself through kn5_io: 6 pits / starts in the SPBU lot, a hotlap start on Naripan, water barriers + cones + an invisible 1WALL at 4 road cuts. Both big KN5s get their AC_ spawns renamed to XC_.
+- Cafe round 3: the cafe floor is its own CAFE1994_FLOOR in junction_roads, so it joins COLLISION_ROAD (cars sank before because it had no physics). The forecourt is deeper (back_d 13). The bar and storefront are hollow lit rooms behind clear glass. Helmets are modelled shells with visors. There are camping chairs under the helmet wall, a car-sized rug (2.9 x 5.2), and a full mural crop from user_1994_wide_front.webp.
+- The AA terrain rises about 0.3 m toward the back of the cafe. The cafe frame tilts with it (csl slope in cxf), otherwise TERRAIN_main poked through the floor. For the 1994 track, pack_1994_track.py makes its own minimap (map_box), uses the cafe render as ui/preview.png, and writes a blank ui/outline.png: the user does not want the outline over the CM preview.
+- 2026-10-06 Viaduct loop + Braga row (user: loop to the Viaduk, other roads closed with water barriers, 8 pits, VAO, rain/lights, buildings 'se detail mungkin, lusuh, atap bolong'):
+  - data/braga_crossing/viaduct_loop.json: valley_dz(x) (Cikapundung valley, roads drop ~5.2 m west of x -86; rail stays level), valley terrain grid, river channel, Viaduk bridge (ESTIMATED, no photo yet), rail embankment walls. z_road(y, x) now adds the valley.
+  - Junction legs got width_profile / sidewalk_lr / no_lamps and in_other_road() T-junction trimming; new NORTH legs VIADUCT, PERINTIS_WEST (extended south under the Viaduk), PERINTIS_SB, KEBON_JUKUT. BACKGROUND_X now [-360, 95]. OSM extra file braga_viaduct_west_20261006.osm.
+  - Layout data/braga_crossing/track_viaduct_loop.json (8 pits along Jl. Viaduct, 5 barrier cuts); pack_1994_track.py now takes the layout json after '--' (pits_xy) and copies output/vao/<kn5>.vao-patch.
+  - scripts/tools/bake_vao.py: own VAO baker (legacy CSP 'Patch.data' zip: per mesh name, int 1, float3 = vertex0 +-d jitter, count, float16 AO per KN5 vertex, 1 = open). Decoded from perum.vao-patch. Run in Blender -b --python ... -- OUT TARGET.kn5 [occluders]. Untested in game.
+  - Modelled Braga row: scripts/braga_row_buildings.py + data/braga_crossing/braga_row.json (yellow derelict, CCB, Venetian, Momoyo, Circle K, Heritage arcade, Indische); old photo panels removed from details.json, OSM ids in buildings.SKIP. New photo crops braga_ccb_band, braga_heritage_sign, braga_parkir_viaduct, braga_venetian_karaoke.
+  - EEVEE preview crashes with all textures at full size (~100+ textured materials, RTX 2060): preview_scene.py now downscales images in memory (tex=1024 default, use tex=512). Long renders: run in background, the session tends to drop during long foreground calls.
+- 2026-10-06 round 2 (user: 'kasar kotak', want perum-Indomaret quality, Dutch viaduct, Circle K interior, police shelter, tugu, real roller shutters, vandalism):
+  - New texture generators in texture_generator.py: roller_shutter (shutter_braga_cream/grey/red), rubble_stone (stone_batukali), graffiti (graffiti_tags decal atlas), products (products_shelf, explicit UV), floor_tiles, corrugated.
+  - Viaduk rebuilt (white deck + fascia/cornice, bents of chamfered columns, batu kali abutments, HAVANA + tags), valley now -6.2 m (clearance ~4.2 m), yellow river railings, plants (LOD1!), tyre stall.
+  - scripts/braga_props.py: tugu_clock (SOUTH junction tugu_style 'clock'), police_shelter ('SHELTER PATROLI' text sign), screen_box (MLD billboard).
+  - braga_row_buildings: Circle K rebuilt with terrace + clear glass + interior (gondolas with products, fridges, till), PathFac for curved facades; Indische rebuilt on a true arc with 3D Georgia letters (bpy text) + MLD box. Fac.product/balconette/side_sign helpers.
+  - Exporter ext_config: Material_Glass (MAT_glass_clear), LIGHT_POLLUTION, VAO, distant emissive glow, SHADOWS=1 on up to 28 lights near hero spots (ac_track_braga.json ext.lights.shadows). Perum (the user's komplek reference) uses shadowed lights, bounced light, glass material.
+  - Tri budget ~1.6M; BUILDINGS_LOW ~443k is the cheapest place to cut.
+- 2026-10-06 exported + packed: user re-saved bandung_braga_crossing.kn5 (342 MB, 4.1M verts). bake_vao.py took ~40 min (16 rays) -> output/vao/bandung_braga_crossing.vao-patch, copied to both track folders. New track content/tracks/bandung_braga_viaduct (pack_1994_track.py -- data/braga_crossing/track_viaduct_loop.json; ground_max_z 12.5 because Braga roads sit at z ~9). Tent final spot: tugu island NW side (2.9, 536.6). Awaiting the user's in-game test (VAO legacy format untested).

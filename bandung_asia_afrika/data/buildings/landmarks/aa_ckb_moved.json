@@ -1,0 +1,12 @@
+{
+ "_readme": [
+  "Jl. Cikapundung Barat (2026-10-08): OSM boxes rebuilt by the Braga pipeline (braga_row.json group AA_CKB). enabled=false -> build_map builds nothing here."
+ ],
+ "enabled": false,
+ "buildings": [
+  "w381655200",
+  "w579089344",
+  "w381655199",
+  "w381655196"
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "_readme": [
+  "Layout '1994 Creative Space Bandung' (user 2026-10-05): own track, pits / start in the SPBU Naripan lot, drive along Naripan to",
+  "1994 Coffee; every road out of the area is closed with water barriers + cones (scripts/tools/pack_1994_track.py).",
+  "pits_uv: SPBU lot frame (u along Naripan toward Tamblong, v inward), cars face +u. cuts: barrier lines in Blender xy",
+  "(kerb / building to building, probed on the AA + Braga ground 2026-10-05).",
+  "cones_side: +1 = left of the line direction; cones stand on the drivable (inner) side.",
+  "2026-10-08 (user): own light map - clip_box cuts the Asia Afrika / Braga KN5s to the area (scripts/tools/clip_kn5.py); VAO baked on the clipped KN5s (output/vao/bandung_1994_*.vao-patch); no train script, lights / trees outside dropped.",
+  "2026-10-10: 1994 Coffee moved to its real place (x ~568..582 on Naripan north); area extended east to x 630, Naripan east cut at x 612, Jl. Saad closed.",
+  "2026-10-10 in-game test: clip_box widened (Braga north, Asia Afrika west and Lengkong views were empty)."
+ ],
+ "track_id": "bandung_1994_creative_space",
+ "name": "1994 Creative Space Bandung",
+ "description": "SPBU Pertamina 34-40127 (Naripan x Tamblong) to 1994 Coffee and Creative Space, Jl. Naripan 59. Free-roam cruise spot, roads closed with water barriers.",
+ "pits_uv": [
+  [
+   25.5,
+   5.8
+  ],
+  [
+   31.5,
+   5.8
+  ],
+  [
+   25.5,
+   12.5
+  ],
+  [
+   31.5,
+   12.5
+  ],
+  [
+   25.5,
+   20.0
+  ],
+  [
+   31.5,
+   20.0
+  ]
+ ],
+ "hotlap": [
+  306.0,
+  106.4,
+  0.99,
+  -0.12
+ ],
+ "cuts": [
+  {
+   "name": "naripan_west",
+   "line": [
+    [
+     299.0,
+     95.8
+    ],
+    [
+     299.0,
+     124.2
+    ]
+   ],
+   "cones_side": -1.0
+  },
+  {
+   "name": "naripan_east",
+   "line": [
+    [
+     612.0,
+     38.0
+    ],
+    [
+     612.0,
+     62.0
+    ]
+   ],
+   "cones_side": 1.0
+  },
+  {
+   "name": "tamblong_north",
+   "line": [
+    [
+     349.0,
+     151.0
+    ],
+    [
+     368.0,
+     151.0
+    ]
+   ],
+   "cones_side": -1.0
+  },
+  {
+   "name": "tamblong_south",
+   "line": [
+    [
+     342.0,
+     78.0
+    ],
+    [
+     361.0,
+     78.0
+    ]
+   ],
+   "cones_side": 1.0
+  },
+  {
+   "name": "saad_south",
+   "line": [
+    [
+     524.0,
+     40.0
+    ],
+    [
+     542.0,
+     40.0
+    ]
+   ],
+   "cones_side": 1.0
+  }
+ ],
+ "clear_trees_boxes": [
+  [
+   [
+    563.0,
+    66.0
+   ],
+   [
+    586.0,
+    62.0
+   ],
+   [
+    590.0,
+    84.0
+   ],
+   [
+    567.0,
+    88.0
+   ]
+  ],
+  [
+   [
+    562.37,
+    61.15
+   ],
+   [
+    581.44,
+    57.59
+   ],
+   [
+    585.36,
+    78.58
+   ],
+   [
+    566.29,
+    82.15
+   ]
+  ]
+ ],
+ "map_box": [
+  294.0,
+  30.0,
+  616.0,
+  155.0
+ ],
+ "map_px_per_m": 4,
+ "preview": "output/preview_renders/CAFE1994_STREET_night.png",
+ "clip_box": [
+  150.0,
+  720.0,
+  -60.0,
+  420.0
+ ],
+ "clip_names": {
+  "bandung_asia_afrika": "bandung_1994_aa",
+  "bandung_braga_crossing": "bandung_1994_braga"
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "_readme": [
+  "Backup layout of track_braga_culture.json with the user's ERA model instead of the real NKA shop (2026-10-11)."
+ ],
+ "track_id": "bandung_braga_culture_era",
+ "name": "Braga Culture (ERA)",
+ "description": "Jl. Braga with the JPL 162 level crossing and KAI train, Lembong clock tugu, Jl. Suniaraja down the Cikapundung valley, Perintis Kemerdekaan under the Viaduk. Night lights, rain, VAO. Free-roam cruise loop, side roads closed with water barriers. Backup version with the ERA car-accessory shop on Jl. Suniaraja.",
+ "extras_name": "bandung_culture_era_extras",
+ "pits_xy": [
+  [
+   92.0,
+   201.5
+  ],
+  [
+   93.86,
+   195.27
+  ],
+  [
+   95.72,
+   189.04
+  ],
+  [
+   97.58,
+   182.81
+  ],
+  [
+   99.45,
+   176.59
+  ],
+  [
+   101.31,
+   170.36
+  ],
+  [
+   103.17,
+   164.13
+  ],
+  [
+   105.03,
+   157.9
+  ]
+ ],
+ "pit_dir": [
+  -0.2865,
+  0.9581
+ ],
+ "hotlap": [
+  0.6,
+  722.0,
+  0.0,
+  -1.0
+ ],
+ "cuts": [
+  {
+   "name": "perintis_sb_kebon_jukut",
+   "line": [
+    [
+     -170.0,
+     739.9
+    ],
+    [
+     -174.0,
+     751.1
+    ]
+   ],
+   "cones_side": -1.0
+  },
+  {
+   "name": "perintis_east",
+   "line": [
+    [
+     34.4,
+     778.1
+    ],
+    [
+     36.4,
+     796.1
+    ]
+   ],
+   "cones_side": 1.0
+  },
+  {
+   "name": "wastukancana",
+   "line": [
+    [
+     -5.1,
+     822.0
+    ],
+    [
+     13.1,
+     822.0
+    ]
+   ],
+   "cones_side": -1.0
+  },
+  {
+   "name": "suniaraja_west",
+   "line": [
+    [
+     -176.8,
+     601.9
+    ],
+    [
+     -171.9,
+     610.6
+    ]
+   ],
+   "cones_side": -1.0,
+   "note": "2026-10-06 round 3: moved 11 m further west (user: blocked the turn to the Viaduk)"
+  },
+  {
+   "name": "lembong",
+   "line": [
+    [
+     34.4,
+     533.3
+    ],
+    [
+     30.3,
+     524.2
+    ]
+   ],
+   "cones_side": -1.0
+  },
+  {
+   "name": "babakan_ciamis",
+   "line": [
+    [
+     -119.3,
+     779.8
+    ],
+    [
+     -112.7,
+     782.8
+    ]
+   ],
+   "cones_side": -1.0
+  },
+  {
+   "name": "braga_aa",
+   "line": [
+    [
+     103.8,
+     129.0
+    ],
+    [
+     115.2,
+     129.0
+    ]
+   ],
+   "cones_side": 1.0
+  },
+  {
+   "name": "abc",
+   "line": [
+    [
+     93.0,
+     137.0
+    ],
+    [
+     93.0,
+     147.8
+    ]
+   ],
+   "cones_side": -1.0
+  },
+  {
+   "name": "naripan",
+   "line": [
+    [
+     121.6,
+     134.0
+    ],
+    [
+     122.8,
+     146.0
+    ]
+   ],
+   "cones_side": 1.0
+  }
+ ],
+ "map_box": [
+  -200.0,
+  120.0,
+  130.0,
+  840.0
+ ],
+ "map_px_per_m": 1.5,
+ "preview": "output/preview_renders/BRAGA_CULTURE_day.png",
+ "length": "1.1 km",
+ "width": "7-10m",
+ "tags": [
+  "city",
+  "street",
+  "Indonesia",
+  "Bandung",
+  "railway",
+  "cruise",
+  "night",
+  "culture"
+ ],
+ "ground_max_z": 12.5,
+ "drop_names": [
+  "VAR_REAL_"
+ ],
+ "drop_lights_boxes": []
+}

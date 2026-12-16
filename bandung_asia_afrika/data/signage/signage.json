@@ -1,0 +1,380 @@
+{
+  "_readme": [
+    "Signage is built ONLY from references (street-level photos, survey). OSM has no traffic_sign data here.",
+    "One entry per physical sign. Entries without reference_source are rejected by the generator.",
+    "Position: lat / lon of the sign (or of its pole). facing_bearing_deg: compass direction the sign FACE looks",
+    "towards (0 = North, 90 = East, 180 = South, 270 = West); a sign read by westbound drivers faces East (90).",
+    "mount: pole | wall | none. bottom_height_m: plate bottom above the ground / sidewalk.",
+    "texture: optional image in assets/signage/ (front face, UV 0..1). Use high resolution for signs near the road.",
+    "Unknown values: write \"UNKNOWN\" (text, font, colours, weathering) - never guess.",
+    "The entry below is a FORMAT EXAMPLE ONLY (enabled: false, not a real sign).",
+    "xy_local [x, y] (project metres) may replace lat / lon. shape: circle -> round plate (plate_size_m[0] = diameter). mount arm: pole at the position, plate at the end of a horizontal arm {length_m, bearing_deg}. offset_m shifts the plate along its facing direction. Textures: scripts/tools/make_sign_textures.py.",
+    "Positions of the 2026-10-02 entries: rays from the user's Street View screenshots (camera lat / lon / heading / pixel, Google->OSM +3.3 m north) to the sidewalk behind the north kerb (scratchpad sv_ray.py); +-1.5 m."
+  ],
+  "signs": [
+    {
+      "id": "EXAMPLE_SIGN_001",
+      "enabled": false,
+      "type": "street_name",
+      "lat": -6.921,
+      "lon": 107.609,
+      "facing_bearing_deg": 90,
+      "mount": "pole",
+      "plate_size_m": [
+        0.9,
+        0.25
+      ],
+      "bottom_height_m": 2.3,
+      "pole_radius_m": 0.04,
+      "text": "EXAMPLE - NOT A REAL SIGN",
+      "colors": {
+        "background": "UNKNOWN",
+        "text": "UNKNOWN"
+      },
+      "font": "UNKNOWN",
+      "texture": null,
+      "weathering": "UNKNOWN",
+      "reference_source": null,
+      "reference_date": null,
+      "confidence": null
+    },
+    {
+      "id": "AA_N_NO_PARKING_ARM_A",
+      "enabled": true,
+      "type": "traffic_prohibition",
+      "xy_local": [
+        130.72,
+        -52.0
+      ],
+      "facing_bearing_deg": 97.0,
+      "mount": "arm",
+      "plate_size_m": [
+        0.6,
+        0.6
+      ],
+      "bottom_height_m": 4.4,
+      "texture": "assets/signage/sign_no_parking.png",
+      "reference_source": "user Street View screenshot '75 Jl. Asia Afrika' (heading 311, 2024-05)",
+      "reference_date": "2024-05",
+      "confidence": "medium (type and mounting OBSERVED; position +-1.5 m, height ESTIMATED)",
+      "shape": "circle",
+      "arm": {
+        "length_m": 2.4,
+        "bearing_deg": 187.0
+      }
+    },
+    {
+      "id": "AA_N_PLATE_SEPANJANG_A",
+      "enabled": true,
+      "type": "supplementary_plate",
+      "xy_local": [
+        130.82,
+        -52.01
+      ],
+      "facing_bearing_deg": 97.0,
+      "mount": "none",
+      "plate_size_m": [
+        0.45,
+        0.6
+      ],
+      "bottom_height_m": 4.3,
+      "texture": "assets/signage/plate_sepanjang_asia_afrika.png",
+      "reference_source": "user Street View screenshot '75 Jl. Asia Afrika' (heading 311, 2024-05)",
+      "reference_date": "2024-05",
+      "confidence": "medium (type and mounting OBSERVED; position +-1.5 m, height ESTIMATED)"
+    },
+    {
+      "id": "AA_N_NO_PARKING_LOW_A",
+      "enabled": true,
+      "type": "traffic_prohibition",
+      "xy_local": [
+        130.82,
+        -52.01
+      ],
+      "facing_bearing_deg": 97.0,
+      "mount": "none",
+      "plate_size_m": [
+        0.5,
+        0.5
+      ],
+      "bottom_height_m": 2.3,
+      "texture": "assets/signage/sign_no_parking.png",
+      "reference_source": "user Street View screenshot '75 Jl. Asia Afrika' (heading 311, 2024-05)",
+      "reference_date": "2024-05",
+      "confidence": "medium (type and mounting OBSERVED; position +-1.5 m, height ESTIMATED)",
+      "shape": "circle"
+    },
+    {
+      "id": "AA_N_NO_RIGHT_TURN_ARM_C",
+      "enabled": true,
+      "type": "traffic_prohibition",
+      "xy_local": [
+        111.67,
+        -49.64
+      ],
+      "facing_bearing_deg": 97.0,
+      "mount": "arm",
+      "plate_size_m": [
+        0.6,
+        0.6
+      ],
+      "bottom_height_m": 4.4,
+      "texture": "assets/signage/sign_no_right_turn.png",
+      "reference_source": "user Street View screenshot '112 Jl. Asia Afrika' (heading 333, 2024-05) + '75 Jl. Asia Afrika' (heading 238)",
+      "reference_date": "2024-05",
+      "confidence": "medium (type and mounting OBSERVED; position +-1.5 m, height ESTIMATED)",
+      "shape": "circle",
+      "arm": {
+        "length_m": 2.4,
+        "bearing_deg": 187.0
+      }
+    },
+    {
+      "id": "AA_N_PLATE_MENUJU_BRAGA_C",
+      "enabled": true,
+      "type": "supplementary_plate",
+      "xy_local": [
+        111.77,
+        -49.65
+      ],
+      "facing_bearing_deg": 97.0,
+      "mount": "none",
+      "plate_size_m": [
+        0.45,
+        0.6
+      ],
+      "bottom_height_m": 4.3,
+      "texture": "assets/signage/plate_menuju_jalan_braga.png",
+      "reference_source": "user Street View screenshot '112 Jl. Asia Afrika' (heading 333, 2024-05) + '75 Jl. Asia Afrika' (heading 238)",
+      "reference_date": "2024-05",
+      "confidence": "medium (type and mounting OBSERVED; position +-1.5 m, height ESTIMATED)"
+    },
+    {
+      "id": "AA_N_NO_RIGHT_TURN_LOW_C",
+      "enabled": true,
+      "type": "traffic_prohibition",
+      "xy_local": [
+        111.77,
+        -49.65
+      ],
+      "facing_bearing_deg": 97.0,
+      "mount": "none",
+      "plate_size_m": [
+        0.5,
+        0.5
+      ],
+      "bottom_height_m": 2.3,
+      "texture": "assets/signage/sign_no_right_turn.png",
+      "reference_source": "user Street View screenshot '112 Jl. Asia Afrika' (heading 333, 2024-05) + '75 Jl. Asia Afrika' (heading 238)",
+      "reference_date": "2024-05",
+      "confidence": "medium (type and mounting OBSERVED; position +-1.5 m, height ESTIMATED)",
+      "shape": "circle"
+    },
+    {
+      "id": "KAA_STREET_NAME_BRAGA_E",
+      "enabled": false,
+      "type": "street_name",
+      "xy_local": [
+        87.3,
+        -43.0
+      ],
+      "facing_bearing_deg": 97.0,
+      "mount": "pole",
+      "plate_size_m": [
+        1.0,
+        0.25
+      ],
+      "bottom_height_m": 2.7,
+      "texture": "assets/signage/street_name_jl_braga.png",
+      "reference_source": "user Street View screenshots '100 Jl. Asia Afrika' (2024-05) and the KAA corner photo sphere (2021-05)",
+      "reference_date": "2024-05",
+      "confidence": "medium (type and mounting OBSERVED; position +-1.5 m, height ESTIMATED)",
+      "note_2026_10_08": "replaced by the hanging cartouche signs (AA detail stage 1)"
+    },
+    {
+      "id": "KAA_STREET_NAME_BRAGA_W",
+      "enabled": false,
+      "type": "street_name",
+      "xy_local": [
+        87.3,
+        -43.0
+      ],
+      "facing_bearing_deg": 277.0,
+      "mount": "none",
+      "plate_size_m": [
+        1.0,
+        0.25
+      ],
+      "bottom_height_m": 2.7,
+      "texture": "assets/signage/street_name_jl_braga.png",
+      "reference_source": "user Street View screenshots '100 Jl. Asia Afrika' (2024-05) and the KAA corner photo sphere (2021-05)",
+      "reference_date": "2024-05",
+      "confidence": "medium (type and mounting OBSERVED; position +-1.5 m, height ESTIMATED)",
+      "offset_m": 0.11,
+      "note_2026_10_08": "replaced by the hanging cartouche signs (AA detail stage 1)"
+    },
+    {
+      "id": "KAA_STREET_NAME_AA_S",
+      "enabled": false,
+      "type": "street_name",
+      "xy_local": [
+        87.3,
+        -43.0
+      ],
+      "facing_bearing_deg": 187.0,
+      "mount": "none",
+      "plate_size_m": [
+        1.0,
+        0.25
+      ],
+      "bottom_height_m": 3.0,
+      "texture": "assets/signage/street_name_jl_asia_afrika.png",
+      "reference_source": "user Street View screenshots '100 Jl. Asia Afrika' (2024-05) and the KAA corner photo sphere (2021-05)",
+      "reference_date": "2024-05",
+      "confidence": "medium (type and mounting OBSERVED; position +-1.5 m, height ESTIMATED)",
+      "offset_m": 0.07,
+      "note_2026_10_08": "replaced by the hanging cartouche signs (AA detail stage 1)"
+    },
+    {
+      "id": "KAA_STREET_NAME_AA_N",
+      "enabled": false,
+      "type": "street_name",
+      "xy_local": [
+        87.3,
+        -43.0
+      ],
+      "facing_bearing_deg": 7.0,
+      "mount": "none",
+      "plate_size_m": [
+        1.0,
+        0.25
+      ],
+      "bottom_height_m": 3.0,
+      "texture": "assets/signage/street_name_jl_asia_afrika.png",
+      "reference_source": "user Street View screenshots '100 Jl. Asia Afrika' (2024-05) and the KAA corner photo sphere (2021-05)",
+      "reference_date": "2024-05",
+      "confidence": "medium (type and mounting OBSERVED; position +-1.5 m, height ESTIMATED)",
+      "offset_m": 0.07,
+      "note_2026_10_08": "replaced by the hanging cartouche signs (AA detail stage 1)"
+    },
+    {
+      "id": "AA_S_PEDESTRIAN_ARM_SAVOY",
+      "enabled": true,
+      "type": "warning",
+      "xy_local": [
+        131.67,
+        -63.07
+      ],
+      "facing_bearing_deg": 97.0,
+      "mount": "arm",
+      "plate_size_m": [
+        0.75,
+        0.75
+      ],
+      "bottom_height_m": 4.2,
+      "texture": "assets/signage/sign_pedestrian_crossing.png",
+      "reference_source": "user Street View screenshot '77 Jl. Asia Afrika' (heading 268, 2024-05)",
+      "reference_date": "2024-05",
+      "confidence": "medium (type and mounting OBSERVED; position +-1.5 m, height ESTIMATED)",
+      "shape": "diamond",
+      "arm": {
+        "length_m": 2.7,
+        "bearing_deg": 7.0
+      }
+    },
+    {
+      "id": "AA_S_PEDESTRIAN_MID_SAVOY",
+      "enabled": true,
+      "type": "warning",
+      "xy_local": [
+        131.83,
+        -61.78
+      ],
+      "facing_bearing_deg": 97.0,
+      "mount": "none",
+      "plate_size_m": [
+        0.75,
+        0.75
+      ],
+      "bottom_height_m": 4.2,
+      "texture": "assets/signage/sign_pedestrian_crossing.png",
+      "reference_source": "user Street View screenshot '77 Jl. Asia Afrika' (heading 268, 2024-05)",
+      "reference_date": "2024-05",
+      "confidence": "medium (type and mounting OBSERVED; position +-1.5 m, height ESTIMATED)",
+      "shape": "diamond"
+    },
+    {
+      "id": "AA_S_PLATE_KURANGI_SAVOY",
+      "enabled": true,
+      "type": "supplementary_plate",
+      "xy_local": [
+        131.79,
+        -63.08
+      ],
+      "facing_bearing_deg": 97.0,
+      "mount": "none",
+      "plate_size_m": [
+        0.45,
+        0.6
+      ],
+      "bottom_height_m": 4.45,
+      "texture": "assets/signage/plate_kurangi_kecepatan.png",
+      "reference_source": "user Street View screenshot '77 Jl. Asia Afrika' (heading 268, 2024-05)",
+      "reference_date": "2024-05",
+      "confidence": "medium (type and mounting OBSERVED; position +-1.5 m, height ESTIMATED)"
+    },
+    {
+      "id": "STREET_NAME_BRAGA_KAA_CORNER",
+      "enabled": true,
+      "type": "street_name",
+      "shape": "cartouche",
+      "xy_local": [
+        87.3,
+        -43.0
+      ],
+      "facing_bearing_deg": 187.0,
+      "mount": "arm",
+      "arm": {
+        "length_m": 1.0,
+        "bearing_deg": 97.0,
+        "hanger_m": 0.22
+      },
+      "plate_size_m": [
+        1.1,
+        0.3
+      ],
+      "bottom_height_m": 2.9,
+      "texture": "assets/signage/street_name_cartouche_braga.png",
+      "reference_source": "Google image search 2026-10-08 ('papan nama jalan asia afrika bandung': green cartouche plates with white serif 'JL. ASIA AFRIKA' + a Sundanese script line, black frame, hanging from an iron arm) + Street View lmI9h4GA7x-8S78YOSx7ng (2024) for the corner",
+      "reference_date": "2024",
+      "confidence": "medium (style OBSERVED; Sundanese line missing until a Sundanese font is installed; position ESTIMATED)"
+    },
+    {
+      "id": "STREET_NAME_AA_SBUX_CORNER",
+      "enabled": true,
+      "type": "street_name",
+      "shape": "cartouche",
+      "xy_local": [
+        99.0,
+        -46.5
+      ],
+      "facing_bearing_deg": 97.0,
+      "mount": "arm",
+      "arm": {
+        "length_m": 1.0,
+        "bearing_deg": 187.0,
+        "hanger_m": 0.22
+      },
+      "plate_size_m": [
+        1.1,
+        0.3
+      ],
+      "bottom_height_m": 2.9,
+      "texture": "assets/signage/street_name_cartouche_asia_afrika.png",
+      "reference_source": "Google image search 2026-10-08 ('papan nama jalan asia afrika bandung': green cartouche plates with white serif 'JL. ASIA AFRIKA' + a Sundanese script line, black frame, hanging from an iron arm) + Street View lmI9h4GA7x-8S78YOSx7ng (2024) for the corner",
+      "reference_date": "2024",
+      "confidence": "medium (style OBSERVED; Sundanese line missing until a Sundanese font is installed; position ESTIMATED)",
+      "note_2026_10_08": "moved off the carriageway onto the junction corner sidewalk (user)"
+    }
+  ]
+}

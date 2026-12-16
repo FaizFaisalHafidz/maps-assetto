@@ -1,0 +1,19 @@
+{
+  "name": "asia_afrika_props",
+  "description": "Phase 4: street furniture / signals / crossings mapped in OSM inside the terrain area.",
+  "bbox_south_west_north_east": [-6.9240, 107.6025, -6.9190, 107.6175],
+  "selectors": [
+    "node[\"highway\"~\"^(traffic_signals|street_lamp|crossing|stop|give_way|bus_stop|speed_camera)$\"]",
+    "node[\"traffic_sign\"]",
+    "node[\"amenity\"~\"^(bench|waste_basket|bicycle_parking|post_box|telephone|drinking_water|clock)$\"]",
+    "node[\"barrier\"]",
+    "node[\"man_made\"~\"^(surveillance|street_cabinet|flagpole|utility_pole)$\"]",
+    "node[\"advertising\"]",
+    "node[\"power\"~\"^(pole|tower)$\"]",
+    "node[\"emergency\"]",
+    "node[\"tourism\"~\"^(artwork|information)$\"]",
+    "node[\"historic\"]",
+    "node[\"natural\"=\"tree\"]"
+  ],
+  "output_geojson": "data/props/asia_afrika_props_osm.geojson"
+}

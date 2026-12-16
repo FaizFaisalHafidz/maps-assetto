@@ -1,0 +1,136 @@
+{
+ "_readme": [
+  "River Cikapundung north of Jl. Asia Afrika (open channel east of Gedung PLN).",
+  "Polygon = OSM way 168567118 (natural=water, water=river), downloaded 2026-10-02 via the OSM API, (c) OpenStreetMap contributors, ODbL.",
+  "South of its first edge the river runs in a culvert under Jl. Asia Afrika (OSM way 168699738, layer -1) - not modelled.",
+  "Depths / parapet ESTIMATED from Street View ('90 Jl. Asia Afrika', 2024-05): walled concrete channel with a fence."
+ ],
+ "rivers": [
+  {
+   "name": "Ci Kapundung (open channel, north of Asia Afrika)",
+   "osm_way": 168567118,
+   "ring_latlon": [
+    [
+     -6.9212238,
+     107.6086269
+    ],
+    [
+     -6.9212278,
+     107.6087226
+    ],
+    [
+     -6.9206061,
+     107.6088254
+    ],
+    [
+     -6.920574,
+     107.6087893
+    ],
+    [
+     -6.9205293,
+     107.6087624
+    ],
+    [
+     -6.9204722,
+     107.6087494
+    ],
+    [
+     -6.9203558,
+     107.6086323
+    ],
+    [
+     -6.9201836,
+     107.6085745
+    ],
+    [
+     -6.920004,
+     107.6086003
+    ],
+    [
+     -6.9199021,
+     107.6086648
+    ],
+    [
+     -6.9197903,
+     107.6087667
+    ],
+    [
+     -6.9197487,
+     107.6085894
+    ],
+    [
+     -6.9198339,
+     107.6084982
+    ],
+    [
+     -6.9199511,
+     107.6083587
+    ],
+    [
+     -6.9200991,
+     107.6083161
+    ],
+    [
+     -6.9201359,
+     107.6083233
+    ],
+    [
+     -6.9203175,
+     107.608359
+    ],
+    [
+     -6.9203711,
+     107.6084033
+    ],
+    [
+     -6.9204144,
+     107.6084392
+    ],
+    [
+     -6.9204342,
+     107.6084791
+    ],
+    [
+     -6.9204676,
+     107.6085465
+    ],
+    [
+     -6.9204869,
+     107.6085776
+    ],
+    [
+     -6.9205089,
+     107.6085914
+    ],
+    [
+     -6.9205405,
+     107.6086075
+    ],
+    [
+     -6.9205914,
+     107.6086333
+    ],
+    [
+     -6.9206779,
+     107.6086493
+    ],
+    [
+     -6.9208048,
+     107.6086483
+    ],
+    [
+     -6.9209541,
+     107.6086401
+    ]
+   ],
+   "water_below_ground_m": 3.2,
+   "bed_below_ground_m": 3.8,
+   "parapet_m": 0.9,
+   "wall_thickness_m": 0.35,
+   "fence_m": 1.1,
+   "no_parapet_edges": [],
+   "max_y_m": 95.0,
+   "status": "Channel walls, water level and fence ESTIMATED"
+  }
+ ]
+}

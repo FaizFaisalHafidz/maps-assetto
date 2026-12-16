@@ -1,0 +1,34 @@
+{
+  "_readme": [
+    "BRI office tower on Jl. Asia Afrika (OSM w157838703 'BRI', building=yes, no height).",
+    "References (visual only): Street View pano Yp2kxwNa0vC8bwi1Lo4SAA (near the JPO) yaw 320 and pano BVf8hw2NpvNW1rVoLiKqLA",
+    "(the user's photo 2026-10-02) yaw 297. Height ~72-74 m from the elevation of the roof in both panos (distances 83-188 m).",
+    "The tower seen in the panos is only ~30 m wide while the OSM outline is 47 x 69 m: modelled as a podium on the whole outline",
+    "plus a 30 x 32 m tower on its centre - tower size and position ESTIMATED, REQUIRES_REFERENCE (aerial view)."
+  ],
+  "status": "RECONSTRUCTED (distant landmark): blue-grey curtain-wall tower with white floor bands, a dark recessed strip in the middle of each face and the BRI logo (user-supplied SVG) near the top of every face; podium simplified.",
+  "buildings": ["w157838703"],
+  "materials": {"wall": "plaster_white_aged", "frame": "window_frame_white", "gold": "sign_blue", "extra_0": "logo_bri"},
+  "weathering": {"base_m": 0.8, "streaks_m": 0.6, "sill_streaks_m": 0.0, "soot_m": 0.5, "blotches_per_10m": 0.6},
+  "parts": [
+    {"name": "podium", "building_id": "w157838703", "height_m": 13.0, "facade": "bri_podium"},
+    {"name": "tower", "building_id": "w157838703", "rect": {"center": [-168.5, 38.5], "size": [30.0, 32.0], "align_to_edge": 0},
+     "height_m": 72.0, "facade": "bri_tower", "materials": {"wall": "glass_curtain_blue"}, "weathering": false}
+  ],
+  "facades": {
+    "bri_podium": {"bearing_range": [0, 360], "plinth_m": 0.4, "bay_m": 4.0, "min_edge_m": 8.0,
+                   "floors": [{"z": [0.4, 4.5], "window": {"w": 3.0, "h": 3.4, "sill_m": 0.2, "lights": 3}},
+                              {"z": [4.5, 8.7], "window": {"w": 2.4, "h": 2.4, "sill_m": 0.9, "lights": 2}},
+                              {"z": [8.7, 12.9], "window": {"w": 2.4, "h": 2.4, "sill_m": 0.9, "lights": 2}}],
+                   "pilaster": null, "cornices_z": [4.5, 12.8], "cornice_depth_m": 0.3, "parapet_m": 0.6},
+    "bri_tower": {"bearing_range": [0, 360], "plinth_m": 0.0, "bay_m": 99, "min_edge_m": 10.0, "floors": [], "pilaster": null,
+                  "bands_every_m": 3.9, "band_height_m": 1.0, "band_material": "frame", "band_margin_m": 0.0,
+                  "cornices_z": [71.0], "cornice_depth_m": 0.3, "parapet_m": 1.2,
+                  "features": [
+                    {"edge": "*", "type": "box", "u_frac": 0.5, "w_m": 5.0, "z0_m": 13.5, "z1_m": 62.5, "d0_m": 0.0, "d1_m": 0.12, "slot": "glass"},
+                    {"edge": "*", "type": "box", "u_frac": 0.5, "w_m": 6.0, "z0_m": 63.0, "z1_m": 69.2, "d0_m": 0.0, "d1_m": 0.15, "slot": "frame"},
+                    {"edge": "*", "type": "image_panel", "u_frac": 0.5, "w_m": 5.6, "z0_m": 63.3, "z1_m": 68.9, "d_m": 0.16, "slot": "extra_0"}
+                  ]}
+  },
+  "lod": {"visible_to_m": 0}
+}

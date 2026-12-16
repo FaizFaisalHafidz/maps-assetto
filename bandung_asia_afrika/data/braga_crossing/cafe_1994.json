@@ -1,0 +1,252 @@
+{
+ "_readme": [
+  "1994 Coffee and Creative Space, Jl. Naripan No. 59 (north side of Naripan, east of the Tamblong corner).",
+  "Built by build_braga_crossing.py (section 1994 COFFEE) from the user's photos data/references/photos/braga/user_1994_*.",
+  "POSITION ESTIMATED: the exact lot is not known (Google photosphere listed under the SPBU place, odd numbers on the north side",
+  "east of Tamblong, empty OSM gap x 380-406). Move it with origin_xy / u_dir only: everything else is in local metres.",
+  "Local frame: u along the street (east), d inward (north), z up from the courtyard floor.",
+  "Layout (user photos, 2026-10-05 round 3): deep open forecourt (hex pavers, light band, yellow line, slab car bay with the rug),",
+  "bar block pushed back (FOOD - DRINK - TALKS, lit bar through the door), set-back storefront with a lit room, seating under the helmet wall.",
+  "2026-10-10: moved to the real place (Google Maps pin -6.920495, 107.6141997 + Street View 2024 LUBQH6bS1nqcat3P-_RuvQ); was 180 m too far west (on the Biotest lot).",
+  "2026-10-10: kerb_d / ramp_run = back of walk / walk width at the real lot: concrete apron in the sidewalk cut (forecourts.json street_parking cafe1994), hex pavers only on the lot.",
+  "2026-10-10 phase B: wet_decals [u, d, w, h, rot_deg, material] (puddles at the kerb / roof drip line, oil in the car bay).",
+  "2026-10-10 user: rug larger (3.6 x 6.0) and moved inside the stanchion barrier; oil stains moved off the rug.",
+  "2026-10-10 user: planters smaller (r 0.9, was 1.35) to match the trunk and keep the driveway clear; trees 9 m so the trunk fits."
+ ],
+ "origin_xy": [
+  568.0,
+  63.0
+ ],
+ "u_dir": [
+  0.983,
+  -0.184
+ ],
+ "width": 14.0,
+ "depth": 18.5,
+ "back_d": 13.0,
+ "block": {
+  "u": 6.7,
+  "d": 9.0,
+  "h": 4.9
+ },
+ "terrace_d": 10.8,
+ "roof": {
+  "d": [
+   1.6,
+   13.0
+  ],
+  "z": [
+   5.0,
+   6.6
+  ],
+  "grid_d": 1.25,
+  "purlins": 3,
+  "note": "glass gable: ridge front-to-back at mid width (user 2026-10-05)"
+ },
+ "kerb_d": -0.2,
+ "ramp_run": 2.65,
+ "trees": [
+  [
+   2.4,
+   0.9
+  ],
+  [
+   11.2,
+   0.9
+  ]
+ ],
+ "tree_height": 9.0,
+ "warung_u": [
+  -5.0,
+  -0.2
+ ],
+ "fence_u": [
+  14.3,
+  19.0
+ ],
+ "lights": {
+  "color": "1, 0.78, 0.5, 1.6",
+  "range": 9,
+  "fade_at": 200
+ },
+ "status": "MODELLED from photos; sizes ESTIMATED",
+ "floor": {
+  "band_d": 3.4,
+  "joints_u": [
+   3.35,
+   6.7,
+   10.35
+  ],
+  "joints_d": [
+   6.2
+  ]
+ },
+ "mural": {
+  "d": 6.4,
+  "z": 2.6,
+  "w": 4.4,
+  "h": 4.8
+ },
+ "helmets": {
+  "rows_z": [
+   2.35,
+   1.9
+  ],
+  "d": [
+   2.9,
+   8.5
+  ],
+  "pitch": 0.42
+ },
+ "rug": {
+  "u": 9.35,
+  "d": 6.15,
+  "w": 3.6,
+  "l": 6.0
+ },
+ "seating": [
+  [
+   1.4,
+   3.7,
+   0.0,
+   3
+  ],
+  [
+   1.5,
+   5.6,
+   0.0,
+   4
+  ],
+  [
+   1.5,
+   7.6,
+   0.0,
+   3
+  ],
+  [
+   3.4,
+   4.6,
+   0.0,
+   3
+  ],
+  [
+   3.5,
+   6.8,
+   0.0,
+   3
+  ],
+  [
+   7.6,
+   11.6,
+   0.12,
+   3
+  ],
+  [
+   9.4,
+   12.2,
+   0.12,
+   3
+  ],
+  [
+   11.2,
+   11.6,
+   0.12,
+   3
+  ],
+  [
+   12.9,
+   12.2,
+   0.12,
+   2
+  ],
+  [
+   8.0,
+   14.8,
+   0.0,
+   3
+  ],
+  [
+   10.2,
+   14.6,
+   0.0,
+   3
+  ],
+  [
+   12.2,
+   15.4,
+   0.0,
+   2
+  ],
+  [
+   8.4,
+   16.8,
+   0.0,
+   2
+  ]
+ ],
+ "planter_r": 0.9,
+ "wet_decals": [
+  [
+   3.0,
+   1.4,
+   2.4,
+   1.3,
+   12,
+   "puddle_water"
+  ],
+  [
+   12.6,
+   1.9,
+   1.6,
+   1.0,
+   -20,
+   "puddle_water"
+  ],
+  [
+   0.6,
+   6.5,
+   0.9,
+   2.2,
+   0,
+   "puddle_water"
+  ],
+  [
+   6.0,
+   3.1,
+   1.1,
+   0.7,
+   45,
+   "puddle_water"
+  ],
+  [
+   12.6,
+   4.2,
+   1.0,
+   0.7,
+   30,
+   "oil_stain"
+  ],
+  [
+   4.2,
+   3.6,
+   0.7,
+   0.5,
+   -10,
+   "oil_stain"
+  ]
+ ],
+ "stanchions": [
+  [
+   7.2,
+   5.4
+  ],
+  [
+   7.2,
+   9.4
+  ],
+  [
+   11.6,
+   9.4
+  ]
+ ]
+}

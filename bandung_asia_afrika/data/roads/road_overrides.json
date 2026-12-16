@@ -1,0 +1,466 @@
+{
+  "_readme": [
+    "Measured / referenced values that override OSM data and defaults.",
+    "Every override should have source, reference_date and confidence.",
+    "left / right are relative to the road's drawing direction (OSM way direction).",
+    "Jalan Asia Afrika (OSM) is drawn westwards, so LEFT = SOUTH side, RIGHT = NORTH side.",
+    "The DEBUG_ROAD collection shows L / R labels at the start of every road.",
+    "Lengths in metres. A value of 0 for a sidewalk means: no sidewalk on that side.",
+    "centerline_offset_m: [[s, offset], ...] shifts the OSM centerline sideways (+ = left) where the OSM line",
+    "is not in the middle of the real carriageway. s = metres along the ORIGINAL OSM line from its start;",
+    "values between control points are interpolated linearly, beyond the first/last point they stay constant.",
+    "Empty list = no shift.",
+    "sidewalk_left_segments / sidewalk_right_segments: [[s0, s1, width_m, note], ...] measured widths for parts",
+    "of the road (s along the road from its start, see DEBUG_ROAD); elsewhere the side's default width is used."
+  ],
+  "defaults": {
+    "curb_height_m": 0.15,
+    "curb_width_m": 0.15,
+    "sidewalk_left_m": 3.0,
+    "sidewalk_right_m": 3.0,
+    "corner_radius_m": 3.0,
+    "side_road_default_width_m": 6.0,
+    "status": "REQUIRES_REFERENCE",
+    "note": "Placeholder cross-section values, NOT measured. Replace with measurements (e.g. Google Earth Pro ruler) per road."
+  },
+  "roads": {
+    "OSM_1232501589": {
+      "_name": "Jalan Asia Afrika (main carriageway)",
+      "width_m": 10.05,
+      "width_note": "Measured once at s ~645 m (data/references/measurements.json M001); applied to the whole road until more measurements exist.",
+      "sidewalk_left_m": null,
+      "sidewalk_right_m": null,
+      "sidewalk_right_segments": [
+        [
+          625.0,
+          668.0,
+          4.36,
+          "M002: curb to canopy 4.51 m (0.15 curb + 4.36 sidewalk), frontage of w185228018 east of Jl. Braga"
+        ]
+      ],
+      "lane_markings": {
+        "status": "OBSERVED in user photos 25/26/27 and Google imagery 2026-07 (dashed lines visible); offsets, dash pattern and bike-box spacing ESTIMATED - REQUIRES_REFERENCE",
+        "layout_note": "From the LEFT (south) curb: cycle lane 1.6 m | solid line | 3 car lanes of ~2.82 m separated by dashed lines. Fits the measured 10.05 m.",
+        "lines": [
+          {
+            "from_left_edge_m": 1.6,
+            "type": "solid",
+            "width_m": 0.12
+          },
+          {
+            "from_left_edge_m": 4.42,
+            "type": "dashed",
+            "width_m": 0.12,
+            "dash_m": 3.0,
+            "gap_m": 5.0
+          },
+          {
+            "from_left_edge_m": 7.23,
+            "type": "dashed",
+            "width_m": 0.12,
+            "dash_m": 3.0,
+            "gap_m": 5.0
+          }
+        ],
+        "bike_lane": {
+          "from_left_edge_m": 0.0,
+          "to_left_edge_m": 1.54,
+          "box_length_m": 3.0,
+          "box_spacing_m": 40.0,
+          "first_box_m": 12.0
+        }
+      },
+      "centerline_offset_m": [
+        [
+          0.0,
+          1.55
+        ]
+      ],
+      "centerline_offset_note": "Real carriageway centre ~1.55 m SOUTH of the OSM line. Derived in the OSM frame: with the measured 10.05 m width, +1.55 m is the only centre that puts every WRI-2023 survey lamp pair (s 458-644) on or behind both curbs; north lamps at s 813-1040 are also consistent. Applied to the whole road (constant). Google imagery puts the south curb ~3.3 m further south (imagery offset, see measurements.json M001) - Google is used for widths only, not for absolute positions.",
+      "source": "Google Earth web measure tool, measured by user 2026-10-02",
+      "reference_date": "imagery 2026-07-09",
+      "confidence": "medium (single measurement, extrapolated to the full length)"
+    },
+    "OSM_1361597385": {
+      "_name": "Jalan Asia Afrika (tertiary link, 41 m)",
+      "sidewalk_left_m": 0.0,
+      "sidewalk_right_m": 0.0,
+      "note": "Link/merge lane: sidewalks disabled until intersection geometry exists (later phase). Real layout REQUIRES_REFERENCE."
+    },
+    "OSM_174269785": {
+      "_name": "Jalan Embong",
+      "fitted": true,
+      "width_m": 5.02,
+      "width_note": "FITTED between OSM building footprints (street canyon 7.7 m = left 3.2 + right 4.6, 15% percentile of 48/98 rays) - ESTIMATED, REQUIRES_REFERENCE",
+      "sidewalk_left_m": 1.2,
+      "sidewalk_right_m": 1.2,
+      "centerline_offset_m": [
+        [
+          0.0,
+          -0.71
+        ]
+      ],
+      "status": "ESTIMATED"
+    },
+    "OSM_174269805": {
+      "_name": "Jalan Tamblong",
+      "fitted": true,
+      "width_m": 12.0,
+      "width_note": "FITTED between OSM building footprints (street canyon 17.2 m = left 7.8 + right 9.4, 15% percentile of 65/34 rays) - ESTIMATED, REQUIRES_REFERENCE",
+      "sidewalk_left_m": 2.46,
+      "sidewalk_right_m": 2.46,
+      "centerline_offset_m": [
+        [
+          0.0,
+          -0.8
+        ]
+      ],
+      "status": "ESTIMATED"
+    },
+    "OSM_174269817": {
+      "_name": "Jalan Dr. Ir. Sukarno",
+      "fitted": true,
+      "width_m": 6.5,
+      "width_note": "FITTED between OSM building footprints (street canyon 15.2 m = left 7.6 + right 7.6, 15% percentile of 0/64 rays) - ESTIMATED, REQUIRES_REFERENCE",
+      "sidewalk_left_m": 2.5,
+      "sidewalk_right_m": 2.5,
+      "centerline_offset_m": [],
+      "status": "ESTIMATED"
+    },
+    "OSM_174269825": {
+      "_name": "Jalan Saad",
+      "fitted": true,
+      "width_m": 6.5,
+      "width_note": "FITTED between OSM building footprints (street canyon 11.0 m = left 6.6 + right 4.4, 15% percentile of 62/97 rays) - ESTIMATED, REQUIRES_REFERENCE",
+      "sidewalk_left_m": 2.11,
+      "sidewalk_right_m": 2.11,
+      "centerline_offset_m": [
+        [
+          0.0,
+          1.1
+        ]
+      ],
+      "status": "ESTIMATED"
+    },
+    "OSM_174269832": {
+      "_name": "Jalan Lengkong Besar",
+      "fitted": true,
+      "width_m": 12.0,
+      "width_note": "FITTED between OSM building footprints (street canyon 24.4 m = left 12.2 + right 12.2, 15% percentile of 19/0 rays) - ESTIMATED, REQUIRES_REFERENCE",
+      "sidewalk_left_m": 2.5,
+      "sidewalk_right_m": 2.5,
+      "centerline_offset_m": [],
+      "status": "ESTIMATED"
+    },
+    "OSM_319194430": {
+      "_name": "Jalan Dewi Sartika",
+      "fitted": true,
+      "width_m": 8.5,
+      "width_note": "FITTED between OSM building footprints (street canyon 23.6 m = left 13.5 + right 10.1, 15% percentile of 47/31 rays) - ESTIMATED, REQUIRES_REFERENCE",
+      "sidewalk_left_m": 2.5,
+      "sidewalk_right_m": 2.5,
+      "centerline_offset_m": [
+        [
+          0.0,
+          1.73
+        ]
+      ],
+      "status": "ESTIMATED"
+    },
+    "OSM_319194432": {
+      "_name": "Jalan Dalem Kaum",
+      "fitted": true,
+      "width_m": 11.22,
+      "width_note": "FITTED between OSM building footprints (street canyon 13.9 m = left 7.0 + right 7.0, 15% percentile of 0/36 rays) - ESTIMATED, REQUIRES_REFERENCE",
+      "sidewalk_left_m": 1.2,
+      "sidewalk_right_m": 1.2,
+      "centerline_offset_m": [],
+      "status": "ESTIMATED"
+    },
+    "OSM_321022195": {
+      "_name": "Jalan Kasim",
+      "fitted": true,
+      "width_m": 6.5,
+      "width_note": "FITTED between OSM building footprints (street canyon 12.1 m = left 4.0 + right 8.1, 15% percentile of 39/43 rays) - ESTIMATED, REQUIRES_REFERENCE",
+      "sidewalk_left_m": 2.5,
+      "sidewalk_right_m": 2.5,
+      "centerline_offset_m": [
+        [
+          0.0,
+          -2.08
+        ]
+      ],
+      "status": "ESTIMATED"
+    },
+    "OSM_321022936": {
+      "_name": "Jalan Homan",
+      "fitted": true,
+      "width_m": 5.24,
+      "width_note": "FITTED between OSM building footprints (street canyon 7.9 m = left 5.6 + right 2.4, 15% percentile of 51/28 rays) - ESTIMATED, REQUIRES_REFERENCE",
+      "sidewalk_left_m": 1.2,
+      "sidewalk_right_m": 1.2,
+      "centerline_offset_m": [
+        [
+          0.0,
+          1.59
+        ]
+      ],
+      "status": "ESTIMATED"
+    },
+    "OSM_330544293": {
+      "_name": "Jalan Balonggede",
+      "fitted": true,
+      "width_m": 5.22,
+      "width_note": "FITTED between OSM building footprints (street canyon 7.9 m = left 2.3 + right 5.7, 15% percentile of 76/42 rays) - ESTIMATED, REQUIRES_REFERENCE",
+      "sidewalk_left_m": 1.2,
+      "sidewalk_right_m": 1.2,
+      "centerline_offset_m": [
+        [
+          0.0,
+          -1.7
+        ]
+      ],
+      "status": "ESTIMATED"
+    },
+    "OSM_359307915": {
+      "_name": "Jalan Braga",
+      "fitted": true,
+      "width_m": 8.5,
+      "width_note": "FITTED between OSM building footprints (street canyon 15.5 m = left 7.4 + right 8.2, 15% percentile of 38/57 rays) - ESTIMATED, REQUIRES_REFERENCE",
+      "sidewalk_left_m": 2.5,
+      "sidewalk_right_m": 2.5,
+      "centerline_offset_m": [
+        [
+          0.0,
+          -0.4
+        ]
+      ],
+      "status": "ESTIMATED",
+      "lane_markings": {
+        "status": "OBSERVED dashed centre line on Jl. Braga (user screenshots '14 / 17 Jl. Braga' 2024-05); dash pattern ESTIMATED",
+        "lines": [
+          {
+            "from_left_edge_m": 4.25,
+            "type": "dashed",
+            "width_m": 0.12,
+            "dash_m": 3.0,
+            "gap_m": 5.0
+          }
+        ]
+      }
+    },
+    "OSM_4627126": {
+      "_name": "Jalan Banceuy",
+      "fitted": true,
+      "width_m": 8.5,
+      "width_note": "FITTED between OSM building footprints (street canyon 13.7 m = left 6.8 + right 6.9, 15% percentile of 57/65 rays) - ESTIMATED, REQUIRES_REFERENCE",
+      "sidewalk_left_m": 2.43,
+      "sidewalk_right_m": 2.43,
+      "centerline_offset_m": [],
+      "status": "ESTIMATED"
+    },
+    "OSM_4627131": {
+      "_name": "Jalan Majapahit",
+      "fitted": true,
+      "width_m": 6.5,
+      "width_note": "FITTED between OSM building footprints (street canyon 22.6 m = left 12.4 + right 10.3, 15% percentile of 68/43 rays) - ESTIMATED, REQUIRES_REFERENCE",
+      "sidewalk_left_m": 2.5,
+      "sidewalk_right_m": 2.5,
+      "centerline_offset_m": [
+        [
+          0.0,
+          1.05
+        ]
+      ],
+      "status": "ESTIMATED"
+    },
+    "OSM_555346579": {
+      "_name": "Jalan Alun-alun Timur",
+      "fitted": true,
+      "width_m": 5.5,
+      "width_note": "FITTED between OSM building footprints (street canyon 30.4 m = left 12.6 + right 17.8, 15% percentile of 2/2 rays) - ESTIMATED, REQUIRES_REFERENCE",
+      "sidewalk_left_m": 2.5,
+      "sidewalk_right_m": 2.5,
+      "centerline_offset_m": [
+        [
+          0.0,
+          -2.59
+        ]
+      ],
+      "status": "ESTIMATED"
+    },
+    "OSM_763010346": {
+      "_name": "Jalan Alkateri",
+      "fitted": true,
+      "width_m": 4.5,
+      "width_note": "FITTED between OSM building footprints (street canyon 7.2 m = left 4.2 + right 2.9, 15% percentile of 42/37 rays) - ESTIMATED, REQUIRES_REFERENCE",
+      "sidewalk_left_m": 1.18,
+      "sidewalk_right_m": 1.18,
+      "centerline_offset_m": [
+        [
+          0.0,
+          0.67
+        ]
+      ],
+      "status": "ESTIMATED"
+    },
+    "OSM_842094946": {
+      "_name": "Jalan Dewi Sartika",
+      "fitted": true,
+      "width_m": 5.0,
+      "width_note": "FITTED between OSM building footprints (street canyon 16.1 m = left 8.1 + right 8.1, 15% percentile of 21/0 rays) - ESTIMATED, REQUIRES_REFERENCE",
+      "sidewalk_left_m": 3.0,
+      "sidewalk_right_m": 3.0,
+      "centerline_offset_m": [],
+      "status": "ESTIMATED"
+    },
+    "OSM_87148697": {
+      "_name": "Jalan Alun-alun Timur",
+      "fitted": true,
+      "width_m": 8.5,
+      "width_note": "FITTED between OSM building footprints (street canyon 12.0 m = left 6.0 + right 6.0, 15% percentile of 22/0 rays) - ESTIMATED, REQUIRES_REFERENCE",
+      "sidewalk_left_m": 1.59,
+      "sidewalk_right_m": 1.59,
+      "centerline_offset_m": [],
+      "status": "ESTIMATED"
+    },
+    "OSM_87155592": {
+      "_name": "Jalan Belakang Factory",
+      "fitted": true,
+      "width_m": 4.5,
+      "width_note": "FITTED between OSM building footprints (street canyon 7.2 m = left 4.0 + right 3.2, 15% percentile of 64/37 rays) - ESTIMATED, REQUIRES_REFERENCE",
+      "sidewalk_left_m": 1.19,
+      "sidewalk_right_m": 1.19,
+      "centerline_offset_m": [
+        [
+          0.0,
+          0.41
+        ]
+      ],
+      "status": "ESTIMATED"
+    },
+    "OSM_955507617": {
+      "_name": "Jalan Naripan",
+      "fitted": true,
+      "width_m": 8.5,
+      "width_note": "FITTED between OSM building footprints (street canyon 25.0 m = left 13.2 + right 11.8, 15% percentile of 102/164 rays) - ESTIMATED, REQUIRES_REFERENCE",
+      "sidewalk_left_m": 2.5,
+      "sidewalk_right_m": 2.5,
+      "centerline_offset_m": [
+        [
+          0.0,
+          0.7
+        ]
+      ],
+      "status": "ESTIMATED"
+    },
+    "OSM_168567116": {
+      "_name": "Jalan ABC",
+      "fitted": true,
+      "width_m": 8.5,
+      "width_note": "FITTED between OSM building footprints (street canyon 14.6 m = left 8.3 + right 6.3, 15% percentile of 55/46 rays) - ESTIMATED, REQUIRES_REFERENCE",
+      "sidewalk_left_m": 2.5,
+      "sidewalk_right_m": 2.5,
+      "centerline_offset_m": [
+        [
+          0.0,
+          0.97
+        ]
+      ],
+      "status": "ESTIMATED"
+    },
+    "OSM_319194436": {
+      "_name": "Jalan Naripan",
+      "fitted": true,
+      "width_m": 8.5,
+      "width_note": "FITTED between OSM building footprints (street canyon 15.6 m = left 10.3 + right 5.3, 15% percentile of 67/58 rays) - ESTIMATED, REQUIRES_REFERENCE",
+      "sidewalk_left_m": 2.5,
+      "sidewalk_right_m": 2.5,
+      "centerline_offset_m": [
+        [
+          0.0,
+          2.48
+        ]
+      ],
+      "status": "ESTIMATED"
+    },
+    "OSM_4569034": {
+      "_name": "Jalan Braga",
+      "fitted": true,
+      "width_m": 8.5,
+      "width_note": "FITTED between OSM building footprints (street canyon 12.3 m = left 7.4 + right 4.9, 15% percentile of 19/21 rays) - ESTIMATED, REQUIRES_REFERENCE",
+      "sidewalk_left_m": 1.76,
+      "sidewalk_right_m": 1.76,
+      "centerline_offset_m": [
+        [
+          0.0,
+          1.25
+        ]
+      ],
+      "status": "ESTIMATED",
+      "lane_markings": {
+        "status": "OBSERVED dashed centre line on Jl. Braga (user screenshots '14 / 17 Jl. Braga' 2024-05); dash pattern ESTIMATED",
+        "lines": [
+          {
+            "from_left_edge_m": 4.25,
+            "type": "dashed",
+            "width_m": 0.12,
+            "dash_m": 3.0,
+            "gap_m": 5.0
+          }
+        ]
+      }
+    },
+    "OSM_4627147": {
+      "_name": "Jalan ABC",
+      "fitted": true,
+      "width_m": 8.5,
+      "width_note": "FITTED between OSM building footprints (street canyon 14.9 m = left 5.2 + right 9.7, 15% percentile of 13/20 rays) - ESTIMATED, REQUIRES_REFERENCE",
+      "sidewalk_left_m": 2.5,
+      "sidewalk_right_m": 2.5,
+      "centerline_offset_m": [
+        [
+          0.0,
+          -2.22
+        ]
+      ],
+      "status": "ESTIMATED"
+    },
+    "OSM_168567119": {
+      "_name": "Jalan ABC (short link)",
+      "width_m": 8.5,
+      "sidewalk_left_m": 2.5,
+      "sidewalk_right_m": 2.5,
+      "centerline_offset_m": [
+        [
+          0.0,
+          -2.22
+        ],
+        [
+          26.3,
+          0.97
+        ]
+      ],
+      "width_note": "Link between the fitted ABC ways: offset ramps from the western to the eastern way so the edges stay continuous (ESTIMATED)",
+      "status": "ESTIMATED"
+    },
+    "OSM_1227462568": {
+      "_name": "Jalan Naripan (Braga link)",
+      "width_m": 8.5,
+      "sidewalk_left_m": 2.5,
+      "sidewalk_right_m": 2.5,
+      "centerline_offset_m": [
+        [
+          0.0,
+          -2.48
+        ]
+      ],
+      "width_note": "Same carriageway as OSM_319194436 (drawn the other way, so the offset sign flips) (ESTIMATED)",
+      "status": "ESTIMATED"
+    }
+  },
+  "surfaces": {
+    "_note": "road_id -> catalog material (2026-10-06 user: Jl. Braga is dark stone pavers) | 2026-10-09 user: Braga south by Sarinah is plain asphalt (OSM_359307915 removed)",
+    "OSM_4569034": "braga_road_pavers"
+  }
+}

@@ -1,0 +1,1813 @@
+{
+ "_readme": "Layered banner textures (scripts/tools/make_banners.py). Redrawn from Street View 2024 references at print quality (user 2026-10-15/16). Fonts: Windows system fonts.",
+ "tira_banner_main": {
+  "size": [
+   2400,
+   980
+  ],
+  "roughness": 0.55,
+  "layers": [
+   {
+    "type": "grad",
+    "c0": [
+     250,
+     250,
+     248
+    ],
+    "c1": [
+     236,
+     242,
+     246
+    ],
+    "dir": "v"
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.08,
+     1.25
+    ],
+    "r": 0.62,
+    "color": [
+     104,
+     186,
+     72
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.42,
+     1.32
+    ],
+    "r": 0.6,
+    "color": [
+     92,
+     176,
+     64
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.8,
+     1.35
+    ],
+    "r": 0.66,
+    "color": [
+     66,
+     140,
+     210
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.97,
+     1.2
+    ],
+    "r": 0.5,
+    "color": [
+     52,
+     120,
+     196
+    ]
+   },
+   {
+    "type": "rect",
+    "box": [
+     0.06,
+     0.07,
+     0.94,
+     0.3
+    ],
+    "color": [
+     92,
+     54,
+     34
+    ],
+    "radius": 90
+   },
+   {
+    "type": "rect",
+    "box": [
+     0.07,
+     0.09,
+     0.93,
+     0.16
+    ],
+    "color": [
+     244,
+     236,
+     220
+    ],
+    "radius": 60
+   },
+   {
+    "type": "text",
+    "text": "Original  -  Matcha  -  Taro  -  Cheese",
+    "font": "C:/Windows/Fonts/segoeuib.ttf",
+    "size": 0.07,
+    "x": 0.5,
+    "y": 0.235,
+    "color": [
+     250,
+     240,
+     226
+    ],
+    "max_w": 0.8
+   },
+   {
+    "type": "text",
+    "text": "Tiramisusu",
+    "font": "C:/Windows/Fonts/ariblk.ttf",
+    "size": 0.3,
+    "x": 0.43,
+    "y": 0.6,
+    "color": [
+     230,
+     58,
+     52
+    ],
+    "outline": 10,
+    "outline_color": [
+     255,
+     255,
+     255
+    ],
+    "shadow": 8,
+    "shadow_color": [
+     90,
+     30,
+     30
+    ],
+    "max_w": 0.7
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.785,
+     0.6
+    ],
+    "r": 0.055,
+    "color": [
+     196,
+     44,
+     44
+    ]
+   },
+   {
+    "type": "text",
+    "text": "by",
+    "font": "C:/Windows/Fonts/segoeuib.ttf",
+    "size": 0.06,
+    "x": 0.785,
+    "y": 0.6,
+    "color": [
+     255,
+     255,
+     255
+    ]
+   },
+   {
+    "type": "text",
+    "text": "chocomory",
+    "font": "C:/Windows/Fonts/segoesc.ttf",
+    "size": 0.11,
+    "x": 0.9,
+    "y": 0.58,
+    "color": [
+     96,
+     52,
+     34
+    ],
+    "max_w": 0.18
+   },
+   {
+    "type": "text",
+    "text": "Where Happiness Comes Alive",
+    "font": "C:/Windows/Fonts/segoepr.ttf",
+    "size": 0.035,
+    "x": 0.9,
+    "y": 0.68,
+    "color": [
+     96,
+     52,
+     34
+    ]
+   },
+   {
+    "type": "rect",
+    "box": [
+     0.3,
+     0.78,
+     0.68,
+     0.94
+    ],
+    "color": [
+     36,
+     128,
+     132
+    ],
+    "radius": 60
+   },
+   {
+    "type": "text",
+    "text": "Makin Sombong, Makin Dingin",
+    "font": "C:/Windows/Fonts/segoeprb.ttf",
+    "size": 0.08,
+    "x": 0.49,
+    "y": 0.86,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "outline": 3,
+    "outline_color": [
+     20,
+     70,
+     74
+    ],
+    "max_w": 0.35
+   },
+   {
+    "type": "noise",
+    "amount": 0.025
+   }
+  ]
+ },
+ "tira_snow_billboard": {
+  "size": [
+   1200,
+   1440
+  ],
+  "roughness": 0.55,
+  "layers": [
+   {
+    "type": "grad",
+    "c0": [
+     118,
+     190,
+     74
+    ],
+    "c1": [
+     64,
+     112,
+     190
+    ],
+    "dir": "v"
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.3,
+     1.25
+    ],
+    "r": 0.5,
+    "color": [
+     58,
+     98,
+     176
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.85,
+     1.2
+    ],
+    "r": 0.45,
+    "color": [
+     72,
+     110,
+     186
+    ]
+   },
+   {
+    "type": "rect",
+    "box": [
+     0.06,
+     0.06,
+     0.6,
+     0.42
+    ],
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "radius": 160
+   },
+   {
+    "type": "rect",
+    "box": [
+     0.09,
+     0.09,
+     0.57,
+     0.39
+    ],
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "radius": 140
+   },
+   {
+    "type": "text",
+    "text": "Tiramisusu",
+    "font": "C:/Windows/Fonts/ariblk.ttf",
+    "size": 0.04,
+    "x": 0.33,
+    "y": 0.13,
+    "color": [
+     214,
+     50,
+     50
+    ]
+   },
+   {
+    "type": "text",
+    "text": "Snow",
+    "font": "C:/Windows/Fonts/segoescb.ttf",
+    "size": 0.1,
+    "x": 0.33,
+    "y": 0.22,
+    "color": [
+     40,
+     66,
+     140
+    ],
+    "outline": 3,
+    "outline_color": [
+     200,
+     220,
+     245
+    ]
+   },
+   {
+    "type": "text",
+    "text": "Mountain",
+    "font": "C:/Windows/Fonts/segoescb.ttf",
+    "size": 0.075,
+    "x": 0.33,
+    "y": 0.32,
+    "color": [
+     40,
+     66,
+     140
+    ],
+    "outline": 3,
+    "outline_color": [
+     200,
+     220,
+     245
+    ]
+   },
+   {
+    "type": "rect",
+    "box": [
+     0.42,
+     0.6,
+     0.9,
+     0.8
+    ],
+    "color": [
+     86,
+     50,
+     30
+    ],
+    "radius": 20
+   },
+   {
+    "type": "rect",
+    "box": [
+     0.42,
+     0.66,
+     0.9,
+     0.7
+    ],
+    "color": [
+     234,
+     222,
+     196
+    ],
+    "radius": 0
+   },
+   {
+    "type": "rect",
+    "box": [
+     0.42,
+     0.74,
+     0.9,
+     0.77
+    ],
+    "color": [
+     234,
+     222,
+     196
+    ],
+    "radius": 0
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.66,
+     0.52
+    ],
+    "r": 0.11,
+    "color": [
+     244,
+     238,
+     226
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.6,
+     0.47
+    ],
+    "r": 0.07,
+    "color": [
+     250,
+     246,
+     238
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.72,
+     0.45
+    ],
+    "r": 0.06,
+    "color": [
+     250,
+     246,
+     238
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.66,
+     0.38
+    ],
+    "r": 0.05,
+    "color": [
+     252,
+     250,
+     244
+    ]
+   },
+   {
+    "type": "rect",
+    "box": [
+     0.1,
+     0.62,
+     0.36,
+     0.76
+    ],
+    "color": [
+     92,
+     54,
+     34
+    ],
+    "radius": 14
+   },
+   {
+    "type": "rect",
+    "box": [
+     0.12,
+     0.6,
+     0.34,
+     0.64
+    ],
+    "color": [
+     240,
+     236,
+     228
+    ],
+    "radius": 10
+   },
+   {
+    "type": "noise",
+    "amount": 0.03
+   }
+  ]
+ },
+ "tira_cold_box": {
+  "size": [
+   1600,
+   480
+  ],
+  "roughness": 0.45,
+  "layers": [
+   {
+    "type": "grad",
+    "c0": [
+     38,
+     150,
+     160
+    ],
+    "c1": [
+     26,
+     118,
+     128
+    ],
+    "dir": "v"
+   },
+   {
+    "type": "rect",
+    "box": [
+     0.0,
+     0.0,
+     1.0,
+     0.08
+    ],
+    "color": [
+     70,
+     180,
+     186
+    ]
+   },
+   {
+    "type": "text",
+    "text": "Cold, Creamy, Crunchy",
+    "font": "C:/Windows/Fonts/segoeprb.ttf",
+    "size": 0.34,
+    "x": 0.5,
+    "y": 0.52,
+    "color": [
+     232,
+     70,
+     66
+    ],
+    "outline": 9,
+    "outline_color": [
+     255,
+     255,
+     255
+    ],
+    "shadow": 6,
+    "shadow_color": [
+     10,
+     50,
+     54
+    ],
+    "max_w": 0.92
+   },
+   {
+    "type": "noise",
+    "amount": 0.02
+   }
+  ]
+ },
+ "tira_makin_arch": {
+  "size": [
+   1200,
+   300
+  ],
+  "roughness": 0.45,
+  "layers": [
+   {
+    "type": "grad",
+    "c0": [
+     60,
+     168,
+     170
+    ],
+    "c1": [
+     34,
+     128,
+     132
+    ],
+    "dir": "v"
+   },
+   {
+    "type": "text",
+    "text": "Makin Sombong, Makin Dingin",
+    "font": "C:/Windows/Fonts/segoeprb.ttf",
+    "size": 0.36,
+    "x": 0.5,
+    "y": 0.5,
+    "color": [
+     255,
+     255,
+     255
+    ],
+    "outline": 4,
+    "outline_color": [
+     20,
+     80,
+     84
+    ],
+    "max_w": 0.9
+   }
+  ]
+ },
+ "tira_cookie_sign": {
+  "size": [
+   800,
+   800
+  ],
+  "roughness": 0.5,
+  "layers": [
+   {
+    "type": "grad",
+    "c0": [
+     26,
+     110,
+     118
+    ],
+    "c1": [
+     26,
+     110,
+     118
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "r": 0.47,
+    "color": [
+     150,
+     96,
+     58
+    ],
+    "ring": 18,
+    "ring_color": [
+     96,
+     58,
+     34
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.3,
+     0.3
+    ],
+    "r": 0.04,
+    "color": [
+     80,
+     46,
+     26
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.7,
+     0.32
+    ],
+    "r": 0.035,
+    "color": [
+     80,
+     46,
+     26
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.62,
+     0.72
+    ],
+    "r": 0.04,
+    "color": [
+     80,
+     46,
+     26
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.4,
+     0.45
+    ],
+    "r": 0.075,
+    "color": [
+     255,
+     255,
+     255
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.6,
+     0.45
+    ],
+    "r": 0.075,
+    "color": [
+     255,
+     255,
+     255
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.41,
+     0.46
+    ],
+    "r": 0.035,
+    "color": [
+     20,
+     20,
+     20
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.59,
+     0.46
+    ],
+    "r": 0.035,
+    "color": [
+     20,
+     20,
+     20
+    ]
+   },
+   {
+    "type": "rect",
+    "box": [
+     0.42,
+     0.6,
+     0.58,
+     0.64
+    ],
+    "color": [
+     210,
+     60,
+     60
+    ],
+    "radius": 12
+   },
+   {
+    "type": "noise",
+    "amount": 0.04
+   }
+  ]
+ },
+ "tira_cold_round": {
+  "size": [
+   800,
+   400
+  ],
+  "roughness": 0.5,
+  "layers": [
+   {
+    "type": "grad",
+    "c0": [
+     250,
+     250,
+     250
+    ],
+    "c1": [
+     238,
+     238,
+     236
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.16,
+     0.5
+    ],
+    "r": 0.42,
+    "color": [
+     220,
+     44,
+     46
+    ]
+   },
+   {
+    "type": "text",
+    "text": "C",
+    "font": "C:/Windows/Fonts/ariblk.ttf",
+    "size": 0.5,
+    "x": 0.16,
+    "y": 0.5,
+    "color": [
+     255,
+     255,
+     255
+    ]
+   },
+   {
+    "type": "text",
+    "text": "old",
+    "font": "C:/Windows/Fonts/ariblk.ttf",
+    "size": 0.22,
+    "x": 0.42,
+    "y": 0.2,
+    "color": [
+     220,
+     44,
+     46
+    ],
+    "align": "l"
+   },
+   {
+    "type": "text",
+    "text": "Creamy",
+    "font": "C:/Windows/Fonts/ariblk.ttf",
+    "size": 0.22,
+    "x": 0.34,
+    "y": 0.5,
+    "color": [
+     220,
+     44,
+     46
+    ],
+    "align": "l"
+   },
+   {
+    "type": "text",
+    "text": "Crunchy",
+    "font": "C:/Windows/Fonts/ariblk.ttf",
+    "size": 0.22,
+    "x": 0.34,
+    "y": 0.8,
+    "color": [
+     30,
+     30,
+     30
+    ],
+    "align": "l"
+   }
+  ]
+ },
+ "toll_island_kerb": {
+  "size": [
+   512,
+   128
+  ],
+  "roughness": 0.6,
+  "layers": [
+   {
+    "type": "grad",
+    "c0": [
+     250,
+     200,
+     20
+    ],
+    "c1": [
+     250,
+     200,
+     20
+    ]
+   },
+   {
+    "type": "stripes",
+    "color": [
+     20,
+     20,
+     22
+    ],
+    "w": 128,
+    "gap": 128,
+    "angle": 0
+   },
+   {
+    "type": "noise",
+    "amount": 0.06
+   }
+  ]
+ },
+ "toll_soffit": {
+  "size": [
+   512,
+   512
+  ],
+  "roughness": 0.4,
+  "layers": [
+   {
+    "type": "grad",
+    "c0": [
+     226,
+     168,
+     52
+    ],
+    "c1": [
+     214,
+     156,
+     44
+    ]
+   },
+   {
+    "type": "rect",
+    "box": [
+     0.0,
+     0.0,
+     1.0,
+     0.012
+    ],
+    "color": [
+     150,
+     110,
+     40
+    ]
+   },
+   {
+    "type": "rect",
+    "box": [
+     0.0,
+     0.0,
+     0.012,
+     1.0
+    ],
+    "color": [
+     150,
+     110,
+     40
+    ]
+   },
+   {
+    "type": "noise",
+    "amount": 0.03
+   }
+  ]
+ },
+ "toll_fascia_ribbed": {
+  "size": [
+   256,
+   256
+  ],
+  "roughness": 0.35,
+  "layers": [
+   {
+    "type": "grad",
+    "c0": [
+     196,
+     198,
+     202
+    ],
+    "c1": [
+     176,
+     178,
+     184
+    ],
+    "dir": "h"
+   },
+   {
+    "type": "stripes",
+    "color": [
+     120,
+     124,
+     130
+    ],
+    "w": 10,
+    "gap": 22,
+    "angle": 0
+   },
+   {
+    "type": "noise",
+    "amount": 0.03
+   }
+  ]
+ },
+ "pole_red_white": {
+  "size": [
+   64,
+   256
+  ],
+  "roughness": 0.4,
+  "layers": [
+   {
+    "type": "grad",
+    "c0": [
+     250,
+     250,
+     250
+    ],
+    "c1": [
+     250,
+     250,
+     250
+    ]
+   },
+   {
+    "type": "rect",
+    "box": [
+     0,
+     0,
+     1,
+     0.5
+    ],
+    "color": [
+     210,
+     30,
+     36
+    ]
+   },
+   {
+    "type": "noise",
+    "amount": 0.03
+   }
+  ]
+ },
+ "toll_jersey_chevron": {
+  "size": [
+   512,
+   256
+  ],
+  "roughness": 0.6,
+  "layers": [
+   {
+    "type": "grad",
+    "c0": [
+     250,
+     200,
+     20
+    ],
+    "c1": [
+     250,
+     200,
+     20
+    ]
+   },
+   {
+    "type": "stripes",
+    "color": [
+     20,
+     20,
+     22
+    ],
+    "w": 90,
+    "gap": 90,
+    "angle": 55
+   },
+   {
+    "type": "noise",
+    "amount": 0.07
+   }
+  ]
+ },
+ "lane_signal_green": {
+  "size": [
+   256,
+   256
+  ],
+  "roughness": 0.2,
+  "layers": [
+   {
+    "type": "grad",
+    "c0": [
+     12,
+     14,
+     12
+    ],
+    "c1": [
+     12,
+     14,
+     12
+    ]
+   },
+   {
+    "type": "text",
+    "text": "↓",
+    "font": "C:/Windows/Fonts/segoeuib.ttf",
+    "size": 0.9,
+    "x": 0.5,
+    "y": 0.47,
+    "color": [
+     60,
+     255,
+     90
+    ]
+   }
+  ]
+ },
+ "sign_height_35": {
+  "size": [
+   512,
+   512
+  ],
+  "roughness": 0.35,
+  "layers": [
+   {
+    "type": "grad",
+    "c0": [
+     0,
+     0,
+     0
+    ],
+    "c1": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "r": 0.49,
+    "color": [
+     210,
+     30,
+     36
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "r": 0.37,
+    "color": [
+     250,
+     250,
+     250
+    ]
+   },
+   {
+    "type": "text",
+    "text": "3.5 m",
+    "font": "C:/Windows/Fonts/bahnschrift.ttf",
+    "size": 0.26,
+    "x": 0.5,
+    "y": 0.5,
+    "color": [
+     20,
+     20,
+     22
+    ]
+   },
+   {
+    "type": "noise",
+    "amount": 0.025
+   }
+  ]
+ },
+ "sign_height_29": {
+  "size": [
+   512,
+   512
+  ],
+  "roughness": 0.35,
+  "layers": [
+   {
+    "type": "grad",
+    "c0": [
+     0,
+     0,
+     0
+    ],
+    "c1": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "r": 0.49,
+    "color": [
+     210,
+     30,
+     36
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "r": 0.37,
+    "color": [
+     250,
+     250,
+     250
+    ]
+   },
+   {
+    "type": "text",
+    "text": "2.9 m",
+    "font": "C:/Windows/Fonts/bahnschrift.ttf",
+    "size": 0.26,
+    "x": 0.5,
+    "y": 0.5,
+    "color": [
+     20,
+     20,
+     22
+    ]
+   },
+   {
+    "type": "noise",
+    "amount": 0.025
+   }
+  ]
+ },
+ "sign_gerbang_tol": {
+  "size": [
+   512,
+   512
+  ],
+  "roughness": 0.35,
+  "layers": [
+   {
+    "type": "grad",
+    "c0": [
+     0,
+     0,
+     0
+    ],
+    "c1": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "r": 0.49,
+    "color": [
+     210,
+     30,
+     36
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "r": 0.37,
+    "color": [
+     250,
+     250,
+     250
+    ]
+   },
+   {
+    "type": "text",
+    "text": "GERBANG",
+    "font": "C:/Windows/Fonts/bahnschrift.ttf",
+    "size": 0.17,
+    "x": 0.5,
+    "y": 0.38,
+    "color": [
+     20,
+     20,
+     22
+    ]
+   },
+   {
+    "type": "rect",
+    "box": [
+     0.2,
+     0.47,
+     0.8,
+     0.55
+    ],
+    "color": [
+     20,
+     20,
+     22
+    ]
+   },
+   {
+    "type": "text",
+    "text": "TOL",
+    "font": "C:/Windows/Fonts/bahnschrift.ttf",
+    "size": 0.17,
+    "x": 0.5,
+    "y": 0.66,
+    "color": [
+     20,
+     20,
+     22
+    ]
+   },
+   {
+    "type": "noise",
+    "amount": 0.025
+   }
+  ]
+ },
+ "sign_isi_ulang": {
+  "size": [
+   512,
+   440
+  ],
+  "roughness": 0.4,
+  "layers": [
+   {
+    "type": "grad",
+    "c0": [
+     250,
+     200,
+     20
+    ],
+    "c1": [
+     244,
+     190,
+     16
+    ]
+   },
+   {
+    "type": "rect",
+    "box": [
+     0.03,
+     0.04,
+     0.97,
+     0.96
+    ],
+    "color": [
+     252,
+     214,
+     40
+    ]
+   },
+   {
+    "type": "text",
+    "text": "ISI ULANG",
+    "font": "C:/Windows/Fonts/ariblk.ttf",
+    "size": 0.13,
+    "x": 0.5,
+    "y": 0.17,
+    "color": [
+     18,
+     64,
+     160
+    ]
+   },
+   {
+    "type": "rect",
+    "box": [
+     0.3,
+     0.3,
+     0.7,
+     0.68
+    ],
+    "color": [
+     18,
+     64,
+     160
+    ],
+    "radius": 20
+   },
+   {
+    "type": "text",
+    "text": "Rp",
+    "font": "C:/Windows/Fonts/ariblk.ttf",
+    "size": 0.16,
+    "x": 0.5,
+    "y": 0.44,
+    "color": [
+     250,
+     250,
+     250
+    ]
+   },
+   {
+    "type": "text",
+    "text": "↓",
+    "font": "C:/Windows/Fonts/segoeuib.ttf",
+    "size": 0.16,
+    "x": 0.5,
+    "y": 0.6,
+    "color": [
+     250,
+     250,
+     250
+    ]
+   },
+   {
+    "type": "text",
+    "text": "e-money",
+    "font": "C:/Windows/Fonts/segoeuib.ttf",
+    "size": 0.09,
+    "x": 0.5,
+    "y": 0.77,
+    "color": [
+     18,
+     64,
+     160
+    ]
+   },
+   {
+    "type": "text",
+    "text": "DI SINI",
+    "font": "C:/Windows/Fonts/ariblk.ttf",
+    "size": 0.1,
+    "x": 0.5,
+    "y": 0.89,
+    "color": [
+     18,
+     64,
+     160
+    ]
+   },
+   {
+    "type": "noise",
+    "amount": 0.025
+   }
+  ]
+ },
+ "sign_lajur_khusus": {
+  "size": [
+   1024,
+   530
+  ],
+  "roughness": 0.3,
+  "layers": [
+   {
+    "type": "grad",
+    "c0": [
+     18,
+     64,
+     160
+    ],
+    "c1": [
+     16,
+     58,
+     150
+    ]
+   },
+   {
+    "type": "rect",
+    "box": [
+     0.015,
+     0.03,
+     0.985,
+     0.97
+    ],
+    "color": [
+     250,
+     250,
+     250
+    ]
+   },
+   {
+    "type": "rect",
+    "box": [
+     0.025,
+     0.05,
+     0.975,
+     0.95
+    ],
+    "color": [
+     18,
+     64,
+     160
+    ]
+   },
+   {
+    "type": "text",
+    "text": "LAJUR KHUSUS",
+    "font": "C:/Windows/Fonts/bahnschrift.ttf",
+    "size": 0.22,
+    "x": 0.5,
+    "y": 0.26,
+    "color": [
+     250,
+     250,
+     250
+    ],
+    "max_w": 0.9
+   },
+   {
+    "type": "text",
+    "text": "NON TUNAI",
+    "font": "C:/Windows/Fonts/bahnschrift.ttf",
+    "size": 0.15,
+    "x": 0.5,
+    "y": 0.55,
+    "color": [
+     250,
+     250,
+     250
+    ]
+   },
+   {
+    "type": "text",
+    "text": "KENDARAAN KECIL",
+    "font": "C:/Windows/Fonts/bahnschrift.ttf",
+    "size": 0.15,
+    "x": 0.5,
+    "y": 0.78,
+    "color": [
+     250,
+     250,
+     250
+    ],
+    "max_w": 0.9
+   },
+   {
+    "type": "noise",
+    "amount": 0.025
+   }
+  ]
+ },
+ "sign_tinggi_maks": {
+  "size": [
+   1024,
+   134
+  ],
+  "roughness": 0.35,
+  "layers": [
+   {
+    "type": "grad",
+    "c0": [
+     250,
+     250,
+     250
+    ],
+    "c1": [
+     250,
+     250,
+     250
+    ]
+   },
+   {
+    "type": "rect",
+    "box": [
+     0.01,
+     0.06,
+     0.99,
+     0.94
+    ],
+    "color": [
+     210,
+     30,
+     36
+    ]
+   },
+   {
+    "type": "rect",
+    "box": [
+     0.02,
+     0.15,
+     0.98,
+     0.85
+    ],
+    "color": [
+     250,
+     250,
+     250
+    ]
+   },
+   {
+    "type": "text",
+    "text": "TINGGI MAKS. 2,1 M",
+    "font": "C:/Windows/Fonts/bahnschrift.ttf",
+    "size": 0.62,
+    "x": 0.5,
+    "y": 0.5,
+    "color": [
+     20,
+     20,
+     22
+    ]
+   }
+  ]
+ },
+ "sign_bayar_tol": {
+  "size": [
+   300,
+   600
+  ],
+  "roughness": 0.4,
+  "layers": [
+   {
+    "type": "grad",
+    "c0": [
+     240,
+     240,
+     236
+    ],
+    "c1": [
+     228,
+     228,
+     224
+    ]
+   },
+   {
+    "type": "rect",
+    "box": [
+     0,
+     0,
+     1,
+     0.16
+    ],
+    "color": [
+     18,
+     64,
+     160
+    ]
+   },
+   {
+    "type": "text",
+    "text": "BAYAR TOL",
+    "font": "C:/Windows/Fonts/bahnschrift.ttf",
+    "size": 0.08,
+    "x": 0.5,
+    "y": 0.08,
+    "color": [
+     250,
+     250,
+     250
+    ]
+   },
+   {
+    "type": "text",
+    "text": "gunakan",
+    "font": "C:/Windows/Fonts/segoeuib.ttf",
+    "size": 0.05,
+    "x": 0.5,
+    "y": 0.28,
+    "color": [
+     20,
+     20,
+     22
+    ]
+   },
+   {
+    "type": "rect",
+    "box": [
+     0.2,
+     0.34,
+     0.8,
+     0.5
+    ],
+    "color": [
+     18,
+     64,
+     160
+    ],
+    "radius": 12
+   },
+   {
+    "type": "text",
+    "text": "kartu e-toll",
+    "font": "C:/Windows/Fonts/segoeuib.ttf",
+    "size": 0.05,
+    "x": 0.5,
+    "y": 0.42,
+    "color": [
+     250,
+     250,
+     250
+    ]
+   },
+   {
+    "type": "text",
+    "text": "di sini",
+    "font": "C:/Windows/Fonts/segoeuib.ttf",
+    "size": 0.05,
+    "x": 0.5,
+    "y": 0.56,
+    "color": [
+     20,
+     20,
+     22
+    ]
+   },
+   {
+    "type": "text",
+    "text": "GOL I  Rp ....",
+    "font": "C:/Windows/Fonts/bahnschrift.ttf",
+    "size": 0.045,
+    "x": 0.5,
+    "y": 0.72,
+    "color": [
+     20,
+     20,
+     22
+    ]
+   },
+   {
+    "type": "text",
+    "text": "GOL II-V  Rp ....",
+    "font": "C:/Windows/Fonts/bahnschrift.ttf",
+    "size": 0.045,
+    "x": 0.5,
+    "y": 0.8,
+    "color": [
+     20,
+     20,
+     22
+    ]
+   },
+   {
+    "type": "noise",
+    "amount": 0.025
+   }
+  ]
+ },
+ "jasa_marga_logo": {
+  "size": [
+   512,
+   512
+  ],
+  "roughness": 0.3,
+  "layers": [
+   {
+    "type": "grad",
+    "c0": [
+     0,
+     0,
+     0
+    ],
+    "c1": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "r": 0.49,
+    "color": [
+     0,
+     92,
+     170
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "r": 0.43,
+    "color": [
+     250,
+     250,
+     250
+    ]
+   },
+   {
+    "type": "circle",
+    "c": [
+     0.5,
+     0.5
+    ],
+    "r": 0.38,
+    "color": [
+     0,
+     92,
+     170
+    ]
+   },
+   {
+    "type": "text",
+    "text": "JASA",
+    "font": "C:/Windows/Fonts/ariblk.ttf",
+    "size": 0.17,
+    "x": 0.5,
+    "y": 0.4,
+    "color": [
+     250,
+     200,
+     0
+    ]
+   },
+   {
+    "type": "text",
+    "text": "MARGA",
+    "font": "C:/Windows/Fonts/ariblk.ttf",
+    "size": 0.15,
+    "x": 0.5,
+    "y": 0.6,
+    "color": [
+     250,
+     250,
+     250
+    ]
+   }
+  ]
+ }
+}

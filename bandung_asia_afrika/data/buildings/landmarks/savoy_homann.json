@@ -1,0 +1,43 @@
+{
+  "_readme": [
+    "Savoy Homann hotel (OSM w166968563: building=hotel, building:levels=4, no name in OSM).",
+    "References (visual only): Google Street View pano RbLQVIJwrjQcPYtc3sa-8g (77 Jl. Asia Afrika, 2024-05),",
+    "yaw 150 / 190 / 228, and the user's Street View screenshot of 112 Jl. Asia Afrika (2024-05), plus photo 21.",
+    "Heights from panorama geometry (camera 2.5 m, facade ~23-28 m away): main roof ~15 m, tower top ~34 m. Re-checked 2026-10-02 against pano RbLQVIJwrjQcPYtc3sa-8g yaw 190 (thumbfov 70): ground floor + 3 upper floors (OSM building:levels=4) with thick continuous balcony bands ~1.6 m; tower top position confirmed from pano GopaTtuRUHKs3kpR46wvDQ yaw 135.",
+    "Edges (OSM ring): 1 = east wing front (24 m), 3 = west wing front (48 m; u from its east end), 4 = west end on Jl. Homan. Savoy stands ~20 m behind the street line (forecourt garden)."
+  ],
+  "status": "RECONSTRUCTED from Street View (front + west end); the curved west corner and the east wing curve are simplified to the OSM straight edges; ground-floor arcade at the west end NOT modelled; sizes ESTIMATED",
+  "buildings": ["w166968563"],
+  "materials": {"frame": "window_frame_white"},
+  "weathering": {"base_m": 1.2, "streaks_m": 1.3, "sill_streaks_m": 0.0, "soot_m": 1.4, "blotches_per_10m": 2.5,
+                 "status": "Heavily soiled grey concrete with dark run-off below every balcony band (Street View 2024-05)"},
+  "parts": [
+    {"name": "main", "building_id": "w166968563", "frontage_edge": 3, "u_range": [-60.0, 38.7],
+     "height_m": 15.0, "facade": "savoy_streamline", "wall_material": "plaster_grey"},
+    {"name": "west_block", "building_id": "w166968563", "frontage_edge": 3, "u_range": [38.7, 80.0],
+     "height_m": 15.0, "facade": "savoy_west_block", "wall_material": "plaster_grey",
+     "status": "OBSERVED plain block at the west end of the front (thin horizontal lines, no balcony bands) with a column of round windows; starts ~9.6 m before the west end (Street View pano B7R8xYJ2i4YjGJlj_KRf5g yaw 150, +-1 m)"},
+    {"name": "tower", "building_id": "w166968563", "rect": {"center": [159.0, -83.2], "size": [3.0, 3.2], "align_to_edge": 3},
+     "height_m": 34.2, "facade": "savoy_tower", "wall_material": "facade_plaster",
+     "status": "OBSERVED slender square tower of uniform width (white frame, grey panels) - Street View panos B7R8xYJ2i4YjGJlj_KRf5g and GopaTtuRUHKs3kpR46wvDQ; size ESTIMATED"}
+  ],
+  "facades": {
+    "savoy_streamline": {"bearing_range": [300, 110], "plinth_m": 0.3, "bay_m": 1.6, "min_edge_m": 3.0,
+                         "floors": [{"z": [0.3, 3.75], "window": {"w": 1.5, "h": 3.2, "sill_m": 0.05, "lights": 1}},
+                                    {"z": [5.35, 7.1], "window": {"w": 1.5, "h": 1.55, "sill_m": 0.05, "lights": 1}},
+                                    {"z": [8.7, 10.3], "window": {"w": 1.5, "h": 1.4, "sill_m": 0.05, "lights": 1}},
+                                    {"z": [11.9, 13.3], "window": {"w": 1.5, "h": 1.25, "sill_m": 0.05, "lights": 1}}],
+                         "pilaster": null, "cornices_z": [3.75, 7.1, 10.3, 13.3], "cornice_height_m": 1.6, "cornice_depth_m": 0.9,
+                         "parapet_m": 0.2},
+    "savoy_west_block": {"bearing_range": [250, 110], "plinth_m": 0.3, "bay_m": 99, "min_edge_m": 3.0, "floors": [],
+                         "pilaster": null, "cornices_z": [3.75], "cornice_depth_m": 0.4, "bands_every_m": 1.9,
+                         "band_height_m": 0.06, "parapet_m": 0.2,
+                         "portholes": {"bearing_range": [350, 20], "min_edge_m": 8.0, "u_from_start_m": 3.5,
+                                       "count": 5, "z0_m": 4.8, "dz_m": 1.9, "radius_m": 0.45,
+                                       "status": "OBSERVED 5 round windows ~5-13 m high (pano B7R8xYJ2i4YjGJlj_KRf5g yaw 150); position ESTIMATED"}},
+    "savoy_tower": {"bearing_range": [0, 360], "plinth_m": 0.0, "bay_m": 99, "min_edge_m": 1.0, "floors": [],
+                    "pilaster": null, "bands_every_m": 1.45, "band_material": "roof", "band_height_m": 1.0, "band_margin_m": 0.35,
+                    "cornices_z": [], "parapet_m": 0.2}
+  },
+  "lod": {"visible_to_m": 0}
+}

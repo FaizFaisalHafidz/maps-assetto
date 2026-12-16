@@ -1,0 +1,238 @@
+{
+ "_readme": [
+  "Gedung Kerta Mukti (Dinas Sumber Daya Air Prov. Jabar), 137 Jl. Braga = OSM w492625679 ('commercial', no height).",
+  "sv2024_kertamukti_front / _close / _oblique: white 8-storey block, deep brise-soleil grid (vertical fins + shading slabs",
+  "every floor), glazed ground floor, top floor with railings, projecting dark roof canopy (zig-zag edge simplified)."
+ ],
+ "status": "RECONSTRUCTED from photos; storey height 3.3 m and roof ESTIMATED",
+ "buildings": [
+  "w492625679"
+ ],
+ "materials": {
+  "wall": "plaster_white_aged",
+  "frame": "window_frame_white",
+  "glass": "window_glass",
+  "plinth": "plaster_grey",
+  "extra_3": "window_lit_warm"
+ },
+ "weathering": {
+  "base_m": 0.8,
+  "streaks_m": 1.0,
+  "sill_streaks_m": 0.4,
+  "soot_m": 0.6,
+  "blotches_per_10m": 1.2
+ },
+ "lit_windows": {
+  "fraction": 0.35,
+  "slot": "extra_3",
+  "min_z_m": 4.0,
+  "status": "ESTIMATED: offices lit at night (deterministic)"
+ },
+ "parts": [
+  {
+   "name": "GROUND",
+   "building_id": "w492625679",
+   "height_m": 4.4,
+   "inset_m": 0.6,
+   "facade": "km_ground",
+   "materials": {
+    "frame": "metal_dark"
+   }
+  },
+  {
+   "name": "BODY",
+   "building_id": "w492625679",
+   "base_m": 4.4,
+   "height_m": 24.2,
+   "facade": "km_body"
+  },
+  {
+   "name": "TOP",
+   "building_id": "w492625679",
+   "base_m": 24.2,
+   "height_m": 27.4,
+   "inset_m": 0.8,
+   "facade": "km_top"
+  },
+  {
+   "name": "ROOF",
+   "building_id": "w492625679",
+   "base_m": 27.4,
+   "height_m": 28.0,
+   "inset_m": -1.6,
+   "facade": "plain",
+   "materials": {
+    "wall": "roof_dark_grey"
+   },
+   "weathering": false
+  }
+ ],
+ "facades": {
+  "km_ground": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.3,
+   "bay_m": 3.3,
+   "min_edge_m": 3.0,
+   "pilaster": {
+    "w": 0.45,
+    "d": 0.12
+   },
+   "floors": [
+    {
+     "z": [
+      0.3,
+      4.2
+     ],
+     "window": {
+      "w": 2.8,
+      "h": 3.0,
+      "sill_m": 0.2,
+      "lights": 3
+     }
+    }
+   ]
+  },
+  "km_body": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.0,
+   "bay_m": 1.7,
+   "min_edge_m": 3.0,
+   "pilaster": {
+    "w": 0.12,
+    "d": 0.6,
+    "top_m": 24.2
+   },
+   "floors": [
+    {
+     "z": [
+      4.4,
+      7.7
+     ],
+     "window": {
+      "w": 1.25,
+      "h": 1.6,
+      "sill_m": 0.9,
+      "lights": 2
+     }
+    },
+    {
+     "z": [
+      7.7,
+      11.0
+     ],
+     "window": {
+      "w": 1.25,
+      "h": 1.6,
+      "sill_m": 0.9,
+      "lights": 2
+     }
+    },
+    {
+     "z": [
+      11.0,
+      14.3
+     ],
+     "window": {
+      "w": 1.25,
+      "h": 1.6,
+      "sill_m": 0.9,
+      "lights": 2
+     }
+    },
+    {
+     "z": [
+      14.3,
+      17.6
+     ],
+     "window": {
+      "w": 1.25,
+      "h": 1.6,
+      "sill_m": 0.9,
+      "lights": 2
+     }
+    },
+    {
+     "z": [
+      17.6,
+      20.9
+     ],
+     "window": {
+      "w": 1.25,
+      "h": 1.6,
+      "sill_m": 0.9,
+      "lights": 2
+     }
+    },
+    {
+     "z": [
+      20.9,
+      24.2
+     ],
+     "window": {
+      "w": 1.25,
+      "h": 1.6,
+      "sill_m": 0.9,
+      "lights": 2
+     }
+    }
+   ],
+   "cornices_z": [
+    7.58,
+    10.88,
+    14.18,
+    17.48,
+    20.78,
+    24.08
+   ],
+   "cornice_depth_m": 0.6,
+   "cornice_height_m": 0.12
+  },
+  "km_top": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.0,
+   "bay_m": 2.4,
+   "min_edge_m": 3.0,
+   "pilaster": null,
+   "floors": [
+    {
+     "z": [
+      24.2,
+      27.4
+     ],
+     "window": {
+      "w": 2.0,
+      "h": 2.0,
+      "sill_m": 0.9,
+      "lights": 2
+     }
+    }
+   ],
+   "balustrade": {
+    "z_m": 24.3,
+    "h_m": 1.0,
+    "d_m": 0.6,
+    "post_every_m": 0.4
+   }
+  },
+  "plain": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.0,
+   "bay_m": 99,
+   "min_edge_m": 99,
+   "floors": [],
+   "pilaster": null
+  }
+ }
+}

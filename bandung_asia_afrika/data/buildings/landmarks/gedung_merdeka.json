@@ -1,0 +1,366 @@
+{
+  "_readme": [
+    "Landmark specification: Gedung Merdeka (OSM w166968558) + Museum Konferensi Asia-Afrika (OSM w166968559).",
+    "Footprints come from OSM. Massing, heights and facade rhythm are read from Google Street View",
+    "(visual reference only, not copied): panoramas -ksgQiyhD4_PCgEL05leAQ (65 Jl. Asia Afrika) and",
+    "YhvNyxUTPOh0Xqpd2nY_OA (96 Jl. Asia Afrika), viewed 2026-10-02, plus the user's photos 18, 20, 22.",
+    "Heights: single-image estimates from camera height 2.5 m, facade distance from the OSM footprint and",
+    "elevation angles (about +-15 %). Everything here is ESTIMATED unless stated otherwise.",
+    "u = metres along the Asia Afrika frontage edge of the footprint (from its west end).",
+    "2026-10-08 AA detail stage 3: black granite plinth (Street View 2024), museum plaque, brighter floodlights (forecourts.json gm_front / kaa_front)."
+  ],
+  "status": "RECONSTRUCTED from Street View (front facades); back and side facades simplified; sizes ESTIMATED",
+  "buildings": [
+    "w166968558",
+    "w166968559",
+    "w166968557"
+  ],
+  "weathering": {
+    "base_m": 0.6,
+    "streaks_m": 0.5,
+    "sill_streaks_m": 0.4,
+    "soot_m": 0.5,
+    "blotches_per_10m": 0.4,
+    "status": "LIGHT: Gedung Merdeka is well kept (Street View 2024-05); only slight soiling"
+  },
+  "parts": [
+    {
+      "name": "GM_entrance_block",
+      "building_id": "w166968558",
+      "frontage_edge": 1,
+      "u_range": [
+        -50,
+        20.5
+      ],
+      "height_m": 13.5,
+      "facade": "gm_two_storey"
+    },
+    {
+      "name": "GM_tall_block",
+      "building_id": "w166968558",
+      "frontage_edge": 1,
+      "u_range": [
+        20.5,
+        27.0
+      ],
+      "height_m": 15.5,
+      "facade": "gm_tall_grid"
+    },
+    {
+      "name": "GM_door_wing",
+      "building_id": "w166968558",
+      "frontage_edge": 1,
+      "u_range": [
+        27.0,
+        99
+      ],
+      "height_m": 7.5,
+      "facade": "gm_low_wing"
+    },
+    {
+      "name": "KAA_ground_floor",
+      "building_id": "w166968559",
+      "height_m": 5.0,
+      "facade": "kaa_ground_floor"
+    },
+    {
+      "name": "KAA_hall",
+      "building_id": "w166968559",
+      "inset_m": 1.8,
+      "base_m": 5.0,
+      "height_m": 11.8,
+      "facade": "kaa_hall"
+    },
+    {
+      "name": "GM_west_wing",
+      "building_id": "w166968557",
+      "height_m": 8.4,
+      "facade": "gm_west_wing",
+      "roof": {
+        "type": "hip",
+        "rise_m": 3.6,
+        "overhang_m": 0.7,
+        "top_inset_m": 6.0,
+        "rafters_every_m": 0.0
+      },
+      "status": "OBSERVED (Street View pano BVf8hw2NpvNW1rVoLiKqLA = the user photo 2026-10-02): one tall storey with two window rows between wide pilasters, dark plinth, cornice and red-tiled hip roof; OSM w166968557 has no name; height ESTIMATED"
+    }
+  ],
+  "facades": {
+    "gm_two_storey": {
+      "bearing_range": [
+        150,
+        230
+      ],
+      "plinth_m": 0.9,
+      "bay_m": 3.6,
+      "floors": [
+        {
+          "z": [
+            0.9,
+            5.8
+          ],
+          "window": null
+        },
+        {
+          "z": [
+            6.6,
+            12.6
+          ],
+          "window": {
+            "w": 1.5,
+            "h": 2.6,
+            "sill_m": 0.9
+          }
+        }
+      ],
+      "pilaster": {
+        "w": 0.7,
+        "d": 0.18
+      },
+      "cornices_z": [
+        6.2,
+        12.8
+      ],
+      "parapet_m": 0.7
+    },
+    "gm_tall_grid": {
+      "bearing_range": [
+        150,
+        230
+      ],
+      "plinth_m": 0.9,
+      "bay_m": 2.1,
+      "floors": [
+        {
+          "z": [
+            1.2,
+            4.6
+          ],
+          "window": {
+            "w": 0.9,
+            "h": 2.4,
+            "sill_m": 0.6
+          }
+        },
+        {
+          "z": [
+            4.8,
+            8.0
+          ],
+          "window": {
+            "w": 0.9,
+            "h": 1.6,
+            "sill_m": 0.9
+          }
+        },
+        {
+          "z": [
+            8.4,
+            11.4
+          ],
+          "window": {
+            "w": 0.9,
+            "h": 1.3,
+            "sill_m": 0.9
+          }
+        },
+        {
+          "z": [
+            11.8,
+            14.6
+          ],
+          "window": {
+            "w": 0.9,
+            "h": 1.1,
+            "sill_m": 0.9
+          }
+        }
+      ],
+      "pilaster": {
+        "w": 0.35,
+        "d": 0.14
+      },
+      "cornices_z": [
+        14.8
+      ],
+      "parapet_m": 0.7
+    },
+    "gm_low_wing": {
+      "bearing_range": [
+        150,
+        230
+      ],
+      "plinth_m": 0.9,
+      "bay_m": 6.0,
+      "floors": [
+        {
+          "z": [
+            0.9,
+            6.5
+          ],
+          "window": null
+        }
+      ],
+      "door": {
+        "w": 1.9,
+        "h": 2.9,
+        "u_center_from_end_m": 1.8
+      },
+      "pilaster": null,
+      "cornices_z": [
+        6.8
+      ],
+      "parapet_m": 0.4
+    },
+    "kaa_ground_floor": {
+      "bearing_range": [
+        80,
+        235
+      ],
+      "plinth_m": 1.0,
+      "bay_m": 3.3,
+      "min_edge_m": 1.9,
+      "floors": [
+        {
+          "z": [
+            1.0,
+            4.6
+          ],
+          "window": {
+            "w": 1.5,
+            "h": 2.2,
+            "sill_m": 0.7
+          }
+        }
+      ],
+      "pilaster": {
+        "w": 0.45,
+        "d": 0.14
+      },
+      "cornices_z": [
+        4.7
+      ],
+      "cornice_depth_m": 0.45,
+      "parapet_m": 0.3,
+      "features": []
+    },
+    "gm_west_wing": {
+      "bearing_range": [
+        150,
+        300
+      ],
+      "plinth_m": 0.9,
+      "bay_m": 4.6,
+      "min_edge_m": 10.0,
+      "floors": [
+        {
+          "z": [
+            0.9,
+            5.0
+          ],
+          "window": {
+            "w": 2.2,
+            "h": 3.2,
+            "sill_m": 0.4,
+            "lights": 3
+          }
+        },
+        {
+          "z": [
+            5.2,
+            7.4
+          ],
+          "window": {
+            "w": 2.2,
+            "h": 1.4,
+            "sill_m": 0.3,
+            "lights": 3
+          }
+        }
+      ],
+      "pilaster": {
+        "w": 1.0,
+        "d": 0.2
+      },
+      "cornices_z": [
+        5.0,
+        7.6
+      ],
+      "cornice_depth_m": 0.25,
+      "parapet_m": 0.0
+    },
+    "kaa_hall": {
+      "bearing_range": [
+        80,
+        235
+      ],
+      "plinth_m": 0.0,
+      "bay_m": 99,
+      "min_edge_m": 1.0,
+      "floors": [],
+      "pilaster": null,
+      "bands_every_m": 1.15,
+      "cornices_z": [
+        11.2
+      ],
+      "cornice_depth_m": 0.3,
+      "parapet_m": 0.35
+    }
+  },
+  "canopy": {
+    "building_id": "w166968558",
+    "frontage_edge": 1,
+    "u_range": [
+      6.0,
+      19.6
+    ],
+    "z_m": 5.6,
+    "thickness_m": 0.5,
+    "depth_m": 3.0,
+    "pillars": 4,
+    "pillar_w_m": 0.75,
+    "letters": {
+      "text": "GEDUNG MERDEKA",
+      "height_m": 0.85,
+      "depth_m": 0.12,
+      "status": "OBSERVED text and gold colour; font approximated (Blender default font)"
+    },
+    "torches": {
+      "height_m": 0.8,
+      "radius_bottom_m": 0.17,
+      "radius_top_m": 0.3,
+      "status": "OBSERVED four gold torch / basket ornaments; shape simplified"
+    }
+  },
+  "flagpoles": [
+    {
+      "building_id": "w166968559",
+      "edges": [
+        7,
+        17
+      ],
+      "offset_m": 2.6,
+      "spacing_m": 2.6,
+      "height_m": 12.0,
+      "status": "OBSERVED row of tall flag poles (Street View + photo 20); count / spacing / height ESTIMATED; flags not modelled; confirmed again in Street View pano GopaTtuRUHKs3kpR46wvDQ yaw 325 (poles round the KAA corner at Jl. Braga)"
+    },
+    {
+      "building_id": "w166968557",
+      "edges": [
+        0,
+        0
+      ],
+      "offset_m": 4.5,
+      "spacing_m": 1.3,
+      "height_m": 11.0,
+      "status": "OBSERVED row of ~17 bare flag poles on the plaza in front of the west wing (Street View pano BVf8hw2NpvNW1rVoLiKqLA = user photo); offset, spacing and height ESTIMATED"
+    }
+  ],
+  "lod": {
+    "visible_to_m": 0
+  },
+  "materials": {
+    "plinth": "granite_dark"
+  }
+}

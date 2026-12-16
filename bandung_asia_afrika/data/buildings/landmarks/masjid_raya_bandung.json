@@ -1,0 +1,69 @@
+{
+  "_readme": [
+    "Masjid Raya Bandung (Masjid Agung), west side of Alun-alun. OSM w157838266 (footprint), minarets = OSM building:part",
+    "w397454875 (north) and w397454876 (south), height=86 (the minaret node 10778288302 says 81); OSM API download 2026-10-02.",
+    "References (visual only): Google Maps user photosphere CIHM0ogKEICAgICkgPjkuwE in the middle of Alun-alun (orientation of",
+    "photospheres is not reliable - used for shapes and colours only). From Jl. Asia Afrika the mosque is mostly hidden by the",
+    "tall Alun-alun trees; the minarets dominate the skyline (also seen above the JPO in the user's photo).",
+    "Front = edge 3 (103.6 m, faces 111 deg, u=0 at the south-east corner). Dome / gate positions are ESTIMATED from the photosphere",
+    "(symmetric about the central gate); all heights except the minarets ESTIMATED."
+  ],
+  "status": "RECONSTRUCTED (mid-distance landmark): octagonal 86 m minarets with two balconies, flared head with glazed viewing deck, roof and spire; tan arcade with a central gate block and lettering; two gold domes and the white patterned main dome; flat roof terrace (the hall behind the arcade is not visible from the front). Interior courtyards, roof details, the exact dome sizes and the rear facades are SIMPLIFIED / UNKNOWN.",
+  "buildings": ["w157838266"],
+  "materials": {"wall": "sandstone_tan", "frame": "stone_trim", "roof": "roof_flat"},
+  "weathering": {"base_m": 0.6, "streaks_m": 0.6, "sill_streaks_m": 0.0, "soot_m": 0.6, "blotches_per_10m": 0.8},
+  "lathe_templates": {
+    "minaret": {"segments": 8, "sections": [
+        {"slot": "wall", "profile": [[4.6, -1.0], [4.6, 9.0], [4.3, 9.6], [4.3, 45.5]]},
+        {"slot": "wall", "profile": [[4.3, 45.5], [5.3, 46.8], [5.3, 47.0]]},
+        {"slot": "glass", "profile": [[5.3, 47.0], [5.3, 48.0]]},
+        {"slot": "wall", "profile": [[5.3, 48.0], [5.4, 48.1], [4.3, 48.1], [4.3, 62.5]]},
+        {"slot": "wall", "profile": [[4.3, 62.5], [5.3, 63.8], [5.3, 64.0]]},
+        {"slot": "glass", "profile": [[5.3, 64.0], [5.3, 65.0]]},
+        {"slot": "wall", "profile": [[5.3, 65.0], [5.4, 65.1], [4.3, 65.1], [4.3, 70.0], [6.0, 76.5]]},
+        {"slot": "glass", "profile": [[6.0, 76.5], [6.0, 79.0]]},
+        {"slot": "roof", "profile": [[6.0, 79.0], [6.35, 79.3], [1.2, 80.6], [0.0, 80.8]]}],
+      "finial": {"z0": 80.6, "z1": 86.0, "r": 0.15, "slot": "plinth", "balls": [81.6], "ball_r": 0.35},
+      "status": "Octagonal shaft, two balconies with dark openwork railings, flared head with glazed viewing deck, roof and spire (photosphere); section heights ESTIMATED, total 86 m from OSM"},
+    "gold_dome": {"segments": 20, "sections": [
+        {"slot": "wall", "profile": [[5.2, 6.5], [5.2, 9.5], [5.7, 9.5]]},
+        {"slot": "gold", "profile": [[5.7, 9.5], [5.7, 10.3], [5.4, 12.3], [4.6, 13.9], [3.3, 15.1], [1.7, 15.9], [0.5, 16.2], [0.0, 16.3]]}],
+      "finial": {"z0": 16.2, "z1": 18.6, "r": 0.1, "slot": "gold", "balls": [16.9, 17.6], "ball_r": 0.22},
+      "status": "Gold dome on a drum (photosphere); size ESTIMATED"}
+  },
+  "parts": [
+    {"name": "arcade_block", "building_id": "w157838266", "height_m": 7.5, "facade": "mosque_arcade"},
+    {"name": "gate", "building_id": "w157838266", "rect": {"center": [-263.9, -89.84], "size": [18.0, 8.0], "align_to_edge": 3},
+     "height_m": 13.0, "facade": "mosque_gate",
+     "status": "OBSERVED central gate block with five arches and the name lettering (photosphere); size ESTIMATED"},
+    {"name": "minaret_north", "building_id": "w157838266", "materials": {"wall": "minaret_panels"},
+     "lathe": {"template": "minaret", "center": [-253.2, -45.6]}},
+    {"name": "minaret_south", "building_id": "w157838266", "materials": {"wall": "minaret_panels"},
+     "lathe": {"template": "minaret", "center": [-285.2, -129.9]}},
+    {"name": "gold_dome_south", "building_id": "w157838266", "lathe": {"template": "gold_dome", "center": [-286.31, -108.8]}},
+    {"name": "gold_dome_north", "building_id": "w157838266", "lathe": {"template": "gold_dome", "center": [-267.59, -60.71]}},
+    {"name": "main_dome", "building_id": "w157838266", "materials": {"gold": "dome_white_pattern"},
+     "lathe": {"center": [-309.57, -72.07], "segments": 24, "sections": [
+        {"slot": "wall", "profile": [[8.6, 11.0], [8.6, 14.0], [9.2, 14.0]]},
+        {"slot": "gold", "profile": [[9.2, 14.0], [9.2, 15.0], [8.7, 18.2], [7.4, 20.8], [5.4, 22.7], [2.9, 23.9], [0.8, 24.4], [0.0, 24.5]]}],
+      "finial": {"z0": 24.3, "z1": 27.5, "r": 0.12, "slot": "gold", "balls": [25.2, 26.2], "ball_r": 0.3},
+      "status": "OBSERVED white dome with a green geometric pattern behind the gate (photosphere); size and position ESTIMATED"}}
+  ],
+  "facades": {
+    "mosque_arcade": {"bearing_range": [0, 360], "plinth_m": 0.3, "bay_m": 3.6, "min_edge_m": 15.0,
+                      "floors": [{"z": [0.3, 5.3], "window": {"w": 2.6, "h": 4.4, "sill_m": 0.0, "arched": true, "lights": 1}}],
+                      "pilaster": {"w": 0.6, "d": 0.15}, "cornices_z": [5.4, 7.0], "cornice_depth_m": 0.2, "parapet_m": 0.5},
+    "mosque_gate": {"bearing_range": [80, 140], "plinth_m": 0.3, "bay_m": 3.6, "min_edge_m": 10.0,
+                    "floors": [{"z": [0.3, 7.6], "window": {"w": 2.4, "h": 6.0, "sill_m": 0.0, "arched": true, "lights": 1}}],
+                    "pilaster": {"w": 0.7, "d": 0.2, "top_m": 7.8}, "cornices_z": [7.8, 12.4], "cornice_depth_m": 0.25, "parapet_m": 0.4}
+  },
+  "letterings": [
+    {"building_id": "w157838266", "edge": 3, "u_m": 51.8, "offset_m": 1.04, "z_m": 10.4, "height_m": 0.9, "width_m": 12.5,
+     "depth_m": 0.08, "text": "MASJID RAYA BANDUNG", "material": "copper_lantern",
+     "status": "OBSERVED name on the gate (photosphere); size ESTIMATED"},
+    {"building_id": "w157838266", "edge": 3, "u_m": 51.8, "offset_m": 1.04, "z_m": 9.4, "height_m": 0.45, "width_m": 6.8,
+     "depth_m": 0.06, "text": "PROVINSI JAWA BARAT", "material": "copper_lantern",
+     "status": "OBSERVED second line on the gate (photosphere); size ESTIMATED"}
+  ],
+  "lod": {"visible_to_m": 0}
+}

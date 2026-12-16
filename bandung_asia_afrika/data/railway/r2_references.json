@@ -1,0 +1,140 @@
+{
+  "_readme": [
+    "Phase R2 references for the Braga railway crossing slice (track bandung_braga_crossing). Collected 2026-10-03.",
+    "Extends r1_references.json; R1 entries are kept unchanged there. Conflicts with R1 are listed under 'conflicts_with_r1'.",
+    "Local coordinates: project frame (origin -6.921, 107.609, ele 700; X = East, Y = North, metres).",
+    "confidence: high / medium / low. REFERENCE_REQUIRED or CONSIST_REFERENCE_REQUIRED = not verified, do not model from assumption.",
+    "Street View / Esri / Google imagery is reference or measurement only and is never copied into textures."
+  ],
+  "decisions": [
+    {"id": "D1", "date": "2026-10-03", "by": "user", "text": "One train asset only (hero/scenery train). Pick one configuration that fits best; do not represent all Bandung services."},
+    {"id": "D2", "date": "2026-10-03", "by": "user", "text": "Panoramic-last requirement superseded: the realistic consist follows the verified real formation. CINEMATIC_CONSIST only on explicit request."},
+    {"id": "D3", "date": "2026-10-03", "by": "user", "text": "Separate AC track bandung_braga_crossing; do not extend the Asia Afrika map."},
+    {"id": "D4", "date": "2026-10-03", "by": "claude (proposal, awaiting approval)", "text": "HERO_TRAIN = KA 10 Argo Wilis Panoramic, eastbound, consist front from the 2026-08-31 photo; K1 livery from the plain 2026-01-18 photo (thematic wraps ignored)."}
+  ],
+  "conflicts_with_r1": [
+    {"id": "C1", "r1": "Booms on both kerbs at the south approach", "r2": "All crossing equipment stands on the NORTH side of the tracks, one post per kerb; no booms south", "sources": ["SV 1rXeyhWLu9iJRJzXv-oChQ 2024-05", "SV T2EWMURL8IY4fT6ymKwocA 2026"], "decision": "R2", "confidence": "high"},
+    {"id": "C2", "r1": "CC206, K1x4, M1, K1x3, PANORAMIC, P (direction not stated, secondary)", "r2": "KA 10 eastbound: CC206, P, PANORAMIC, K1... (photo)", "sources": ["Commons C61329ArgoWilis.jpg 2026-08-31"], "decision": "R2 order for the eastbound hero; R1 is consistent as the reverse orientation", "confidence": "medium"},
+    {"id": "C3", "r1": "-", "r2": "KA 10 on 2026-05-03 shows no panoramic behind the power car; formation or set orientation varies by date", "sources": ["Commons Argo Wilis Passes Through Cicalengka Paddy Fields.jpg"], "decision": "hero follows a single date (2026-08-31)", "confidence": "medium"},
+    {"id": "C4", "r1": "KA 10 departs Bandung 07:35 or 07:45", "r2": "Third value 07:40 found; no official source reachable", "sources": ["detik 2026-02-05", "keretaapikita 2026-05", "tiket.com", "dealls.com", "jadwalkeretaapi.com"], "decision": "station time REFERENCE_REQUIRED; real schedule informative only", "confidence": "low"}
+  ],
+  "references": [
+    {
+      "object_name": "HERO_TRAIN_CONSIST_FRONT",
+      "real_world_location": "KA 10 Argo Wilis arriving at Yogyakarta (eastbound from Bandung)",
+      "source": "Wikimedia Commons, File:C61329ArgoWilis.jpg (Ghazy2007, CC0)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:C61329ArgoWilis.jpg",
+      "reference_date": "2026-08-31",
+      "confidence": "medium-high",
+      "notes": "Caption 'CC206 13 29 SDT FT KA 10 Argo Wilis'. Order: CC206 13 29 (white cab, red front, orange/blue side band, DIPO INDUK SDT), P (stainless, orange doors and stripe, bicycle icon, lightning symbol, two louvre grilles), PANORAMIC (dark navy/green, gold line, large windows), then K1 cars in a red/white thematic wrap. Rear not visible."
+    },
+    {
+      "object_name": "KA10_FORMATION_ALT_DATE",
+      "real_world_location": "Paddy fields west of Cicalengka, KA 10 Bandung to Surabaya",
+      "source": "Wikimedia Commons, File:Argo Wilis Passes Through Cicalengka Paddy Fields.jpg (NFarras)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Argo_Wilis_Passes_Through_Cicalengka_Paddy_Fields.jpg",
+      "reference_date": "2026-05-03 08:09",
+      "confidence": "medium",
+      "notes": "CC 206 13 62, stainless power car, stainless K1 cars; no panoramic visible at the front. Shows formation varies by date. 08:09 at Cicalengka is consistent with a ~07:35-07:45 Bandung departure."
+    },
+    {
+      "object_name": "K1_SSNG_PLAIN_LIVERY",
+      "real_world_location": "KA Argo Wilis (location not stated)",
+      "source": "Wikimedia Commons, File:KA Argo Wilis Stainless Steel New Generation.jpg (Luthfi Ramadhan D, CC BY-SA 4.0)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KA_Argo_Wilis_Stainless_Steel_New_Generation.jpg",
+      "reference_date": "2026-01-18",
+      "confidence": "medium",
+      "notes": "Plain SS New Generation body, weathered, thin red/magenta window band, power car right behind the CC206. Proposed livery reference for K1 (D4)."
+    },
+    {
+      "object_name": "THEMATIC_LIVERIES_2026",
+      "real_world_location": "Argo Wilis / Turangga SS NG sets",
+      "source": "Commons: Argo Wilis Lebaran 2026.jpg (2026-03-16), Parahyangan Fakultatif New Generation.jpg (2026-01-18, idle Turangga set), C61329ArgoWilis.jpg (2026-08-31)",
+      "source_url": "https://commons.wikimedia.org/wiki/Category:Thematic_liveries_of_Kereta_Api_Indonesia_rolling_stock",
+      "reference_date": "2026-01 / 2026-03 / 2026-08",
+      "confidence": "high",
+      "notes": "The SS NG sets carry temporary thematic wraps (Christmas/New Year, Idul Fitri, red/white in August). Not modelled; the plain livery is used."
+    },
+    {
+      "object_name": "SSNG_SERVICES_LIST",
+      "real_world_location": "KAI network",
+      "source": "Kompas 2026-06-08, quoting the KAI VP Corporate Communication",
+      "source_url": "https://www.kompas.com/tren/read/2026/06/08/110000265/daftar-terbaru-ka-yang-pakai-kereta-stainless-steel-new-generation",
+      "reference_date": "2026-06-08",
+      "confidence": "high",
+      "notes": "Confirms Argo Wilis and Turangga (Bandung-Surabaya Gubeng) use SS New Generation."
+    },
+    {
+      "object_name": "CROSSING_EQUIPMENT_NORTH_CLOSEUP",
+      "real_world_location": "JPL 162, north side of the tracks, both kerbs",
+      "source": "Google Street View pano T2EWMURL8IY4fT6ymKwocA (camera ~ -6.91499, 107.60895; local (-5.8, 664.5))",
+      "source_url": "https://www.google.com/maps/@-6.9149903,107.6089542,3a,90y,180h,90t/data=!3m4!1e1!3m2!1sT2EWMURL8IY4fT6ymKwocA!2e0",
+      "reference_date": "2026 (watermark)",
+      "confidence": "medium",
+      "notes": "Per post: yellow pole, double stacked X crossbuck (yellow-orange, red edge), two round red lights side by side with black housings, white horn speaker on top, grey mechanism box with a red/white boom (raised), low red brick plinth ringed by 8-10 yellow/black bollards. STOP octagon and 'Tengok Kiri Tengok Kanan' plate on the west post only. Yellow board 'KURANGI KECEPATAN / HATI HATI / LINTASAN KERETA API' with Jasa Raharja + KAI strip and a white 'PERHATIAN' board, both west. NE guard house: white, tiered pagoda-style roof."
+    },
+    {
+      "object_name": "CROSSING_SOUTH_VIEW",
+      "real_world_location": "JPL 162, 11 m south of the south track",
+      "source": "Google Street View pano 1rXeyhWLu9iJRJzXv-oChQ (local (-5.8, 636.4))",
+      "source_url": "https://www.google.com/maps/@-6.9152532,107.6089523,3a,90y,0h,90t/data=!3m4!1e1!3m2!1s1rXeyhWLu9iJRJzXv-oChQ!2e0",
+      "reference_date": "2024-05",
+      "confidence": "medium",
+      "notes": "Confirms the equipment is beyond (north of) both tracks, the asphalt is flush with the rails, and there is tall grass between and beside the tracks. Probably the same pano as the user's Google Earth screenshot."
+    },
+    {
+      "object_name": "BUILDING_SE_YELLOW",
+      "real_world_location": "South-east of the crossing, behind the JPL 162 box",
+      "source": "OSM way 513325730 + SV T2EWMURL8IY4fT6ymKwocA",
+      "source_url": "https://www.openstreetmap.org/way/513325730",
+      "reference_date": "2026",
+      "confidence": "medium",
+      "notes": "Pale yellow 3-storey block, flat roof with deep overhang, ribbon windows; centroid local (21, 621), 680 m2. Name unknown."
+    },
+    {
+      "object_name": "BANDUNG_STATION_EAST_END",
+      "real_world_location": "Stasiun Bandung platforms (east ends)",
+      "source": "OSM platforms 1149400166-1149435296, eastbound starter signals JL12B..JL122B",
+      "source_url": "https://www.openstreetmap.org/way/1149400167",
+      "reference_date": "downloaded 2026-10-03",
+      "confidence": "medium",
+      "notes": "Platform east ends at X -625 to -643, so the departing train front is ~636 m along the track from the crossing. Used for the derived crossing time."
+    },
+    {
+      "object_name": "SLEEPER_SPACING",
+      "real_world_location": "Indonesian 1067 mm track standard",
+      "source": "PM 60 Tahun 2012 (search summary; regulation text not opened)",
+      "source_url": "https://pasal.id/peraturan/permen/permenhub-no-pm-60-tahun-2012",
+      "reference_date": "2012",
+      "confidence": "medium",
+      "notes": "600 mm sleeper spacing. Double-track centre spacing not confirmed."
+    },
+    {
+      "object_name": "ROAD_WIDTH_ESRI",
+      "real_world_location": "Jl. Braga Y 585-715",
+      "source": "Esri World Imagery z19 (0.296 m/px), resampled to the local grid",
+      "source_url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "reference_date": "imagery date unknown, read 2026-10-03",
+      "confidence": "low",
+      "notes": "South curb-to-curb ~11.0 m, north ~14.5 m (canopy). See road_measurement_report.md."
+    },
+    {
+      "object_name": "CSP_TIME_FIELD",
+      "real_world_location": "CSP SDK ac_track_script/lib.lua",
+      "source": "local CSP 0.2.11 build 3465",
+      "source_url": "local file",
+      "reference_date": "2026-10-03",
+      "confidence": "high",
+      "notes": "ac.StateSim.timeTotalSeconds = seconds from midnight, not rounded; timeMultiplier exists; isReplayActive exists. Behaviour in replay not yet tested."
+    },
+    {
+      "object_name": "KA10_STATION_TIME",
+      "real_world_location": "Stasiun Bandung",
+      "source": "detik 2026-02-05 (07:35), dealls.com 'Gapeka 2026' (07:35), jadwalkeretaapi.com (07:40), tiket.com + keretaapikita change 2026-05-01 (07:45)",
+      "source_url": "https://www.tiket.com/id-id/kereta-api/ka/argo-wilis",
+      "reference_date": "2026",
+      "confidence": "low",
+      "notes": "Conflicting secondary sources; Access by KAI not reachable. REFERENCE_REQUIRED."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+ "_readme": [
+  "Sarinah Braga department store (OSM w1082247346, no name). Front = edge 7 on Jl. Braga.",
+  "References (visual only): user Street View screenshots 2024-05: '23 Jl. Braga' (heading 143), '19 Jl. Braga' (heading 133), '5 Jl. Braga' (heading 115), '1 Jl. Braga' (heading 106), '13 Jl. Braga' (heading 145)."
+ ],
+ "status": "RECONSTRUCTED: white block with a deep dark ground-floor shop front and red 'Sarinah' letters; ESTIMATED",
+ "buildings": [
+  "w1082247346"
+ ],
+ "materials": {
+  "wall": "plaster_white_aged",
+  "frame": "metal_dark",
+  "glass": "shop_glass_lit",
+  "extra_1": "sign_red",
+  "extra_0": "logo_sarinah"
+ },
+ "weathering": {
+  "base_m": 0.8,
+  "streaks_m": 0.8,
+  "sill_streaks_m": 0.0,
+  "soot_m": 0.5,
+  "blotches_per_10m": 1.0
+ },
+ "parts": [
+  {
+   "name": "main",
+   "building_id": "w1082247346",
+   "height_m": 10.5,
+   "facade": "sarinah"
+  }
+ ],
+ "facades": {
+  "sarinah": {
+   "bearing_range": [
+    200,
+    320
+   ],
+   "plinth_m": 0.2,
+   "bay_m": 4.0,
+   "min_edge_m": 6.0,
+   "floors": [
+    {
+     "z": [
+      0.2,
+      3.9
+     ],
+     "window": {
+      "w": 3.6,
+      "h": 3.3,
+      "sill_m": 0.1,
+      "lights": 2
+     }
+    }
+   ],
+   "pilaster": null,
+   "cornices_z": [
+    4.3,
+    10.3
+   ],
+   "cornice_height_m": 0.4,
+   "cornice_depth_m": 0.6,
+   "parapet_m": 0.2,
+   "features": [
+    {
+     "edge": 7,
+     "type": "image_panel",
+     "u_m": 13.0,
+     "w_m": 7.0,
+     "z0_m": 5.9,
+     "z1_m": 7.3,
+     "d_m": 0.05,
+     "slot": "extra_0"
+    }
+   ]
+  }
+ },
+ "letterings": [],
+ "lod": {
+  "visible_to_m": 0
+ }
+}

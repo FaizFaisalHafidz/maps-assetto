@@ -1,0 +1,8 @@
+- [KAI frontend Docker setup](kai-frontend-docker-setup.md) — branch, port 8971, PHP 8.4 Dockerfile-local tweak, docker PATH
+- [Bandung AC map](bandung-ac-map.md) — Asia Afrika AC map pipeline, Blender 5.2 at D:\Blender, phase status
+- [NMAX ojol AC bike](nmax-ojol-ac-bike.md) — NMAX Gen3 Neo + Gojek rider mod, phase M1 done, awaiting approval
+- [NeoWalk AC camera](neowalk-ac-camera.md) — CSP Lua walk-cam project: paths, CSP 0.2.11, phase status, key conflicts
+- [Braga rail crossing](braga-rail-crossing.md) — JPL 162 + KAI train + SPBU Naripan; 2026-10-05 modelled Tamblong row, entrance ramps; NO export until user signal, preview via preview_scene.py
+- [BMW M4 widebody](bmw-m4-widebody.md) — jenny M4 widebody+RHD+sunroof+hood bay+air ride+plates; user OK with round 2
+- [F30 ceper (pxw_2)](f30-ceper.md) — encrypted F30 modded via runtime Lua only (RHD mirror, doors O, DRL V, BBS, plate); untested, restore via f30_install.py --restore
+- [FT86 ceper](ft86-ceper.md) — FT-86 II + GT86 (Kunos) ceper, RHD, keys; GT86 tested in game 10-05, stance/interior round 2 applied

@@ -1,0 +1,1206 @@
+{
+  "type": "FeatureCollection",
+  "description": "Phase 1 prototype: Jalan Asia Afrika road ways around Gedung Merdeka (~1 km). Bbox is a working choice, adjust as needed.",
+  "osm_data_timestamp": "2026-10-01T16:28:12Z",
+  "attribution": "(c) OpenStreetMap contributors, ODbL 1.0",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM_1232501589",
+        "name": "Jalan Asia Afrika",
+        "highway": "primary",
+        "oneway": "yes",
+        "surface": "asphalt",
+        "source": "OpenStreetMap (ODbL, (c) OpenStreetMap contributors)",
+        "reference_date": "2026-09-15T08:37:30Z",
+        "osm_data_timestamp": "2026-10-01T16:28:12Z",
+        "confidence": "medium (OSM geometry, not yet checked against imagery)",
+        "osm_way_ids": "1232501589,1232501590,552308522,1445399258,1445399253,955509777,552308523,319194434,1279258039,1160629642,319194433",
+        "osm_way_versions": "8,7,9,3,4,8,14,18,3,5,13",
+        "lanes": "4",
+        "junctions": [
+          {
+            "node_id": 5852700917,
+            "lat": -6.9211421,
+            "lon": 107.607195,
+            "branch_lat": -6.9212135,
+            "branch_lon": 107.6072565,
+            "branch_bearing_deg": 139.5,
+            "other_way_id": 1361597385,
+            "other_name": "Jalan Asia Afrika",
+            "other_highway": "tertiary",
+            "other_lanes": "2",
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 25435352,
+            "lat": -6.920785,
+            "lon": 107.6041077,
+            "branch_lat": -6.9207532,
+            "branch_lon": 107.6038284,
+            "branch_bearing_deg": 276.5,
+            "other_way_id": 4567664,
+            "other_name": "Jalan Jendral Sudirman",
+            "other_highway": "primary",
+            "other_lanes": "2",
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 25435352,
+            "lat": -6.920785,
+            "lon": 107.6041077,
+            "branch_lat": -6.9208199,
+            "branch_lon": 107.604105,
+            "branch_bearing_deg": 184.4,
+            "other_way_id": 4567721,
+            "other_name": "Jalan Otto Iskandardinata",
+            "other_highway": "primary",
+            "other_lanes": "3",
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 3256092261,
+            "lat": -6.9210512,
+            "lon": 107.6064585,
+            "branch_lat": -6.9208936,
+            "branch_lon": 107.6064774,
+            "branch_bearing_deg": 6.8,
+            "other_way_id": 4627126,
+            "other_name": "Jalan Banceuy",
+            "other_highway": "tertiary",
+            "other_lanes": "2",
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 25435365,
+            "lat": -6.9212529,
+            "lon": 107.6080497,
+            "branch_lat": -6.9211551,
+            "branch_lon": 107.6080614,
+            "branch_bearing_deg": 6.8,
+            "other_way_id": 4627131,
+            "other_name": "Jalan Majapahit",
+            "other_highway": "residential",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 3374033502,
+            "lat": -6.9217245,
+            "lon": 107.6120154,
+            "branch_lat": -6.9216096,
+            "branch_lon": 107.6120281,
+            "branch_bearing_deg": 6.3,
+            "other_way_id": 174269805,
+            "other_name": "Jalan Tamblong",
+            "other_highway": "primary",
+            "other_lanes": "3",
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 1849525961,
+            "lat": -6.9213346,
+            "lon": 107.6087921,
+            "branch_lat": -6.9212299,
+            "branch_lon": 107.6088034,
+            "branch_bearing_deg": 6.1,
+            "other_way_id": 174269817,
+            "other_name": "Jalan Dr. Ir. Sukarno",
+            "other_highway": "residential",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 1849525939,
+            "lat": -6.9219312,
+            "lon": 107.6137712,
+            "branch_lat": -6.9218831,
+            "branch_lon": 107.6137716,
+            "branch_bearing_deg": 0.5,
+            "other_way_id": 174269825,
+            "other_name": "Jalan Saad",
+            "other_highway": "residential",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 3374033502,
+            "lat": -6.9217245,
+            "lon": 107.6120154,
+            "branch_lat": -6.9218318,
+            "branch_lon": 107.6120004,
+            "branch_bearing_deg": 187.9,
+            "other_way_id": 174269832,
+            "other_name": "Jalan Lengkong Besar",
+            "other_highway": "tertiary",
+            "other_lanes": "3",
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 25435352,
+            "lat": -6.920785,
+            "lon": 107.6041077,
+            "branch_lat": -6.9207078,
+            "branch_lon": 107.6041133,
+            "branch_bearing_deg": 4.1,
+            "other_way_id": 319194429,
+            "other_name": "Jalan Otto Iskandardinata",
+            "other_highway": "primary",
+            "other_lanes": "3",
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 3277357457,
+            "lat": -6.921951,
+            "lon": 107.6139237,
+            "branch_lat": -6.9220273,
+            "branch_lon": 107.6139073,
+            "branch_bearing_deg": 192.0,
+            "other_way_id": 321022195,
+            "other_name": "Jalan Kasim",
+            "other_highway": "residential",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 5358212335,
+            "lat": -6.9214819,
+            "lon": 107.6099829,
+            "branch_lat": -6.9215481,
+            "branch_lon": 107.6099738,
+            "branch_bearing_deg": 187.8,
+            "other_way_id": 321022936,
+            "other_name": "Jalan Homan",
+            "other_highway": "residential",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": null
+          },
+          {
+            "node_id": 1849525885,
+            "lat": -6.921461,
+            "lon": 107.6098267,
+            "branch_lat": -6.9213864,
+            "branch_lon": 107.6098389,
+            "branch_bearing_deg": 9.2,
+            "other_way_id": 359307915,
+            "other_name": "Jalan Braga",
+            "other_highway": "primary",
+            "other_lanes": "2",
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 10778288301,
+            "lat": -6.9212245,
+            "lon": 107.6077961,
+            "branch_lat": -6.9212944,
+            "branch_lon": 107.6077834,
+            "branch_bearing_deg": 190.2,
+            "other_way_id": 555346579,
+            "other_name": "Jalan Alun-alun Timur",
+            "other_highway": "tertiary",
+            "other_lanes": "1",
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 5852998002,
+            "lat": -6.9215095,
+            "lon": 107.610212,
+            "branch_lat": -6.9214727,
+            "branch_lon": 107.610219,
+            "branch_bearing_deg": 10.7,
+            "other_way_id": 619359817,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": null
+          },
+          {
+            "node_id": 5852998011,
+            "lat": -6.921392,
+            "lon": 107.6092801,
+            "branch_lat": -6.9214761,
+            "branch_lon": 107.6092723,
+            "branch_bearing_deg": 185.3,
+            "other_way_id": 619359819,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 29354929,
+            "lat": -6.9208966,
+            "lon": 107.605075,
+            "branch_lat": -6.9208561,
+            "branch_lon": 107.6050799,
+            "branch_bearing_deg": 6.8,
+            "other_way_id": 763010346,
+            "other_name": "Jalan Alkateri",
+            "other_highway": "residential",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 5852998015,
+            "lat": -6.9214117,
+            "lon": 107.6094601,
+            "branch_lat": -6.9214907,
+            "branch_lon": 107.6094515,
+            "branch_bearing_deg": 186.2,
+            "other_way_id": 995215757,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 5358280960,
+            "lat": -6.9218436,
+            "lon": 107.6130492,
+            "branch_lat": -6.9219164,
+            "branch_lon": 107.6130363,
+            "branch_bearing_deg": 190.0,
+            "other_way_id": 995230848,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 9855469327,
+            "lat": -6.9220013,
+            "lon": 107.6143274,
+            "branch_lat": -6.921953,
+            "branch_lon": 107.6143379,
+            "branch_bearing_deg": 12.2,
+            "other_way_id": 1074477680,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 9855403313,
+            "lat": -6.9220225,
+            "lon": 107.6144857,
+            "branch_lat": -6.9219719,
+            "branch_lon": 107.6144911,
+            "branch_bearing_deg": 6.0,
+            "other_way_id": 1074477681,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 10157814850,
+            "lat": -6.9216626,
+            "lon": 107.6115001,
+            "branch_lat": -6.9217428,
+            "branch_lon": 107.6114915,
+            "branch_bearing_deg": 186.1,
+            "other_way_id": 1110375986,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 5852998026,
+            "lat": -6.9215848,
+            "lon": 107.6108437,
+            "branch_lat": -6.9216586,
+            "branch_lon": 107.6108355,
+            "branch_bearing_deg": 186.3,
+            "other_way_id": 1110375987,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": null
+          },
+          {
+            "node_id": 9189483978,
+            "lat": -6.9217006,
+            "lon": 107.6118219,
+            "branch_lat": -6.9216623,
+            "branch_lon": 107.611823,
+            "branch_bearing_deg": 1.6,
+            "other_way_id": 1110375990,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 5852998030,
+            "lat": -6.9216524,
+            "lon": 107.6114214,
+            "branch_lat": -6.921614,
+            "branch_lon": 107.6114248,
+            "branch_bearing_deg": 5.0,
+            "other_way_id": 1110375991,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 9785228555,
+            "lat": -6.9218073,
+            "lon": 107.6127275,
+            "branch_lat": -6.9218763,
+            "branch_lon": 107.6127204,
+            "branch_bearing_deg": 185.8,
+            "other_way_id": 1110375992,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 14055610021,
+            "lat": -6.9217818,
+            "lon": 107.6124983,
+            "branch_lat": -6.9218516,
+            "branch_lon": 107.6124896,
+            "branch_bearing_deg": 187.1,
+            "other_way_id": 1110375994,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 9785228552,
+            "lat": -6.9217716,
+            "lon": 107.6124061,
+            "branch_lat": -6.9218429,
+            "branch_lon": 107.6123998,
+            "branch_bearing_deg": 185.0,
+            "other_way_id": 1110375996,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 9784539646,
+            "lat": -6.9209936,
+            "lon": 107.6059322,
+            "branch_lat": -6.920958,
+            "branch_lon": 107.6059359,
+            "branch_bearing_deg": 5.9,
+            "other_way_id": 1110383086,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": null
+          },
+          {
+            "node_id": 12947514390,
+            "lat": -6.9211493,
+            "lon": 107.6072432,
+            "branch_lat": -6.9210993,
+            "branch_lon": 107.6072504,
+            "branch_bearing_deg": 8.1,
+            "other_way_id": 1110383087,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 5852700921,
+            "lat": -6.921193,
+            "lon": 107.6075753,
+            "branch_lat": -6.9211409,
+            "branch_lon": 107.6075804,
+            "branch_bearing_deg": 5.6,
+            "other_way_id": 1110383088,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 10157894372,
+            "lat": -6.9215335,
+            "lon": 107.6104259,
+            "branch_lat": -6.9214939,
+            "branch_lon": 107.6104323,
+            "branch_bearing_deg": 9.1,
+            "other_way_id": 1110383090,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": null
+          },
+          {
+            "node_id": 9785228561,
+            "lat": -6.9215569,
+            "lon": 107.6106307,
+            "branch_lat": -6.9216314,
+            "branch_lon": 107.610623,
+            "branch_bearing_deg": 185.9,
+            "other_way_id": 1110383091,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 9785228558,
+            "lat": -6.9215025,
+            "lon": 107.6101463,
+            "branch_lat": -6.9215692,
+            "branch_lon": 107.6101381,
+            "branch_bearing_deg": 187.0,
+            "other_way_id": 1110383092,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 5852998026,
+            "lat": -6.9215848,
+            "lon": 107.6108437,
+            "branch_lat": -6.9215441,
+            "branch_lon": 107.6108492,
+            "branch_bearing_deg": 7.6,
+            "other_way_id": 1110383093,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 10047168678,
+            "lat": -6.9216318,
+            "lon": 107.6112374,
+            "branch_lat": -6.921592,
+            "branch_lon": 107.6112436,
+            "branch_bearing_deg": 8.8,
+            "other_way_id": 1110383094,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 6465193848,
+            "lat": -6.9220922,
+            "lon": 107.6150223,
+            "branch_lat": -6.9220394,
+            "branch_lon": 107.6150371,
+            "branch_bearing_deg": 15.5,
+            "other_way_id": 1112053663,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": null
+          },
+          {
+            "node_id": 5853019789,
+            "lat": -6.9218519,
+            "lon": 107.6131156,
+            "branch_lat": -6.9218012,
+            "branch_lon": 107.6131238,
+            "branch_bearing_deg": 9.1,
+            "other_way_id": 1112064036,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": null
+          },
+          {
+            "node_id": 9855469329,
+            "lat": -6.9222052,
+            "lon": 107.6158901,
+            "branch_lat": -6.9221757,
+            "branch_lon": 107.6158935,
+            "branch_bearing_deg": 6.5,
+            "other_way_id": 1112064037,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 32527710,
+            "lat": -6.9218192,
+            "lon": 107.6128352,
+            "branch_lat": -6.921889,
+            "branch_lon": 107.6128265,
+            "branch_bearing_deg": 187.1,
+            "other_way_id": 1113135853,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 10793588336,
+            "lat": -6.921347,
+            "lon": 107.6088911,
+            "branch_lat": -6.9214335,
+            "branch_lon": 107.6088799,
+            "branch_bearing_deg": 187.3,
+            "other_way_id": 1160536564,
+            "other_name": "UNKNOWN",
+            "other_highway": "footway",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": null
+          },
+          {
+            "node_id": 10793588336,
+            "lat": -6.921347,
+            "lon": 107.6088911,
+            "branch_lat": -6.9212928,
+            "branch_lon": 107.6088994,
+            "branch_bearing_deg": 8.6,
+            "other_way_id": 1160536564,
+            "other_name": "UNKNOWN",
+            "other_highway": "footway",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": null
+          },
+          {
+            "node_id": 10793588382,
+            "lat": -6.9210774,
+            "lon": 107.6066769,
+            "branch_lat": -6.9211592,
+            "branch_lon": 107.6066663,
+            "branch_bearing_deg": 187.3,
+            "other_way_id": 1160536574,
+            "other_name": "UNKNOWN",
+            "other_highway": "footway",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": null
+          },
+          {
+            "node_id": 10793588382,
+            "lat": -6.9210774,
+            "lon": 107.6066769,
+            "branch_lat": -6.9210293,
+            "branch_lon": 107.6066815,
+            "branch_bearing_deg": 5.4,
+            "other_way_id": 1160536574,
+            "other_name": "UNKNOWN",
+            "other_highway": "footway",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": null
+          },
+          {
+            "node_id": 10799579926,
+            "lat": -6.9214762,
+            "lon": 107.6099373,
+            "branch_lat": -6.9214424,
+            "branch_lon": 107.6099403,
+            "branch_bearing_deg": 5.0,
+            "other_way_id": 1161119258,
+            "other_name": "UNKNOWN",
+            "other_highway": "footway",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": null
+          },
+          {
+            "node_id": 10799579926,
+            "lat": -6.9214762,
+            "lon": 107.6099373,
+            "branch_lat": -6.9215425,
+            "branch_lon": 107.6099303,
+            "branch_bearing_deg": 186.0,
+            "other_way_id": 1161119258,
+            "other_name": "UNKNOWN",
+            "other_highway": "footway",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": null
+          },
+          {
+            "node_id": 1849525946,
+            "lat": -6.9220785,
+            "lon": 107.6149247,
+            "branch_lat": -6.9220272,
+            "branch_lon": 107.6149384,
+            "branch_bearing_deg": 14.8,
+            "other_way_id": 1215200393,
+            "other_name": "Jalan Embong",
+            "other_highway": "residential",
+            "other_lanes": "1",
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 11346470619,
+            "lat": -6.9208008,
+            "lon": 107.6042276,
+            "branch_lat": -6.9207589,
+            "branch_lon": 107.6042313,
+            "branch_bearing_deg": 5.0,
+            "other_way_id": 1223223851,
+            "other_name": "UNKNOWN",
+            "other_highway": "footway",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": null
+          },
+          {
+            "node_id": 11346470619,
+            "lat": -6.9208008,
+            "lon": 107.6042276,
+            "branch_lat": -6.9208679,
+            "branch_lon": 107.6042221,
+            "branch_bearing_deg": 184.7,
+            "other_way_id": 1223223851,
+            "other_name": "UNKNOWN",
+            "other_highway": "footway",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": null
+          },
+          {
+            "node_id": 11801879830,
+            "lat": -6.9211172,
+            "lon": 107.6069871,
+            "branch_lat": -6.9210676,
+            "branch_lon": 107.6069941,
+            "branch_bearing_deg": 8.0,
+            "other_way_id": 1270857711,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 11801879822,
+            "lat": -6.9211388,
+            "lon": 107.6071709,
+            "branch_lat": -6.9210901,
+            "branch_lon": 107.6071759,
+            "branch_bearing_deg": 5.8,
+            "other_way_id": 1270857711,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 11801879834,
+            "lat": -6.9212089,
+            "lon": 107.6076762,
+            "branch_lat": -6.9211525,
+            "branch_lon": 107.6076829,
+            "branch_bearing_deg": 6.7,
+            "other_way_id": 1270857712,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": null
+          },
+          {
+            "node_id": 11802719175,
+            "lat": -6.9212776,
+            "lon": 107.6082723,
+            "branch_lat": -6.9213565,
+            "branch_lon": 107.6082655,
+            "branch_bearing_deg": 184.9,
+            "other_way_id": 1270857713,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": null
+          },
+          {
+            "node_id": 13257407203,
+            "lat": -6.9217395,
+            "lon": 107.6121197,
+            "branch_lat": -6.9216911,
+            "branch_lon": 107.6121204,
+            "branch_bearing_deg": 0.8,
+            "other_way_id": 1444864938,
+            "other_name": "UNKNOWN",
+            "other_highway": "footway",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": null
+          },
+          {
+            "node_id": 13257407203,
+            "lat": -6.9217395,
+            "lon": 107.6121197,
+            "branch_lat": -6.9218105,
+            "branch_lon": 107.6121104,
+            "branch_bearing_deg": 187.4,
+            "other_way_id": 1444864938,
+            "other_name": "UNKNOWN",
+            "other_highway": "footway",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": null
+          },
+          {
+            "node_id": 9855469329,
+            "lat": -6.9222052,
+            "lon": 107.6158901,
+            "branch_lat": -6.9222225,
+            "branch_lon": 107.6160411,
+            "branch_bearing_deg": 96.6,
+            "other_way_id": 1445396342,
+            "other_name": "Jalan Asia Afrika",
+            "other_highway": "primary",
+            "other_lanes": "4",
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 5853019777,
+            "lat": -6.9218048,
+            "lon": 107.6127048,
+            "branch_lat": -6.9217512,
+            "branch_lon": 107.612718,
+            "branch_bearing_deg": 13.7,
+            "other_way_id": 1503304106,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": null
+          },
+          {
+            "node_id": 14056326710,
+            "lat": -6.9210487,
+            "lon": 107.6064357,
+            "branch_lat": -6.9210879,
+            "branch_lon": 107.6064381,
+            "branch_bearing_deg": 176.5,
+            "other_way_id": 1505630905,
+            "other_name": "Koridor BRT Cekungan Bandung",
+            "other_highway": "proposed",
+            "other_lanes": "1",
+            "other_width": "3.5",
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 14056326710,
+            "lat": -6.9210487,
+            "lon": 107.6064357,
+            "branch_lat": -6.9210092,
+            "branch_lon": 107.6064385,
+            "branch_bearing_deg": 4.0,
+            "other_way_id": 1505630905,
+            "other_name": "Koridor BRT Cekungan Bandung",
+            "other_highway": "proposed",
+            "other_lanes": "1",
+            "other_width": "3.5",
+            "other_oneway": "yes"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.6158901,
+            -6.9222052
+          ],
+          [
+            107.6150223,
+            -6.9220922
+          ],
+          [
+            107.6149247,
+            -6.9220785
+          ],
+          [
+            107.6144857,
+            -6.9220225
+          ],
+          [
+            107.6143274,
+            -6.9220013
+          ],
+          [
+            107.6141864,
+            -6.9219849
+          ],
+          [
+            107.6139237,
+            -6.921951
+          ],
+          [
+            107.6137712,
+            -6.9219312
+          ],
+          [
+            107.6131156,
+            -6.9218519
+          ],
+          [
+            107.6130492,
+            -6.9218436
+          ],
+          [
+            107.6128352,
+            -6.9218192
+          ],
+          [
+            107.6127275,
+            -6.9218073
+          ],
+          [
+            107.6127048,
+            -6.9218048
+          ],
+          [
+            107.6124983,
+            -6.9217818
+          ],
+          [
+            107.6124061,
+            -6.9217716
+          ],
+          [
+            107.6121197,
+            -6.9217395
+          ],
+          [
+            107.6120154,
+            -6.9217245
+          ],
+          [
+            107.6118219,
+            -6.9217006
+          ],
+          [
+            107.6115001,
+            -6.9216626
+          ],
+          [
+            107.6114214,
+            -6.9216524
+          ],
+          [
+            107.6112374,
+            -6.9216318
+          ],
+          [
+            107.6110246,
+            -6.9216047
+          ],
+          [
+            107.6108437,
+            -6.9215848
+          ],
+          [
+            107.6106307,
+            -6.9215569
+          ],
+          [
+            107.6104259,
+            -6.9215335
+          ],
+          [
+            107.610212,
+            -6.9215095
+          ],
+          [
+            107.6101463,
+            -6.9215025
+          ],
+          [
+            107.6099829,
+            -6.9214819
+          ],
+          [
+            107.6099373,
+            -6.9214762
+          ],
+          [
+            107.6098267,
+            -6.921461
+          ],
+          [
+            107.6097986,
+            -6.9214572
+          ],
+          [
+            107.6094601,
+            -6.9214117
+          ],
+          [
+            107.6092801,
+            -6.921392
+          ],
+          [
+            107.6090723,
+            -6.9213678
+          ],
+          [
+            107.6088911,
+            -6.921347
+          ],
+          [
+            107.6087921,
+            -6.9213346
+          ],
+          [
+            107.6082723,
+            -6.9212776
+          ],
+          [
+            107.6080497,
+            -6.9212529
+          ],
+          [
+            107.6077961,
+            -6.9212245
+          ],
+          [
+            107.6076762,
+            -6.9212089
+          ],
+          [
+            107.6075753,
+            -6.921193
+          ],
+          [
+            107.6072432,
+            -6.9211493
+          ],
+          [
+            107.607195,
+            -6.9211421
+          ],
+          [
+            107.6071709,
+            -6.9211388
+          ],
+          [
+            107.6071309,
+            -6.9211347
+          ],
+          [
+            107.6069871,
+            -6.9211172
+          ],
+          [
+            107.6069008,
+            -6.9211076
+          ],
+          [
+            107.6066769,
+            -6.9210774
+          ],
+          [
+            107.6064585,
+            -6.9210512
+          ],
+          [
+            107.6064357,
+            -6.9210487
+          ],
+          [
+            107.6059322,
+            -6.9209936
+          ],
+          [
+            107.605075,
+            -6.9208966
+          ],
+          [
+            107.6042658,
+            -6.9208061
+          ],
+          [
+            107.6042276,
+            -6.9208008
+          ],
+          [
+            107.6041077,
+            -6.920785
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "OSM_1361597385",
+        "name": "Jalan Asia Afrika",
+        "highway": "tertiary",
+        "oneway": "yes",
+        "surface": "asphalt",
+        "source": "OpenStreetMap (ODbL, (c) OpenStreetMap contributors)",
+        "reference_date": "2026-09-15T08:37:30Z",
+        "osm_data_timestamp": "2026-10-01T16:28:12Z",
+        "confidence": "medium (OSM geometry, not yet checked against imagery)",
+        "osm_way_ids": "1361597385",
+        "osm_way_versions": "7",
+        "lanes": "2",
+        "junctions": [
+          {
+            "node_id": 5852700917,
+            "lat": -6.9211421,
+            "lon": 107.607195,
+            "branch_lat": -6.9211388,
+            "branch_lon": 107.6071709,
+            "branch_bearing_deg": 277.9,
+            "other_way_id": 319194434,
+            "other_name": "Jalan Asia Afrika",
+            "other_highway": "primary",
+            "other_lanes": "4",
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 5852700917,
+            "lat": -6.9211421,
+            "lon": 107.607195,
+            "branch_lat": -6.9211493,
+            "branch_lon": 107.6072432,
+            "branch_bearing_deg": 98.6,
+            "other_way_id": 552308523,
+            "other_name": "Jalan Asia Afrika",
+            "other_highway": "primary",
+            "other_lanes": "4",
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 9413412788,
+            "lat": -6.921273,
+            "lon": 107.607526,
+            "branch_lat": -6.9213048,
+            "branch_lon": 107.6075741,
+            "branch_bearing_deg": 123.7,
+            "other_way_id": 87148697,
+            "other_name": "Jalan Alun-alun Timur",
+            "other_highway": "tertiary",
+            "other_lanes": "2",
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 9413412788,
+            "lat": -6.921273,
+            "lon": 107.607526,
+            "branch_lat": -6.9213622,
+            "branch_lon": 107.6075591,
+            "branch_bearing_deg": 159.8,
+            "other_way_id": 1020623683,
+            "other_name": "UNKNOWN",
+            "other_highway": "service",
+            "other_lanes": null,
+            "other_width": null,
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 12810896547,
+            "lat": -6.9212316,
+            "lon": 107.6073101,
+            "branch_lat": -6.9211916,
+            "branch_lon": 107.6070176,
+            "branch_bearing_deg": 277.8,
+            "other_way_id": 1485835508,
+            "other_name": "Koridor BRT Cekungan Bandung",
+            "other_highway": "construction",
+            "other_lanes": "1",
+            "other_width": "3.25",
+            "other_oneway": "yes"
+          },
+          {
+            "node_id": 13755813286,
+            "lat": -6.9212574,
+            "lon": 107.6074906,
+            "branch_lat": -6.9212481,
+            "branch_lon": 107.6075402,
+            "branch_bearing_deg": 79.3,
+            "other_way_id": 1545322311,
+            "other_name": "Koridor BRT Cekungan Bandung",
+            "other_highway": "construction",
+            "other_lanes": "1",
+            "other_width": "3.25",
+            "other_oneway": "yes"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            107.607526,
+            -6.921273
+          ],
+          [
+            107.6074906,
+            -6.9212574
+          ],
+          [
+            107.6073101,
+            -6.9212316
+          ],
+          [
+            107.6072565,
+            -6.9212135
+          ],
+          [
+            107.607195,
+            -6.9211421
+          ]
+        ]
+      }
+    }
+  ]
+}

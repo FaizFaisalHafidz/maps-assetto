@@ -1,0 +1,46 @@
+{
+  "project_name": "bandung_asia_afrika",
+  "origin": {
+    "lat": -6.921,
+    "lon": 107.609,
+    "ele": 700.0,
+    "status": "FIXED project origin (round numbers near Gedung Merdeka). It is a mathematical reference only, it does not need to be surveyed. Blender Z = elevation above sea level - 700 m. Do not change it once manual work exists."
+  },
+  "default_road_width_m": 7.0,
+  "default_lane_width_m": 3.0,
+  "default_lane_width_note": "Used only when a road has a lane count but no width tag. Result is flagged ESTIMATED - REQUIRES_REFERENCE.",
+  "road_files": [
+    "data/roads/asia_afrika_osm.geojson",
+    "data/roads/side_streets_clipped.geojson"
+  ],
+  "road_overrides_file": "data/roads/road_overrides.json",
+  "building_files": [
+    "data/buildings/asia_afrika_buildings_osm.geojson"
+  ],
+  "building_overrides_file": "data/buildings/building_overrides.json",
+  "landmark_specs_dir": "data/buildings/landmarks",
+  "prop_files": [
+    "data/props/asia_afrika_props_osm.geojson"
+  ],
+  "prop_catalog_file": "data/props/prop_catalog.json",
+  "street_furniture_file": "data/props/street_furniture.json",
+  "tree_config_file": "data/vegetation/tree_config.json",
+  "signage_file": "data/signage/signage.json",
+  "terrain": {
+    "aoi_south_west_north_east": [
+      -6.924,
+      107.6025,
+      -6.919,
+      107.6175
+    ],
+    "aoi_note": "Prototype terrain area: Asia Afrika road bbox + ~150 m. Working choice, enlarge when new areas are added.",
+    "dem_file": "data/terrain/dem_copernicus_glo30.json",
+    "dem_margin_px": 6,
+    "ground_filter_radius_px": 2,
+    "cell_size_m": 5.0,
+    "road_profile_sigma_m": 45.0,
+    "blend_distance_m": 20.0,
+    "under_road_depth_m": 0.25,
+    "road_profile_sigma_note": "45 m (was 25): the DSM-based profile was bumpy in the old town (user 2026-10-02)"
+  }
+}

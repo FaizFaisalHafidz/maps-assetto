@@ -1,0 +1,421 @@
+{
+ "_readme": [
+  "Single-storey colonial shop building on the NE corner of Jl. Asia Afrika / Jl. Braga, opposite Savoy Homann",
+  "(OSM w185228018, no name / height in OSM). Today a cafe on the Braga corner and a Circle K store along Asia Afrika.",
+  "References (visual only): user Street View screenshots '112 Jl. Asia Afrika' (heading 333) and '75 Jl. Asia Afrika'",
+  "(heading 311), 2024-05, and the KAA corner photo sphere (2021-05).",
+  "Edges (OSM ring): 0 = chamfered Braga corner (4.3 m), 1 + 2 = Asia Afrika front (10.1 + 16.1 m), 11 = Jl. Braga side (39.4 m).",
+  "Logos: official Circle K 2015 logo (Wikimedia Commons, public domain) and Starbucks 2011 roundel (English Wikipedia, non-free) downloaded with the user's OK 2026-10-02 - private map only, do not redistribute the Starbucks file.",
+  "2026-10-08 (AA detail stage 1): disabled - rebuilt with interiors / CSP lights as braga_row.json AA_SBUX_CIRCLEK (scripts/braga_row_buildings.aa_corner_front), exported with the Braga KN5."
+ ],
+ "status": "RECONSTRUCTED from user screenshots: white walls, big dark-framed shop windows, thin canopy on wrought-iron brackets, Greek-key frieze under the cornice, red tile hip roof behind a low parapet; heights ESTIMATED from the 2.5 m camera",
+ "buildings": [
+  "w185228018"
+ ],
+ "materials": {
+  "wall": "plaster_white_aged",
+  "frame": "metal_dark",
+  "glass": "shop_glass_lit",
+  "extra_1": "sign_red",
+  "extra_2": "frieze_meander",
+  "extra_3": "logo_starbucks",
+  "extra_0": "logo_circlek",
+  "gold": "sign_blue",
+  "pole": "logo_kimiafarma"
+ },
+ "weathering": {
+  "base_m": 0.9,
+  "streaks_m": 0.8,
+  "sill_streaks_m": 0.0,
+  "soot_m": 0.6,
+  "blotches_per_10m": 1.5,
+  "status": "Grey run-off under the cornice and dirty base (screenshots 2024-05)"
+ },
+ "parts": [
+  {
+   "name": "main",
+   "building_id": "w185228018",
+   "height_m": 5.6,
+   "facade": "shops",
+   "roof": {
+    "type": "hip",
+    "rise_m": 3.0,
+    "overhang_m": 0.0,
+    "top_inset_m": 4.0,
+    "status": "OBSERVED red tile roof behind the parapet (photo sphere 2021-05); shape ESTIMATED"
+   }
+  }
+ ],
+ "facades": {
+  "shops": {
+   "bearing_range": [
+    170,
+    300
+   ],
+   "plinth_m": 0.45,
+   "bay_m": 3.3,
+   "min_edge_m": 3.0,
+   "floors": [
+    {
+     "z": [
+      0.45,
+      3.3
+     ],
+     "window": {
+      "w": 2.5,
+      "h": 2.75,
+      "sill_m": 0.0,
+      "lights": 3
+     }
+    }
+   ],
+   "pilaster": {
+    "w": 0.45,
+    "d": 0.1,
+    "top_m": 4.4
+   },
+   "cornices_z": [
+    4.4,
+    5.12
+   ],
+   "cornice_depth_m": 0.2,
+   "parapet_m": 0.45,
+   "pier_ornaments": {
+    "edges": [
+     1,
+     2,
+     11
+    ],
+    "z_top_m": 3.42,
+    "rod_m": 0.85,
+    "status": "OBSERVED wrought-iron brackets under the canopy; shape simplified"
+   },
+   "features": [
+    {
+     "edge": 1,
+     "type": "image_panel",
+     "u_m": 2.525,
+     "w_m": 5.05,
+     "z0_m": 4.45,
+     "z1_m": 5.05,
+     "d_m": 0.05,
+     "slot": "extra_2"
+    },
+    {
+     "edge": 1,
+     "type": "image_panel",
+     "u_m": 7.575,
+     "w_m": 5.05,
+     "z0_m": 4.45,
+     "z1_m": 5.05,
+     "d_m": 0.05,
+     "slot": "extra_2"
+    },
+    {
+     "edge": 2,
+     "type": "image_panel",
+     "u_m": 2.683,
+     "w_m": 5.367,
+     "z0_m": 4.45,
+     "z1_m": 5.05,
+     "d_m": 0.05,
+     "slot": "extra_2"
+    },
+    {
+     "edge": 2,
+     "type": "image_panel",
+     "u_m": 8.05,
+     "w_m": 5.367,
+     "z0_m": 4.45,
+     "z1_m": 5.05,
+     "d_m": 0.05,
+     "slot": "extra_2"
+    },
+    {
+     "edge": 2,
+     "type": "image_panel",
+     "u_m": 13.417,
+     "w_m": 5.367,
+     "z0_m": 4.45,
+     "z1_m": 5.05,
+     "d_m": 0.05,
+     "slot": "extra_2"
+    },
+    {
+     "edge": 11,
+     "type": "image_panel",
+     "u_m": 2.814,
+     "w_m": 5.629,
+     "z0_m": 4.45,
+     "z1_m": 5.05,
+     "d_m": 0.05,
+     "slot": "extra_2"
+    },
+    {
+     "edge": 11,
+     "type": "image_panel",
+     "u_m": 8.443,
+     "w_m": 5.629,
+     "z0_m": 4.45,
+     "z1_m": 5.05,
+     "d_m": 0.05,
+     "slot": "extra_2"
+    },
+    {
+     "edge": 11,
+     "type": "image_panel",
+     "u_m": 14.071,
+     "w_m": 5.629,
+     "z0_m": 4.45,
+     "z1_m": 5.05,
+     "d_m": 0.05,
+     "slot": "extra_2"
+    },
+    {
+     "edge": 11,
+     "type": "image_panel",
+     "u_m": 19.7,
+     "w_m": 5.629,
+     "z0_m": 4.45,
+     "z1_m": 5.05,
+     "d_m": 0.05,
+     "slot": "extra_2"
+    },
+    {
+     "edge": 11,
+     "type": "image_panel",
+     "u_m": 25.329,
+     "w_m": 5.629,
+     "z0_m": 4.45,
+     "z1_m": 5.05,
+     "d_m": 0.05,
+     "slot": "extra_2"
+    },
+    {
+     "edge": 11,
+     "type": "image_panel",
+     "u_m": 30.957,
+     "w_m": 5.629,
+     "z0_m": 4.45,
+     "z1_m": 5.05,
+     "d_m": 0.05,
+     "slot": "extra_2"
+    },
+    {
+     "edge": 11,
+     "type": "image_panel",
+     "u_m": 36.586,
+     "w_m": 5.629,
+     "z0_m": 4.45,
+     "z1_m": 5.05,
+     "d_m": 0.05,
+     "slot": "extra_2"
+    },
+    {
+     "edge": 1,
+     "type": "box",
+     "u_m": 5.05,
+     "w_m": 10.1,
+     "z0_m": 3.45,
+     "z1_m": 3.58,
+     "d0_m": 0.0,
+     "d1_m": 1.1,
+     "slot": "frame"
+    },
+    {
+     "edge": 2,
+     "type": "box",
+     "u_m": 8.05,
+     "w_m": 16.1,
+     "z0_m": 3.45,
+     "z1_m": 3.58,
+     "d0_m": 0.0,
+     "d1_m": 1.1,
+     "slot": "frame"
+    },
+    {
+     "edge": 11,
+     "type": "box",
+     "u_m": 19.7,
+     "w_m": 39.4,
+     "z0_m": 3.45,
+     "z1_m": 3.58,
+     "d0_m": 0.0,
+     "d1_m": 1.1,
+     "slot": "frame"
+    },
+    {
+     "edge": 2,
+     "type": "box",
+     "u_m": 2.2,
+     "w_m": 3.2,
+     "z0_m": 3.66,
+     "z1_m": 4.3,
+     "d0_m": 0.0,
+     "d1_m": 0.1,
+     "slot": "extra_1"
+    },
+    {
+     "edge": 2,
+     "type": "box",
+     "u_m": 13.3,
+     "w_m": 3.2,
+     "z0_m": 3.66,
+     "z1_m": 4.3,
+     "d0_m": 0.0,
+     "d1_m": 0.1,
+     "slot": "extra_1"
+    },
+    {
+     "edge": 2,
+     "type": "box",
+     "u_m": 0.6,
+     "w_m": 0.12,
+     "z0_m": 2.2,
+     "z1_m": 3.4,
+     "d0_m": 0.15,
+     "d1_m": 1.05,
+     "slot": "extra_1"
+    },
+    {
+     "edge": 0,
+     "type": "image_panel",
+     "u_m": 2.15,
+     "w_m": 0.75,
+     "z0_m": 3.2,
+     "z1_m": 3.95,
+     "d_m": 0.06,
+     "slot": "extra_3"
+    },
+    {
+     "edge": 1,
+     "type": "image_panel",
+     "u_m": 3.0,
+     "w_m": 0.7,
+     "z0_m": 3.66,
+     "z1_m": 4.36,
+     "d_m": 0.06,
+     "slot": "extra_3"
+    },
+    {
+     "edge": 1,
+     "type": "image_panel",
+     "u_m": 7.6,
+     "w_m": 0.7,
+     "z0_m": 3.66,
+     "z1_m": 4.36,
+     "d_m": 0.06,
+     "slot": "extra_3"
+    },
+    {
+     "edge": 11,
+     "type": "image_panel",
+     "u_m": 34.0,
+     "w_m": 0.7,
+     "z0_m": 3.66,
+     "z1_m": 4.36,
+     "d_m": 0.06,
+     "slot": "extra_3"
+    },
+    {
+     "edge": 2,
+     "type": "image_panel",
+     "u_m": 2.2,
+     "w_m": 1.2,
+     "z0_m": 3.7,
+     "z1_m": 4.26,
+     "d_m": 0.105,
+     "slot": "extra_0"
+    },
+    {
+     "edge": 2,
+     "type": "image_panel",
+     "u_m": 13.3,
+     "w_m": 1.2,
+     "z0_m": 3.7,
+     "z1_m": 4.26,
+     "d_m": 0.105,
+     "slot": "extra_0"
+    },
+    {
+     "edge": 11,
+     "type": "box",
+     "u_m": 6.0,
+     "w_m": 1.7,
+     "z0_m": 3.62,
+     "z1_m": 4.38,
+     "d0_m": 0.0,
+     "d1_m": 0.12,
+     "slot": "gold",
+     "kimia": true
+    },
+    {
+     "edge": 11,
+     "type": "box",
+     "u_m": 10.5,
+     "w_m": 1.7,
+     "z0_m": 3.62,
+     "z1_m": 4.38,
+     "d0_m": 0.0,
+     "d1_m": 0.12,
+     "slot": "gold",
+     "kimia": true
+    },
+    {
+     "edge": 11,
+     "type": "image_panel",
+     "u_m": 6.0,
+     "w_m": 1.1,
+     "z0_m": 3.65,
+     "z1_m": 4.35,
+     "d_m": 0.125,
+     "slot": "pole",
+     "kimia_logo": true
+    },
+    {
+     "edge": 11,
+     "type": "image_panel",
+     "u_m": 10.5,
+     "w_m": 1.1,
+     "z0_m": 3.65,
+     "z1_m": 4.35,
+     "d_m": 0.125,
+     "slot": "pole",
+     "kimia_logo": true
+    }
+   ]
+  }
+ },
+ "letterings": [
+  {
+   "building_id": "w185228018",
+   "edge": 0,
+   "u_m": 2.15,
+   "z_m": 4.5,
+   "height_m": 0.3,
+   "width_m": 3.4,
+   "depth_m": 0.04,
+   "offset_m": 0.05,
+   "text": "STARBUCKS",
+   "material": "sign_green",
+   "status": "OBSERVED cafe name on the corner (photo sphere 2021-05); font approximated"
+  },
+  {
+   "building_id": "w185228018",
+   "edge": 0,
+   "u_m": 2.15,
+   "z_m": 4.06,
+   "height_m": 0.26,
+   "width_m": 2.0,
+   "depth_m": 0.04,
+   "offset_m": 0.05,
+   "text": "COFFEE",
+   "material": "sign_green",
+   "status": "OBSERVED (photo sphere 2021-05)"
+  }
+ ],
+ "lod": {
+  "visible_to_m": 0
+ },
+ "enabled": false
+}

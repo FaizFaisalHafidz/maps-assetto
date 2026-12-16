@@ -1,0 +1,17 @@
+{
+  "_readme": [
+    "Visibility distances per object type: [lod_in_m, lod_out_m]. 0 as lod_out_m = always visible.",
+    "Assetto Corsa hides a mesh outside [lod_in, lod_out]; the exporter (Phase 6) writes these values.",
+    "Assets with their own LOD table (e.g. data/props/lamp_asia_afrika.json) keep their own values.",
+    "Values are tuning choices, not real-world data; adjust after testing in game."
+  ],
+  "by_type": {
+    "road": [0, 0], "curb": [0, 0], "sidewalk": [0, 0], "terrain": [0, 0], "road_marking": [0, 400],
+    "landmark": [0, 0],
+    "building": {"HIGH": [0, 0], "MEDIUM": [0, 1200], "LOW": [0, 900]},
+    "street_lamp": [0, 300], "traffic_signal": [0, 400], "bus_stop_pole": [0, 150], "bus_shelter": [0, 300],
+    "bench": [0, 100], "bollard": [0, 100], "cctv": [0, 150], "sign": [0, 250]
+  },
+  "texture_memory_bytes_per_pixel": {"albedo": 0.5, "normal": 1.0, "roughness": 0.5, "mip_factor": 1.333,
+                                     "note": "estimate for DXT1 / BC5 / BC4 compression in Phase 6"}
+}

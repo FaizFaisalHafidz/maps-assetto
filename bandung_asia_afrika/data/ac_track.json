@@ -1,0 +1,278 @@
+{
+  "_readme": [
+    "Assetto Corsa track packaging (scripts/tools/export_ksedit.py writes the FBX + ksEditor persistence and the track folder).",
+    "kn5: load output/ac_export/bandung_asia_afrika.fbx in ksEditor (persistence loads with it) and save the kn5 into the track folder.",
+    "Physics: AC treats meshes named <digit><KEY>... as surfaces from data/surfaces.ini; 1WALL_* is built in (as in hw_osaka).",
+    "Spawn orientation: AC uses the dummy's local +Z as forward (checked on ks_brands_hatch AC_START_0 vs its AI line);",
+    "with the FBX axes used here that is the Blender empty's local -Y."
+  ],
+  "track_id": "bandung_asia_afrika",
+  "game_tracks_dir": "D:/SteamLibrary/steamapps/common/assettocorsa/content/tracks",
+  "physics_names": {
+    "RIVER_WALL_": "1WALL_RIVER_",
+    "PAVED_": "1PAVED_",
+    "SOLID_": "1WALL_SOLID_",
+    "ROAD_": "1ROAD_",
+    "SIDEWALK_": "1SIDEWALK_",
+    "CURB_": "1CURB_",
+    "TERRAIN_": "1PAVED_TERRAIN_"
+  },
+  "surfaces": [
+    {
+      "KEY": "ROAD",
+      "FRICTION": 0.99,
+      "WAV": "",
+      "WAV_PITCH": 0,
+      "DIRT_ADDITIVE": 0,
+      "IS_VALID_TRACK": 1,
+      "SIN_HEIGHT": 0,
+      "SIN_LENGTH": 0,
+      "VIBRATION_GAIN": 0,
+      "VIBRATION_LENGTH": 0
+    },
+    {
+      "KEY": "SIDEWALK",
+      "FRICTION": 0.95,
+      "WAV": "",
+      "WAV_PITCH": 0,
+      "DIRT_ADDITIVE": 0,
+      "IS_VALID_TRACK": 1,
+      "SIN_HEIGHT": 0.002,
+      "SIN_LENGTH": 0.4,
+      "VIBRATION_GAIN": 0.1,
+      "VIBRATION_LENGTH": 0.4
+    },
+    {
+      "KEY": "CURB",
+      "FRICTION": 0.9,
+      "WAV": "",
+      "WAV_PITCH": 0,
+      "DIRT_ADDITIVE": 0,
+      "IS_VALID_TRACK": 1,
+      "SIN_HEIGHT": 0,
+      "SIN_LENGTH": 0,
+      "VIBRATION_GAIN": 0.3,
+      "VIBRATION_LENGTH": 0.6
+    },
+    {
+      "KEY": "PAVED",
+      "FRICTION": 0.95,
+      "WAV": "",
+      "WAV_PITCH": 0,
+      "DIRT_ADDITIVE": 0,
+      "IS_VALID_TRACK": 1,
+      "SIN_HEIGHT": 0.002,
+      "SIN_LENGTH": 0.4,
+      "VIBRATION_GAIN": 0.1,
+      "VIBRATION_LENGTH": 0.4
+    },
+    {
+      "KEY": "GRASS",
+      "FRICTION": 0.6,
+      "WAV": "grass.wav",
+      "WAV_PITCH": 0,
+      "DIRT_ADDITIVE": 1,
+      "IS_VALID_TRACK": 0,
+      "SIN_HEIGHT": 0.03,
+      "SIN_LENGTH": 0.5,
+      "VIBRATION_GAIN": 0.2,
+      "VIBRATION_LENGTH": 0.6
+    }
+  ],
+  "walls": {
+    "height_m": 8.0,
+    "skip_buildings": [
+      "w1160536547"
+    ],
+    "max_vertices": 30000,
+    "status": "invisible collision prisms on the OSM footprints of built buildings (JPO skipped: it spans the road)"
+  },
+  "spawn": {
+    "road_id": "OSM_1232501589",
+    "start_s_m": 70.0,
+    "grid_count": 4,
+    "grid_spacing_m": 8.0,
+    "grid_lateral_m": 1.8,
+    "hotlap_s_m": 25.0,
+    "timing_s_m": [
+      95.0
+    ],
+    "timing_half_width_m": 5.5,
+    "status": "east end of Jl. Asia Afrika, facing the one-way traffic direction (west)"
+  },
+  "pit": {
+    "name": "1PAVED_SAVOY_FORECOURT",
+    "building_id": "w166968563",
+    "edge": 3,
+    "u_range_m": [
+      2.0,
+      46.0
+    ],
+    "inner_offset_m": 4.5,
+    "outer_margin_m": 2.2,
+    "boxes": 6,
+    "material": "sidewalk_andesite",
+    "status": "user request 2026-10-02: pit boxes in the Savoy Homann forecourt; paved pad between the cypress row and the south sidewalk, cars face west"
+  },
+  "csp_trees": {
+    "enabled": true,
+    "models_dir": "D:/SteamLibrary/steamapps/common/assettocorsa/content/tracks/perum/extension/trees",
+    "models_note": "tree models copied from the user's installed 'perum' track for LOCAL testing only - not ours to redistribute",
+    "models": {
+      "shade_round": [
+        "GenericV1.bin",
+        "SycamoreV4.bin"
+      ],
+      "shade_spreading": [
+        "Oak_2.bin"
+      ],
+      "tall_slender": [
+        "populus4.bin"
+      ],
+      "cypress": [
+        "Spruce_1.bin"
+      ],
+      "palm": [
+        "Palm_1.bin"
+      ]
+    },
+    "model_height_m": 12.0,
+    "size_range": [
+      0.25,
+      1.8
+    ]
+  },
+  "ext": {
+    "lit_mult": 0.8,
+    "puddles": [
+      "MAT_asphalt",
+      "MAT_sidewalk_andesite",
+      "MAT_driveway_pavers",
+      "MAT_concrete",
+      "MAT_bike_lane_green",
+      "MAT_terrain"
+    ],
+    "soaking": [
+      "MAT_wall_plaster_1",
+      "MAT_wall_plaster_2",
+      "MAT_wall_plaster_3",
+      "MAT_wall_plaster_4",
+      "MAT_facade_plaster",
+      "MAT_plaster_white_aged",
+      "MAT_plaster_cream_aged",
+      "MAT_plaster_grey",
+      "MAT_sandstone_tan",
+      "MAT_stone_blocks_light",
+      "MAT_roof_tile_red",
+      "MAT_roof_grey_slate",
+      "MAT_roof_flat",
+      "MAT_roof_dark_grey",
+      "MAT_curb_painted",
+      "MAT_bark",
+      "MAT_stone_rough",
+      "MAT_wood_slats",
+      "MAT_minaret_panels",
+      "MAT_mural_bandoeng"
+    ],
+    "smooth": [
+      "MAT_window_glass",
+      "MAT_granite_dark",
+      "MAT_granite_brown",
+      "MAT_lettering_chrome",
+      "MAT_glass_curtain_blue",
+      "MAT_pole_metal",
+      "MAT_metal_lamp_paint",
+      "MAT_metal_dark",
+      "MAT_planter_black"
+    ],
+    "rough": [
+      "MAT_soil_mulch"
+    ],
+    "lines": [
+      "MAT_road_paint_white"
+    ],
+    "grass": [],
+    "bounce": [
+      "MAT_asphalt",
+      "MAT_sidewalk_andesite"
+    ],
+    "water": [
+      "MAT_river_water"
+    ],
+    "night_emissive": [
+      {
+        "materials": [
+          "MAT_lamp_glass",
+          "MAT_lantern_glass_warm"
+        ],
+        "value": "255, 214, 160, 0.7",
+        "visibility": 8,
+        "note": " | 2026-10-04 user: night too bright, toned down"
+      },
+      {
+        "materials": [
+          "MAT_window_lit_warm"
+        ],
+        "value": "205, 150, 80, 0.12",
+        "visibility": 8,
+        "note": " | 2026-10-04 user: night too bright, toned down"
+      },
+      {
+        "materials": [
+          "MAT_shop_glass_lit"
+        ],
+        "value": "255, 240, 215, 0.18",
+        "visibility": 8,
+        "note": " | 2026-10-04 user: night too bright, toned down"
+      },
+      {
+        "materials": [
+          "MAT_gold"
+        ],
+        "value": "255, 186, 90, 0.25",
+        "visibility": 8
+      }
+    ],
+    "lights": {
+      "lamp": {
+        "color": "1, 0.86, 0.66, 6.5",
+        "range": 30,
+        "fade_at": 300,
+        "offset_z": -0.3,
+        "note": "one light per double-arm lamp (both globes), so a bit stronger / wider than per globe | 2026-10-09 user: Braga / AA night still dark -> 4.2 / 22 m to 6.5 / 30 m"
+      },
+      "lantern": {
+        "color": "1, 0.8, 0.55, 1.5",
+        "range": 7,
+        "fade_at": 150
+      }
+    },
+    "status": "CSP settings modelled on the user's installed track 'perum' and the CSP common templates; values are tuning choices",
+    "rgb_cycle": {
+      "name": "BAM_RGB_{k}",
+      "count": 5,
+      "period_s": 15.0,
+      "first_index": 40,
+      "fade": 0.04,
+      "status": "CSP condition per colour: night (sun angle) x synced flashing LUT pulse; pattern from extension/config/tracks/common/conditions_blm.ini (RBGYW / NIGHT_FLICK)"
+    },
+    "dim_note": "2026-10-02 user: night too bright vs 'perum' -> emissive multipliers cut to perum's range (0.1-1.2), LIT_MULT 0.8, lamp lights 6 -> 3.5"
+  },
+  "ui": {
+    "name": "Bandung - Jalan Asia Afrika",
+    "country": "Indonesia",
+    "city": "Bandung",
+    "description": "Jalan Asia Afrika, Bandung: Gedung Merdeka, Savoy Homann, Warenhuis De Vries, Gedung PLN, JPO and Masjid Raya Bandung. Reconstructed from OpenStreetMap, Copernicus DEM, Street View references and user photos. Work in progress.",
+    "tags": [
+      "city",
+      "street",
+      "Indonesia",
+      "Bandung",
+      "point to point"
+    ],
+    "run": "point to point (one-way, east to west)",
+    "author": "Bandung AC map project",
+    "version": "0.1",
+    "year": 2026
+  }
+}

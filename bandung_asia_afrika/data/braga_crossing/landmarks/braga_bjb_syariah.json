@@ -1,0 +1,434 @@
+{
+ "_readme": [
+  "bank bjb syariah, OSM w513325729. sv2024_bjbsyariah_facade: white two-storey colonial block, symmetric front with",
+  "two porticos (columns below, balcony + flat roof above), small red caps on the pilasters at the floor line,",
+  "cornice with a toothed parapet, two louvred roof blocks flanking the red roof sign. Portico positions from the",
+  "camera geometry (left u 12.4-19.1, right u 26-37.5 along the front edge)."
+ ],
+ "status": "RECONSTRUCTED from one photo; heights ESTIMATED (4.2 m storeys)",
+ "buildings": [
+  "w513325729"
+ ],
+ "materials": {
+  "wall": "plaster_white_aged",
+  "frame": "window_frame_white",
+  "glass": "window_glass",
+  "plinth": "plaster_grey",
+  "extra_1": "barrier_paint_red",
+  "extra_3": "window_lit_warm"
+ },
+ "weathering": {
+  "base_m": 0.8,
+  "streaks_m": 0.9,
+  "sill_streaks_m": 0.5,
+  "soot_m": 0.6,
+  "blotches_per_10m": 1.0
+ },
+ "lit_windows": {
+  "fraction": 0.2,
+  "slot": "extra_3",
+  "min_z_m": 3.0,
+  "status": "ESTIMATED: some offices lit at night (deterministic choice)"
+ },
+ "parts": [
+  {
+   "name": "MAIN",
+   "building_id": "w513325729",
+   "height_m": 9.4,
+   "facade": "bjbs_main"
+  },
+  {
+   "name": "ROOF_BLOCK_S",
+   "building_id": "w513325729",
+   "rect": {
+    "center": [
+     -29.5,
+     693.5
+    ],
+    "size": [
+     3.2,
+     3.0
+    ],
+    "align_to_edge": 5
+   },
+   "base_m": 9.4,
+   "height_m": 12.6,
+   "facade": "bjbs_louvre",
+   "weathering": false
+  },
+  {
+   "name": "ROOF_BLOCK_N",
+   "building_id": "w513325729",
+   "rect": {
+    "center": [
+     -29.5,
+     704.5
+    ],
+    "size": [
+     3.2,
+     3.0
+    ],
+    "align_to_edge": 5
+   },
+   "base_m": 9.4,
+   "height_m": 12.6,
+   "facade": "bjbs_louvre",
+   "weathering": false
+  }
+ ],
+ "facades": {
+  "bjbs_main": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.6,
+   "bay_m": 3.5,
+   "min_edge_m": 3.0,
+   "pilaster": {
+    "w": 0.45,
+    "d": 0.18
+   },
+   "floors": [
+    {
+     "z": [
+      0.6,
+      4.2
+     ],
+     "window": {
+      "w": 1.5,
+      "h": 2.4,
+      "sill_m": 0.7,
+      "lights": 2
+     }
+    },
+    {
+     "z": [
+      4.2,
+      8.4
+     ],
+     "window": {
+      "w": 1.5,
+      "h": 2.6,
+      "sill_m": 0.8,
+      "lights": 2
+     }
+    }
+   ],
+   "bay_centers": {
+    "5": [
+     1.77,
+     5.3,
+     8.83,
+     12.36,
+     15.89,
+     19.42,
+     22.95,
+     26.48,
+     30.01,
+     33.54,
+     37.07,
+     40.6,
+     44.13
+    ]
+   },
+   "cornices_z": [
+    4.0,
+    8.6
+   ],
+   "cornice_depth_m": 0.35,
+   "parapet_m": 1.0,
+   "crenel_m": 0.25,
+   "features": [
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 15.8,
+     "w_m": 6.6,
+     "z0_m": 3.9,
+     "z1_m": 4.3,
+     "d0_m": 0.0,
+     "d1_m": 2.8
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 15.8,
+     "w_m": 7.0,
+     "z0_m": 7.6,
+     "z1_m": 7.95,
+     "d0_m": 0.0,
+     "d1_m": 2.1999999999999997
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 15.8,
+     "w_m": 6.6,
+     "z0_m": 4.3,
+     "z1_m": 5.3,
+     "d0_m": 2.6799999999999997,
+     "d1_m": 2.8
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 12.8,
+     "w_m": 0.45,
+     "z0_m": 0.6,
+     "z1_m": 3.9,
+     "d0_m": 2.25,
+     "d1_m": 2.6999999999999997
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 12.8,
+     "w_m": 0.35,
+     "z0_m": 5.3,
+     "z1_m": 7.6,
+     "d0_m": 1.8499999999999999,
+     "d1_m": 2.1999999999999997
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 18.8,
+     "w_m": 0.45,
+     "z0_m": 0.6,
+     "z1_m": 3.9,
+     "d0_m": 2.25,
+     "d1_m": 2.6999999999999997
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 18.8,
+     "w_m": 0.35,
+     "z0_m": 5.3,
+     "z1_m": 7.6,
+     "d0_m": 1.8499999999999999,
+     "d1_m": 2.1999999999999997
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 31.8,
+     "w_m": 11.0,
+     "z0_m": 3.9,
+     "z1_m": 4.3,
+     "d0_m": 0.0,
+     "d1_m": 3.0
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 31.8,
+     "w_m": 11.4,
+     "z0_m": 7.6,
+     "z1_m": 7.95,
+     "d0_m": 0.0,
+     "d1_m": 2.4
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 31.8,
+     "w_m": 11.0,
+     "z0_m": 4.3,
+     "z1_m": 5.3,
+     "d0_m": 2.88,
+     "d1_m": 3.0
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 26.6,
+     "w_m": 0.45,
+     "z0_m": 0.6,
+     "z1_m": 3.9,
+     "d0_m": 2.45,
+     "d1_m": 2.9
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 26.6,
+     "w_m": 0.35,
+     "z0_m": 5.3,
+     "z1_m": 7.6,
+     "d0_m": 2.05,
+     "d1_m": 2.4
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 37.0,
+     "w_m": 0.45,
+     "z0_m": 0.6,
+     "z1_m": 3.9,
+     "d0_m": 2.45,
+     "d1_m": 2.9
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 37.0,
+     "w_m": 0.35,
+     "z0_m": 5.3,
+     "z1_m": 7.6,
+     "d0_m": 2.05,
+     "d1_m": 2.4
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 3.53,
+     "w_m": 0.35,
+     "z0_m": 3.95,
+     "z1_m": 4.35,
+     "d0_m": 0.2,
+     "d1_m": 0.45,
+     "slot": "extra_1"
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 7.06,
+     "w_m": 0.35,
+     "z0_m": 3.95,
+     "z1_m": 4.35,
+     "d0_m": 0.2,
+     "d1_m": 0.45,
+     "slot": "extra_1"
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 10.59,
+     "w_m": 0.35,
+     "z0_m": 3.95,
+     "z1_m": 4.35,
+     "d0_m": 0.2,
+     "d1_m": 0.45,
+     "slot": "extra_1"
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 14.12,
+     "w_m": 0.35,
+     "z0_m": 3.95,
+     "z1_m": 4.35,
+     "d0_m": 0.2,
+     "d1_m": 0.45,
+     "slot": "extra_1"
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 17.65,
+     "w_m": 0.35,
+     "z0_m": 3.95,
+     "z1_m": 4.35,
+     "d0_m": 0.2,
+     "d1_m": 0.45,
+     "slot": "extra_1"
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 21.18,
+     "w_m": 0.35,
+     "z0_m": 3.95,
+     "z1_m": 4.35,
+     "d0_m": 0.2,
+     "d1_m": 0.45,
+     "slot": "extra_1"
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 24.72,
+     "w_m": 0.35,
+     "z0_m": 3.95,
+     "z1_m": 4.35,
+     "d0_m": 0.2,
+     "d1_m": 0.45,
+     "slot": "extra_1"
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 28.25,
+     "w_m": 0.35,
+     "z0_m": 3.95,
+     "z1_m": 4.35,
+     "d0_m": 0.2,
+     "d1_m": 0.45,
+     "slot": "extra_1"
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 31.78,
+     "w_m": 0.35,
+     "z0_m": 3.95,
+     "z1_m": 4.35,
+     "d0_m": 0.2,
+     "d1_m": 0.45,
+     "slot": "extra_1"
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 35.31,
+     "w_m": 0.35,
+     "z0_m": 3.95,
+     "z1_m": 4.35,
+     "d0_m": 0.2,
+     "d1_m": 0.45,
+     "slot": "extra_1"
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 38.84,
+     "w_m": 0.35,
+     "z0_m": 3.95,
+     "z1_m": 4.35,
+     "d0_m": 0.2,
+     "d1_m": 0.45,
+     "slot": "extra_1"
+    },
+    {
+     "edge": 5,
+     "type": "box",
+     "u_m": 42.37,
+     "w_m": 0.35,
+     "z0_m": 3.95,
+     "z1_m": 4.35,
+     "d0_m": 0.2,
+     "d1_m": 0.45,
+     "slot": "extra_1"
+    }
+   ]
+  },
+  "bjbs_louvre": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.0,
+   "bay_m": 99,
+   "min_edge_m": 2.0,
+   "floors": [],
+   "pilaster": null,
+   "bands_every_m": 0.3,
+   "band_height_m": 0.08,
+   "band_material": "frame",
+   "band_margin_m": 0.1,
+   "parapet_m": 0.2
+  }
+ }
+}

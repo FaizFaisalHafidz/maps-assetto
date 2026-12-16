@@ -1,0 +1,13 @@
+{
+ "_readme": [
+  "AA detail stage 3 (2026-10-08): these OSM footprints on the south side between De Vries and the alun-alun are rebuilt by the Braga pipeline (braga_row.json AA_S_*). enabled=false -> build_map builds nothing here."
+ ],
+ "enabled": false,
+ "buildings": [
+  "w166968560",
+  "w1293542350",
+  "w166968564",
+  "w514119478",
+  "w514119480"
+ ]
+}

@@ -1,0 +1,291 @@
+{
+ "_readme": [
+  "Buildings / boards facing the SPBU Naripan x Tamblong (user 2026-10-04: 'buatkan bangunan yang ada di depan pom').",
+  "Built by build_braga_crossing.py (section NARIPAN FRONT) on the Asia Afrika ground (aa_ground_naripan.json).",
+  "tamblong_row: east side of Jl. Tamblong north of Naripan, south -> north. Each = MODELLED shophouse (style: hooded / balcony / roofed / green_ribbon) from the user's straight-on photos, worn materials + grime decals, lit windows.",
+  "user's Street View screenshots (sv2024_tamblong36b / 36a / 38). y = local north range, h = height (ESTIMATED from the photos).",
+  "The bodies enclose the AA map's generic box of w513238301 (8 m), so no AA rebuild is needed.",
+  "hotel: Hotel New Naripan (OSM w421572123, AA box 8 m) covered by a taller white facade body 0.25 m outside the footprint.",
+  "out_m: facade stands that far forward of the row line. A / B need it: the AA box w513238301 pokes 0.5-0.7 m out of the row line at y 106-118 (probed 2026-10-05)."
+ ],
+ "tamblong_row": [
+  {
+   "name": "TAMBLONG_A_CORNER",
+   "y": [
+    108.0,
+    111.5
+   ],
+   "h": 14.0,
+   "depth": 13.0,
+   "style": "hooded_stained",
+   "wall": "plaster_stained_white",
+   "accent": "plaster_stained_tan",
+   "shutter": "shutter_grey",
+   "windows": 1,
+   "lit_pct": 35,
+   "out_m": 0.0,
+   "note_1994": "2026-10-10 stage 3: 4-storey abandoned corner (SV 2024 x356 / x366): jalousie louvres, spray murals, green warteg front, boarded doors; depth 3 m: the Naripan face + body behind are NRP_CORNER_A_SIDE (the skewed side wall stood in front of it)"
+  },
+  {
+   "name": "TAMBLONG_B_GREY",
+   "y": [
+    111.5,
+    119.5
+   ],
+   "h": 12.5,
+   "depth": 14.0,
+   "style": "hooded_dark",
+   "wall": "plaster_dark_grey",
+   "accent": "plaster_dark_grey",
+   "shutter": "shutter_grey",
+   "windows": 3,
+   "lit_pct": 35,
+   "out_m": 0.0
+  },
+  {
+   "name": "TAMBLONG_C_STAINED",
+   "y": [
+    119.5,
+    126.5
+   ],
+   "h": 12.0,
+   "depth": 14.0,
+   "style": "hooded_stained",
+   "wall": "plaster_stained_white",
+   "accent": "plaster_stained_tan",
+   "shutter": "shutter_brown",
+   "windows": 3,
+   "lit_pct": 35
+  },
+  {
+   "name": "TAMBLONG_D_BALCONY",
+   "y": [
+    126.5,
+    133.5
+   ],
+   "h": 12.0,
+   "depth": 14.0,
+   "style": "balcony",
+   "wall": "concrete_stained",
+   "accent": "concrete_stained",
+   "shutter": "shutter_grey",
+   "windows": 2,
+   "lit_pct": 35
+  },
+  {
+   "name": "TAMBLONG_E_ROOFED",
+   "y": [
+    133.5,
+    139.5
+   ],
+   "h": 10.5,
+   "depth": 14.0,
+   "style": "roofed",
+   "wall": "plaster_white_aged",
+   "accent": "plaster_white_aged",
+   "shutter": "shutter_navy",
+   "windows": 3,
+   "lit_pct": 35,
+   "roof": "tin_roof_brown"
+  },
+  {
+   "name": "TAMBLONG_F_ASKRIDA",
+   "y": [
+    139.5,
+    148.5
+   ],
+   "h": 15.5,
+   "depth": 14.0,
+   "style": "green_ribbon",
+   "wall": "plaster_green_aged",
+   "accent": "plaster_green_light",
+   "shutter": "shutter_grey",
+   "windows": 2,
+   "lit_pct": 35
+  }
+ ],
+ "hotel": {
+  "osm_way": "421572123",
+  "grow_m": 0.25,
+  "height": 11.2,
+  "hedge": {
+   "x": [
+    298.0,
+    342.0
+   ],
+   "depth": 0.7,
+   "h": 1.0,
+   "wall_h": 0.45
+  },
+  "source": "sv2024_naripan31.webp: white 3-storey block, ribbon windows, deep flat roof overhang, hedge + low white wall"
+ },
+ "boards": [
+  {
+   "name": "BILLBOARD_LA_ICE",
+   "xy": [
+    362.0,
+    86.0
+   ],
+   "facing": [
+    0.1,
+    1.0
+   ],
+   "material": "braga_bb_la",
+   "width": 3.4,
+   "height": 4.8,
+   "z_bottom": 5.4,
+   "post_height": 10.4,
+   "source": "sv2024_tamblong3_ss.webp ('LIVE LIFE TO THE COOLEST', SE corner)"
+  },
+  {
+   "name": "BILLBOARD_WEDDING",
+   "xy": [
+    336.0,
+    92.4
+   ],
+   "facing": [
+    0.15,
+    1.0
+   ],
+   "material": "braga_bb_wedding",
+   "width": 5.6,
+   "height": 2.2,
+   "z_bottom": 1.2,
+   "post_height": 3.4,
+   "source": "sv2024_naripan31.webp (wedding billboard at Hotel New Naripan corner)"
+  },
+  {
+   "name": "BILLBOARD_SPACE",
+   "material": "braga_bb_space",
+   "width": 10.0,
+   "height": 3.6,
+   "z_bottom": 6.6,
+   "post_height": 10.4,
+   "source": "sv2024_naripan31.webp + user SV 2026-10-05: gantry over Naripan, one post on each sidewalk (kerbs probed at x 290)",
+   "posts": [
+    [
+     289.6,
+     102.1
+    ],
+    [
+     291.8,
+     113.6
+    ]
+   ]
+  }
+ ],
+ "trees": [
+  {
+   "xy": [
+    339.5,
+    91.0
+   ],
+   "preset": "palm",
+   "height": 10.0
+  }
+ ],
+ "tamblong_wiring": {
+  "poles_y": [
+   [
+    106.0,
+    "transformer"
+   ],
+   [
+    121.0,
+    "steel"
+   ],
+   [
+    137.0,
+    "concrete"
+   ],
+   [
+    152.0,
+    "steel"
+   ],
+   [
+    170.0,
+    "telecom"
+   ],
+   [
+    190.0,
+    "steel"
+   ]
+  ],
+  "kerb_offset_m": 0.45,
+  "bundle_wires": [
+   12,
+   22
+  ],
+  "source": "user screenshots 36 / 38 Jl. Tamblong: dense wires in front of the row, rusty steel poles"
+ },
+ "corner_arc": {
+  "naripan_lot": "NRP_CORNER_A_SIDE",
+  "h": 14.0,
+  "wall": "plaster_stained_white",
+  "segments": 9,
+  "note": "2026-10-10 user: rounded NE corner, building behind the walk; TAMBLONG_A starts at y 108, out_m 0 (AA box w513238301 dropped)"
+ },
+ "signals": [
+  {
+   "name": "TAMBLONG_NE",
+   "xy": [
+    364.5,
+    104.0
+   ],
+   "arm_deg": -100.6,
+   "face": 1,
+   "arm_m": 4.5
+  },
+  {
+   "name": "TAMBLONG_SW",
+   "xy": [
+    348.5,
+    87.5
+   ],
+   "arm_deg": 79.4,
+   "face": 1,
+   "arm_m": 4.5
+  },
+  {
+   "name": "TAMBLONG_NW",
+   "xy": [
+    347.5,
+    106.0
+   ],
+   "arm_deg": -10.6,
+   "face": 1,
+   "arm_m": 4.0
+  },
+  {
+   "name": "TAMBLONG_SE",
+   "xy": [
+    363.5,
+    86.5
+   ],
+   "arm_deg": 169.4,
+   "face": 1,
+   "arm_m": 4.0
+  },
+  {
+   "name": "SAAD_NE",
+   "xy": [
+    548.0,
+    66.5
+   ],
+   "arm_deg": -100.6,
+   "face": 1,
+   "arm_m": 4.5
+  },
+  {
+   "name": "SAAD_SW",
+   "xy": [
+    519.0,
+    57.5
+   ],
+   "arm_deg": 79.4,
+   "face": 1,
+   "arm_m": 4.5
+  }
+ ],
+ "signals_note": "in-game 2026-10-10 'kurang tiang lampu merah'; positions ESTIMATED at the walk corners, check in game"
+}

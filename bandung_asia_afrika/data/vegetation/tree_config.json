@@ -1,0 +1,245 @@
+{
+  "_readme": [
+    "Tree placement + procedural tree presets (scripts/tree_generator.py).",
+    "Positions: data/vegetation/trees_detected.geojson - crowns detected in Esri World Imagery z19 (visual analysis only,",
+    "scripts/tools/detect_trees_from_imagery.py; the imagery is not used for any texture). OSM has no natural=tree in the area.",
+    "Species are UNKNOWN: presets are generic shapes matched to what Street View / the user's photos show (rounded shade trees",
+    "along the sidewalks, tall slender trees round Alun-alun, columnar cypress-like trees in the Savoy Homann forecourt).",
+    "Heights come from crown radius (height_model = [a, b] -> a * r + b), ESTIMATED."
+  ],
+  "detections_file": "data/vegetation/trees_detected.geojson",
+  "max_road_distance_m": 22.0,
+  "min_crown_radius_m": 2.7,
+  "filter_status": "user 2026-10-02: fewer trees, only what stands along the street today (crowns within 22 m of the road centreline; small fragments dropped)",
+  "thin": {
+    "small_m": 2.7,
+    "overlap": 0.9,
+    "min_gap_m": 1.5
+  },
+  "carriageway_nudge_m": 1.5,
+  "variants": 3,
+  "lod": {
+    "LOD0": {
+      "visible_to_m": 90
+    },
+    "LOD1": {
+      "visible_from_m": 90,
+      "visible_to_m": 320
+    },
+    "LOD2": {
+      "visible_from_m": 320,
+      "visible_to_m": 1500
+    }
+  },
+  "presets": {
+    "shade_round": {
+      "name": "shade_round",
+      "ref_height_m": 12.0,
+      "ref_crown_radius_m": 4.5,
+      "trunk_ratio": 0.33,
+      "trunk_radius_m": 0.24,
+      "branches": 6,
+      "cards": 70,
+      "card_m": 2.4,
+      "shell_min": 0.5,
+      "lean_m": 0.35,
+      "height_model": [
+        1.7,
+        4.0
+      ],
+      "height_range_m": [
+        5.0,
+        20.0
+      ],
+      "bark_material": "bark",
+      "leaf_material": "tree_leaves",
+      "status": "GENERIC rounded shade tree (sidewalk / courtyard trees in Street View); species UNKNOWN"
+    },
+    "shade_spreading": {
+      "name": "shade_spreading",
+      "ref_height_m": 15.0,
+      "ref_crown_radius_m": 7.0,
+      "trunk_ratio": 0.42,
+      "trunk_radius_m": 0.4,
+      "branches": 7,
+      "cards": 110,
+      "card_m": 3.0,
+      "shell_min": 0.55,
+      "lean_m": 0.4,
+      "height_model": [
+        1.4,
+        5.5
+      ],
+      "height_range_m": [
+        10.0,
+        22.0
+      ],
+      "bark_material": "bark",
+      "leaf_material": "tree_leaves",
+      "status": "GENERIC large spreading shade tree (big crowns >= 5.5 m radius, e.g. the tree in the user's photo left of Gedung PLN)"
+    },
+    "tall_slender": {
+      "name": "tall_slender",
+      "ref_height_m": 18.0,
+      "ref_crown_radius_m": 3.5,
+      "trunk_ratio": 0.45,
+      "trunk_radius_m": 0.26,
+      "branches": 5,
+      "cards": 70,
+      "card_m": 2.2,
+      "shell_min": 0.45,
+      "lean_m": 0.6,
+      "leader_m": 3.0,
+      "height_model": [
+        2.6,
+        8.0
+      ],
+      "height_range_m": [
+        10.0,
+        24.0
+      ],
+      "bark_material": "bark",
+      "leaf_material": "tree_leaves",
+      "status": "GENERIC tall slender trees with narrow crowns round Alun-alun (Street View pano JAaJovL-mDrmCcUHfT5HIA)"
+    },
+    "palm": {
+      "name": "palm",
+      "ref_height_m": 14.0,
+      "ref_crown_radius_m": 3.0,
+      "trunk_ratio": 0.82,
+      "trunk_radius_m": 0.2,
+      "branches": 0,
+      "cards": 28,
+      "card_m": 2.8,
+      "card_aspect": 0.6,
+      "shell_min": 0.6,
+      "lean_m": 0.4,
+      "leader_m": 0.5,
+      "height_model": [
+        2.0,
+        7.0
+      ],
+      "height_range_m": [
+        9.0,
+        18.0
+      ],
+      "bark_material": "bark",
+      "leaf_material": "tree_leaves",
+      "status": "OBSERVED tall palms along the north side of Jl. Asia Afrika (Street View panos yanQHWFvpc-pX2xGSVzPyw, Cxnqn5kfR0aup-mLTVQKNw); species UNKNOWN; rough card model, CSP uses Palm_1"
+    },
+    "cypress": {
+      "name": "cypress",
+      "ref_height_m": 8.0,
+      "ref_crown_radius_m": 0.9,
+      "trunk_ratio": 0.08,
+      "trunk_radius_m": 0.1,
+      "branches": 0,
+      "cards": 46,
+      "card_m": 1.1,
+      "card_aspect": 1.4,
+      "shell_min": 0.35,
+      "lean_m": 0.05,
+      "height_model": [
+        0.0,
+        8.0
+      ],
+      "height_range_m": [
+        3.5,
+        10.0
+      ],
+      "bark_material": "bark",
+      "leaf_material": "tree_leaves_dark",
+      "status": "OBSERVED small columnar cypress behind the Savoy Homann hedge (user screenshots 75 / 77 Jl. Asia Afrika 2024-05)"
+    }
+  },
+  "default_preset": "shade_round",
+  "large_preset": {
+    "min_crown_radius_m": 5.5,
+    "preset": "shade_spreading"
+  },
+  "side_zones": [
+    {
+      "name": "Asia Afrika north side palms",
+      "road_id": "OSM_1232501589",
+      "side": "R",
+      "x_range": [
+        150.0,
+        770.0
+      ],
+      "max_crown_radius_m": 3.6,
+      "preset": "palm",
+      "status": "Street View 2024: the north side between Jl. Braga and the east end is lined with palms"
+    }
+  ],
+  "zones": [
+    {
+      "name": "Alun-alun tree ring",
+      "box_xy": [
+        -252.0,
+        -130.0,
+        -150.0,
+        -32.0
+      ],
+      "preset": "tall_slender",
+      "status": "zone from the imagery: ring of tall trees round Alun-alun"
+    },
+    {
+      "name": "Alun-alun central lawn (artificial turf)",
+      "box_xy": [
+        -240.0,
+        -106.0,
+        -187.0,
+        -57.0
+      ],
+      "drop": true,
+      "status": "dark artificial turf is mis-detected as canopy; no trees inside"
+    },
+    {
+      "name": "Savoy Homann forecourt (paved, only the small cypress rows)",
+      "box_xy": [
+        100.0,
+        -88.0,
+        192.0,
+        -59.0
+      ],
+      "drop": true,
+      "status": "user 2026-10-02: forecourt is paved, trees there are small cypress, not big shade trees; includes the south sidewalk in front of it (no sidewalk trees there in screenshots 75 / 77 Jl. Asia Afrika)"
+    },
+    {
+      "name": "SPBU Pertamina Naripan x Tamblong (paved lot)",
+      "box_xy": [
+        303.0,
+        109.0,
+        348.0,
+        140.0
+      ],
+      "drop": true,
+      "status": "2026-10-04: lot is paved (canopy, pumps); small trees only along the Naripan wall, built with the SPBU model"
+    },
+    {
+      "name": "cafe1994_driveway",
+      "box_xy": [
+        562.0,
+        57.0,
+        582.5,
+        64.5
+      ],
+      "drop": true,
+      "note": "user 2026-10-10: no tree in the 1994 Coffee driveway (sidewalk cut, cars drive in)"
+    }
+  ],
+  "rows": [],
+  "rows_note": "Savoy Homann cypress now come from data/props/forecourts.json (small cypress behind the hedge, user 2026-10-02).",
+  "tree_overrides": {
+    "T0360": {
+      "xy": [
+        -106.8,
+        -40.2
+      ],
+      "preset": "shade_round",
+      "height_m": 7.5,
+      "crown_radius_m": 4.3,
+      "status": "user 2026-10-02 + photo 46: low bushy tree just east of the JPO stands BEHIND the south sidewalk (construction lot) and only hangs over it; trunk position ESTIMATED"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "asia_afrika_buildings",
+  "description": "Phase 3: OSM building footprints inside the terrain area (project.json terrain.aoi).",
+  "bbox_south_west_north_east": [-6.9240, 107.6025, -6.9190, 107.6175],
+  "output_geojson": "data/buildings/asia_afrika_buildings_osm.geojson"
+}

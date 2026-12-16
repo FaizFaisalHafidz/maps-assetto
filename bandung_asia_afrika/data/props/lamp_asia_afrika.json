@@ -1,0 +1,46 @@
+{
+  "_readme": [
+    "Decorative double-arm street lamp of Jl. Asia Afrika, reconstructed from street-level references.",
+    "Local frame: origin at the base on the sidewalk, +Y = towards the road (main arm), -Y = towards the buildings.",
+    "All sizes are ESTIMATED from Street View (scale: Nissan X-Trail, height 1.70 m, beside the north lamp).",
+    "Replace with measured values or a photogrammetry scan when available."
+  ],
+  "references": [
+    "Street View 2024-05 at 77 Jl. Asia Afrika (data/references/street_level/references.json SV_202405_AA77)",
+    "Street View 2024-05 at 112 Jl. Asia Afrika, screenshot supplied by the user 2026-10-02"
+  ],
+  "observed": [
+    "dark painted cast-iron pole: thicker lower shaft, slimmer upper shaft, decorative rings between sections",
+    "large shepherd's-crook main arm towards the road with wrought-iron scrollwork inside the curve",
+    "white globe lantern with a metal cap hanging from the end of each arm",
+    "smaller, lower second arm with a globe towards the sidewalk / buildings",
+    "seated animal sculpture on top of the pole"
+  ],
+  "applies_to_roads": ["OSM_1232501589"],
+  "applies_note": "Style observed at s ~620-700; assumed for all lamps on the Jl. Asia Afrika sidewalks - REQUIRES_REFERENCE elsewhere.",
+  "pole_profile_r_z": [
+    [0.22, 0.00], [0.22, 0.12], [0.18, 0.16], [0.155, 0.22], [0.15, 0.55], [0.175, 0.60], [0.175, 0.66],
+    [0.13, 0.70], [0.11, 0.76], [0.10, 1.40], [0.095, 2.18], [0.13, 2.20], [0.13, 2.28], [0.09, 2.32],
+    [0.078, 2.40], [0.072, 3.28], [0.095, 3.30], [0.095, 3.36], [0.07, 3.40], [0.066, 4.40],
+    [0.10, 4.42], [0.10, 4.50], [0.075, 4.54], [0.09, 4.62], [0.06, 4.70], [0.11, 4.72], [0.11, 4.76]
+  ],
+  "main_arm": {"attach_z": 4.45, "rise_m": 0.35, "reach_m": 1.70, "tube_radius_m": 0.035,
+               "band_width_m": 0.20, "inner_tube_radius_m": 0.02, "scrolls": 10, "scroll_radius_m": 0.075,
+               "scroll_turns": 1.4, "scroll_tube_radius_m": 0.011},
+  "second_arm": {"attach_z": 3.85, "rise_m": 0.12, "reach_m": 0.90, "tube_radius_m": 0.028,
+                 "band_width_m": 0.13, "inner_tube_radius_m": 0.016, "scrolls": 5, "scroll_radius_m": 0.05,
+                 "scroll_turns": 1.3, "scroll_tube_radius_m": 0.009},
+  "bracket_scroll": {"radius_m": 0.17, "turns": 1.6, "tube_radius_m": 0.016},
+  "lantern": {"globe_radius_m": 0.22, "cap_radius_m": 0.14, "cap_height_m": 0.12, "hanger_m": 0.10},
+  "pole_filigree": {"top_offset_m": 0.15, "length_m": 1.9, "width_m": 0.2, "scroll_spacing_m": 0.19,
+                    "status": "OBSERVED (photos 19, 20, 24); size ESTIMATED"},
+  "flower_basket": {"bracket_z": 3.35, "bracket_reach_m": 0.6, "drop_m": 0.55, "basket_radius_m": 0.2,
+                    "basket_depth_m": 0.18, "status": "OBSERVED (photos 19, 20, 25); size ESTIMATED; plants are a simple mound"},
+  "finial": {"length_m": 0.7, "height_m": 0.45, "facing": "+Y (towards the road) - REQUIRES_REFERENCE",
+             "status": "STYLIZED standing tiger (photos 20, 24, 26, 27); real sculpture needs a dedicated sculpt / photogrammetry"},
+  "lod": {
+    "LOD0": {"visible_to_m": 60},
+    "LOD1": {"visible_from_m": 60, "visible_to_m": 250},
+    "LOD2": {"visible_from_m": 250, "visible_to_m": 800}
+  }
+}

@@ -1,0 +1,694 @@
+{
+ "source": "Street View May 2024 (Google Earth, user link 2026-10-06) data/references/photos/suniaraja; user screenshots 38-40",
+ "rows": [
+  {
+   "leg": "SUNIARAJA",
+   "side": 1,
+   "s0": 4.0,
+   "items": [
+    {
+     "name": "SUNI_I_AM_BEER",
+     "w": 10.0,
+     "depth": 14,
+     "lit_pct": 60,
+     "spec": {
+      "height": 8.6,
+      "floors": 2,
+      "wall": "plinth_brick",
+      "ground_wall": "plaster_dark_grey",
+      "units": [
+       {
+        "w": 1,
+        "kind": "open",
+        "interior": "cafe_interior_dark",
+        "shelves": false,
+        "awning": {
+         "kind": "slab",
+         "depth": 1.6,
+         "slot": "plaster_dark_grey"
+        }
+       }
+      ],
+      "upper": {
+       "kind": "none"
+      },
+      "signs": [
+       {
+        "u": 5.0,
+        "z": 4.6,
+        "w": 5.4,
+        "h": 1.0,
+        "mat": "bs_i_am_beer",
+        "out": 0.25
+       }
+      ]
+     }
+    },
+    {
+     "name": "SUNI_BRAGA_SKY_1957",
+     "w": 16.0,
+     "depth": 16,
+     "lit_pct": 40,
+     "spec": {
+      "height": 10.2,
+      "floors": 2,
+      "wall": "plaster_white_aged",
+      "ground_wall": "sign_blue",
+      "gf": 4.2,
+      "units": [
+       {
+        "w": 1,
+        "kind": "gate"
+       },
+       {
+        "w": 1.2,
+        "kind": "glass",
+        "frame": "sign_blue",
+        "interior": "cafe_interior_dark",
+        "shelves": false
+       },
+       {
+        "w": 1,
+        "kind": "gate"
+       }
+      ],
+      "pilasters": [
+       0.4,
+       5.3,
+       10.7,
+       15.6
+      ],
+      "full_pilasters": true,
+      "pil_slot": "sign_blue",
+      "upper": {
+       "kind": "windows",
+       "n": 5,
+       "frame": "plaster_white_aged",
+       "cols": 3,
+       "rows": 3,
+       "glass": "concrete_stained",
+       "sill": 1.0,
+       "head": 0.6
+      },
+      "stripes": [
+       [
+        "sign_blue",
+        3.9,
+        4.4
+       ]
+      ],
+      "signs": [
+       {
+        "u": 8.0,
+        "z": 4.55,
+        "w": 7.0,
+        "h": 0.8,
+        "mat": "bs_braga_sky",
+        "out": 0.4
+       }
+      ],
+      "cornice_slot": "plaster_white_aged",
+      "balustrade": false
+     }
+    },
+    {
+     "name": "SUNI_FIESTA_KARAOKE",
+     "w": 14.0,
+     "depth": 18,
+     "lit_pct": 50,
+     "spec": {
+      "height": 11.0,
+      "floors": 3,
+      "wall": "plaster_dark_grey",
+      "ground_wall": "plaster_dark_grey",
+      "units": [
+       {
+        "w": 1,
+        "kind": "doors",
+        "leaves": 2,
+        "slot": "metal_dark"
+       },
+       {
+        "w": 2,
+        "kind": "glass",
+        "frame": "metal_dark",
+        "interior": "cafe_interior_dark",
+        "shelves": false
+       }
+      ],
+      "upper": {
+       "kind": "windows",
+       "n": 5,
+       "frame": "metal_dark",
+       "cols": 1,
+       "rows": 2,
+       "glass": "cafe_interior_dark",
+       "gap": 0.5
+      },
+      "signs": [
+       {
+        "u": 5.0,
+        "z": 8.6,
+        "w": 6.0,
+        "h": 0.9,
+        "mat": "bs_fiesta_karaoke",
+        "out": 0.3
+       }
+      ],
+      "plinth": "plinth_black"
+     }
+    },
+    {
+     "name": "SUNI_BLUE_SHOP",
+     "w": 7.0,
+     "depth": 14,
+     "spec": {
+      "height": 8.0,
+      "floors": 2,
+      "wall": "sign_blue",
+      "ground_wall": "sign_blue",
+      "units": [
+       {
+        "w": 1,
+        "kind": "shutter",
+        "slot": "shutter_braga_grey",
+        "tags": true
+       }
+      ],
+      "upper": {
+       "kind": "windows",
+       "n": 2,
+       "frame": "window_frame_white",
+       "cols": 2
+      }
+     }
+    },
+    {
+     "name": "SUNI_SUSU_MURNI",
+     "w": 12.0,
+     "depth": 14,
+     "lit_pct": 40,
+     "spec": {
+      "height": 10.4,
+      "floors": 3,
+      "wall": "plaster_stained_white",
+      "units": [
+       {
+        "w": 1,
+        "kind": "open",
+        "interior": "cafe_wall_beige",
+        "shelves": true,
+        "sign": {
+         "mat": "bs_susu_murni",
+         "w": 4.0,
+         "h": 0.55,
+         "z": 3.1,
+         "box": "plaster_white_aged",
+         "out": 0.15
+        }
+       },
+       {
+        "w": 1,
+        "kind": "shutter",
+        "slot": "shutter_braga_cream",
+        "tags": true
+       }
+      ],
+      "upper": {
+       "kind": "windows",
+       "n": 3,
+       "frame": "window_frame_dark_wood",
+       "cols": 2,
+       "broken": 0.3,
+       "rail": true
+      },
+      "awning_box": false,
+      "pipe": true
+     }
+    },
+    {
+     "name": "SUNI_DJS_WHEELS",
+     "w": 10.0,
+     "depth": 14,
+     "lit_pct": 40,
+     "spec": {
+      "height": 7.6,
+      "floors": 2,
+      "wall": "plaster_white_aged",
+      "units": [
+       {
+        "w": 1,
+        "kind": "velg",
+        "back": 9.0,
+        "tyres": [
+         [
+          1.2,
+          1.2,
+          6
+         ],
+         [
+          2.0,
+          1.4,
+          5
+         ],
+         [
+          2.8,
+          1.2,
+          7
+         ]
+        ],
+        "sign": {
+         "mat": "bs_djs_wheels",
+         "w": 6.4,
+         "h": 0.7,
+         "z": 3.2,
+         "box": "barrier_paint_red",
+         "out": 0.2
+        }
+       }
+      ],
+      "upper": {
+       "kind": "none"
+      },
+      "stripes": [
+       [
+        "crossing_paint_black",
+        4.2,
+        7.2
+       ]
+      ]
+     }
+    },
+    {
+     "name": "SUNI_ALFAMART",
+     "w": 13.0,
+     "depth": 15,
+     "lit_pct": 70,
+     "spec": {
+      "height": 7.6,
+      "floors": 2,
+      "wall": "plaster_white_aged",
+      "units": [
+       {
+        "w": 1,
+        "kind": "glass",
+        "frame": "metal_dark",
+        "interior": "spbu_interior_wall",
+        "fit": "products_shelf"
+       },
+       {
+        "w": 1,
+        "kind": "glass",
+        "frame": "metal_dark",
+        "interior": "spbu_interior_wall",
+        "fit": "products_shelf"
+       }
+      ],
+      "upper": {
+       "kind": "none"
+      },
+      "stripes": [
+       [
+        "sign_red",
+        4.0,
+        4.5
+       ],
+       [
+        "paint_yellow",
+        4.5,
+        5.3
+       ]
+      ],
+      "signs": [
+       {
+        "u": 6.5,
+        "z": 6.0,
+        "w": 5.0,
+        "h": 0.95,
+        "mat": "bs_alfamart",
+        "box": "plaster_white_aged",
+        "out": 0.25
+       }
+      ]
+     }
+    },
+    {
+     "name": "PARKING_GAP_A",
+     "w": 4.0,
+     "gap": true
+    },
+    {
+     "name": "SUNI_BILD_INDOMARET",
+     "w": 20.0,
+     "depth": 14,
+     "setback": 7.0,
+     "lit_pct": 70,
+     "spec": {
+      "height": 9.6,
+      "floors": 2,
+      "wall": "plaster_white_aged",
+      "ground_wall": "plaster_white_aged",
+      "units": [
+       {
+        "w": 1,
+        "kind": "shutter",
+        "slot": "shutter_braga_grey"
+       },
+       {
+        "w": 1.2,
+        "kind": "glass",
+        "frame": "sign_blue",
+        "interior": "cafe_interior_wall",
+        "shelves": false
+       },
+       {
+        "w": 1.3,
+        "kind": "glass",
+        "frame": "metal_dark",
+        "interior": "spbu_interior_wall",
+        "fit": "products_shelf"
+       }
+      ],
+      "upper": {
+       "kind": "windows",
+       "n": 6,
+       "frame": "window_frame_white",
+       "cols": 2
+      },
+      "stripes": [
+       [
+        "sign_red",
+        4.0,
+        4.3
+       ],
+       [
+        "sign_blue",
+        4.3,
+        4.6
+       ],
+       [
+        "sign_board_yellow",
+        4.6,
+        4.85
+       ]
+      ],
+      "signs": [
+       {
+        "u": 7.0,
+        "z": 4.9,
+        "w": 4.0,
+        "h": 0.9,
+        "mat": "bs_bild",
+        "out": 0.2
+       },
+       {
+        "u": 15.0,
+        "z": 4.95,
+        "w": 3.2,
+        "h": 0.7,
+        "mat": "bs_indomaret",
+        "box": "plaster_white_aged",
+        "out": 0.25
+       }
+      ]
+     }
+    },
+    {
+     "name": "SUNI_VELG_SMALL",
+     "w": 8.0,
+     "depth": 14,
+     "lit_pct": 40,
+     "spec": {
+      "height": 8.2,
+      "floors": 2,
+      "wall": "plaster_stained_white",
+      "units": [
+       {
+        "w": 1,
+        "kind": "velg",
+        "back": 8.0,
+        "racks": 3.2,
+        "tyres": [
+         [
+          5.0,
+          1.0,
+          6
+         ],
+         [
+          6.0,
+          1.2,
+          4
+         ]
+        ]
+       }
+      ],
+      "upper": {
+       "kind": "windows",
+       "n": 2,
+       "frame": "metal_dark",
+       "cols": 2
+      }
+     }
+    },
+    {
+     "name": "ERA",
+     "w": 19.5,
+     "fbx": "assets/era/project_era8.fbx",
+     "centre_back_m": 10.9,
+     "z_offset": 0.0,
+     "hide_materials": [
+      "Material.003",
+      "Material.004",
+      "Material.005",
+      "Material.027"
+     ],
+     "textures": {
+      "Material.002": "assets/textures/era_signs_red_albedo.png",
+      "Material.020": "assets/textures/era_harga_grosir_albedo.png",
+      "Material.024": "assets/textures/era_band_yellow_albedo.png"
+     },
+     "interior": {
+      "front_m": 3.0,
+      "back_m": 11.5
+     },
+     "images": {
+      "apa coba (1).png": "assets/textures/era_signs_red_albedo.png",
+      "HARGA GROSIR.png": "assets/textures/era_harga_grosir_albedo.png",
+      "Teks paragraf Anda.png": "assets/textures/era_band_yellow_albedo.png"
+     },
+     "pad_depth": 21.0
+    },
+    {
+     "name": "SUNI_ACCELERA_ABAH_VELG",
+     "w": 26.0,
+     "depth": 18,
+     "lit_pct": 40,
+     "spec": {
+      "height": 14.0,
+      "floors": 4,
+      "wall": "plaster_white_aged",
+      "gf": 4.0,
+      "units": [
+       {
+        "w": 1,
+        "kind": "velg",
+        "back": 10.0,
+        "racks": 4.0,
+        "sign": {
+         "mat": "bs_accelera",
+         "w": 4.0,
+         "h": 1.0,
+         "z": 3.4,
+         "out": 0.1
+        }
+       },
+       {
+        "w": 1,
+        "kind": "velg",
+        "back": 10.0,
+        "racks": 3.0
+       },
+       {
+        "w": 1,
+        "kind": "gate"
+       },
+       {
+        "w": 1.2,
+        "kind": "velg",
+        "back": 10.0,
+        "racks": 5.0,
+        "tyres": [
+         [
+          0.6,
+          1.0,
+          7
+         ]
+        ],
+        "sign": {
+         "mat": "bs_abah_velg",
+         "w": 7.0,
+         "h": 0.6,
+         "z": 3.6,
+         "box": "plaster_white_aged",
+         "out": 0.2
+        }
+       }
+      ],
+      "upper": {
+       "kind": "ribbon",
+       "frame": "metal_box_grey",
+       "glass": "glass_curtain_blue",
+       "sill": 0.4,
+       "head": 0.4,
+       "u0": 0.4,
+       "u1": 0.4
+      },
+      "pilasters": [
+       0.3,
+       6.8,
+       13.0,
+       19.5,
+       25.7
+      ],
+      "full_pilasters": false,
+      "ac": [
+       5.0,
+       11.0,
+       17.0,
+       23.0
+      ],
+      "pipe": true
+     }
+    }
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "name": "BNI_JOGLO",
+   "type": "joglo",
+   "xy": [
+    -157.0,
+    784.5
+   ],
+   "facing": [
+    0.45,
+    -0.89
+   ],
+   "w": 7.0,
+   "d": 5.0,
+   "source": "sv2024_bni_front_joglo_canopy"
+  },
+  {
+   "name": "BNI_PALMS",
+   "type": "palms",
+   "pts": [
+    [
+     -174.0,
+     770.5
+    ],
+    [
+     -168.7,
+     773.2
+    ],
+    [
+     -163.3,
+     775.9
+    ],
+    [
+     -158.0,
+     778.6
+    ],
+    [
+     -147.3,
+     784.0
+    ],
+    [
+     -142.0,
+     786.7
+    ]
+   ],
+   "h": 15.0
+  },
+  {
+   "name": "BNI_LETTERS",
+   "type": "letters",
+   "text": "BNI",
+   "xy": [
+    -150.5,
+    797.0
+   ],
+   "facing": [
+    0.27,
+    -0.96
+   ],
+   "z": 31.6,
+   "size": 2.2,
+   "depth": 0.4,
+   "material": "paint_orange",
+   "font": "C:/Windows/Fonts/ariblk.ttf"
+  },
+  {
+   "name": "KEDATON_HEDGE",
+   "type": "hedge_wall",
+   "line": [
+    [
+     -108.42,
+     548.28
+    ],
+    [
+     -137.58,
+     582.73
+    ],
+    [
+     -150.49,
+     599.11
+    ]
+   ],
+   "gates": [
+    [
+     -144.03500000000003,
+     590.9200000000001
+    ]
+   ],
+   "gate_w": 5.0,
+   "source": "sv2024_x-135_north_kedaton_hedge_gate"
+  },
+  {
+   "name": "KEDATON_LETTERS",
+   "type": "letters",
+   "text": "KEDATON HOTEL",
+   "xy": [
+    -136.6,
+    601.5
+   ],
+   "facing": [
+    -0.74,
+    -0.67
+   ],
+   "z": 21.6,
+   "size": 1.4,
+   "depth": 0.25,
+   "material": "sign_blue"
+  },
+  {
+   "name": "KEDATON_PALMS",
+   "type": "palms",
+   "pts": [
+    [
+     -112.3,
+     556.8
+    ],
+    [
+     -121.1,
+     567.1
+    ],
+    [
+     -129.8,
+     577.4
+    ]
+   ],
+   "h": 12.0
+  }
+ ]
+}

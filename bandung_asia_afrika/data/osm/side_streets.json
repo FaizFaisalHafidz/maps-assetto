@@ -1,0 +1,7 @@
+{
+  "name": "side_streets",
+  "description": "Side streets meeting Jalan Asia Afrika (Homan, Braga, Cikapundung, Banceuy, Alun-alun ...): user 2026-10-02 - the side of Savoy Homann is a road, not grass. Bbox = corridor; roads are kept short by the terrain area.",
+  "bbox_south_west_north_east": [-6.9226, 107.6045, -6.9202, 107.6160],
+  "way_filter": "[\"highway\"~\"^(primary|secondary|tertiary|unclassified|residential|living_street|service)$\"][\"name\"][\"name\"!=\"Jalan Asia Afrika\"]",
+  "output_geojson": "data/roads/side_streets_osm.geojson"
+}

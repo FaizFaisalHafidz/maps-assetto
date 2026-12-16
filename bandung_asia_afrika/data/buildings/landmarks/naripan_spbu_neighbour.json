@@ -1,0 +1,239 @@
+{
+ "_readme": [
+  "Building next to the SPBU Naripan x Tamblong (OSM w513238293, no tags). User photos 2026-10-04 (22 Jl. Naripan, Yansen Doang):",
+  "4 storeys of white walls with a sloped brown/red tile skirt round every floor (pagoda-like), dark windows, satellite dishes, roof room."
+ ],
+ "status": "RECONSTRUCTED from user photos; storey height 3.6 m and inset of the upper floors ESTIMATED",
+ "buildings": [
+  "w513238293"
+ ],
+ "materials": {
+  "wall": "plaster_white_aged",
+  "frame": "metal_dark",
+  "tile": "roof_tile_red",
+  "extra_3": "window_lit_warm"
+ },
+ "weathering": {
+  "base_m": 1.0,
+  "streaks_m": 1.0,
+  "sill_streaks_m": 0.4,
+  "soot_m": 0.8,
+  "blotches_per_10m": 1.5
+ },
+ "lit_windows": {
+  "fraction": 0.25,
+  "slot": "extra_3",
+  "min_z_m": 3.0,
+  "status": "ESTIMATED"
+ },
+ "parts": [
+  {
+   "name": "floor0",
+   "building_id": "w513238293",
+   "base_m": 0.0,
+   "height_m": 3.6,
+   "facade": "f0",
+   "inset_m": 0.0,
+   "roof": {
+    "type": "hip",
+    "rise_m": 0.55,
+    "overhang_m": 0.9,
+    "top_inset_m": 1.2
+   }
+  },
+  {
+   "name": "floor1",
+   "building_id": "w513238293",
+   "base_m": 3.6,
+   "height_m": 7.2,
+   "facade": "f1",
+   "inset_m": 0.0,
+   "roof": {
+    "type": "hip",
+    "rise_m": 0.55,
+    "overhang_m": 0.9,
+    "top_inset_m": 1.2
+   }
+  },
+  {
+   "name": "floor2",
+   "building_id": "w513238293",
+   "base_m": 7.2,
+   "height_m": 10.8,
+   "facade": "f2",
+   "inset_m": 0.6,
+   "roof": {
+    "type": "hip",
+    "rise_m": 0.55,
+    "overhang_m": 0.9,
+    "top_inset_m": 1.2
+   }
+  },
+  {
+   "name": "floor3",
+   "building_id": "w513238293",
+   "base_m": 10.8,
+   "height_m": 14.4,
+   "facade": "f3",
+   "inset_m": 1.2,
+   "roof": {
+    "type": "hip",
+    "rise_m": 0.55,
+    "overhang_m": 0.9,
+    "top_inset_m": 1.2
+   }
+  },
+  {
+   "name": "roof_room",
+   "building_id": "w513238293",
+   "rect": {
+    "center": [
+     296.0,
+     150.0
+    ],
+    "size": [
+     8.0,
+     6.0
+    ],
+    "align_to_edge": 0
+   },
+   "base_m": 14.4,
+   "height_m": 17.2,
+   "facade": "roofroom",
+   "roof": {
+    "type": "hip",
+    "rise_m": 1.2,
+    "overhang_m": 0.5,
+    "top_inset_m": 2.5
+   }
+  }
+ ],
+ "facades": {
+  "f0": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.3,
+   "bay_m": 3.4,
+   "min_edge_m": 3.0,
+   "pilaster": {
+    "w": 0.4,
+    "d": 0.12
+   },
+   "floors": [
+    {
+     "z": [
+      0.3,
+      3.4
+     ],
+     "window": {
+      "w": 2.4,
+      "h": 2.4,
+      "sill_m": 0.3,
+      "lights": 2
+     }
+    }
+   ]
+  },
+  "f1": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.0,
+   "bay_m": 2.8,
+   "min_edge_m": 3.0,
+   "pilaster": null,
+   "floors": [
+    {
+     "z": [
+      3.6,
+      7.0
+     ],
+     "window": {
+      "w": 1.4,
+      "h": 1.4,
+      "sill_m": 1.1,
+      "lights": 2
+     }
+    }
+   ]
+  },
+  "f2": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.0,
+   "bay_m": 2.8,
+   "min_edge_m": 3.0,
+   "pilaster": null,
+   "floors": [
+    {
+     "z": [
+      7.2,
+      10.600000000000001
+     ],
+     "window": {
+      "w": 1.4,
+      "h": 1.4,
+      "sill_m": 1.1,
+      "lights": 2
+     }
+    }
+   ]
+  },
+  "f3": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.0,
+   "bay_m": 2.8,
+   "min_edge_m": 3.0,
+   "pilaster": null,
+   "floors": [
+    {
+     "z": [
+      10.8,
+      14.200000000000001
+     ],
+     "window": {
+      "w": 1.4,
+      "h": 1.4,
+      "sill_m": 1.1,
+      "lights": 2
+     }
+    }
+   ]
+  },
+  "roofroom": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.0,
+   "bay_m": 2.8,
+   "min_edge_m": 3.0,
+   "pilaster": null,
+   "floors": [
+    {
+     "z": [
+      14.4,
+      17.0
+     ],
+     "window": {
+      "w": 1.2,
+      "h": 1.2,
+      "sill_m": 0.9,
+      "lights": 2
+     }
+    }
+   ]
+  }
+ },
+ "lod": {
+  "visible_to_m": 0
+ }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "asia_afrika_prototype",
+  "description": "Phase 1 prototype: Jalan Asia Afrika road ways around Gedung Merdeka (~1 km). Bbox is a working choice, adjust as needed.",
+  "bbox_south_west_north_east": [-6.9235, 107.6045, -6.9195, 107.6140],
+  "way_filter": "[\"highway\"][\"name\"=\"Jalan Asia Afrika\"]",
+  "output_geojson": "data/roads/asia_afrika_osm.geojson"
+}

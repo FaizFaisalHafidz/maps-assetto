@@ -1,0 +1,510 @@
+{
+ "_readme": [
+  "Warenhuis De Vries (historic department store; OSM w166968565 is tagged 'CIMB Niaga'; OCBC logo seen in Street View).",
+  "References (visual only, nothing copied into textures):",
+  "  - Google Street View pano GopaTtuRUHKs3kpR46wvDQ ('2 Jl. Braga', across the street, ~15.5-17 m from the facade), yaw 135 / 175, thumbfov 70: frontal view of the whole Asia Afrika facade;",
+  "  - Street View pano XTPSBA-URZ9gA6R90q0x3w (100 Jl. Asia Afrika, 2024-05) yaw 120 / 215; the user's Street View screenshots of 110 and 112 Jl. Asia Afrika (2024-05); user photos 20 and 27.",
+  "Heights RE-MEASURED 2026-10-02 from the frontal pano (camera 2.5 m, checked against a Toyota Rush 1.705 m and the camera horizon):",
+  "  ground floor 0-3.4 m, upper floor windows ~4.0-5.9 m, frieze ~6.3-7.1 m, eave ~7.4 m. The first version (eave 11.6 m) used a wrong camera distance.",
+  "Positions along the frontage (edge 2 runs from the Jl. Homan corner, u=0, to the west end, u=52) were measured from the same pano and",
+  "corrected for the Street View camera offset (pano GopaTtuRUHKs3kpR46wvDQ sits at OSM-local (87.2, -44.5), found by matching renders); the west half was checked from pano XTPSBA-URZ9gA6R90q0x3w; bays ~2.6-2.7 m, symmetric about the arched centre bay at u=25.2; accuracy ~ +-0.7 m.",
+  "Edges (OSM ring): 2 = Asia Afrika frontage (52 m), 1 = Jl. Homan side (31 m).",
+  "2026-10-08 AA detail stage 2: red tile roof (Street View: terracotta, not slate), OCBC box sign over the arched window, red OCBC posters behind the ground-floor glass, 70 % windows lit at night, facade floodlights (forecourts.json devries_front / devries_homan)."
+ ],
+ "status": "RECONSTRUCTED from Street View: 2-storey front with frieze lettering, arched centre window, round-window clusters, raised centre attic, dormers, deep rafter eave and the small corner turret with pyramid roof. Rear roof shape UNKNOWN (hip assumed); Jl. Homan side bays not measured (uniform); fleur-de-lis wall ornaments simplified; brackets under the eave NOT modelled; sizes ESTIMATED.",
+ "buildings": [
+  "w166968565"
+ ],
+ "materials": {
+  "wall": "plaster_cream_aged",
+  "frame": "window_frame_white",
+  "extra_3": "window_lit_warm",
+  "roof": "roof_tile_red",
+  "extra_0": "logo_ocbc_box",
+  "extra_1": "poster_ocbc"
+ },
+ "weathering": {
+  "base_m": 1.1,
+  "streaks_m": 1.0,
+  "sill_streaks_m": 0.8,
+  "soot_m": 0.9,
+  "blotches_per_10m": 1.6,
+  "status": "Faded paint, rain streaks below ledges and sills, soiling under the eave (Street View 2024-05)"
+ },
+ "parts": [
+  {
+   "name": "main",
+   "building_id": "w166968565",
+   "height_m": 7.4,
+   "facade": "devries_main",
+   "roof": {
+    "type": "hip",
+    "rise_m": 6.0,
+    "overhang_m": 1.5,
+    "top_inset_m": 6.0,
+    "rafters_every_m": 0.9,
+    "status": "ESTIMATED: pitch ~39 deg from the ridge elevation seen in the frontal pano; rear part UNKNOWN"
+   },
+   "dormers": {
+    "edges": {
+     "2": [
+      13.1,
+      37.4
+     ]
+    },
+    "w_m": 3.4,
+    "h_m": 1.5,
+    "depth_m": 3.0,
+    "inset_m": 0.6,
+    "base_above_eave_m": 1.4,
+    "window": {
+     "w": 2.6,
+     "h": 0.8,
+     "sill_m": 0.3,
+     "lights": 3
+    },
+    "roof": {
+     "type": "hip",
+     "rise_m": 0.8,
+     "overhang_m": 0.35,
+     "top_inset_m": 1.2
+    },
+    "status": "OBSERVED dormer with three small windows above the IMPORT bay; the western one is assumed by symmetry"
+   }
+  },
+  {
+   "name": "centre_attic",
+   "building_id": "w166968565",
+   "rect": {
+    "center": [
+     79.62,
+     -61.83
+    ],
+    "size": [
+     7.2,
+     6.0
+    ],
+    "align_to_edge": 2
+   },
+   "base_m": 7.4,
+   "height_m": 10.5,
+   "facade": "devries_attic",
+   "roof": {
+    "type": "hip",
+    "rise_m": 1.1,
+    "overhang_m": 0.6,
+    "top_inset_m": 2.4,
+    "rafters_every_m": 0.9
+   },
+   "status": "OBSERVED raised block with a row of small windows over the arched centre bay; depth UNKNOWN (6 m assumed)"
+  },
+  {
+   "name": "corner_turret",
+   "building_id": "w166968565",
+   "rect": {
+    "center": [
+     100.19,
+     -63.41
+    ],
+    "size": [
+     3.4,
+     3.4
+    ],
+    "align_to_edge": 2
+   },
+   "base_m": 7.4,
+   "height_m": 11.4,
+   "facade": "devries_turret",
+   "roof": {
+    "type": "pyramid",
+    "rise_m": 3.8,
+    "overhang_m": 0.7,
+    "finial_m": 1.0
+   },
+   "status": "OBSERVED small square turret on the roof near the Jl. Homan corner (centre ~4.6 m along the front, ~2 m behind it, from pano GopaTtuRUHKs3kpR46wvDQ yaw 135), one window per side, tiled pyramid roof with a spike; size and height ESTIMATED"
+  }
+ ],
+ "facades": {
+  "devries_main": {
+   "bearing_range": [
+    330,
+    120
+   ],
+   "plinth_m": 0.3,
+   "bay_m": 3.1,
+   "min_edge_m": 3.0,
+   "bay_centers": {
+    "2": [
+     5.0,
+     7.7,
+     10.4,
+     13.1,
+     15.8,
+     18.4,
+     21.1,
+     25.2,
+     29.3,
+     32.0,
+     34.7,
+     37.4,
+     40.0,
+     42.6,
+     45.2,
+     47.8
+    ]
+   },
+   "floors": [
+    {
+     "z": [
+      0.3,
+      3.4
+     ],
+     "window": {
+      "w": 2.0,
+      "h": 2.75,
+      "sill_m": 0.0,
+      "lights": 2,
+      "bars_m": 0.15
+     }
+    },
+    {
+     "z": [
+      3.72,
+      6.0
+     ],
+     "window": {
+      "w": 1.9,
+      "h": 1.85,
+      "sill_m": 0.25,
+      "lights": 3
+     }
+    }
+   ],
+   "pilaster": {
+    "w": 0.5,
+    "d": 0.12,
+    "top_m": 6.0
+   },
+   "cornices_z": [
+    3.4,
+    6.0,
+    7.08
+   ],
+   "cornice_depth_m": 0.22,
+   "parapet_m": 0.0,
+   "pier_ornaments": {
+    "edges": [
+     2
+    ],
+    "z_top_m": 5.75,
+    "rod_m": 1.5,
+    "status": "OBSERVED wrought-iron fleur-de-lis ornaments on the upper-floor piers; shape simplified"
+   },
+   "features": [
+    {
+     "edge": 2,
+     "type": "arch_window",
+     "u_m": 25.2,
+     "z0_m": 3.95,
+     "w_m": 3.0,
+     "h_m": 1.95,
+     "lights": 5,
+     "replaces_floor": 1
+    },
+    {
+     "edge": 2,
+     "type": "round_cluster",
+     "u_m": 13.1,
+     "z0_m": 3.95,
+     "w_m": 2.0,
+     "center_w_m": 0.6,
+     "center_h_m": 1.45,
+     "ring_radius_m": 0.72,
+     "round_radius_m": 0.16,
+     "angles_deg": [
+      20,
+      55,
+      90,
+      125,
+      160
+     ],
+     "replaces_floor": 1
+    },
+    {
+     "edge": 2,
+     "type": "round_cluster",
+     "u_m": 37.4,
+     "z0_m": 3.95,
+     "w_m": 2.0,
+     "center_w_m": 0.6,
+     "center_h_m": 1.45,
+     "ring_radius_m": 0.72,
+     "round_radius_m": 0.16,
+     "angles_deg": [
+      20,
+      55,
+      90,
+      125,
+      160
+     ],
+     "replaces_floor": 1
+    },
+    {
+     "edge": 2,
+     "type": "panel",
+     "u_m": 8.0,
+     "w_m": 6.6,
+     "z0_m": 6.34,
+     "z1_m": 7.06
+    },
+    {
+     "edge": 2,
+     "type": "panel",
+     "u_m": 13.1,
+     "w_m": 1.7,
+     "z0_m": 6.34,
+     "z1_m": 7.06
+    },
+    {
+     "edge": 2,
+     "type": "panel",
+     "u_m": 18.4,
+     "w_m": 7.0,
+     "z0_m": 6.34,
+     "z1_m": 7.06
+    },
+    {
+     "edge": 2,
+     "type": "panel",
+     "u_m": 25.2,
+     "w_m": 4.0,
+     "z0_m": 6.34,
+     "z1_m": 7.06
+    },
+    {
+     "edge": 2,
+     "type": "panel",
+     "u_m": 31.8,
+     "w_m": 7.0,
+     "z0_m": 6.34,
+     "z1_m": 7.06
+    },
+    {
+     "edge": 2,
+     "type": "panel",
+     "u_m": 37.4,
+     "w_m": 1.7,
+     "z0_m": 6.34,
+     "z1_m": 7.06
+    },
+    {
+     "edge": 2,
+     "type": "panel",
+     "u_m": 42.6,
+     "w_m": 6.5,
+     "z0_m": 6.34,
+     "z1_m": 7.06
+    },
+    {
+     "edge": 2,
+     "type": "image_panel",
+     "u_m": 25.2,
+     "w_m": 1.64,
+     "z0_m": 6.38,
+     "z1_m": 7.02,
+     "d_m": 0.1,
+     "slot": "extra_0",
+     "status": "OBSERVED white OCBC box sign over the arched window (Street View 2024)"
+    },
+    {
+     "edge": 2,
+     "type": "image_panel",
+     "u_m": 15.8,
+     "w_m": 1.02,
+     "z0_m": 1.75,
+     "z1_m": 2.17,
+     "d_m": 0.02,
+     "slot": "extra_1",
+     "status": "OBSERVED red OCBC posters behind the ground-floor glass (Street View 2024); which windows ESTIMATED"
+    },
+    {
+     "edge": 2,
+     "type": "image_panel",
+     "u_m": 18.4,
+     "w_m": 1.02,
+     "z0_m": 1.75,
+     "z1_m": 2.17,
+     "d_m": 0.02,
+     "slot": "extra_1",
+     "status": "OBSERVED red OCBC posters behind the ground-floor glass (Street View 2024); which windows ESTIMATED"
+    },
+    {
+     "edge": 2,
+     "type": "image_panel",
+     "u_m": 21.1,
+     "w_m": 1.02,
+     "z0_m": 1.75,
+     "z1_m": 2.17,
+     "d_m": 0.02,
+     "slot": "extra_1",
+     "status": "OBSERVED red OCBC posters behind the ground-floor glass (Street View 2024); which windows ESTIMATED"
+    },
+    {
+     "edge": 2,
+     "type": "image_panel",
+     "u_m": 29.3,
+     "w_m": 1.02,
+     "z0_m": 1.75,
+     "z1_m": 2.17,
+     "d_m": 0.02,
+     "slot": "extra_1",
+     "status": "OBSERVED red OCBC posters behind the ground-floor glass (Street View 2024); which windows ESTIMATED"
+    },
+    {
+     "edge": 2,
+     "type": "image_panel",
+     "u_m": 32.0,
+     "w_m": 1.02,
+     "z0_m": 1.75,
+     "z1_m": 2.17,
+     "d_m": 0.02,
+     "slot": "extra_1",
+     "status": "OBSERVED red OCBC posters behind the ground-floor glass (Street View 2024); which windows ESTIMATED"
+    }
+   ]
+  },
+  "devries_attic": {
+   "bearing_range": [
+    330,
+    60
+   ],
+   "plinth_m": 0.0,
+   "bay_m": 1.1,
+   "min_edge_m": 3.0,
+   "floors": [
+    {
+     "z": [
+      8.8,
+      10.3
+     ],
+     "window": {
+      "w": 0.7,
+      "h": 0.75,
+      "sill_m": 0.4,
+      "lights": 1
+     }
+    }
+   ],
+   "pilaster": null,
+   "cornices_z": [
+    10.2
+   ],
+   "cornice_depth_m": 0.15,
+   "parapet_m": 0.0
+  },
+  "devries_turret": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.0,
+   "bay_m": 99,
+   "min_edge_m": 2.0,
+   "floors": [
+    {
+     "z": [
+      8.6,
+      11.2
+     ],
+     "window": {
+      "w": 0.8,
+      "h": 1.3,
+      "sill_m": 0.5,
+      "lights": 2
+     }
+    }
+   ],
+   "pilaster": null,
+   "cornices_z": [
+    11.1
+   ],
+   "cornice_depth_m": 0.15,
+   "parapet_m": 0.0
+  }
+ },
+ "letterings": [
+  {
+   "building_id": "w166968565",
+   "edge": 2,
+   "u_m": 8.0,
+   "z_m": 6.5,
+   "height_m": 0.4,
+   "width_m": 6.0,
+   "depth_m": 0.04,
+   "offset_m": 0.03,
+   "text": "LANDBOUWBENOODIGDHEDEN",
+   "material": "plinth",
+   "status": "OBSERVED text (Street View pano GopaTtuRUHKs3kpR46wvDQ + user screenshot 110 Jl. Asia Afrika); position ESTIMATED; font approximated"
+  },
+  {
+   "building_id": "w166968565",
+   "edge": 2,
+   "u_m": 13.1,
+   "z_m": 6.5,
+   "height_m": 0.4,
+   "width_m": 1.4,
+   "depth_m": 0.04,
+   "offset_m": 0.03,
+   "text": "IMPORT",
+   "material": "plinth",
+   "status": "OBSERVED text (Street View pano GopaTtuRUHKs3kpR46wvDQ); position ESTIMATED"
+  },
+  {
+   "building_id": "w166968565",
+   "edge": 2,
+   "u_m": 18.4,
+   "z_m": 6.5,
+   "height_m": 0.4,
+   "width_m": 6.4,
+   "depth_m": 0.04,
+   "offset_m": 0.03,
+   "text": "COMMISSIONAIRS VENDUHOUDERS",
+   "material": "plinth",
+   "status": "OBSERVED text (Street View pano GopaTtuRUHKs3kpR46wvDQ yaw 115/175); position ESTIMATED"
+  },
+  {
+   "building_id": "w166968565",
+   "edge": 2,
+   "u_m": 31.8,
+   "z_m": 6.5,
+   "height_m": 0.4,
+   "width_m": 6.0,
+   "depth_m": 0.04,
+   "offset_m": 0.03,
+   "text": "WARENHUIS DE VRIES",
+   "material": "plinth",
+   "status": "OBSERVED text (Street View 2024-05, pano XTPSBA-URZ9gA6R90q0x3w); position ESTIMATED"
+  },
+  {
+   "building_id": "w166968565",
+   "edge": 2,
+   "u_m": 42.6,
+   "z_m": 6.5,
+   "height_m": 0.4,
+   "width_m": 5.9,
+   "depth_m": 0.04,
+   "offset_m": 0.03,
+   "text": "KUNST BOEK PAPIERHANDEL",
+   "material": "plinth",
+   "status": "OBSERVED text (Street View pano XTPSBA-URZ9gA6R90q0x3w yaw 215); position ESTIMATED"
+  }
+ ],
+ "lod": {
+  "visible_to_m": 0
+ },
+ "lit_windows": {
+  "fraction": 0.7,
+  "slot": "extra_3",
+  "status": "user 2026-10-02: part of the windows of the OCBC building are lit at night; which ones ESTIMATED (deterministic)"
+ }
+}

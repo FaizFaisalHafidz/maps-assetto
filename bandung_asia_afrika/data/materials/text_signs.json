@@ -1,0 +1,4871 @@
+{
+ "_readme": [
+  "Lettered shop signs rendered by scripts/tools/make_text_signs.py (no usable photo). Colours / wording follow the brand look;",
+  "position and size are PROVISIONAL (see data/braga_crossing/details.json)."
+ ],
+ "signs": {
+  "braga_gino_feruci_sign": {
+   "lines": [
+    [
+     "GINO FERUCI",
+     0.55,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    40,
+    40,
+    44
+   ],
+   "size": [
+    1024,
+    160
+   ],
+   "roughness": 0.4,
+   "status": "name at the top of the tower south of the Lembong junction (sv2024_circlek_tugu.webp)"
+  },
+  "braga_spbu_fascia": {
+   "lines": [
+    [
+     "PERTAMINA",
+     0.5,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    214,
+    30,
+    40
+   ],
+   "size": [
+    2048,
+    192
+   ],
+   "roughness": 0.35,
+   "status": "canopy fascia (sv_spbu_canopy_tamblong.webp)"
+  },
+  "braga_spbu_prices": {
+   "lines": [
+    [
+     "PERTAMAX TURBO 98",
+     0.16,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "PERTAMAX 92",
+     0.16,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "PERTALITE",
+     0.16,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "PERTAMINA DEX",
+     0.16,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "DEXLITE",
+     0.16,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    196,
+    22,
+    32
+   ],
+   "size": [
+    512,
+    640
+   ],
+   "roughness": 0.4,
+   "status": "pylon price panel, names only"
+  },
+  "braga_spbu_masuk": {
+   "lines": [
+    [
+     "MASUK",
+     0.5,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    22,
+    70,
+    160
+   ],
+   "size": [
+    512,
+    256
+   ],
+   "roughness": 0.4,
+   "status": "entrance sign"
+  },
+  "braga_spbu_keluar": {
+   "lines": [
+    [
+     "MOTOR",
+     0.34,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "KELUAR",
+     0.34,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    22,
+    70,
+    160
+   ],
+   "size": [
+    512,
+    320
+   ],
+   "roughness": 0.4,
+   "status": "exit sign (sv2024_spbu_naripan_22.webp)"
+  },
+  "braga_spbu_island_sign": {
+   "lines": [
+    [
+     "PERTALITE",
+     0.3,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "PERTAMAX 92",
+     0.3,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    214,
+    30,
+    40
+   ],
+   "size": [
+    512,
+    256
+   ],
+   "roughness": 0.4,
+   "status": "island signs (sv2024_spbu_naripan_31b / user_spbu_back_wall)"
+  },
+  "braga_spbu_dex": {
+   "lines": [
+    [
+     "PERTAMINA",
+     0.42,
+     [
+      210,
+      30,
+      40
+     ]
+    ],
+    [
+     "DEX",
+     0.42,
+     [
+      40,
+      150,
+      60
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    240,
+    240,
+    236
+   ],
+   "size": [
+    512,
+    256
+   ],
+   "roughness": 0.4,
+   "status": "Dex tank lettering (user_spbu_back_wall.webp)"
+  },
+  "braga_spbu_brightgas": {
+   "lines": [
+    [
+     "Bright Gas",
+     0.45,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    226,
+    70,
+    140
+   ],
+   "size": [
+    512,
+    192
+   ],
+   "roughness": 0.4,
+   "status": "Bright Gas panel (LPG)"
+  },
+  "braga_spbu_lane": {
+   "lines": [
+    [
+     "MOBIL",
+     0.25,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "MOTOR",
+     0.25,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    22,
+    70,
+    160
+   ],
+   "size": [
+    256,
+    448
+   ],
+   "roughness": 0.4,
+   "status": "lane sign on the black-white pole (wording ESTIMATED; photo shows arrows)"
+  },
+  "braga_spbu_info": {
+   "lines": [
+    [
+     "TATA TERTIB",
+     0.13,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "PELAYANAN",
+     0.13,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "SPBU 34-40127",
+     0.13,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    22,
+    70,
+    160
+   ],
+   "size": [
+    384,
+    512
+   ],
+   "roughness": 0.4,
+   "status": "info board (wording ESTIMATED)"
+  },
+  "braga_spbu_num_1": {
+   "lines": [
+    [
+     "1",
+     0.75,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    24,
+    60,
+    140
+   ],
+   "size": [
+    128,
+    160
+   ],
+   "roughness": 0.4,
+   "status": "pump number plate"
+  },
+  "braga_spbu_num_2": {
+   "lines": [
+    [
+     "2",
+     0.75,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    24,
+    60,
+    140
+   ],
+   "size": [
+    128,
+    160
+   ],
+   "roughness": 0.4,
+   "status": "pump number plate"
+  },
+  "braga_spbu_num_3": {
+   "lines": [
+    [
+     "3",
+     0.75,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    24,
+    60,
+    140
+   ],
+   "size": [
+    128,
+    160
+   ],
+   "roughness": 0.4,
+   "status": "pump number plate"
+  },
+  "braga_spbu_num_4": {
+   "lines": [
+    [
+     "4",
+     0.75,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    24,
+    60,
+    140
+   ],
+   "size": [
+    128,
+    160
+   ],
+   "roughness": 0.4,
+   "status": "pump number plate"
+  },
+  "braga_spbu_num_5": {
+   "lines": [
+    [
+     "5",
+     0.75,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    24,
+    60,
+    140
+   ],
+   "size": [
+    128,
+    160
+   ],
+   "roughness": 0.4,
+   "status": "pump number plate"
+  },
+  "braga_spbu_label_pmx": {
+   "lines": [
+    [
+     "PERTAMAX",
+     0.7,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    30,
+    90,
+    170
+   ],
+   "size": [
+    512,
+    64
+   ],
+   "roughness": 0.4,
+   "status": "product label"
+  },
+  "braga_spbu_label_ptl": {
+   "lines": [
+    [
+     "PERTALITE",
+     0.7,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    30,
+    150,
+    70
+   ],
+   "size": [
+    512,
+    64
+   ],
+   "roughness": 0.4,
+   "status": "product label"
+  },
+  "braga_spbu_island2": {
+   "lines": [
+    [
+     "2      PERTALITE",
+     0.45,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    200,
+    26,
+    36
+   ],
+   "size": [
+    1024,
+    176
+   ],
+   "roughness": 0.4,
+   "status": "island sign 2"
+  },
+  "braga_spbu_island3": {
+   "lines": [
+    [
+     "3  PERTALITE",
+     0.34,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "   PERTAMAX 92",
+     0.34,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    200,
+    26,
+    36
+   ],
+   "size": [
+    512,
+    192
+   ],
+   "roughness": 0.4,
+   "status": "motorbike island sign 3 (user_spbu_62)"
+  },
+  "braga_spbu_sidelabel": {
+   "lines": [
+    [
+     "PERTALITE",
+     0.22,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "DEXLITE",
+     0.22,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "PERTAMINA DEX",
+     0.22,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    34,
+    140,
+    64
+   ],
+   "size": [
+    256,
+    384
+   ],
+   "roughness": 0.4,
+   "status": "dispenser side labels (user_spbu_65)"
+  },
+  "braga_spbu_nosmoke": {
+   "lines": [
+    [
+     "DILARANG",
+     0.22,
+     [
+      210,
+      20,
+      30
+     ]
+    ],
+    [
+     "MEROKOK",
+     0.22,
+     [
+      210,
+      20,
+      30
+     ]
+    ],
+    [
+     "& HP",
+     0.22,
+     [
+      210,
+      20,
+      30
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    245,
+    245,
+    240
+   ],
+   "size": [
+    192,
+    256
+   ],
+   "roughness": 0.4,
+   "status": "column safety stickers"
+  },
+  "braga_spbu_island1": {
+   "lines": [
+    [
+     "1      PERTAMAX TURBO 98",
+     0.32,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "        PERTAMAX 92",
+     0.32,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    200,
+    26,
+    36
+   ],
+   "size": [
+    1024,
+    176
+   ],
+   "roughness": 0.4,
+   "status": "island sign 1 (user 2026-10-04: lettered like sign 2, not the photo crop)"
+  },
+  "braga_spbu_enduro_band": {
+   "lines": [
+    [
+     "S PBU 34.401.27",
+     0.55,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    214,
+    30,
+    40
+   ],
+   "size": [
+    512,
+    128
+   ],
+   "roughness": 0.4,
+   "status": "red band under the Enduro sign (user photo)"
+  },
+  "braga_spbu_enduro_sign": {
+   "lines": [
+    [
+     "PERTAMINA",
+     0.12,
+     [
+      40,
+      40,
+      40
+     ]
+    ],
+    [
+     "Enduro",
+     0.38,
+     [
+      214,
+      30,
+      40
+     ]
+    ],
+    [
+     "MOTOR SERVICE",
+     0.17,
+     [
+      214,
+      30,
+      40
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    244,
+    244,
+    240
+   ],
+   "size": [
+    512,
+    320
+   ],
+   "roughness": 0.4,
+   "status": "Enduro motor service sign box"
+  },
+  "braga_spbu_enduro_poster": {
+   "lines": [
+    [
+     "Enduro",
+     0.2,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "TAMBAL BAN",
+     0.14,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "ISI ANGIN",
+     0.14,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "GANTI OLI",
+     0.14,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    214,
+    30,
+    40
+   ],
+   "size": [
+    256,
+    384
+   ],
+   "roughness": 0.4,
+   "status": "Enduro side poster (wording ESTIMATED)"
+  },
+  "braga_spbu_bni": {
+   "lines": [
+    [
+     "BNI",
+     0.7,
+     [
+      240,
+      110,
+      30
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    24,
+    100,
+    120
+   ],
+   "size": [
+    512,
+    96
+   ],
+   "roughness": 0.4,
+   "status": "BNI ATM fascia"
+  },
+  "braga_spbu_atm": {
+   "lines": [
+    [
+     "ATM",
+     0.6,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    24,
+    70,
+    150
+   ],
+   "size": [
+    256,
+    80
+   ],
+   "roughness": 0.4,
+   "status": "ATM sign"
+  },
+  "braga_spbu_banner": {
+   "lines": [
+    [
+     "BERKAH ENERGI PERTAMINA",
+     0.32,
+     [
+      220,
+      30,
+      40
+     ]
+    ],
+    [
+     "61 Pasang Paket Umroh  -  MyPertamina",
+     0.18,
+     [
+      30,
+      60,
+      140
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    226,
+    220,
+    70
+   ],
+   "size": [
+    1024,
+    160
+   ],
+   "roughness": 0.5,
+   "status": "'Berkah Energi Pertamina' banner (user photo; promo text simplified)"
+  },
+  "braga_spbu_oil_sign": {
+   "lines": [
+    [
+     "PELUMAS PERTAMINA",
+     0.5,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    200,
+    26,
+    36
+   ],
+   "size": [
+    512,
+    96
+   ],
+   "roughness": 0.4,
+   "status": "oil rack header"
+  },
+  "braga_spbu_notice": {
+   "lines": [
+    [
+     "JAGA KEBERSIHAN",
+     0.16,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "DAN KEINDAHAN LOKASI",
+     0.16,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "SEWAKTU MENGISI BBM",
+     0.16,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    24,
+    70,
+    150
+   ],
+   "size": [
+    384,
+    320
+   ],
+   "roughness": 0.4,
+   "status": "blue notice board (user photo)"
+  },
+  "braga_spbu_wc": {
+   "lines": [
+    [
+     "WC",
+     0.5,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    24,
+    70,
+    150
+   ],
+   "size": [
+    256,
+    192
+   ],
+   "roughness": 0.4,
+   "status": "WC sign"
+  },
+  "braga_spbu_atm_face": {
+   "lines": [
+    [
+     "BNI  ATM",
+     0.14,
+     [
+      240,
+      120,
+      30
+     ]
+    ],
+    [
+     "",
+     0.34,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "[ 1 2 3 ]  [ 4 5 6 ]",
+     0.1,
+     [
+      220,
+      220,
+      220
+     ]
+    ],
+    [
+     "[ 7 8 9 ]  [ 0 ]",
+     0.1,
+     [
+      220,
+      220,
+      220
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    52,
+    56,
+    62
+   ],
+   "size": [
+    256,
+    448
+   ],
+   "roughness": 0.3,
+   "status": "ATM machine face (simplified)"
+  },
+  "braga_spbu_poster_red": {
+   "lines": [
+    [
+     "PERTAMAX",
+     0.24,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "Lebih Bertenaga",
+     0.14,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "MyPertamina",
+     0.12,
+     [
+      255,
+      230,
+      120
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    200,
+    26,
+    36
+   ],
+   "size": [
+    384,
+    320
+   ],
+   "roughness": 0.5,
+   "status": "office poster"
+  },
+  "braga_spbu_poster_yellow": {
+   "lines": [
+    [
+     "BAYAR PAKAI",
+     0.16,
+     [
+      30,
+      60,
+      140
+     ]
+    ],
+    [
+     "MyPertamina",
+     0.22,
+     [
+      200,
+      26,
+      36
+     ]
+    ],
+    [
+     "QRIS",
+     0.14,
+     [
+      30,
+      60,
+      140
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    240,
+    200,
+    40
+   ],
+   "size": [
+    384,
+    320
+   ],
+   "roughness": 0.5,
+   "status": "office poster"
+  },
+  "braga_spbu_poster_blue": {
+   "lines": [
+    [
+     "DILARANG",
+     0.18,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "MEROKOK",
+     0.18,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "& BERMAIN HP",
+     0.14,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    24,
+    70,
+    150
+   ],
+   "size": [
+    384,
+    320
+   ],
+   "roughness": 0.5,
+   "status": "office poster"
+  },
+  "braga_spbu_enduro_top": {
+   "lines": [
+    [
+     "PERTAMINA",
+     0.12,
+     [
+      40,
+      40,
+      40
+     ]
+    ],
+    [
+     "Enduro",
+     0.42,
+     [
+      212,
+      28,
+      38
+     ]
+    ],
+    [
+     "EXPRESS",
+     0.16,
+     [
+      30,
+      70,
+      160
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    246,
+    246,
+    244
+   ],
+   "size": [
+    512,
+    224
+   ],
+   "roughness": 0.4,
+   "status": "Enduro Express top sign"
+  },
+  "braga_spbu_enduro_menu": {
+   "lines": [
+    [
+     "Enduro EXPRESS",
+     0.15,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "JUAL & GANTI OLI",
+     0.12,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "SERVIS RINGAN",
+     0.12,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "NITROGEN",
+     0.12,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    212,
+    28,
+    38
+   ],
+   "size": [
+    256,
+    320
+   ],
+   "roughness": 0.4,
+   "status": "Enduro menu column"
+  },
+  "braga_spbu_enduro_nitro": {
+   "lines": [
+    [
+     "NITROGEN",
+     0.22,
+     [
+      40,
+      40,
+      40
+     ]
+    ],
+    [
+     "[ 32 PSI ]",
+     0.3,
+     [
+      40,
+      40,
+      40
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    236,
+    200,
+    40
+   ],
+   "size": [
+    256,
+    160
+   ],
+   "roughness": 0.4,
+   "status": "nitrogen machine face"
+  },
+  "braga_spbu_board_nitro1": {
+   "lines": [
+    [
+     "NITROGEN",
+     0.15,
+     [
+      212,
+      28,
+      38
+     ]
+    ],
+    [
+     "keep the tire performance",
+     0.06,
+     [
+      40,
+      140,
+      60
+     ]
+    ],
+    [
+     "ISI ANGIN",
+     0.09,
+     [
+      40,
+      40,
+      40
+     ]
+    ],
+    [
+     "TAMBAL BAN",
+     0.09,
+     [
+      40,
+      40,
+      40
+     ]
+    ],
+    [
+     "0811 8302 125",
+     0.07,
+     [
+      40,
+      40,
+      40
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    248,
+    248,
+    246
+   ],
+   "size": [
+    256,
+    384
+   ],
+   "roughness": 0.5,
+   "status": "A-frame board (user photo)"
+  },
+  "braga_spbu_board_nitro2": {
+   "lines": [
+    [
+     "NITROGEN",
+     0.2,
+     [
+      30,
+      150,
+      60
+     ]
+    ],
+    [
+     "TAMBAL BAN",
+     0.16,
+     [
+      212,
+      28,
+      38
+     ]
+    ],
+    [
+     "BERGARANSI",
+     0.16,
+     [
+      212,
+      28,
+      38
+     ]
+    ],
+    [
+     "0811 8302 125",
+     0.09,
+     [
+      40,
+      40,
+      40
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    248,
+    248,
+    246
+   ],
+   "size": [
+    384,
+    320
+   ],
+   "roughness": 0.5,
+   "status": "'NITROGEN / TAMBAL BAN BERGARANSI' board (user photo)"
+  },
+  "braga_bb_space": {
+   "lines": [
+    [
+     "SPACE AVAILABLE",
+     0.24,
+     [
+      60,
+      60,
+      60
+     ]
+    ],
+    [
+     "(021) 6335333",
+     0.3,
+     [
+      200,
+      30,
+      40
+     ]
+    ],
+    [
+     "0856 9589 6868",
+     0.3,
+     [
+      200,
+      30,
+      40
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    245,
+    245,
+    242
+   ],
+   "size": [
+    1024,
+    256
+   ],
+   "roughness": 0.5,
+   "status": "sv2024_naripan31.webp"
+  },
+  "braga_spbu_pyl_lbl_turbo": {
+   "lines": [
+    [
+     "PERTAMAX",
+     0.4,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "TURBO 98",
+     0.4,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    196,
+    22,
+    32
+   ],
+   "size": [
+    512,
+    256
+   ],
+   "roughness": 0.4,
+   "status": "pylon (user photos 97-99, 2026-10-05)"
+  },
+  "braga_spbu_pyl_price_turbo": {
+   "lines": [
+    [
+     "13.250",
+     0.62,
+     [
+      245,
+      245,
+      240
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    12,
+    12,
+    12
+   ],
+   "size": [
+    512,
+    192
+   ],
+   "roughness": 0.3,
+   "status": "pylon (user photos 97-99, 2026-10-05); price ESTIMATED"
+  },
+  "braga_spbu_pyl_lbl_pmx": {
+   "lines": [
+    [
+     "PERTAMAX",
+     0.4,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "92",
+     0.4,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    196,
+    22,
+    32
+   ],
+   "size": [
+    512,
+    256
+   ],
+   "roughness": 0.4,
+   "status": "pylon (user photos 97-99, 2026-10-05)"
+  },
+  "braga_spbu_pyl_price_pmx": {
+   "lines": [
+    [
+     "12.200",
+     0.62,
+     [
+      245,
+      245,
+      240
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    12,
+    12,
+    12
+   ],
+   "size": [
+    512,
+    192
+   ],
+   "roughness": 0.3,
+   "status": "pylon (user photos 97-99, 2026-10-05); price ESTIMATED"
+  },
+  "braga_spbu_pyl_lbl_ptl": {
+   "lines": [
+    [
+     "PERTALITE",
+     0.5,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    196,
+    22,
+    32
+   ],
+   "size": [
+    512,
+    256
+   ],
+   "roughness": 0.4,
+   "status": "pylon (user photos 97-99, 2026-10-05)"
+  },
+  "braga_spbu_pyl_price_ptl": {
+   "lines": [
+    [
+     "10.000",
+     0.62,
+     [
+      245,
+      245,
+      240
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    12,
+    12,
+    12
+   ],
+   "size": [
+    512,
+    192
+   ],
+   "roughness": 0.3,
+   "status": "pylon (user photos 97-99, 2026-10-05); price ESTIMATED"
+  },
+  "braga_spbu_pyl_lbl_dex": {
+   "lines": [
+    [
+     "PERTAMINA",
+     0.4,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "DEX",
+     0.4,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    196,
+    22,
+    32
+   ],
+   "size": [
+    512,
+    256
+   ],
+   "roughness": 0.4,
+   "status": "pylon (user photos 97-99, 2026-10-05)"
+  },
+  "braga_spbu_pyl_price_dex": {
+   "lines": [
+    [
+     "13.600",
+     0.62,
+     [
+      245,
+      245,
+      240
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    12,
+    12,
+    12
+   ],
+   "size": [
+    512,
+    192
+   ],
+   "roughness": 0.3,
+   "status": "pylon (user photos 97-99, 2026-10-05); price ESTIMATED"
+  },
+  "braga_spbu_pyl_name": {
+   "lines": [
+    [
+     "PERTAMINA",
+     0.42,
+     [
+      40,
+      44,
+      62
+     ]
+    ],
+    [
+     "34.40127",
+     0.34,
+     [
+      20,
+      20,
+      20
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    238,
+    238,
+    234
+   ],
+   "size": [
+    512,
+    256
+   ],
+   "roughness": 0.4,
+   "status": "pylon (user photos 97-99, 2026-10-05)"
+  },
+  "braga_spbu_ticker": {
+   "lines": [
+    [
+     "SELAMAT DATANG DI SPBU 34.40127",
+     0.6,
+     [
+      245,
+      245,
+      240
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    8,
+    8,
+    8
+   ],
+   "size": [
+    1024,
+    192
+   ],
+   "roughness": 0.3,
+   "status": "running text, static frame (the Lua track script scrolls it in game)"
+  },
+  "cafe_sign_fdt": {
+   "lines": [
+    [
+     "FOOD · DRINK · TALKS",
+     0.6,
+     [
+      110,
+      62,
+      24
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    252,
+    236,
+    196
+   ],
+   "size": [
+    1024,
+    160
+   ],
+   "roughness": 0.4,
+   "status": "lit box sign over the bar door, 1994 Coffee Naripan (user photos 2026-10-05)"
+  },
+  "braga_shelter_text": {
+   "lines": [
+    [
+     "SHELTER PATROLI",
+     1.05,
+     [
+      20,
+      40,
+      110
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    96,
+    190,
+    240
+   ],
+   "size": [
+    1024,
+    96
+   ],
+   "roughness": 0.6,
+   "status": "valance print of the police tent: navy serif letters on light blue (sv2024_tugu_shelter)",
+   "font": "C:/Windows/Fonts/georgiab.ttf"
+  },
+  "braga_indische_bookstore": {
+   "lines": [
+    [
+     "CAFÉ &",
+     0.36,
+     [
+      240,
+      240,
+      236
+     ]
+    ],
+    [
+     "BOOK STORE",
+     0.36,
+     [
+      240,
+      240,
+      236
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    22,
+    22,
+    24
+   ],
+   "size": [
+    512,
+    320
+   ],
+   "roughness": 0.4,
+   "status": "Indische Cafe box sign (sv2026_indische_front)"
+  },
+  "bs_bandung_suki": {
+   "lines": [
+    [
+     "BANDUNG SUKI",
+     0.55,
+     [
+      222,
+      184,
+      96
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    214,
+    202,
+    176
+   ],
+   "size": [
+    1024,
+    160
+   ],
+   "font": "C:/Windows/Fonts/georgia.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 survey (data/references/photos/braga_south), own lettering"
+  },
+  "bs_braga_art": {
+   "lines": [
+    [
+     "BRAGA     ART",
+     0.6,
+     [
+      40,
+      40,
+      40
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    236,
+    234,
+    226
+   ],
+   "size": [
+    1024,
+    128
+   ],
+   "font": "C:/Windows/Fonts/georgia.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 survey (data/references/photos/braga_south), own lettering"
+  },
+  "bs_feel_matcha": {
+   "lines": [
+    [
+     "FEEL MATCHA",
+     0.55,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    22,
+    70,
+    44
+   ],
+   "size": [
+    1024,
+    128
+   ],
+   "font": "C:/Windows/Fonts/bahnschrift.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 survey (data/references/photos/braga_south), own lettering"
+  },
+  "bs_lakker": {
+   "lines": [
+    [
+     "TOKO KUE LAKKER",
+     0.5,
+     [
+      200,
+      30,
+      36
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    244,
+    244,
+    240
+   ],
+   "size": [
+    1024,
+    128
+   ],
+   "font": "C:/Windows/Fonts/bahnschrift.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 survey (data/references/photos/braga_south), own lettering"
+  },
+  "bs_away": {
+   "lines": [
+    [
+     "A  W  A  Y",
+     0.6,
+     [
+      250,
+      214,
+      70
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    24,
+    24,
+    26
+   ],
+   "size": [
+    1024,
+    128
+   ],
+   "font": "C:/Windows/Fonts/ariblk.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 survey (data/references/photos/braga_south), own lettering"
+  },
+  "bs_konro_daeng": {
+   "lines": [
+    [
+     "KONRO DAENG",
+     0.5,
+     [
+      255,
+      214,
+      60
+     ]
+    ],
+    [
+     "SOP KONRO - KONRO BAKAR",
+     0.2,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    30,
+    24,
+    24
+   ],
+   "size": [
+    1024,
+    192
+   ],
+   "font": "C:/Windows/Fonts/ariblk.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 survey (data/references/photos/braga_south), own lettering"
+  },
+  "bs_mie_kocok": {
+   "lines": [
+    [
+     "MIE KOCOK \"MANG DAENG\"",
+     0.42,
+     [
+      40,
+      30,
+      20
+     ]
+    ],
+    [
+     "SOP KAKI - BAKSO",
+     0.22,
+     [
+      200,
+      30,
+      30
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    250,
+    200,
+    60
+   ],
+   "size": [
+    1024,
+    192
+   ],
+   "font": "C:/Windows/Fonts/ariblk.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 survey (data/references/photos/braga_south), own lettering"
+  },
+  "bs_triangle": {
+   "lines": [
+    [
+     "TRIANGLE",
+     0.6,
+     [
+      245,
+      240,
+      230
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    150,
+    72,
+    50
+   ],
+   "size": [
+    1024,
+    192
+   ],
+   "font": "C:/Windows/Fonts/bahnschrift.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 survey (data/references/photos/braga_south), own lettering"
+  },
+  "bs_welkom_bij": {
+   "lines": [
+    [
+     "WELKOM BIJ",
+     0.6,
+     [
+      30,
+      60,
+      150
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    240,
+    240,
+    236
+   ],
+   "size": [
+    1024,
+    128
+   ],
+   "font": "C:/Windows/Fonts/georgia.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 survey (data/references/photos/braga_south), own lettering"
+  },
+  "bs_braga_bar": {
+   "lines": [
+    [
+     "BAR & RESTO",
+     0.45,
+     [
+      214,
+      182,
+      110
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    36,
+    34,
+    32
+   ],
+   "size": [
+    1024,
+    160
+   ],
+   "font": "C:/Windows/Fonts/georgia.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 survey (data/references/photos/braga_south), own lettering"
+  },
+  "bs_indomaret": {
+   "lines": [
+    [
+     "Indomaret",
+     0.6,
+     [
+      30,
+      60,
+      150
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    240,
+    240,
+    240
+   ],
+   "size": [
+    1024,
+    192
+   ],
+   "font": "C:/Windows/Fonts/ariblk.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 survey (data/references/photos/braga_south), own lettering"
+  },
+  "bs_braga_kafe": {
+   "lines": [
+    [
+     "BRAGA KAFE",
+     0.55,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    180,
+    30,
+    40
+   ],
+   "size": [
+    1024,
+    160
+   ],
+   "font": "C:/Windows/Fonts/bahnschrift.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 survey (data/references/photos/braga_south), own lettering"
+  },
+  "bs_taxatap": {
+   "lines": [
+    [
+     "taxatap",
+     0.5,
+     [
+      240,
+      240,
+      236
+     ]
+    ],
+    [
+     "Coming Soon",
+     0.22,
+     [
+      240,
+      240,
+      236
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    34,
+    58,
+    40
+   ],
+   "size": [
+    1024,
+    384
+   ],
+   "font": "C:/Windows/Fonts/bahnschrift.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 survey (data/references/photos/braga_south), own lettering"
+  },
+  "bs_mbira": {
+   "lines": [
+    [
+     "mbira",
+     0.6,
+     [
+      230,
+      230,
+      226
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    60,
+    60,
+    58
+   ],
+   "size": [
+    512,
+    128
+   ],
+   "font": "C:/Windows/Fonts/bahnschrift.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 survey (data/references/photos/braga_south), own lettering"
+  },
+  "bs_photo_booth": {
+   "lines": [
+    [
+     "PHOTO BOOTH",
+     0.5,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    200,
+    40,
+    60
+   ],
+   "size": [
+    128,
+    1024
+   ],
+   "font": "C:/Windows/Fonts/ariblk.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 survey (data/references/photos/braga_south), own lettering"
+  },
+  "bs_libre": {
+   "lines": [
+    [
+     "LIBRE",
+     0.6,
+     [
+      250,
+      200,
+      60
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    30,
+    30,
+    30
+   ],
+   "size": [
+    512,
+    128
+   ],
+   "font": "C:/Windows/Fonts/bahnschrift.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 survey (data/references/photos/braga_south), own lettering"
+  },
+  "bs_ayam_geprek": {
+   "lines": [
+    [
+     "AYAM GEPREK",
+     0.36,
+     [
+      60,
+      30,
+      20
+     ]
+    ],
+    [
+     "PANGERAN",
+     0.42,
+     [
+      200,
+      20,
+      30
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    250,
+    200,
+    40
+   ],
+   "size": [
+    1024,
+    320
+   ],
+   "font": "C:/Windows/Fonts/impact.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 (Google Earth, May 2024), own lettering"
+  },
+  "bs_gelato": {
+   "lines": [
+    [
+     "GELATO",
+     0.6,
+     [
+      250,
+      240,
+      225
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    150,
+    62,
+    40
+   ],
+   "size": [
+    512,
+    128
+   ],
+   "font": "C:/Windows/Fonts/bahnschrift.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 (Google Earth, May 2024), own lettering"
+  },
+  "bs_pasblock": {
+   "lines": [
+    [
+     "PASBLOCK",
+     0.55,
+     [
+      220,
+      220,
+      215
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    40,
+    36,
+    34
+   ],
+   "size": [
+    512,
+    128
+   ],
+   "font": "C:/Windows/Fonts/georgia.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 (Google Earth, May 2024), own lettering"
+  },
+  "bs_goldbricks": {
+   "lines": [
+    [
+     "GOLD BRICKS      GREY",
+     0.55,
+     [
+      245,
+      245,
+      240
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    20,
+    20,
+    20
+   ],
+   "size": [
+    1024,
+    128
+   ],
+   "font": "C:/Windows/Fonts/georgia.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 (Google Earth, May 2024), own lettering"
+  },
+  "bs_sambal": {
+   "lines": [
+    [
+     "SAMBAL BAKAR",
+     0.34,
+     [
+      120,
+      40,
+      30
+     ]
+    ],
+    [
+     "AYAM - LELE - KULIT - USUS",
+     0.2,
+     [
+      200,
+      30,
+      30
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    248,
+    232,
+    170
+   ],
+   "size": [
+    1024,
+    256
+   ],
+   "font": "C:/Windows/Fonts/ariblk.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 (Google Earth, May 2024), own lettering"
+  },
+  "bs_braga55": {
+   "lines": [
+    [
+     "BRAGA 55",
+     0.6,
+     [
+      240,
+      240,
+      236
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    70,
+    70,
+    72
+   ],
+   "size": [
+    512,
+    128
+   ],
+   "font": "C:/Windows/Fonts/bahnschrift.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 (Google Earth, May 2024), own lettering"
+  },
+  "bs_mixue": {
+   "lines": [
+    [
+     "MIXUE",
+     0.5,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "SINCE 1997 - ICE CREAM & TEA",
+     0.18,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    214,
+    30,
+    40
+   ],
+   "size": [
+    1024,
+    256
+   ],
+   "font": "C:/Windows/Fonts/ariblk.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 (Google Earth, May 2024), own lettering"
+  },
+  "bs_bahagia": {
+   "lines": [
+    [
+     "BAHAGIA",
+     0.55,
+     [
+      255,
+      140,
+      40
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    40,
+    30,
+    30
+   ],
+   "size": [
+    512,
+    128
+   ],
+   "font": "C:/Windows/Fonts/bahnschrift.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 (Google Earth, May 2024), own lettering"
+  },
+  "bs_sinsin": {
+   "lines": [
+    [
+     "Sin Sin",
+     0.55,
+     [
+      250,
+      230,
+      200
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    120,
+    40,
+    30
+   ],
+   "size": [
+    512,
+    128
+   ],
+   "font": "C:/Windows/Fonts/georgia.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 (Google Earth, May 2024), own lettering"
+  },
+  "bs_butcher": {
+   "lines": [
+    [
+     "B-U-T-C-H-E-R",
+     0.5,
+     [
+      245,
+      240,
+      230
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    30,
+    28,
+    26
+   ],
+   "size": [
+    1024,
+    128
+   ],
+   "font": "C:/Windows/Fonts/georgia.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 (Google Earth, May 2024), own lettering"
+  },
+  "bs_foodcourt": {
+   "lines": [
+    [
+     "FOOD COURT",
+     0.55,
+     [
+      40,
+      40,
+      40
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    236,
+    232,
+    222
+   ],
+   "size": [
+    1024,
+    128
+   ],
+   "font": "C:/Windows/Fonts/georgia.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 (Google Earth, May 2024), own lettering"
+  },
+  "bs_mardika": {
+   "lines": [
+    [
+     "foodcourt",
+     0.22,
+     [
+      150,
+      90,
+      50
+     ]
+    ],
+    [
+     "mardika",
+     0.5,
+     [
+      120,
+      70,
+      40
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    236,
+    228,
+    212
+   ],
+   "size": [
+    512,
+    256
+   ],
+   "font": "C:/Windows/Fonts/bahnschrift.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 (Google Earth, May 2024), own lettering"
+  },
+  "bs_kanigara": {
+   "lines": [
+    [
+     "KANIGARA",
+     0.6,
+     [
+      240,
+      240,
+      236
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    30,
+    30,
+    30
+   ],
+   "size": [
+    512,
+    128
+   ],
+   "font": "C:/Windows/Fonts/bahnschrift.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 (Google Earth, May 2024), own lettering"
+  },
+  "bs_dropping_asia": {
+   "lines": [
+    [
+     "DROPPING ASIA",
+     0.45,
+     [
+      220,
+      200,
+      150
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    30,
+    30,
+    30
+   ],
+   "size": [
+    512,
+    128
+   ],
+   "font": "C:/Windows/Fonts/georgia.ttf",
+   "roughness": 0.4,
+   "status": "Braga south shop sign, wording/colours from SV 2024 (Google Earth, May 2024), own lettering"
+  },
+  "era_signs_red": {
+   "lines": [
+    [
+     "AUDIO MOBIL   KACA FILM   ACESORIS   ALARM MOBIL",
+     0.13,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "LAMPU MOBIL   TOWING BAR 4X4   SARUNG JOK   KARPET MOBIL",
+     0.13,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    200,
+    16,
+    16
+   ],
+   "size": [
+    2048,
+    512
+   ],
+   "font": "C:/Windows/Fonts/ariblk.ttf",
+   "roughness": 0.4,
+   "status": "2026-10-06 Suniaraja / Era signs, own lettering from user photos + SV 2024"
+  },
+  "era_harga_grosir": {
+   "lines": [
+    [
+     "HARGA GROSIR",
+     0.16,
+     [
+      214,
+      20,
+      20
+     ]
+    ],
+    [
+     "VARIASI MOBIL",
+     0.16,
+     [
+      214,
+      20,
+      20
+     ]
+    ],
+    [
+     "&",
+     0.12,
+     [
+      214,
+      20,
+      20
+     ]
+    ],
+    [
+     "AUDIO MOBIL",
+     0.16,
+     [
+      214,
+      20,
+      20
+     ]
+    ],
+    [
+     "TERLENGKAP",
+     0.18,
+     [
+      214,
+      20,
+      20
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    250,
+    204,
+    0
+   ],
+   "size": [
+    512,
+    512
+   ],
+   "font": "C:/Windows/Fonts/impact.ttf",
+   "roughness": 0.4,
+   "status": "2026-10-06 Suniaraja / Era signs, own lettering from user photos + SV 2024"
+  },
+  "era_band_yellow": {
+   "lines": [
+    [
+     "ERA  AKSESORIS MOBIL . CAR AUDIO",
+     0.5,
+     [
+      200,
+      30,
+      30
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    250,
+    204,
+    0
+   ],
+   "size": [
+    2048,
+    128
+   ],
+   "font": "C:/Windows/Fonts/bahnschrift.ttf",
+   "roughness": 0.4,
+   "status": "2026-10-06 Suniaraja / Era signs, own lettering from user photos + SV 2024"
+  },
+  "bs_abah_velg": {
+   "lines": [
+    [
+     "ABAH VELG",
+     0.55,
+     [
+      30,
+      60,
+      150
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    240,
+    240,
+    240
+   ],
+   "size": [
+    1024,
+    128
+   ],
+   "font": "C:/Windows/Fonts/ariblk.ttf",
+   "roughness": 0.4,
+   "status": "2026-10-06 Suniaraja / Era signs, own lettering from user photos + SV 2024"
+  },
+  "bs_djs_wheels": {
+   "lines": [
+    [
+     "DJS WHEELS & TIRES",
+     0.5,
+     [
+      240,
+      240,
+      240
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    200,
+    30,
+    30
+   ],
+   "size": [
+    1024,
+    128
+   ],
+   "font": "C:/Windows/Fonts/ariblk.ttf",
+   "roughness": 0.4,
+   "status": "2026-10-06 Suniaraja / Era signs, own lettering from user photos + SV 2024"
+  },
+  "bs_alfamart": {
+   "lines": [
+    [
+     "Alfamart",
+     0.6,
+     [
+      220,
+      30,
+      30
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    250,
+    250,
+    250
+   ],
+   "size": [
+    1024,
+    192
+   ],
+   "font": "C:/Windows/Fonts/ariblk.ttf",
+   "roughness": 0.4,
+   "status": "2026-10-06 Suniaraja / Era signs, own lettering from user photos + SV 2024"
+  },
+  "bs_susu_murni": {
+   "lines": [
+    [
+     "SUSU MURNI",
+     0.55,
+     [
+      30,
+      30,
+      30
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    240,
+    240,
+    236
+   ],
+   "size": [
+    1024,
+    128
+   ],
+   "font": "C:/Windows/Fonts/bahnschrift.ttf",
+   "roughness": 0.4,
+   "status": "2026-10-06 Suniaraja / Era signs, own lettering from user photos + SV 2024"
+  },
+  "bs_fiesta_karaoke": {
+   "lines": [
+    [
+     "Fiesta   KARAOKE",
+     0.5,
+     [
+      230,
+      120,
+      110
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    30,
+    24,
+    22
+   ],
+   "size": [
+    1024,
+    128
+   ],
+   "font": "C:/Windows/Fonts/bahnschrift.ttf",
+   "roughness": 0.4,
+   "status": "2026-10-06 Suniaraja / Era signs, own lettering from user photos + SV 2024"
+  },
+  "bs_bild": {
+   "lines": [
+    [
+     "Bild",
+     0.6,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "SELL . BUY . RENT . BUILD",
+     0.18,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    30,
+    90,
+    200
+   ],
+   "size": [
+    1024,
+    256
+   ],
+   "font": "C:/Windows/Fonts/ariblk.ttf",
+   "roughness": 0.4,
+   "status": "2026-10-06 Suniaraja / Era signs, own lettering from user photos + SV 2024"
+  },
+  "bs_accelera": {
+   "lines": [
+    [
+     "accelera",
+     0.6,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    40,
+    120,
+    200
+   ],
+   "size": [
+    1024,
+    256
+   ],
+   "font": "C:/Windows/Fonts/ariblk.ttf",
+   "roughness": 0.4,
+   "status": "2026-10-06 Suniaraja / Era signs, own lettering from user photos + SV 2024"
+  },
+  "bs_i_am_beer": {
+   "lines": [
+    [
+     "i am beer",
+     0.6,
+     [
+      230,
+      215,
+      180
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    120,
+    52,
+    36
+   ],
+   "size": [
+    1024,
+    192
+   ],
+   "font": "C:/Windows/Fonts/georgiai.ttf",
+   "roughness": 0.4,
+   "status": "2026-10-06 Suniaraja / Era signs, own lettering from user photos + SV 2024"
+  },
+  "bs_braga_sky": {
+   "lines": [
+    [
+     "Braga SKY 1957",
+     0.55,
+     [
+      40,
+      110,
+      190
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    246,
+    244,
+    236
+   ],
+   "size": [
+    1024,
+    160
+   ],
+   "font": "C:/Windows/Fonts/bahnschrift.ttf",
+   "roughness": 0.4,
+   "status": "2026-10-06 Suniaraja / Era signs, own lettering from user photos + SV 2024"
+  },
+  "bs_kedaton": {
+   "lines": [
+    [
+     "KEDATON HOTEL",
+     0.6,
+     [
+      40,
+      60,
+      140
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    250,
+    250,
+    250
+   ],
+   "size": [
+    1024,
+    128
+   ],
+   "font": "C:/Windows/Fonts/bahnschrift.ttf",
+   "roughness": 0.4,
+   "status": "2026-10-06 Suniaraja / Era signs, own lettering from user photos + SV 2024"
+  },
+  "bs_bni": {
+   "lines": [
+    [
+     "BNI",
+     0.7,
+     [
+      230,
+      100,
+      20
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    250,
+    250,
+    250
+   ],
+   "size": [
+    512,
+    192
+   ],
+   "font": "C:/Windows/Fonts/ariblk.ttf",
+   "roughness": 0.4,
+   "status": "2026-10-06 Suniaraja / Era signs, own lettering from user photos + SV 2024"
+  },
+  "livery_eksekutif": {
+   "lines": [
+    [
+     "EKSEKUTIF",
+     0.7,
+     [
+      30,
+      30,
+      34
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "size": [
+    1024,
+    160
+   ],
+   "transparent": true,
+   "font": "C:\\Windows\\Fonts\\segoeuib.ttf",
+   "roughness": 0.35,
+   "status": "class lettering, INKA SS NG coach"
+  },
+  "livery_k1_number": {
+   "lines": [
+    [
+     "K1 0 24 16",
+     0.7,
+     [
+      30,
+      30,
+      34
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "size": [
+    768,
+    128
+   ],
+   "transparent": true,
+   "font": "C:\\Windows\\Fonts\\segoeuib.ttf",
+   "roughness": 0.35,
+   "status": "car number K1 0 24 16"
+  },
+  "livery_argo_wilis": {
+   "lines": [
+    [
+     "ARGO WILIS",
+     0.62,
+     [
+      255,
+      150,
+      30
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    12,
+    12,
+    14
+   ],
+   "size": [
+    1024,
+    160
+   ],
+   "font": "C:\\Windows\\Fonts\\segoeuib.ttf",
+   "roughness": 0.2,
+   "status": "destination LED board (orange on black)"
+  },
+  "livery_panoramic": {
+   "lines": [
+    [
+     "PANORAMIC",
+     0.7,
+     [
+      212,
+      170,
+      80
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "size": [
+    1024,
+    160
+   ],
+   "transparent": true,
+   "font": "C:\\Windows\\Fonts\\segoeuib.ttf",
+   "roughness": 0.35,
+   "status": "panoramic coach lettering, gold"
+  },
+  "livery_power_number": {
+   "lines": [
+    [
+     "P 0 18 07",
+     0.7,
+     [
+      30,
+      30,
+      34
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "size": [
+    768,
+    128
+   ],
+   "transparent": true,
+   "font": "C:\\Windows\\Fonts\\segoeuib.ttf",
+   "roughness": 0.35,
+   "status": "power car number"
+  },
+  "livery_cc206_number": {
+   "lines": [
+    [
+     "CC 206 13 21",
+     1.05,
+     [
+      235,
+      235,
+      230
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    22,
+    24,
+    26
+   ],
+   "size": [
+    1024,
+    184
+   ],
+   "font": "C:\\Windows\\Fonts\\bahnschrift.ttf",
+   "roughness": 0.35,
+   "status": "CC206 13 21 number plate (black plate, light lettering; Commons C61321PWTArgoDwipangga.jpg) 2026-10-15"
+  },
+  "bs_nka_round": {
+   "lines": [
+    [
+     "NKA",
+     0.6,
+     [
+      220,
+      30,
+      30
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    20,
+    20,
+    22
+   ],
+   "size": [
+    512,
+    512
+   ],
+   "font": "C:\\Windows\\Fonts\\segoeuib.ttf",
+   "roughness": 0.4,
+   "status": "NKA wheel shop round sign (SV 2025-07)"
+  },
+  "bs_oxygen_round": {
+   "lines": [
+    [
+     "OXYGEN",
+     0.35,
+     [
+      250,
+      200,
+      40
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    20,
+    40,
+    120
+   ],
+   "size": [
+    512,
+    512
+   ],
+   "font": "C:\\Windows\\Fonts\\segoeuib.ttf",
+   "roughness": 0.4,
+   "status": "wheel brand round sign above NKA (SV 2025-07)"
+  },
+  "livery_cc206_depo": {
+   "lines": [
+    [
+     "DEPO INDUK PWT",
+     0.8,
+     [
+      30,
+      30,
+      40
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    255,
+    255,
+    255
+   ],
+   "size": [
+    1024,
+    132
+   ],
+   "transparent": true,
+   "font": "C:\\Windows\\Fonts\\times.ttf",
+   "roughness": 0.35,
+   "status": "CC206 13 21 depot lettering under the cab-side logo 2026-10-15"
+  },
+  "rh_sign_rumah_hantu": {
+   "lines": [
+    [
+     "WAHANA UJI NYALI",
+     0.07,
+     [
+      245,
+      245,
+      240
+     ]
+    ],
+    [
+     "RUMAH",
+     0.19,
+     [
+      245,
+      245,
+      240
+     ]
+    ],
+    [
+     "HANTU",
+     0.19,
+     [
+      245,
+      245,
+      240
+     ]
+    ],
+    [
+     "BRAGA",
+     0.19,
+     [
+      245,
+      245,
+      240
+     ]
+    ],
+    [
+     "RUMAH ANGKER",
+     0.075,
+     [
+      245,
+      245,
+      240
+     ]
+    ],
+    [
+     "MOBIL HANTU",
+     0.075,
+     [
+      245,
+      245,
+      240
+     ]
+    ],
+    [
+     "CAFE HOROR",
+     0.075,
+     [
+      245,
+      245,
+      240
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    22,
+    27,
+    44
+   ],
+   "size": [
+    640,
+    640
+   ],
+   "font": "C:\\Windows\\Fonts\\ariblk.ttf",
+   "roughness": 0.3,
+   "status": "Rumah Hantu Braga / Cafe Horor lettering redrawn sharp from Street View 2024-05 (user 2026-10-15: banners detailed, not SV crops)"
+  },
+  "rh_juice_buah": {
+   "lines": [
+    [
+     "JUICE BUAH",
+     0.8,
+     [
+      250,
+      214,
+      40
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    36,
+    132,
+    58
+   ],
+   "size": [
+    1024,
+    215
+   ],
+   "font": "C:\\Windows\\Fonts\\ariblk.ttf",
+   "bars": [
+    [
+     0.0,
+     -0.44,
+     1.0,
+     0.08,
+     [
+      214,
+      40,
+      46
+     ]
+    ]
+   ],
+   "roughness": 0.5,
+   "status": "Rumah Hantu Braga / Cafe Horor lettering redrawn sharp from Street View 2024-05 (user 2026-10-15: banners detailed, not SV crops)"
+  },
+  "rh_cafe_horor_menu": {
+   "lines": [
+    [
+     "CAFE HOROR",
+     0.07,
+     [
+      250,
+      214,
+      40
+     ]
+    ],
+    [
+     "BRAGA",
+     0.07,
+     [
+      250,
+      214,
+      40
+     ]
+    ],
+    [
+     "MENU ANEKA",
+     0.045,
+     [
+      245,
+      245,
+      240
+     ]
+    ],
+    [
+     "SOP DUREN",
+     0.045,
+     [
+      245,
+      245,
+      240
+     ]
+    ],
+    [
+     "NASI PECEL",
+     0.045,
+     [
+      245,
+      245,
+      240
+     ]
+    ],
+    [
+     "SAMBAL CIBEK",
+     0.045,
+     [
+      245,
+      245,
+      240
+     ]
+    ],
+    [
+     "ES CAMPUR",
+     0.045,
+     [
+      245,
+      245,
+      240
+     ]
+    ],
+    [
+     "JUS BUAH",
+     0.045,
+     [
+      245,
+      245,
+      240
+     ]
+    ],
+    [
+     "KOPI HOROR",
+     0.045,
+     [
+      245,
+      245,
+      240
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    176,
+    24,
+    30
+   ],
+   "size": [
+    300,
+    850
+   ],
+   "font": "C:\\Windows\\Fonts\\segoeuib.ttf",
+   "roughness": 0.5,
+   "status": "Rumah Hantu Braga / Cafe Horor lettering redrawn sharp from Street View 2024-05 (user 2026-10-15: banners detailed, not SV crops)"
+  },
+  "rh_promo_gratis": {
+   "lines": [
+    [
+     "PROMO KHUSUS",
+     0.05,
+     [
+      245,
+      245,
+      240
+     ]
+    ],
+    [
+     "RUMAH HANTU",
+     0.06,
+     [
+      245,
+      245,
+      240
+     ]
+    ],
+    [
+     "BRAGA",
+     0.06,
+     [
+      245,
+      245,
+      240
+     ]
+    ],
+    [
+     "BELI 2 TIKET",
+     0.07,
+     [
+      250,
+      214,
+      40
+     ]
+    ],
+    [
+     "GRATIS 1",
+     0.11,
+     [
+      214,
+      40,
+      46
+     ]
+    ],
+    [
+     "30K > 20K",
+     0.08,
+     [
+      245,
+      245,
+      240
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    16,
+    16,
+    20
+   ],
+   "size": [
+    300,
+    850
+   ],
+   "font": "C:\\Windows\\Fonts\\ariblk.ttf",
+   "roughness": 0.5,
+   "status": "Rumah Hantu Braga / Cafe Horor lettering redrawn sharp from Street View 2024-05 (user 2026-10-15: banners detailed, not SV crops)"
+  },
+  "rh_cafe_horor_board": {
+   "lines": [
+    [
+     "CAFFE HOROR BRAGA",
+     0.22,
+     [
+      245,
+      245,
+      240
+     ]
+    ],
+    [
+     "MAKAN SEPUASNYA",
+     0.12,
+     [
+      250,
+      214,
+      40
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    20,
+    20,
+    22
+   ],
+   "size": [
+    1024,
+    640
+   ],
+   "font": "C:\\Windows\\Fonts\\ariblk.ttf",
+   "roughness": 0.4,
+   "status": "Rumah Hantu Braga / Cafe Horor lettering redrawn sharp from Street View 2024-05 (user 2026-10-15: banners detailed, not SV crops)"
+  },
+  "rh_cafe_horor_cart": {
+   "lines": [
+    [
+     "CAFFE HOROR BRAGA",
+     0.28,
+     [
+      245,
+      245,
+      240
+     ]
+    ],
+    [
+     "NASI PECEL  SAMBAL CIBEK SPECIAL",
+     0.12,
+     [
+      250,
+      214,
+      40
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    24,
+    24,
+    26
+   ],
+   "size": [
+    1024,
+    530
+   ],
+   "font": "C:\\Windows\\Fonts\\ariblk.ttf",
+   "roughness": 0.4,
+   "status": "Rumah Hantu Braga / Cafe Horor lettering redrawn sharp from Street View 2024-05 (user 2026-10-15: banners detailed, not SV crops)"
+  },
+  "rh_parking_p": {
+   "lines": [
+    [
+     "P",
+     0.62,
+     [
+      245,
+      245,
+      240
+     ]
+    ],
+    [
+     "BAYAR DISINI",
+     0.13,
+     [
+      245,
+      245,
+      240
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    22,
+    78,
+    168
+   ],
+   "size": [
+    400,
+    520
+   ],
+   "font": "C:\\Windows\\Fonts\\ariblk.ttf",
+   "roughness": 0.3,
+   "status": "Rumah Hantu Braga / Cafe Horor lettering redrawn sharp from Street View 2024-05 (user 2026-10-15: banners detailed, not SV crops)"
+  },
+  "rh_parking_tarif": {
+   "lines": [
+    [
+     "TARIF PEMBAYARAN",
+     0.08,
+     [
+      245,
+      245,
+      240
+     ]
+    ],
+    [
+     "PARKIR TEPI JALAN",
+     0.06,
+     [
+      30,
+      40,
+      70
+     ]
+    ],
+    [
+     "MOTOR  Rp 2.000 / jam",
+     0.06,
+     [
+      30,
+      40,
+      70
+     ]
+    ],
+    [
+     "MOBIL  Rp 5.000 / jam",
+     0.06,
+     [
+      30,
+      40,
+      70
+     ]
+    ],
+    [
+     "NON TUNAI",
+     0.06,
+     [
+      30,
+      40,
+      70
+     ]
+    ],
+    [
+     "PEMKOT BANDUNG",
+     0.05,
+     [
+      30,
+      40,
+      70
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    245,
+    245,
+    242
+   ],
+   "size": [
+    600,
+    740
+   ],
+   "font": "C:\\Windows\\Fonts\\segoeuib.ttf",
+   "bars": [
+    [
+     0.0,
+     0.43,
+     1.0,
+     0.14,
+     [
+      22,
+      78,
+      168
+     ]
+    ]
+   ],
+   "roughness": 0.4,
+   "status": "Rumah Hantu Braga / Cafe Horor lettering redrawn sharp from Street View 2024-05 (user 2026-10-15: banners detailed, not SV crops)"
+  },
+  "ck_sewa_banner": {
+   "lines": [
+    [
+     "SEWA",
+     0.42,
+     [
+      150,
+      150,
+      150
+     ]
+    ],
+    [
+     "0877 1188 7888",
+     0.3,
+     [
+      12,
+      12,
+      12
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    246,
+    246,
+    244
+   ],
+   "size": [
+    1024,
+    320
+   ],
+   "font": "C:/Windows/Fonts/ariblk.ttf",
+   "bars": [
+    [
+     0.3,
+     0.22,
+     0.085,
+     0.36,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.3,
+     0.22,
+     0.06,
+     0.26,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     0.3,
+     0.22,
+     0.035,
+     0.15,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.44,
+     0.22,
+     0.085,
+     0.36,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.44,
+     0.22,
+     0.06,
+     0.26,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     0.44,
+     0.22,
+     0.035,
+     0.15,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.3,
+     -0.22,
+     0.085,
+     0.36,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.3,
+     -0.22,
+     0.06,
+     0.26,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     0.3,
+     -0.22,
+     0.035,
+     0.15,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.335,
+     -0.265,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.4,
+     -0.325,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.377,
+     -0.102,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.282,
+     0.006,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.277,
+     -0.05,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.284,
+     -0.311,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.355,
+     0.248,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.295,
+     -0.21,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.395,
+     0.34,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.385,
+     -0.079,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.465,
+     -0.345,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.442,
+     -0.16,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.299,
+     -0.29,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.332,
+     0.24,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.306,
+     0.062,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.398,
+     -0.097,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.38,
+     -0.332,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.282,
+     -0.223,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.406,
+     -0.055,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.333,
+     0.065,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.361,
+     -0.152,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.429,
+     0.151,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.319,
+     0.057,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.375,
+     0.285,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.416,
+     -0.161,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.466,
+     -0.29,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.354,
+     0.195,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.3,
+     -0.008,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.278,
+     0.128,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.423,
+     0.055,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.445,
+     -0.142,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.409,
+     0.072,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.386,
+     -0.033,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.438,
+     0.338,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.365,
+     0.125,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.282,
+     0.153,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.399,
+     0.375,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.434,
+     -0.164,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.347,
+     0.128,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.275,
+     -0.029,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.304,
+     -0.291,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.282,
+     0.204,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.296,
+     -0.192,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.348,
+     0.282,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.286,
+     -0.039,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.38,
+     0.291,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.434,
+     0.277,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.326,
+     -0.064,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.342,
+     0.292,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.462,
+     -0.265,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.305,
+     -0.204,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.317,
+     -0.011,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.388,
+     -0.18,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.271,
+     -0.062,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.344,
+     0.05,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.461,
+     0.145,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.373,
+     0.089,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.405,
+     -0.339,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.45,
+     0.213,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.445,
+     0.226,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.348,
+     -0.077,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.291,
+     0.102,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.282,
+     -0.329,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.312,
+     -0.257,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.338,
+     -0.34,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.27,
+     -0.265,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.29,
+     -0.104,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.275,
+     0.284,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.393,
+     -0.267,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.32,
+     -0.116,
+     0.018,
+     0.07,
+     [
+      10,
+      10,
+      10
+     ]
+    ]
+   ],
+   "roughness": 0.6,
+   "status": "Braga east (Cuanki Pangeran block) lettering redrawn from Street View 2024-05, 2026-10-16"
+  },
+  "ck_cuanki_sign": {
+   "lines": [
+    [
+     "BAKSO",
+     0.12,
+     [
+      200,
+      30,
+      34
+     ]
+    ],
+    [
+     "CUANKI",
+     0.28,
+     [
+      200,
+      30,
+      34
+     ]
+    ],
+    [
+     "PANGERAN",
+     0.22,
+     [
+      200,
+      30,
+      34
+     ]
+    ],
+    [
+     "khas bandung",
+     0.1,
+     [
+      40,
+      40,
+      40
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    250,
+    250,
+    248
+   ],
+   "size": [
+    512,
+    410
+   ],
+   "font": "C:/Windows/Fonts/ariblk.ttf",
+   "roughness": 0.4,
+   "status": "Braga east (Cuanki Pangeran block) lettering redrawn from Street View 2024-05, 2026-10-16"
+  },
+  "ck_round_red": {
+   "lines": [
+    [
+     "NASI",
+     0.22,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "BAKAR",
+     0.22,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    200,
+    28,
+    30
+   ],
+   "size": [
+    256,
+    256
+   ],
+   "font": "C:/Windows/Fonts/ariblk.ttf",
+   "roughness": 0.4,
+   "status": "Braga east (Cuanki Pangeran block) lettering redrawn from Street View 2024-05, 2026-10-16"
+  },
+  "cl_shop_sign": {
+   "lines": [
+    [
+     "cimory",
+     0.62,
+     [
+      200,
+      20,
+      40
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    250,
+    248,
+    240
+   ],
+   "size": [
+    1024,
+    160
+   ],
+   "font": "C:/Windows/Fonts/segoeuib.ttf",
+   "roughness": 0.4,
+   "status": "Braga east neo-classical block lettering redrawn from Street View 2024-05, 2026-10-16"
+  },
+  "cl_parking_rules": {
+   "lines": [
+    [
+     "BAYARLAH PARKIR DI MESIN PARKIR",
+     0.12,
+     [
+      20,
+      40,
+      30
+     ]
+    ],
+    [
+     "SESUAI DENGAN DURASI PARKIR",
+     0.12,
+     [
+      20,
+      40,
+      30
+     ]
+    ],
+    [
+     "SIAPKAN UANG ELEKTRONIK ANDA",
+     0.1,
+     [
+      20,
+      110,
+      60
+     ]
+    ],
+    [
+     "DISHUB KOTA BANDUNG",
+     0.08,
+     [
+      60,
+      60,
+      60
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    246,
+    246,
+    240
+   ],
+   "size": [
+    1024,
+    360
+   ],
+   "font": "C:/Windows/Fonts/ariblk.ttf",
+   "bars": [
+    [
+     0.0,
+     0.47,
+     1.0,
+     0.06,
+     [
+      20,
+      120,
+      60
+     ]
+    ]
+   ],
+   "roughness": 0.6,
+   "status": "Braga east neo-classical block lettering redrawn from Street View 2024-05, 2026-10-16"
+  },
+  "cl_clock_face": {
+   "lines": [
+    [
+     "12",
+     0.16,
+     [
+      20,
+      20,
+      20
+     ]
+    ],
+    [
+     "9         3",
+     0.16,
+     [
+      20,
+      20,
+      20
+     ]
+    ],
+    [
+     "6",
+     0.16,
+     [
+      20,
+      20,
+      20
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    245,
+    243,
+    235
+   ],
+   "size": [
+    256,
+    256
+   ],
+   "font": "C:/Windows/Fonts/segoeuib.ttf",
+   "bars": [
+    [
+     0.0,
+     0.08,
+     0.025,
+     0.3,
+     [
+      10,
+      10,
+      10
+     ]
+    ],
+    [
+     0.08,
+     0.0,
+     0.16,
+     0.025,
+     [
+      10,
+      10,
+      10
+     ]
+    ]
+   ],
+   "roughness": 0.3,
+   "status": "Braga east neo-classical block lettering redrawn from Street View 2024-05, 2026-10-16"
+  },
+  "lr_neon_red": {
+   "lines": [
+    [
+     "JASA SERVICE  -  TERIMA PESANAN",
+     0.6,
+     [
+      255,
+      70,
+      70
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    20,
+    8,
+    10
+   ],
+   "size": [
+    1024,
+    96
+   ],
+   "font": "C:/Windows/Fonts/ariblk.ttf",
+   "roughness": 0.3,
+   "status": "Braga east long row lettering, 2026-10-16"
+  }
+ }
+}

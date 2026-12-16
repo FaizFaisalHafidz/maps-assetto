@@ -1,0 +1,2915 @@
+{
+ "_readme": [
+  "Textures made from images the user put in data/references/photos/ (scripts/tools/make_photo_textures.py).",
+  "These are the user's own reference images / logos: fine for a private map; check the rights (mural artist, photographer,",
+  "brand owners PLN and BRI) before distributing the track."
+ ],
+ "textures": {
+  "mural_pln_photo": {
+   "kind": "rectify",
+   "source": "data/references/photos/mural_pln.jpg",
+   "corners_px": [
+    [
+     2,
+     302
+    ],
+    [
+     600,
+     310
+    ],
+    [
+     600,
+     380
+    ],
+    [
+     2,
+     408
+    ]
+   ],
+   "size": [
+    2048,
+    192
+   ],
+   "roughness": 0.8,
+   "status": "Mural on the PLN hoarding, rectified from the user's photo (people / bike in front of it stay in the image)"
+  },
+  "logo_pln": {
+   "kind": "resize",
+   "source": "data/references/photos/Logo_PLN.png",
+   "size": [
+    512,
+    704
+   ],
+   "roughness": 0.4,
+   "status": "PLN logo supplied by the user"
+  },
+  "logo_bri": {
+   "kind": "svg",
+   "source": "data/references/photos/Logo_Bank_Rakyat_Indonesia.svg",
+   "size": [
+    512,
+    512
+   ],
+   "roughness": 0.4,
+   "status": "BRI logo (2007 symbol) supplied by the user as SVG"
+  },
+  "frieze_meander": {
+   "kind": "resize",
+   "source": "assets/signage/frieze_meander.png",
+   "size": [
+    2048,
+    256
+   ],
+   "roughness": 0.8,
+   "status": "Procedural Greek-key frieze (scripts/tools/make_sign_textures.py)"
+  },
+  "logo_cafe_roundel": {
+   "kind": "resize",
+   "source": "assets/signage/logo_cafe_roundel_green.png",
+   "size": [
+    512,
+    512
+   ],
+   "roughness": 0.4,
+   "status": "Simplified green cafe roundel (procedural, NOT the trademark artwork)"
+  },
+  "logo_circlek": {
+   "kind": "svg",
+   "source": "data/references/photos/Circle_K_logo_2015.svg",
+   "size": [
+    1024,
+    1024
+   ],
+   "keep_aspect": true,
+   "background_rgb": [
+    255,
+    255,
+    255
+   ],
+   "margin": 0.08,
+   "roughness": 0.4,
+   "status": "Circle K logo 2015 (Wikimedia Commons, public domain text logo), downloaded 2026-10-02 with the user's OK; trademark - private map only"
+  },
+  "logo_starbucks": {
+   "kind": "svg",
+   "source": "data/references/photos/Starbucks_Corporation_Logo_2011.svg",
+   "size": [
+    512,
+    512
+   ],
+   "roughness": 0.4,
+   "status": "Starbucks logo 2011 (English Wikipedia, NON-FREE / fair use), downloaded 2026-10-02 with the user's OK; private map only, do NOT redistribute"
+  },
+  "logo_bjb": {
+   "kind": "svg",
+   "source": "data/references/photos/Bank_BJB_logo.svg",
+   "size": [
+    1024,
+    1024
+   ],
+   "keep_aspect": true,
+   "roughness": 0.4,
+   "status": "Bank BJB logo (id.wikipedia, PD) downloaded 2026-10-02 with the user's OK; trademark - private map only, do not redistribute"
+  },
+  "logo_kimiafarma": {
+   "kind": "resize",
+   "source": "data/references/photos/Kimia-Farma-Apotek_MemberofBiofarma.png",
+   "size": [
+    1005,
+    664
+   ],
+   "background_rgb": [
+    255,
+    255,
+    255
+   ],
+   "margin": 0.04,
+   "roughness": 0.4,
+   "status": "Kimia Farma Apotek logo (Wikimedia Commons, CC0) downloaded 2026-10-02 with the user's OK; trademark - private map only, do not redistribute"
+  },
+  "logo_sarinah": {
+   "kind": "svg",
+   "source": "data/references/photos/Sarinah.svg",
+   "size": [
+    1024,
+    1024
+   ],
+   "keep_aspect": true,
+   "roughness": 0.4,
+   "status": "Sarinah logo (Wikimedia Commons, public domain) downloaded 2026-10-02 with the user's OK; trademark - private map only, do not redistribute"
+  },
+  "decal_kurangi_kecepatan": {
+   "kind": "resize",
+   "source": "assets/signage/decal_kurangi_kecepatan.png",
+   "size": [
+    2048,
+    726
+   ],
+   "roughness": 0.6,
+   "status": "Procedural worn road writing (user screenshots '14 Jl. Braga' 2024-05)"
+  },
+  "decal_crossing_numbers": {
+   "kind": "resize",
+   "source": "assets/signage/decal_crossing_numbers.png",
+   "size": [
+    2048,
+    410
+   ],
+   "roughness": 0.6,
+   "status": "Procedural worn road writing (user screenshots '14 Jl. Braga' 2024-05)"
+  },
+  "braga_warning_board": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_crossing_south_near.webp",
+   "corners_px": [
+    [
+     1380,
+     539
+    ],
+    [
+     1627,
+     520
+    ],
+    [
+     1635,
+     649
+    ],
+    [
+     1385,
+     644
+    ]
+   ],
+   "size": [
+    1024,
+    512
+   ],
+   "roughness": 0.5,
+   "status": "KURANGI KECEPATAN / HATI HATI / LINTASAN KERETA API board, JPL 162 west, user Street View screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_stop_sign": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_crossing_south_near.webp",
+   "corners_px": [
+    [
+     1224,
+     571
+    ],
+    [
+     1268,
+     571
+    ],
+    [
+     1268,
+     616
+    ],
+    [
+     1224,
+     616
+    ]
+   ],
+   "size": [
+    256,
+    256
+   ],
+   "roughness": 0.45,
+   "mask": "octagon",
+   "status": "STOP sign, JPL 162 west post, user Street View screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_tengok_plate": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_crossing_south_near.webp",
+   "corners_px": [
+    [
+     1227,
+     624
+    ],
+    [
+     1266,
+     624
+    ],
+    [
+     1266,
+     646
+    ],
+    [
+     1227,
+     646
+    ]
+   ],
+   "size": [
+    256,
+    128
+   ],
+   "roughness": 0.5,
+   "status": "'Tengok Kiri Tengok Kanan' plate under the STOP sign, user Street View screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_perhatian_board": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_mandiri_ne.webp",
+   "corners_px": [
+    [
+     1142,
+     682
+    ],
+    [
+     1231,
+     681
+    ],
+    [
+     1229,
+     772
+    ],
+    [
+     1144,
+     775
+    ]
+   ],
+   "size": [
+    256,
+    256
+   ],
+   "roughness": 0.6,
+   "status": "PERHATIAN board beside the tracks (south-west), user Street View screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_bjbs_videotron": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/user_videotron_bjbs.png",
+   "corners_px": [
+    [
+     60,
+     42
+    ],
+    [
+     292,
+     13
+    ],
+    [
+     297,
+     172
+    ],
+    [
+     60,
+     178
+    ]
+   ],
+   "size": [
+    1024,
+    640
+   ],
+   "roughness": 0.3,
+   "status": "videotron in front of bank bjb syariah (user crop 2026-10-03), user screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_bjbs_roof_sign": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_bjbsyariah_facade.webp",
+   "corners_px": [
+    [
+     980,
+     345
+    ],
+    [
+     1095,
+     345
+    ],
+    [
+     1095,
+     382
+    ],
+    [
+     980,
+     382
+    ]
+   ],
+   "size": [
+    512,
+    160
+   ],
+   "roughness": 0.5,
+   "status": "red 'bank bjb syariah' roof sign, user Street View screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_bjbs_ground_sign": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_bjbsyariah_facade.webp",
+   "corners_px": [
+    [
+     990,
+     620
+    ],
+    [
+     1330,
+     622
+    ],
+    [
+     1330,
+     676
+    ],
+    [
+     990,
+     676
+    ]
+   ],
+   "size": [
+    1024,
+    160
+   ],
+   "roughness": 0.4,
+   "status": "black 'bank bjb syariah' sign wall in the forecourt, user Street View screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_mandiri_logo": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_mandiri_viaduct.webp",
+   "corners_px": [
+    [
+     945,
+     250
+    ],
+    [
+     1128,
+     170
+    ],
+    [
+     1128,
+     300
+    ],
+    [
+     945,
+     385
+    ]
+   ],
+   "size": [
+    1024,
+    512
+   ],
+   "roughness": 0.4,
+   "mask": "key_logo",
+   "status": "'mandiri' roof logo (text + orange wave), white wall / sky keyed out, user Street View screenshot 2024-05 (private map only, user OK 2026-10-03)",
+   "cut_below_line": [
+    [
+     0.0,
+     0.81
+    ],
+    [
+     1.0,
+     0.765
+    ]
+   ]
+  },
+  "braga_mandiri_mural": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_mandiri_viaduct.webp",
+   "corners_px": [
+    [
+     1015,
+     570
+    ],
+    [
+     1160,
+     565
+    ],
+    [
+     1160,
+     610
+    ],
+    [
+     1015,
+     620
+    ]
+   ],
+   "size": [
+    1024,
+    256
+   ],
+   "roughness": 0.6,
+   "status": "art band on the Bank Mandiri canopy, user Street View screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_imperial_sign": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/user_imperial_f3x_aston.png",
+   "corners_px": [
+    [
+     30,
+     32
+    ],
+    [
+     150,
+     32
+    ],
+    [
+     150,
+     66
+    ],
+    [
+     30,
+     67
+    ]
+   ],
+   "size": [
+    1024,
+    256
+   ],
+   "roughness": 0.45,
+   "status": "IMPERIAL chinese restaurant sign, user screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_f3x_billboard": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/user_imperial_f3x_aston.png",
+   "corners_px": [
+    [
+     67,
+     75
+    ],
+    [
+     152,
+     75
+    ],
+    [
+     152,
+     190
+    ],
+    [
+     67,
+     190
+    ]
+   ],
+   "size": [
+    512,
+    640
+   ],
+   "roughness": 0.45,
+   "status": "F3X executive club box sign, user screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_aston_billboard": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/user_imperial_f3x_aston.png",
+   "corners_px": [
+    [
+     162,
+     70
+    ],
+    [
+     277,
+     72
+    ],
+    [
+     282,
+     258
+    ],
+    [
+     165,
+     255
+    ]
+   ],
+   "size": [
+    512,
+    800
+   ],
+   "roughness": 0.45,
+   "status": "ASTON 'Dream Wedding' billboard, user screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_yellow_facade": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_yellow_block.webp",
+   "corners_px": [
+    [
+     612,
+     220
+    ],
+    [
+     1618,
+     418
+    ],
+    [
+     1660,
+     728
+    ],
+    [
+     670,
+     735
+    ]
+   ],
+   "size": [
+    2048,
+    640
+   ],
+   "roughness": 0.85,
+   "status": "west facade of the yellow 3-storey block SE of JPL 162 (cornice to canopy, ground floor modelled), user Street View screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_mandiri_band": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_mandiri_viaduct.webp",
+   "corners_px": [
+    [
+     820,
+     607
+    ],
+    [
+     1163,
+     563
+    ],
+    [
+     1163,
+     612
+    ],
+    [
+     820,
+     633
+    ]
+   ],
+   "size": [
+    2048,
+    160
+   ],
+   "roughness": 0.5,
+   "status": "whole canopy band of Bank Mandiri (art + 'mandiri' logo + art), cypress in front baked in, user Street View screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_atm_pylon": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_mandiri_ne.webp",
+   "corners_px": [
+    [
+     371,
+     576
+    ],
+    [
+     411,
+     576
+    ],
+    [
+     411,
+     700
+    ],
+    [
+     371,
+     700
+    ]
+   ],
+   "size": [
+    128,
+    384
+   ],
+   "roughness": 0.4,
+   "status": "'atm mandiri' pylon in front of Bank Mandiri (low resolution: 40 x 124 px in the photo), user Street View screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_mandiri_sign_blue": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_mandiri_viaduct.webp",
+   "corners_px": [
+    [
+     945,
+     250
+    ],
+    [
+     1128,
+     170
+    ],
+    [
+     1128,
+     300
+    ],
+    [
+     945,
+     385
+    ]
+   ],
+   "size": [
+    1024,
+    512
+   ],
+   "roughness": 0.4,
+   "mask": "key_logo",
+   "status": "blue 'mandiri' box sign (logo keyed from the roof logo, text re-coloured white on mandiri blue - colours ESTIMATED), user Street View screenshot 2024-05 (private map only, user OK 2026-10-03)",
+   "cut_below_line": [
+    [
+     0.0,
+     0.81
+    ],
+    [
+     1.0,
+     0.765
+    ]
+   ],
+   "on_board": {
+    "dark_to_rgb": [
+     255,
+     255,
+     255
+    ],
+    "board_rgb": [
+     16,
+     52,
+     128
+    ]
+   }
+  },
+  "braga_dsda_arch_sign": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_kertamukti_front.webp",
+   "corners_px": [
+    [
+     555,
+     655
+    ],
+    [
+     935,
+     655
+    ],
+    [
+     935,
+     830
+    ],
+    [
+     555,
+     830
+    ]
+   ],
+   "size": [
+    1024,
+    512
+   ],
+   "roughness": 0.6,
+   "mask": "arch_top",
+   "status": "'Pemerintah Provinsi Jawa Barat - Dinas Sumber Daya Air' arch sign wall (plants in front baked in), user Street View screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_kertamukti_name": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_kertamukti_close.webp",
+   "corners_px": [
+    [
+     780,
+     648
+    ],
+    [
+     1130,
+     648
+    ],
+    [
+     1130,
+     688
+    ],
+    [
+     780,
+     688
+    ]
+   ],
+   "size": [
+    1024,
+    128
+   ],
+   "roughness": 0.5,
+   "status": "'GEDUNG KERTA MUKTI' name board, user Street View screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_stevan_banner": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/user_imperial_f3x_aston.png",
+   "corners_px": [
+    [
+     172,
+     255
+    ],
+    [
+     325,
+     255
+    ],
+    [
+     325,
+     295
+    ],
+    [
+     172,
+     295
+    ]
+   ],
+   "size": [
+    1024,
+    256
+   ],
+   "roughness": 0.45,
+   "status": "'Stevan Pasar Baru' banner, user screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_atm_bjb_pylon": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_atm_bjb_lot.webp",
+   "corners_px": [
+    [
+     931,
+     145
+    ],
+    [
+     989,
+     121
+    ],
+    [
+     1014,
+     480
+    ],
+    [
+     947,
+     480
+    ]
+   ],
+   "size": [
+    256,
+    1024
+   ],
+   "roughness": 0.45,
+   "status": "red 'atm / bank bjb' pylon south of bjb syariah, user screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_ccb_facade": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/user_ccb_facade.webp",
+   "corners_px": [
+    [
+     40,
+     80
+    ],
+    [
+     780,
+     80
+    ],
+    [
+     780,
+     540
+    ],
+    [
+     40,
+     540
+    ]
+   ],
+   "size": [
+    1024,
+    640
+   ],
+   "roughness": 0.8,
+   "status": "China Construction Bank facade (upper floors + sign band), user screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_circlek_logo": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_circlek_tugu.webp",
+   "corners_px": [
+    [
+     135,
+     465
+    ],
+    [
+     420,
+     480
+    ],
+    [
+     420,
+     565
+    ],
+    [
+     135,
+     562
+    ]
+   ],
+   "size": [
+    1024,
+    256
+   ],
+   "roughness": 0.45,
+   "status": "CIRCLE K fascia logo, user screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_circlek_blade": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_circlek_tugu.webp",
+   "corners_px": [
+    [
+     680,
+     330
+    ],
+    [
+     740,
+     328
+    ],
+    [
+     740,
+     420
+    ],
+    [
+     680,
+     418
+    ]
+   ],
+   "size": [
+    256,
+    384
+   ],
+   "roughness": 0.45,
+   "status": "Circle K blade sign, user screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_indische_letters": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_tugu_lembong.webp",
+   "corners_px": [
+    [
+     1432,
+     495
+    ],
+    [
+     1695,
+     462
+    ],
+    [
+     1695,
+     492
+    ],
+    [
+     1432,
+     520
+    ]
+   ],
+   "size": [
+    1024,
+    128
+   ],
+   "roughness": 0.45,
+   "status": "'(IN)DISCHE CAFE' letter band, user screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_mld_screen": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_tugu_lembong.webp",
+   "corners_px": [
+    [
+     1502,
+     510
+    ],
+    [
+     1687,
+     510
+    ],
+    [
+     1687,
+     592
+    ],
+    [
+     1502,
+     592
+    ]
+   ],
+   "size": [
+    1024,
+    448
+   ],
+   "roughness": 0.3,
+   "status": "MLD videotron on Indische Cafe, user screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_shooters_sign": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/user_shooters.png",
+   "corners_px": [
+    [
+     8,
+     6
+    ],
+    [
+     168,
+     6
+    ],
+    [
+     168,
+     88
+    ],
+    [
+     8,
+     88
+    ]
+   ],
+   "size": [
+    512,
+    256
+   ],
+   "roughness": 0.45,
+   "status": "Shooters Pool & Cafe hanging sign, user screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_green_sign": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/user_green_sign.png",
+   "corners_px": [
+    [
+     20,
+     12
+    ],
+    [
+     252,
+     14
+    ],
+    [
+     250,
+     166
+    ],
+    [
+     18,
+     166
+    ]
+   ],
+   "size": [
+    768,
+    512
+   ],
+   "roughness": 0.45,
+   "status": "green direction sign Pasar Baru / Stasiun / Bandara - Tamblong / Kosambi, user screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_landmark_letters": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_landmark.webp",
+   "corners_px": [
+    [
+     1085,
+     455
+    ],
+    [
+     1595,
+     415
+    ],
+    [
+     1595,
+     470
+    ],
+    [
+     1085,
+     512
+    ]
+   ],
+   "size": [
+    1024,
+    128
+   ],
+   "roughness": 0.45,
+   "status": "LANDMARK letters on Gedung Landmark, user screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_venetian_sign": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_venetian_momoyo.webp",
+   "corners_px": [
+    [
+     0,
+     188
+    ],
+    [
+     495,
+     288
+    ],
+    [
+     495,
+     408
+    ],
+    [
+     0,
+     330
+    ]
+   ],
+   "size": [
+    1024,
+    256
+   ],
+   "roughness": 0.45,
+   "status": "VENETIAN GRYPHON sign, user screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_momoyo_sign": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_momoyo_front.webp",
+   "corners_px": [
+    [
+     995,
+     485
+    ],
+    [
+     1485,
+     485
+    ],
+    [
+     1485,
+     585
+    ],
+    [
+     998,
+     590
+    ]
+   ],
+   "size": [
+    1024,
+    224
+   ],
+   "roughness": 0.45,
+   "status": "MOMOYO ice cream & fruit tea sign box, user screenshot '94 Jl. Braga' 2024-05 (private map only)"
+  },
+  "braga_prima_sign": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_prima.webp",
+   "corners_px": [
+    [
+     458,
+     280
+    ],
+    [
+     480,
+     280
+    ],
+    [
+     480,
+     392
+    ],
+    [
+     458,
+     392
+    ]
+   ],
+   "size": [
+    128,
+    640
+   ],
+   "roughness": 0.45,
+   "status": "PRIMA vertical sign, user screenshot 2024-05 (private map only, user OK 2026-10-03)"
+  },
+  "braga_momoyo_storefront": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_momoyo_front.webp",
+   "corners_px": [
+    [
+     960,
+     585
+    ],
+    [
+     1570,
+     585
+    ],
+    [
+     1570,
+     805
+    ],
+    [
+     960,
+     805
+    ]
+   ],
+   "size": [
+    1024,
+    384
+   ],
+   "roughness": 0.6,
+   "status": "Momoyo storefront: red-white awning + red rolling shutter with menu banner, user screenshot '94 Jl. Braga' 2024-05"
+  },
+  "braga_spbu_pylon_top": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_spbu_pylon_corner.webp",
+   "corners_px": [
+    [
+     811,
+     128
+    ],
+    [
+     924,
+     128
+    ],
+    [
+     924,
+     252
+    ],
+    [
+     811,
+     252
+    ]
+   ],
+   "size": [
+    256,
+    320
+   ],
+   "roughness": 0.4,
+   "status": "SPBU pylon top (logo, PERTAMINA, 34-40127), user screenshot 2024-05 (private map only)"
+  },
+  "braga_spbu_pylon_face": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/user_spbu_pylon.png",
+   "corners_px": [
+    [
+     14,
+     6
+    ],
+    [
+     186,
+     18
+    ],
+    [
+     186,
+     664
+    ],
+    [
+     14,
+     664
+    ]
+   ],
+   "size": [
+    256,
+    1024
+   ],
+   "roughness": 0.4,
+   "status": "SPBU pylon face, user photo 2026-10-04 (private map only)"
+  },
+  "braga_spbu_wall_bay": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/user_spbu_back_wall.webp",
+   "corners_px": [
+    [
+     512,
+     160
+    ],
+    [
+     676,
+     163
+    ],
+    [
+     676,
+     322
+    ],
+    [
+     512,
+     320
+    ]
+   ],
+   "size": [
+    512,
+    512
+   ],
+   "roughness": 0.95,
+   "status": "one bay of the SPBU boundary wall, user photo 2026-10-04 (private map only)",
+   "desaturate": 0.6,
+   "gain": 1.45
+  },
+  "braga_spbu_disp_face": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/user_spbu_59.png",
+   "corners_px": [
+    [
+     332,
+     138
+    ],
+    [
+     628,
+     138
+    ],
+    [
+     628,
+     312
+    ],
+    [
+     332,
+     312
+    ]
+   ],
+   "size": [
+    512,
+    320
+   ],
+   "roughness": 0.35,
+   "status": "dispenser face: tera sticker, displays, keypad, user photo 2026-10-04 (private map only)"
+  },
+  "braga_spbu_konsumen": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/user_spbu_59.png",
+   "corners_px": [
+    [
+     444,
+     2
+    ],
+    [
+     558,
+     2
+    ],
+    [
+     558,
+     120
+    ],
+    [
+     444,
+     120
+    ]
+   ],
+   "size": [
+    256,
+    256
+   ],
+   "roughness": 0.4,
+   "status": "'Hak Konsumen' plate on the dispenser, user photo 2026-10-04 (private map only)"
+  },
+  "braga_spbu_label_dex": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/user_spbu_59.png",
+   "corners_px": [
+    [
+     333,
+     341
+    ],
+    [
+     445,
+     341
+    ],
+    [
+     445,
+     355
+    ],
+    [
+     333,
+     355
+    ]
+   ],
+   "size": [
+    512,
+    64
+   ],
+   "roughness": 0.4,
+   "status": "green PERTAMINA DEX product label, user photo 2026-10-04 (private map only)"
+  },
+  "braga_oil_fastron_gold": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/user_oil_three.png",
+   "corners_px": [
+    [
+     12,
+     62
+    ],
+    [
+     250,
+     62
+    ],
+    [
+     250,
+     380
+    ],
+    [
+     12,
+     380
+    ]
+   ],
+   "size": [
+    256,
+    320
+   ],
+   "roughness": 0.35,
+   "mask": "key_white",
+   "status": "user product photo 2026-10-04 (private map only)"
+  },
+  "braga_oil_fastron_techno": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/user_oil_three.png",
+   "corners_px": [
+    [
+     262,
+     118
+    ],
+    [
+     480,
+     118
+    ],
+    [
+     480,
+     378
+    ],
+    [
+     262,
+     378
+    ]
+   ],
+   "size": [
+    256,
+    320
+   ],
+   "roughness": 0.35,
+   "mask": "key_white",
+   "status": "user product photo 2026-10-04 (private map only)"
+  },
+  "braga_oil_mesran": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/user_oil_three.png",
+   "corners_px": [
+    [
+     495,
+     72
+    ],
+    [
+     705,
+     72
+    ],
+    [
+     705,
+     370
+    ],
+    [
+     495,
+     370
+    ]
+   ],
+   "size": [
+    256,
+    320
+   ],
+   "roughness": 0.35,
+   "mask": "key_white",
+   "status": "user product photo 2026-10-04 (private map only)"
+  },
+  "braga_oil_fastron_1l": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/user_oil_fastron_techno_1l.png",
+   "corners_px": [
+    [
+     28,
+     18
+    ],
+    [
+     282,
+     18
+    ],
+    [
+     282,
+     520
+    ],
+    [
+     28,
+     520
+    ]
+   ],
+   "size": [
+    256,
+    320
+   ],
+   "roughness": 0.35,
+   "mask": "key_white",
+   "status": "user product photo 2026-10-04 (private map only)"
+  },
+  "braga_tb_a": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/front_36_tamblong.png",
+   "corners_px": [
+    [
+     1030,
+     80
+    ],
+    [
+     1580,
+     80
+    ],
+    [
+     1640,
+     770
+    ],
+    [
+     1030,
+     770
+    ]
+   ],
+   "size": [
+    512,
+    704
+   ],
+   "roughness": 0.6,
+   "status": "straight-on facade, user screenshot 2026-10-05 (private map only)"
+  },
+  "braga_tb_b": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/front_36_tamblong.png",
+   "corners_px": [
+    [
+     540,
+     80
+    ],
+    [
+     1030,
+     80
+    ],
+    [
+     1030,
+     770
+    ],
+    [
+     540,
+     770
+    ]
+   ],
+   "size": [
+    512,
+    800
+   ],
+   "roughness": 0.6,
+   "status": "straight-on facade, user screenshot 2026-10-05 (private map only)"
+  },
+  "braga_tb_c": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/front_36_tamblong.png",
+   "corners_px": [
+    [
+     40,
+     80
+    ],
+    [
+     540,
+     80
+    ],
+    [
+     540,
+     770
+    ],
+    [
+     40,
+     770
+    ]
+   ],
+   "size": [
+    512,
+    880
+   ],
+   "roughness": 0.6,
+   "status": "straight-on facade, user screenshot 2026-10-05 (private map only)"
+  },
+  "braga_tb_d": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/front_38_tamblong.png",
+   "corners_px": [
+    [
+     345,
+     48
+    ],
+    [
+     655,
+     48
+    ],
+    [
+     655,
+     668
+    ],
+    [
+     345,
+     668
+    ]
+   ],
+   "size": [
+    512,
+    880
+   ],
+   "roughness": 0.6,
+   "status": "straight-on facade, user screenshot 2026-10-05 (private map only)"
+  },
+  "braga_tb_e": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/front_38_tamblong.png",
+   "corners_px": [
+    [
+     5,
+     155
+    ],
+    [
+     345,
+     155
+    ],
+    [
+     345,
+     655
+    ],
+    [
+     5,
+     655
+    ]
+   ],
+   "size": [
+    512,
+    896
+   ],
+   "roughness": 0.6,
+   "status": "straight-on facade, user screenshot 2026-10-05 (private map only)"
+  },
+  "braga_tb_f": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/front_askrida.png",
+   "corners_px": [
+    [
+     110,
+     40
+    ],
+    [
+     805,
+     40
+    ],
+    [
+     815,
+     698
+    ],
+    [
+     55,
+     698
+    ]
+   ],
+   "size": [
+    512,
+    880
+   ],
+   "roughness": 0.6,
+   "status": "straight-on facade, user screenshot 2026-10-05 (private map only)"
+  },
+  "braga_bb_la": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_tamblong3_ss.webp",
+   "corners_px": [
+    [
+     764,
+     316
+    ],
+    [
+     894,
+     340
+    ],
+    [
+     894,
+     554
+    ],
+    [
+     760,
+     524
+    ]
+   ],
+   "size": [
+    384,
+    544
+   ],
+   "roughness": 0.6,
+   "status": "user Street View screenshot 2024-05 (private map only)"
+  },
+  "braga_bb_wedding": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_naripan31.webp",
+   "corners_px": [
+    [
+     452,
+     556
+    ],
+    [
+     752,
+     580
+    ],
+    [
+     752,
+     660
+    ],
+    [
+     452,
+     660
+    ]
+   ],
+   "size": [
+    1024,
+    384
+   ],
+   "roughness": 0.6,
+   "status": "user Street View screenshot 2024-05 (private map only)"
+  },
+  "cafe_mural": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/user_1994_wide_front.webp",
+   "corners_px": [
+    [
+     493,
+     203
+    ],
+    [
+     630,
+     174
+    ],
+    [
+     630,
+     331
+    ],
+    [
+     493,
+     296
+    ]
+   ],
+   "size": [
+    704,
+    768
+   ],
+   "roughness": 0.85,
+   "status": "whole mural (helmet girl + 1994), user photo 2026-10-05"
+  },
+  "cafe_warung_nasi": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/user_1994_105.webp",
+   "corners_px": [
+    [
+     132,
+     405
+    ],
+    [
+     390,
+     415
+    ],
+    [
+     388,
+     522
+    ],
+    [
+     135,
+     515
+    ]
+   ],
+   "size": [
+    768,
+    320
+   ],
+   "roughness": 0.7,
+   "status": "warung banner next door, 1994 Coffee Naripan (user photos 2026-10-05)"
+  },
+  "cafe_warung_cakue": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/user_1994_105.webp",
+   "corners_px": [
+    [
+     393,
+     413
+    ],
+    [
+     610,
+     410
+    ],
+    [
+     608,
+     520
+    ],
+    [
+     396,
+     522
+    ]
+   ],
+   "size": [
+    640,
+    320
+   ],
+   "roughness": 0.7,
+   "status": "warung banner next door, 1994 Coffee Naripan (user photos 2026-10-05)"
+  },
+  "cafe_rug": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/user_1994_rug.webp",
+   "corners_px": [
+    [
+     0,
+     0
+    ],
+    [
+     488,
+     0
+    ],
+    [
+     488,
+     670
+    ],
+    [
+     0,
+     670
+    ]
+   ],
+   "size": [
+    744,
+    1024
+   ],
+   "roughness": 0.97,
+   "status": "persian rug photo supplied by the user (2026-10-05), private map"
+  },
+  "braga_ccb_band": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_ccb_front2.webp",
+   "corners_px": [
+    [
+     284,
+     457
+    ],
+    [
+     574,
+     457
+    ],
+    [
+     574,
+     497
+    ],
+    [
+     284,
+     497
+    ]
+   ],
+   "size": [
+    1024,
+    144
+   ],
+   "roughness": 0.4,
+   "status": "CCB China Construction Bank Indonesia sign band, user screenshot 2024 (2026-10-06, private map only)"
+  },
+  "braga_heritage_sign": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_heritage_shooters.webp",
+   "corners_px": [
+    [
+     700,
+     72
+    ],
+    [
+     937,
+     182
+    ],
+    [
+     925,
+     275
+    ],
+    [
+     686,
+     170
+    ]
+   ],
+   "size": [
+    1024,
+    448
+   ],
+   "roughness": 0.35,
+   "status": "HERITAGE executive health spa slanted sign board, user screenshot 2024 (2026-10-06)"
+  },
+  "braga_parkir_viaduct": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/user_banner_parkir_viaduct.png",
+   "corners_px": [
+    [
+     88,
+     55
+    ],
+    [
+     522,
+     57
+    ],
+    [
+     520,
+     307
+    ],
+    [
+     90,
+     305
+    ]
+   ],
+   "size": [
+    1024,
+    592
+   ],
+   "roughness": 0.6,
+   "status": "Banner 'Parkir Khusus Braga Free Vehicle - Jl. Viaduct', user crop 2026-10-06"
+  },
+  "braga_venetian_karaoke": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_venetian_front.webp",
+   "corners_px": [
+    [
+     471,
+     528
+    ],
+    [
+     503,
+     528
+    ],
+    [
+     503,
+     636
+    ],
+    [
+     471,
+     636
+    ]
+   ],
+   "size": [
+    192,
+    640
+   ],
+   "roughness": 0.4,
+   "status": "Venetian karaoke vertical sign, user screenshot 2024 (2026-10-06)"
+  },
+  "braga_havana": {
+   "kind": "resize",
+   "source": "data/references/photos/braga/user_havana_graffiti.png",
+   "size": [
+    512,
+    256
+   ],
+   "roughness": 0.8,
+   "status": "HAVANA tag on the Viaduk fascia, user crop 2026-10-06"
+  },
+  "braga_tugu_clock": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_tugu_lembong_close.webp",
+   "corners_px": [
+    [
+     407,
+     333
+    ],
+    [
+     445,
+     333
+    ],
+    [
+     445,
+     371
+    ],
+    [
+     407,
+     371
+    ]
+   ],
+   "size": [
+    256,
+    256
+   ],
+   "roughness": 0.3,
+   "status": "tugu Lembong clock face, user SV 2024 (2026-10-06)"
+  },
+  "braga_tugu_window": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_tugu_lembong_close.webp",
+   "corners_px": [
+    [
+     410,
+     372
+    ],
+    [
+     440,
+     372
+    ],
+    [
+     440,
+     416
+    ],
+    [
+     410,
+     416
+    ]
+   ],
+   "size": [
+    192,
+    384
+   ],
+   "roughness": 0.2,
+   "status": "tugu Lembong stained-glass window, user SV 2024 (2026-10-06)"
+  },
+  "braga_ck_band": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_circlek_front3.webp",
+   "corners_px": [
+    [
+     480,
+     237
+    ],
+    [
+     656,
+     237
+    ],
+    [
+     656,
+     299
+    ],
+    [
+     480,
+     299
+    ]
+   ],
+   "size": [
+    768,
+    272
+   ],
+   "roughness": 0.4,
+   "status": "CIRCLE K centre panel of the fascia (lamp-free part), user SV 2024 (2026-10-06)"
+  },
+  "braga_ck_korner": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_circlek_front3.webp",
+   "corners_px": [
+    [
+     905,
+     162
+    ],
+    [
+     970,
+     150
+    ],
+    [
+     970,
+     197
+    ],
+    [
+     905,
+     210
+    ]
+   ],
+   "size": [
+    256,
+    224
+   ],
+   "roughness": 0.4,
+   "status": "KORNER sign (2026-10-06, private map only)"
+  },
+  "braga_ck_ksign": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/user_circlek_logo.webp",
+   "corners_px": [
+    [
+     556,
+     28
+    ],
+    [
+     1444,
+     28
+    ],
+    [
+     1444,
+     1095
+    ],
+    [
+     556,
+     1095
+    ]
+   ],
+   "size": [
+    512,
+    616
+   ],
+   "roughness": 0.35,
+   "status": "Circle K logo supplied by the user 2026-10-06 (vertical K box on the corner pier)"
+  },
+  "braga_ck_mural": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_circlek_front3.webp",
+   "corners_px": [
+    [
+     836,
+     337
+    ],
+    [
+     990,
+     337
+    ],
+    [
+     990,
+     497
+    ],
+    [
+     836,
+     497
+    ]
+   ],
+   "size": [
+    512,
+    528
+   ],
+   "roughness": 0.4,
+   "status": "mural panel right of the Circle K glass (2026-10-06, private map only)"
+  },
+  "braga_ck_poster": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_circlek_front3.webp",
+   "corners_px": [
+    [
+     601,
+     392
+    ],
+    [
+     640,
+     392
+    ],
+    [
+     640,
+     492
+    ],
+    [
+     601,
+     492
+    ]
+   ],
+   "size": [
+    128,
+    320
+   ],
+   "roughness": 0.4,
+   "status": "poster stand behind the glass (2026-10-06, private map only)"
+  },
+  "braga_mld_screen2": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_indische_wide.webp",
+   "corners_px": [
+    [
+     356,
+     183
+    ],
+    [
+     717,
+     186
+    ],
+    [
+     713,
+     382
+    ],
+    [
+     352,
+     379
+    ]
+   ],
+   "size": [
+    1024,
+    576
+   ],
+   "roughness": 0.4,
+   "status": "MLD LED screen content (Indische Cafe corner), user SV 2024 (2026-10-06, private map only)"
+  },
+  "braga_miejowo_banner": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2026_indische_front.webp",
+   "corners_px": [
+    [
+     906,
+     500
+    ],
+    [
+     1090,
+     500
+    ],
+    [
+     1090,
+     536
+    ],
+    [
+     906,
+     536
+    ]
+   ],
+   "size": [
+    1024,
+    200
+   ],
+   "roughness": 0.4,
+   "status": "Mie Jowo green banner (2026-10-06, private map only)"
+  },
+  "braga_bubur_sign": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2026_indische_front.webp",
+   "corners_px": [
+    [
+     650,
+     604
+    ],
+    [
+     737,
+     604
+    ],
+    [
+     737,
+     643
+    ],
+    [
+     650,
+     643
+    ]
+   ],
+   "size": [
+    256,
+    116
+   ],
+   "roughness": 0.4,
+   "status": "BUBUR AYAM sign (2026-10-06, private map only)"
+  },
+  "braga_mld_amild": {
+   "kind": "resize",
+   "source": "data/references/photos/braga/user_mld_billboard_amild.png",
+   "size": [
+    1024,
+    512
+   ],
+   "roughness": 0.3,
+   "status": "A Mild 'Lo yang salah lo yang galak' LED billboard content, user image 2026-10-06 (screen on Indische Cafe)"
+  },
+  "braga_shelter_roof": {
+   "kind": "fabric_logo",
+   "source": "data/references/photos/braga/user_logo_polda_jabar.png",
+   "size": [
+    512,
+    512
+   ],
+   "base_rgb": [
+    52,
+    150,
+    222
+   ],
+   "logo_box": [
+    0.36,
+    0.48,
+    0.64,
+    0.84
+   ],
+   "roughness": 0.75,
+   "status": "Shelter Patroli roof panel: blue fabric + Polda Jawa Barat badge (user logo 2026-10-06)"
+  },
+  "braga_gudang_jam": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_tugu_shelter.webp",
+   "corners_px": [
+    [
+     311,
+     398
+    ],
+    [
+     372,
+     398
+    ],
+    [
+     372,
+     441
+    ],
+    [
+     311,
+     441
+    ]
+   ],
+   "size": [
+    384,
+    272
+   ],
+   "roughness": 0.5,
+   "status": "GUDANG JAM notice board by the shelter (user SV 2024)"
+  },
+  "braga_chevron_sign": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_tugu_shelter.webp",
+   "corners_px": [
+    [
+     408,
+     428
+    ],
+    [
+     440,
+     428
+    ],
+    [
+     440,
+     442
+    ],
+    [
+     408,
+     442
+    ]
+   ],
+   "size": [
+    256,
+    96
+   ],
+   "roughness": 0.5,
+   "status": "black/yellow chevron plate on the water barrier"
+  },
+  "braga_ck_banner_cola": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_circlek_front_interior.webp",
+   "corners_px": [
+    [
+     319,
+     544
+    ],
+    [
+     606,
+     544
+    ],
+    [
+     606,
+     624
+    ],
+    [
+     319,
+     624
+    ]
+   ],
+   "size": [
+    1024,
+    288
+   ],
+   "roughness": 0.45,
+   "status": "terrace counter banner 'FRESH COLA SENSATION', user SV 2024 screenshot 2026-10-06 (private map)"
+  },
+  "braga_ck_poster_red": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_circlek_front_interior.webp",
+   "corners_px": [
+    [
+     199,
+     471
+    ],
+    [
+     248,
+     471
+    ],
+    [
+     248,
+     537
+    ],
+    [
+     199,
+     537
+    ]
+   ],
+   "size": [
+    256,
+    352
+   ],
+   "roughness": 0.45,
+   "status": "red poster stand behind the glass, user SV 2024 screenshot 2026-10-06 (private map)"
+  },
+  "braga_ck_poster_asik": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_circlek_front_interior.webp",
+   "corners_px": [
+    [
+     259,
+     468
+    ],
+    [
+     304,
+     468
+    ],
+    [
+     304,
+     537
+    ],
+    [
+     259,
+     537
+    ]
+   ],
+   "size": [
+    256,
+    384
+   ],
+   "roughness": 0.45,
+   "status": "ASIK poster stand behind the glass, user SV 2024 screenshot 2026-10-06 (private map)"
+  },
+  "braga_ck_poster_la": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_circlek_front_interior.webp",
+   "corners_px": [
+    [
+     526,
+     470
+    ],
+    [
+     571,
+     470
+    ],
+    [
+     571,
+     532
+    ],
+    [
+     526,
+     532
+    ]
+   ],
+   "size": [
+    256,
+    352
+   ],
+   "roughness": 0.45,
+   "status": "LA ice poster stand behind the glass, user SV 2024 screenshot 2026-10-06 (private map)"
+  },
+  "braga_ck_conv_band": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga/sv2024_circlek_front_interior.webp",
+   "corners_px": [
+    [
+     352,
+     507
+    ],
+    [
+     515,
+     507
+    ],
+    [
+     515,
+     519
+    ],
+    [
+     352,
+     519
+    ]
+   ],
+   "size": [
+    1024,
+    96
+   ],
+   "roughness": 0.45,
+   "status": "red 'CONVENIENCE STORE' band on the shelf header, user SV 2024 screenshot 2026-10-06 (private map)"
+  },
+  "braga_jabar_emblem": {
+   "kind": "resize",
+   "source": "data/references/photos/braga/user_jabar_emblem.png",
+   "size": [
+    512,
+    544
+   ],
+   "roughness": 0.45,
+   "status": "West Java coat of arms, user SVG 2026-10-06 (render_svg_logo.py)"
+  },
+  "logo_ocbc_box": {
+   "kind": "svg",
+   "source": "data/references/photos/Logo-ocbc.svg",
+   "size": [
+    1024,
+    277
+   ],
+   "keep_aspect": true,
+   "background_rgb": [
+    255,
+    255,
+    255
+   ],
+   "margin": 0.1,
+   "roughness": 0.4,
+   "status": "official OCBC logo (Wikimedia Commons Logo-ocbc.svg, 2023 design; downloaded 2026-10-08 with the user's OK); trademark - private map only"
+  },
+  "poster_ocbc": {
+   "kind": "svg",
+   "source": "data/references/photos/Logo-ocbc.svg",
+   "size": [
+    1024,
+    277
+   ],
+   "keep_aspect": true,
+   "logo_rgb": [
+    255,
+    255,
+    255
+   ],
+   "background_rgb": [
+    237,
+    28,
+    36
+   ],
+   "margin": 0.12,
+   "roughness": 0.5,
+   "status": "official OCBC logo (Wikimedia Commons Logo-ocbc.svg, 2023 design; downloaded 2026-10-08 with the user's OK); trademark - private map only; white on red window poster"
+  },
+  "ocbc_monument": {
+   "kind": "svg",
+   "source": "data/references/photos/Logo-ocbc.svg",
+   "size": [
+    1024,
+    277
+   ],
+   "keep_aspect": true,
+   "logo_rgb": [
+    255,
+    255,
+    255
+   ],
+   "background_rgb": [
+    237,
+    28,
+    36
+   ],
+   "margin": 0.08,
+   "roughness": 0.5,
+   "status": "official OCBC logo (Wikimedia Commons Logo-ocbc.svg, 2023 design; downloaded 2026-10-08 with the user's OK); trademark - private map only; red monument wall"
+  },
+  "ocbc_pylon": {
+   "kind": "svg",
+   "source": "data/references/photos/Logo-ocbc.svg",
+   "size": [
+    1024,
+    277
+   ],
+   "keep_aspect": true,
+   "logo_rgb": [
+    255,
+    255,
+    255
+   ],
+   "rotate90": -1,
+   "background_rgb": [
+    237,
+    28,
+    36
+   ],
+   "margin": 0.1,
+   "roughness": 0.5,
+   "status": "official OCBC logo (Wikimedia Commons Logo-ocbc.svg, 2023 design; downloaded 2026-10-08 with the user's OK); trademark - private map only; vertical pylon"
+  },
+  "roster_tile": {
+   "kind": "rectify",
+   "source": "data/references/photos/sv_roster_pendopo.jpg",
+   "corners_px": [
+    [
+     216,
+     152
+    ],
+    [
+     880.5,
+     152
+    ],
+    [
+     880.5,
+     564
+    ],
+    [
+     216,
+     564
+    ]
+   ],
+   "size": [
+    960,
+    640
+   ],
+   "roughness": 0.85,
+   "status": "Pendopo Kota Bandung roster wall: 3 x 2 blocks cut on the measured block period (221.5 x 206 px) so it tiles seamlessly; Street View pano UlHIj41NjURUQmiRwl20Yw yaw 192 fov 14 (2024); user OK 2026-10-08, private use only"
+  },
+  "plaque_museum_kaa": {
+   "kind": "rectify",
+   "source": "data/references/photos/sv_plaque_gedung_merdeka.jpg",
+   "corners_px": [
+    [
+     324,
+     58
+    ],
+    [
+     903,
+     62
+    ],
+    [
+     899,
+     490
+    ],
+    [
+     328,
+     497
+    ]
+   ],
+   "size": [
+    1024,
+    782
+   ],
+   "roughness": 0.5,
+   "status": "Gedung Merdeka heritage plaque, rectified crop of Street View pano LLrxs-tv9Isnm8ObW9g4dw yaw 0.3 fov 7 (2024); user OK 2026-10-08 for private use only - do NOT redistribute"
+  },
+  "mosaic_bw": {
+   "kind": "rectify",
+   "source": "data/references/photos/sv_mosaic_sukarno.jpg",
+   "corners_px": [
+    [
+     752,
+     168
+    ],
+    [
+     989,
+     181
+    ],
+    [
+     985,
+     440
+    ],
+    [
+     752,
+     420
+    ]
+   ],
+   "size": [
+    512,
+    560
+   ],
+   "roughness": 0.55,
+   "status": "black stone crazy-paving panel with white joints in the teal fence, Jl. Dr. Ir. Sukarno; Street View dMetertFs9bm3xY9efkfoA yaw 40 fov 22 (2024); private use only"
+  },
+  "sv_sign_videi": {
+   "kind": "rectify",
+   "source": "data/references/photos/sv_sign_videi.jpg",
+   "corners_px": [
+    [
+     140,
+     272
+    ],
+    [
+     895,
+     128
+    ],
+    [
+     895,
+     415
+    ],
+    [
+     140,
+     452
+    ]
+   ],
+   "size": [
+    1024,
+    240
+   ],
+   "roughness": 0.5,
+   "status": "Street View 2024 crop, rectified (AA loop signs 2026-10-08, private map; brand owner rights): VIDEI General Insurance fascia, Braga west (pano ev2wqM92Wi-tOs3tG1hGmg yaw 229 pitch -8 fov 30)"
+  },
+  "sv_sign_jabar": {
+   "kind": "rectify",
+   "source": "data/references/photos/sv_sign_jabar.jpg",
+   "corners_px": [
+    [
+     0,
+     118
+    ],
+    [
+     908,
+     106
+    ],
+    [
+     912,
+     352
+    ],
+    [
+     0,
+     356
+    ]
+   ],
+   "size": [
+    1024,
+    280
+   ],
+   "roughness": 0.5,
+   "status": "Street View 2024 crop, rectified (AA loop signs 2026-10-08, private map; brand owner rights): JABAR Bergerak fascia, Braga west (pano ev2wqM92Wi-tOs3tG1hGmg yaw 271 pitch -8 fov 46)"
+  },
+  "sv_sign_hipmi": {
+   "kind": "rectify",
+   "source": "data/references/photos/sv_sign_hipmi.jpg",
+   "corners_px": [
+    [
+     25,
+     80
+    ],
+    [
+     885,
+     170
+    ],
+    [
+     885,
+     395
+    ],
+    [
+     15,
+     375
+    ]
+   ],
+   "size": [
+    1024,
+    272
+   ],
+   "roughness": 0.5,
+   "status": "Street View 2024 crop, rectified (AA loop signs 2026-10-08, private map; brand owner rights): BPD HIPMI Jawa Barat fascia, Braga west (pano ev2wqM92Wi-tOs3tG1hGmg yaw 310 pitch -8 fov 32)"
+  },
+  "sv_banner_bakmi": {
+   "kind": "rectify",
+   "source": "data/references/photos/sv_sign_bakmi.jpg",
+   "corners_px": [
+    [
+     165,
+     190
+    ],
+    [
+     890,
+     192
+    ],
+    [
+     898,
+     450
+    ],
+    [
+     170,
+     462
+    ]
+   ],
+   "size": [
+    1024,
+    360
+   ],
+   "roughness": 0.5,
+   "status": "Street View 2024 crop, rectified (AA loop signs 2026-10-08, private map; brand owner rights): Bakmi Rawit Sen Sen banner on the green shutter, Braga west (yaw 297.3 pitch -1.8 fov 14)"
+  },
+  "sv_sign_clasmild": {
+   "kind": "rectify",
+   "source": "data/references/photos/sv_sign_taurus_box.jpg",
+   "corners_px": [
+    [
+     283,
+     292
+    ],
+    [
+     716,
+     160
+    ],
+    [
+     716,
+     348
+    ],
+    [
+     283,
+     418
+    ]
+   ],
+   "size": [
+    1024,
+    304
+   ],
+   "roughness": 0.5,
+   "status": "Street View 2024 crop, rectified (AA loop signs 2026-10-08, private map; brand owner rights): Clas Mild / Simply Authentic panel on the Toko Taurus box sign, Jl. ABC (pano G2bUKgYVOVLrH0LvCwDTuA yaw 335.4 pitch -14 fov 28)"
+  },
+  "sv_banner_taurus": {
+   "kind": "rectify",
+   "source": "data/references/photos/sv_sign_taurus_ban.jpg",
+   "corners_px": [
+    [
+     108,
+     250
+    ],
+    [
+     942,
+     181
+    ],
+    [
+     942,
+     421
+    ],
+    [
+     108,
+     418
+    ]
+   ],
+   "size": [
+    1024,
+    272
+   ],
+   "roughness": 0.5,
+   "status": "Street View 2024 crop, rectified (AA loop signs 2026-10-08, private map; brand owner rights): Toko Taurus beer banners over the shop, Jl. ABC (yaw 337.5 pitch -3 fov 22)"
+  },
+  "sv_sign_dadeng": {
+   "kind": "rectify",
+   "source": "data/references/photos/sv_sign_dadeng.jpg",
+   "corners_px": [
+    [
+     203,
+     2
+    ],
+    [
+     897,
+     28
+    ],
+    [
+     905,
+     505
+    ],
+    [
+     203,
+     490
+    ]
+   ],
+   "size": [
+    1024,
+    728
+   ],
+   "roughness": 0.5,
+   "status": "Street View 2024 crop, rectified (AA loop signs 2026-10-08, private map; brand owner rights): Mie Kocok Mang Dadeng board, Jl. ABC (yaw 34.9 pitch -12.9 fov 12)"
+  },
+  "sv_sign_nusantara": {
+   "kind": "rectify",
+   "source": "data/references/photos/sv_sign_nusantara.jpg",
+   "corners_px": [
+    [
+     338,
+     160
+    ],
+    [
+     808,
+     285
+    ],
+    [
+     800,
+     515
+    ],
+    [
+     333,
+     455
+    ]
+   ],
+   "size": [
+    1024,
+    480
+   ],
+   "roughness": 0.5,
+   "status": "Street View 2024 crop, rectified (AA loop signs 2026-10-08, private map; brand owner rights): Nusantara Berlian Motor board, Jl. ABC (yaw 56 pitch -8 fov 16)"
+  },
+  "sv_banner_cmar": {
+   "kind": "rectify",
+   "source": "data/references/photos/sv_sign_cmar.jpg",
+   "corners_px": [
+    [
+     243,
+     255
+    ],
+    [
+     667,
+     193
+    ],
+    [
+     682,
+     410
+    ],
+    [
+     255,
+     467
+    ]
+   ],
+   "size": [
+    1024,
+    480
+   ],
+   "roughness": 0.5,
+   "status": "Street View 2024 crop, rectified (AA loop signs 2026-10-08, private map; brand owner rights): C'MAR PAGI warung nasi board, Jl. ABC west end (yaw 307.3 pitch -2.7 fov 14)"
+  },
+  "sv_banner_soto": {
+   "kind": "rectify",
+   "source": "data/references/photos/sv_sign_soto.jpg",
+   "corners_px": [
+    [
+     0,
+     178
+    ],
+    [
+     818,
+     198
+    ],
+    [
+     818,
+     540
+    ],
+    [
+     0,
+     535
+    ]
+   ],
+   "size": [
+    1024,
+    424
+   ],
+   "roughness": 0.5,
+   "status": "Street View 2024 crop, rectified (AA loop signs 2026-10-08, private map; brand owner rights): Sop / Soto Jakarta warung banner, Jl. Cikapundung Barat food court (pano tlFP6XpJL6QKZZxZZD39nA yaw 84.3 pitch 4.7 fov 12)"
+  },
+  "sv_banner_ayam": {
+   "kind": "rectify",
+   "source": "data/references/photos/sv_sign_ayam.jpg",
+   "corners_px": [
+    [
+     200,
+     112
+    ],
+    [
+     1005,
+     78
+    ],
+    [
+     1010,
+     455
+    ],
+    [
+     200,
+     495
+    ]
+   ],
+   "size": [
+    1024,
+    480
+   ],
+   "roughness": 0.5,
+   "status": "Street View 2024 crop, rectified (AA loop signs 2026-10-08, private map; brand owner rights): Ayam goreng / bakar seafood warung banner, Jl. Cikapundung Barat food court (pano 0X4ia94Lu2sA4Asq0vGbHg yaw 125 pitch 7.6 fov 20)"
+  },
+  "majestic_kala_relief": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga_hd/majestic/mj2025_02.jpg",
+   "corners_px": [
+    [
+     640,
+     352
+    ],
+    [
+     1190,
+     352
+    ],
+    [
+     1190,
+     690
+    ],
+    [
+     640,
+     690
+    ]
+   ],
+   "size": [
+    1024,
+    640
+   ],
+   "roughness": 0.85,
+   "status": "Kala head relief on the drum panel, Commons 'Bandung - Majestic Cinema (2025) - img 02.jpg' (CC BY-SA)"
+  },
+  "majestic_capital": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga_hd/majestic/mj2025_01.jpg",
+   "corners_px": [
+    [
+     712,
+     928
+    ],
+    [
+     852,
+     928
+    ],
+    [
+     852,
+     990
+    ],
+    [
+     712,
+     990
+    ]
+   ],
+   "size": [
+    512,
+    228
+   ],
+   "roughness": 0.85,
+   "status": "carved pillar capital, Commons 'Bandung - Majestic Cinema (2025) - img 01.jpg' (CC BY-SA)"
+  },
+  "majestic_ornament_tile": {
+   "kind": "rectify",
+   "source": "data/references/photos/braga_hd/majestic/mj2025_02.jpg",
+   "corners_px": [
+    [
+     708,
+     758
+    ],
+    [
+     760,
+     758
+    ],
+    [
+     760,
+     848
+    ],
+    [
+     708,
+     848
+    ]
+   ],
+   "size": [
+    128,
+    220
+   ],
+   "roughness": 0.85,
+   "status": "small carved tile beside the piano-key sign, Commons img 02 (CC BY-SA)"
+  }
+ }
+}

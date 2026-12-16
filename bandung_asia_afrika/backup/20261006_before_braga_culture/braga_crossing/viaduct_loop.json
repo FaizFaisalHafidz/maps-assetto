@@ -1,0 +1,209 @@
+{
+  "_readme": [
+    "2026-10-06 Viaduct loop (user: 'muter aja ke viaduct', other roads visible but closed with water barriers).",
+    "Drivable loop: tugu roundabout -> Braga south -> JPL 162 -> Jl. Viaduct (west) -> Jl. Perintis Kemerdekaan north",
+    "(under the Viaduk Cikapundung railway bridge) -> Perintis Kemerdekaan east -> roundabout.",
+    "Geometry: OSM 2026-10-06 (data/references/osm/braga_viaduct_west_20261006.osm) + user satellite screenshot",
+    "sat_viaduct_loop_rot180.webp (image is rotated 180 deg: north = down).",
+    "valley.profile_x: [x, dz] smoothstep pieces; dz is added to the road / ground z (railway stays at Z0).",
+    "All heights here are ESTIMATED (no DEM north of the AA AOI): replace with Street View / Google Earth readings."
+  ],
+  "valley": {
+    "profile_x": [
+      [
+        -70.0,
+        0.0
+      ],
+      [
+        -160.0,
+        -6.2
+      ],
+      [
+        -218.0,
+        -6.2
+      ],
+      [
+        -275.0,
+        0.0
+      ]
+    ],
+    "status": "ESTIMATED: road under the Viaduk ~6.2 m below the rail top level (clearance ~4.4 m, sv2024_viaduk_perintis)"
+  },
+  "terrain": {
+    "x": [
+      -370.0,
+      -60.0
+    ],
+    "y": [
+      500.0,
+      880.0
+    ],
+    "cell_m": 3.0,
+    "material": "ground_dirt_grass",
+    "note": "2026-10-06: grid reaches x -60 (valley starts at -70) and y 500 (Suniaraja); the flat ground used to stop at -95 where the valley was already 1.2 m down (hole / grass strip beside the road)"
+  },
+  "river": {
+    "osm_ways": [
+      "1115175747",
+      "1115175746",
+      "561409636"
+    ],
+    "clip_y": [
+      596.0,
+      760.0
+    ],
+    "width_m": 7.0,
+    "wall_top_above_road_m": 0.9,
+    "bed_below_road_m": 2.6,
+    "water_below_road_m": 2.1,
+    "wall_thickness_m": 0.45,
+    "source": "OSM Ci Kapundung (layer -1 north of y 717 = culvert under Perintis / Kebon Jukut)"
+  },
+  "bridge": {
+    "x": [
+      -219.6,
+      -162.4
+    ],
+    "piers_x": [
+      -182.4,
+      -195.8,
+      -213.6
+    ],
+    "deck_thickness_m": 1.45,
+    "girder_h_m": 1.25,
+    "deck_extra_m": 1.1,
+    "source": "OSM 1306634317 'Viaduk Cikapundung' (bridge=viaduct, layer 1) outline x -219.6..-162.3; pier positions = between the carriageways and the river (ESTIMATED, no photo yet); round 2: white concrete deck with deep fascia, bents of square columns, batu kali abutments (user SV 2024 sv2024_viaduk_perintis, sv2024_viaduct_river_east)",
+    "columns_per_bent": 3,
+    "column_m": 0.75,
+    "havana_x": -168.5,
+    "plaque_x": -178.0,
+    "tag_x": [
+      -188.0,
+      -205.0,
+      -214.0
+    ]
+  },
+  "embankment": {
+    "x_east": [
+      -162.4,
+      -88.0
+    ],
+    "x_west": [
+      -282.0,
+      -219.6
+    ],
+    "wall_offset_m": 0.6,
+    "material": "stone_batukali",
+    "note": "vertical rubble-stone retaining walls each side of the ballast where the ground drops away"
+  },
+  "pits": {
+    "_note": "8 pits parked along the south kerb of Jl. Viaduct (banner: 'Parkir khusus Braga Free Vehicle - Jl. Viaduct'), cars face west (drive direction of the loop)",
+    "count": 8
+  },
+  "tyre_stall": {
+    "_note": "tyre repair stall under the east end of the Viaduk (sv2024_viaduk_perintis): tyre stacks, blue tarps, zinc shed; PROVISIONAL",
+    "stacks": [
+      [
+        -165.6,
+        661.8,
+        6
+      ],
+      [
+        -165.0,
+        662.6,
+        4
+      ],
+      [
+        -165.7,
+        663.6,
+        7
+      ],
+      [
+        -164.8,
+        664.6,
+        5
+      ],
+      [
+        -165.5,
+        665.7,
+        3
+      ],
+      [
+        -164.6,
+        666.8,
+        6
+      ],
+      [
+        -165.4,
+        667.9,
+        5
+      ],
+      [
+        -164.9,
+        669.0,
+        8
+      ]
+    ],
+    "tarps": [
+      [
+        -167.2,
+        660.5,
+        -163.2,
+        669.8,
+        2.5,
+        2.1
+      ]
+    ],
+    "sheds": [
+      [
+        -165.2,
+        670.8,
+        -163.0,
+        674.2,
+        2.3
+      ]
+    ]
+  },
+  "roadside_plants": [
+    [
+      -163.8,
+      657.5,
+      0.9
+    ],
+    [
+      -164.2,
+      676.0,
+      0.8
+    ],
+    [
+      -166.0,
+      679.0,
+      0.7
+    ],
+    [
+      -163.5,
+      655.0,
+      0.6
+    ],
+    [
+      -221.5,
+      662.0,
+      0.9
+    ],
+    [
+      -222.0,
+      684.0,
+      0.8
+    ],
+    [
+      -160.5,
+      686.0,
+      1.0
+    ],
+    [
+      -160.8,
+      692.0,
+      0.8
+    ]
+  ]
+}

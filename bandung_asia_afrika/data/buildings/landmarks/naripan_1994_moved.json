@@ -1,0 +1,37 @@
+{
+ "_readme": [
+  "Naripan north x 400..630 rebuilt by the Braga pipeline (braga_row.json group NARIPAN_1994, 2026-10-10).",
+  "2026-10-10: also the OSM boxes under the moved 1994 Coffee and the NARIPAN_1994 lots (grey blocks in the cafe).",
+  "w513238301: AA box at the Naripan x Tamblong NE corner (stood in front of NRP_CORNER_A_SIDE)."
+ ],
+ "enabled": false,
+ "buildings": [
+  "w1082802850",
+  "w1082802851",
+  "w1082802853",
+  "w513238171",
+  "w513238172",
+  "w513238173",
+  "w513238174",
+  "w513238181",
+  "w513238216",
+  "w513238217",
+  "w513238218",
+  "w513238220",
+  "w513238221",
+  "w513238222",
+  "w513238223",
+  "w513238234",
+  "w513238235",
+  "w513238236",
+  "w513238237",
+  "w513238242",
+  "w513238244",
+  "w513238245",
+  "w513238254",
+  "w513238255",
+  "w513238301",
+  "w513238306",
+  "w513238307"
+ ]
+}

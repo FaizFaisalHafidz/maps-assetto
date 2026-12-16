@@ -1,0 +1,130 @@
+{
+  "_readme": [
+    "Layout '1994 Creative Space Bandung' (user 2026-10-05): own track, pits / start in the SPBU Naripan lot, drive along Naripan to",
+    "1994 Coffee; every road out of the area is closed with water barriers + cones (scripts/tools/pack_1994_track.py).",
+    "pits_uv: SPBU lot frame (u along Naripan toward Tamblong, v inward), cars face +u. cuts: barrier lines in Blender xy",
+    "(kerb / building to building, probed on the AA + Braga ground 2026-10-05).",
+    "cones_side: +1 = left of the line direction; cones stand on the drivable (inner) side."
+  ],
+  "track_id": "bandung_1994_creative_space",
+  "name": "1994 Creative Space Bandung",
+  "description": "SPBU Pertamina 34-40127 (Naripan x Tamblong) to 1994 Coffee and Creative Space, Jl. Naripan 59. Free-roam cruise spot, roads closed with water barriers.",
+  "pits_uv": [
+    [
+      25.5,
+      5.8
+    ],
+    [
+      31.5,
+      5.8
+    ],
+    [
+      25.5,
+      12.5
+    ],
+    [
+      31.5,
+      12.5
+    ],
+    [
+      25.5,
+      20.0
+    ],
+    [
+      31.5,
+      20.0
+    ]
+  ],
+  "hotlap": [
+    306.0,
+    106.4,
+    0.99,
+    -0.12
+  ],
+  "cuts": [
+    {
+      "name": "naripan_west",
+      "line": [
+        [
+          299.0,
+          95.8
+        ],
+        [
+          299.0,
+          124.2
+        ]
+      ],
+      "cones_side": -1.0
+    },
+    {
+      "name": "naripan_east",
+      "line": [
+        [
+          413.0,
+          74.0
+        ],
+        [
+          413.0,
+          100.0
+        ]
+      ],
+      "cones_side": 1.0
+    },
+    {
+      "name": "tamblong_north",
+      "line": [
+        [
+          349.0,
+          151.0
+        ],
+        [
+          368.0,
+          151.0
+        ]
+      ],
+      "cones_side": -1.0
+    },
+    {
+      "name": "tamblong_south",
+      "line": [
+        [
+          342.0,
+          78.0
+        ],
+        [
+          361.0,
+          78.0
+        ]
+      ],
+      "cones_side": 1.0
+    }
+  ],
+  "clear_trees_boxes": [
+    [
+      [
+        383.0,
+        95.0
+      ],
+      [
+        410.0,
+        90.0
+      ],
+      [
+        413.0,
+        116.0
+      ],
+      [
+        386.0,
+        120.0
+      ]
+    ]
+  ],
+  "map_box": [
+    294.0,
+    72.0,
+    418.0,
+    155.0
+  ],
+  "map_px_per_m": 4,
+  "preview": "output/preview_renders/CAFE1994_STREET_night.png"
+}

@@ -1,0 +1,148 @@
+{
+  "_readme": [
+    "Layout 'Braga Viaduct Loop' (user 2026-10-06: 'muter aja ke viaduct', other roads visible but closed with water barriers).",
+    "Loop: tugu roundabout -> Braga S -> JPL 162 -> Jl. Viaduct W -> Perintis Kemerdekaan N (under the Viaduk) -> Perintis E -> roundabout.",
+    "pits_xy: [x, y] Blender world, all facing pit_dir (west along Jl. Viaduct, parked at the south kerb).",
+    "cuts: as track_1994.json (cones_side +1 = left of the line direction = drivable side). Positions from OSM centrelines + leg widths, ESTIMATED until probed in game."
+  ],
+  "track_id": "bandung_braga_viaduct",
+  "name": "Braga Viaduct Loop",
+  "description": "Jl. Braga, JPL 162 level crossing with the KAI train, Jl. Viaduct and Jl. Perintis Kemerdekaan under the Viaduk Cikapundung. Night lights, rain, VAO. Free-roam cruise loop, side roads closed with water barriers.",
+  "extras_name": "bandung_viaduct_extras",
+  "pits_xy": [
+    [
+      -28.17,
+      639.56
+    ],
+    [
+      -34.67,
+      640.13
+    ],
+    [
+      -41.17,
+      640.7
+    ],
+    [
+      -47.67,
+      641.27
+    ],
+    [
+      -54.17,
+      641.84
+    ],
+    [
+      -60.67,
+      642.41
+    ],
+    [
+      -67.17,
+      642.98
+    ],
+    [
+      -73.67,
+      643.55
+    ]
+  ],
+  "pit_dir": [
+    -0.996,
+    0.0874
+  ],
+  "hotlap": [
+    0.6,
+    722.0,
+    0.0,
+    -1.0
+  ],
+  "cuts": [
+    {
+      "name": "braga_south",
+      "line": [
+        [
+          -12.5,
+          631.0
+        ],
+        [
+          12.5,
+          631.0
+        ]
+      ],
+      "cones_side": 1.0
+    },
+    {
+      "name": "perintis_south",
+      "line": [
+        [
+          -176.2,
+          610.7
+        ],
+        [
+          -163.8,
+          619.3
+        ]
+      ],
+      "cones_side": 1.0
+    },
+    {
+      "name": "perintis_sb_kebon_jukut",
+      "line": [
+        [
+          -170.0,
+          739.9
+        ],
+        [
+          -174.0,
+          751.1
+        ]
+      ],
+      "cones_side": -1.0
+    },
+    {
+      "name": "perintis_east",
+      "line": [
+        [
+          34.4,
+          778.1
+        ],
+        [
+          36.4,
+          796.1
+        ]
+      ],
+      "cones_side": 1.0
+    },
+    {
+      "name": "wastukancana",
+      "line": [
+        [
+          -5.1,
+          822.0
+        ],
+        [
+          13.1,
+          822.0
+        ]
+      ],
+      "cones_side": -1.0
+    }
+  ],
+  "map_box": [
+    -200.0,
+    590.0,
+    45.0,
+    840.0
+  ],
+  "map_px_per_m": 4,
+  "preview": "output/preview_renders/VIADUK_UNDER_day.png",
+  "length": "650m",
+  "width": "7-10m",
+  "tags": [
+    "city",
+    "street",
+    "Indonesia",
+    "Bandung",
+    "railway",
+    "cruise",
+    "night"
+  ],
+  "ground_max_z": 12.5
+}

@@ -1,0 +1,248 @@
+{
+ "_readme": [
+  "White hotel tower east of Jl. Braga behind bank bjb and Sarinah (OSM w421572127, no name / height).",
+  "References (visual only): user Street View screenshots 2024-05: '23 Jl. Braga' (heading 143), '19 Jl. Braga' (heading 133), '5 Jl. Braga' (heading 115), '1 Jl. Braga' (heading 106), '13 Jl. Braga' (heading 145)."
+ ],
+ "status": "RECONSTRUCTED: white slab ~17 storeys with vertical window columns; height ESTIMATED from the screenshots",
+ "buildings": [
+  "w421572127"
+ ],
+ "materials": {
+  "wall": "plaster_white_aged",
+  "frame": "window_frame_white"
+ },
+ "weathering": {
+  "base_m": 0.8,
+  "streaks_m": 1.0,
+  "sill_streaks_m": 0.0,
+  "soot_m": 0.6,
+  "blotches_per_10m": 1.0
+ },
+ "parts": [
+  {
+   "name": "main",
+   "building_id": "w421572127",
+   "height_m": 56.0,
+   "facade": "hotel_slab"
+  }
+ ],
+ "facades": {
+  "hotel_slab": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.4,
+   "bay_m": 3.2,
+   "min_edge_m": 3.0,
+   "floors": [
+    {
+     "z": [
+      0.4,
+      5.4
+     ],
+     "window": {
+      "w": 2.6,
+      "h": 3.6,
+      "sill_m": 0.3,
+      "lights": 2
+     }
+    },
+    {
+     "z": [
+      5.4,
+      8.7
+     ],
+     "window": {
+      "w": 1.2,
+      "h": 1.7,
+      "sill_m": 0.9,
+      "lights": 1
+     }
+    },
+    {
+     "z": [
+      8.7,
+      12.0
+     ],
+     "window": {
+      "w": 1.2,
+      "h": 1.7,
+      "sill_m": 0.9,
+      "lights": 1
+     }
+    },
+    {
+     "z": [
+      12.0,
+      15.3
+     ],
+     "window": {
+      "w": 1.2,
+      "h": 1.7,
+      "sill_m": 0.9,
+      "lights": 1
+     }
+    },
+    {
+     "z": [
+      15.3,
+      18.6
+     ],
+     "window": {
+      "w": 1.2,
+      "h": 1.7,
+      "sill_m": 0.9,
+      "lights": 1
+     }
+    },
+    {
+     "z": [
+      18.6,
+      21.9
+     ],
+     "window": {
+      "w": 1.2,
+      "h": 1.7,
+      "sill_m": 0.9,
+      "lights": 1
+     }
+    },
+    {
+     "z": [
+      21.9,
+      25.2
+     ],
+     "window": {
+      "w": 1.2,
+      "h": 1.7,
+      "sill_m": 0.9,
+      "lights": 1
+     }
+    },
+    {
+     "z": [
+      25.2,
+      28.5
+     ],
+     "window": {
+      "w": 1.2,
+      "h": 1.7,
+      "sill_m": 0.9,
+      "lights": 1
+     }
+    },
+    {
+     "z": [
+      28.5,
+      31.8
+     ],
+     "window": {
+      "w": 1.2,
+      "h": 1.7,
+      "sill_m": 0.9,
+      "lights": 1
+     }
+    },
+    {
+     "z": [
+      31.8,
+      35.1
+     ],
+     "window": {
+      "w": 1.2,
+      "h": 1.7,
+      "sill_m": 0.9,
+      "lights": 1
+     }
+    },
+    {
+     "z": [
+      35.1,
+      38.4
+     ],
+     "window": {
+      "w": 1.2,
+      "h": 1.7,
+      "sill_m": 0.9,
+      "lights": 1
+     }
+    },
+    {
+     "z": [
+      38.4,
+      41.7
+     ],
+     "window": {
+      "w": 1.2,
+      "h": 1.7,
+      "sill_m": 0.9,
+      "lights": 1
+     }
+    },
+    {
+     "z": [
+      41.7,
+      45.0
+     ],
+     "window": {
+      "w": 1.2,
+      "h": 1.7,
+      "sill_m": 0.9,
+      "lights": 1
+     }
+    },
+    {
+     "z": [
+      45.0,
+      48.3
+     ],
+     "window": {
+      "w": 1.2,
+      "h": 1.7,
+      "sill_m": 0.9,
+      "lights": 1
+     }
+    },
+    {
+     "z": [
+      48.3,
+      51.6
+     ],
+     "window": {
+      "w": 1.2,
+      "h": 1.7,
+      "sill_m": 0.9,
+      "lights": 1
+     }
+    },
+    {
+     "z": [
+      51.6,
+      54.9
+     ],
+     "window": {
+      "w": 1.2,
+      "h": 1.7,
+      "sill_m": 0.9,
+      "lights": 1
+     }
+    }
+   ],
+   "pilaster": {
+    "w": 0.6,
+    "d": 0.15,
+    "top_m": 55.0
+   },
+   "cornices_z": [
+    5.4,
+    55.0
+   ],
+   "cornice_depth_m": 0.3,
+   "parapet_m": 1.0
+  }
+ },
+ "lod": {
+  "visible_to_m": 0
+ }
+}

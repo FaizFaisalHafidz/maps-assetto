@@ -1,0 +1,121 @@
+{
+  "_readme": [
+    "Phase R1 (reference research) for the Braga railway crossing cinematic slice. Collected 2026-10-03.",
+    "Local coordinates use the project frame (data/project.json origin -6.921, 107.609; X = East, Y = North, metres).",
+    "confidence: high = official/primary source or directly observed; medium = secondary source or single observation; low = inferred.",
+    "REFERENCE_REQUIRED = could not be verified, do not model it from assumption.",
+    "Street View / Google Earth imagery is a visual reference only and is never copied into textures (project rule)."
+  ],
+  "references": [
+    {
+      "object_name": "CROSSING_JPL162",
+      "real_world_location": "Jalan Braga level crossing JPL 162, Bandung (north end of Jl. Braga, between Bank Indonesia and Bank Mandiri)",
+      "source": "OpenStreetMap (nodes 2628273466 and 291544822, way 4569035 Jalan Braga)",
+      "source_url": "https://www.openstreetmap.org/node/2628273466",
+      "reference_date": "2026-05-10 (last node edit), downloaded 2026-10-03",
+      "confidence": "high",
+      "local_xy": {"north_track_node": [0.0, 650.6], "south_track_node": [0.0, 647.1]},
+      "notes": "Tags: railway=level_crossing, railway:ref=JPL 162, crossing:barrier=double_half, crossing:bell=yes, crossing:light=yes, supervised=yes. Matches the user's screenshot (Earth cam -6.91535, 107.60895, label '133 Jl. Braga', heading ~4 deg)."
+    },
+    {
+      "object_name": "RAILWAY_TRACK",
+      "real_world_location": "Jalur KA Padalarang-Kasugihan, ~720 m east of Stasiun Bandung",
+      "source": "OpenStreetMap ways 321027467 (north track) and 551797191 (south track)",
+      "source_url": "https://www.openstreetmap.org/way/321027467",
+      "reference_date": "downloaded 2026-10-03",
+      "confidence": "high (layout), medium (track spacing)",
+      "notes": "Double track, gauge 1067 mm, not electrified, concrete sleepers, usage=main, railway:bidirectional=signals. Bearing ~97 deg (ESE), crosses Braga at ~83 deg. Track spacing from OSM ~3.5 m: REFERENCE_REQUIRED (measure in Google Earth). OSM maxspeed=100 is a line value, not the speed near the station."
+    },
+    {
+      "object_name": "CROSSING_GUARD_HOUSES",
+      "real_world_location": "East side of Braga at the tracks",
+      "source": "OpenStreetMap ways 1511658238 ('JPL 162', railway=crossing_box) and 1511658239 ('JPL Jalan Braga')",
+      "source_url": "https://www.openstreetmap.org/way/1511658238",
+      "reference_date": "downloaded 2026-10-03",
+      "confidence": "medium",
+      "local_xy": {"JPL 162": [14, 643], "JPL Jalan Braga": [13, 656]},
+      "notes": "Two small buildings, one each side of the tracks. Appearance REFERENCE_REQUIRED."
+    },
+    {
+      "object_name": "CROSSING_EQUIPMENT_SOUTH",
+      "real_world_location": "South approach of JPL 162",
+      "source": "Google Street View pano S_53NnNaOCTcCpduVxHzOg (and the user's Google Earth screenshot)",
+      "source_url": "https://www.google.com/maps/@-6.9154456,107.6089497,3a,90y,0h,90t/data=!3m4!1e1!3m2!1sS_53NnNaOCTcCpduVxHzOg!2e0",
+      "reference_date": "2024-05 (imagery)",
+      "confidence": "medium",
+      "notes": "Observed: boom barriers on BOTH kerbs (west and east), raised vertical, red/white striped booms; posts with yellow/black striped bases; yellow X crossbuck above twin round red lights; short yellow/black bollards and blue/white posts lining the track edges; black/white painted kerbs; green bike lane on the east (right) side; diamond warning signs. Exact boom length, mechanism housing and light diameter: REFERENCE_REQUIRED (needs close-up photos)."
+    },
+    {
+      "object_name": "CROSSING_EQUIPMENT_NORTH",
+      "real_world_location": "North approach of JPL 162 (player approach side)",
+      "source": "Google Street View pano uVMM6fX2v4URb12VXZUkTw",
+      "source_url": "https://www.google.com/maps/@-6.9147204,107.6089574,3a,90y,180h,90t/data=!3m4!1e1!3m2!1suVMM6fX2v4URb12VXZUkTw!2e0",
+      "reference_date": "2026 (imagery, month not read)",
+      "confidence": "medium",
+      "notes": "Observed: signal posts with yellow crossbuck and twin lights on both kerbs, red STOP sign and a yellow information board on the east kerb, yellow/black striped posts, stone spheres and raised planters on the sidewalks, Braga-style lamps with flower baskets, a steel portal frame over the road ~45 m north of the tracks. Whether the north side has its own booms (OSM says double_half) is not clear in the image: REFERENCE_REQUIRED."
+    },
+    {
+      "object_name": "ROAD_BRAGA_NORTH",
+      "real_world_location": "Jalan Braga from Perintis Kemerdekaan (y~770) to Braga/Lembong split (y~559)",
+      "source": "OpenStreetMap ways 4569035, 1211325656, 786136444, 1110338247",
+      "source_url": "https://www.openstreetmap.org/way/4569035",
+      "reference_date": "downloaded 2026-10-03",
+      "confidence": "high (topology), low (width)",
+      "notes": "highway=primary, oneway=yes SOUTHBOUND, lanes=3, cycleway=lane (advisory), parking:both=no, sidewalks separate. Splits at y~559 into Jl. Braga (2 lanes) and Jl. Lembong (1 lane). Jl. Viaduct (oneway) joins from the west at y~639, just south of the tracks. Carriageway width REFERENCE_REQUIRED (measure in Google Earth Pro like Asia Afrika)."
+    },
+    {
+      "object_name": "TRAIN_SERVICE",
+      "real_world_location": "Trains passing JPL 162 (all trains east of Stasiun Bandung)",
+      "source": "KAI official X account @KAI121 + Wikipedia (Argo Wilis, Turangga)",
+      "source_url": "https://x.com/KAI121/status/1974827831424414188",
+      "reference_date": "2025-10 (KAI post), Wikipedia read 2026-10-03",
+      "confidence": "high",
+      "notes": "Panoramic is attached to Parahyangan, Papandayan, Pangandaran, Argo Wilis and Turangga. Parahyangan (Gambir-Bandung) terminates at Bandung from the west and does NOT pass this crossing. Argo Wilis and Turangga (Bandung-Surabaya Gubeng) depart east and DO pass it. Panoramic on Argo Wilis/Turangga runs regularly (Wikipedia id)."
+    },
+    {
+      "object_name": "TRAIN_STOCK_EXECUTIVE",
+      "real_world_location": "KA Argo Wilis / KA Turangga",
+      "source": "Kompas 2025-12-01; Wikipedia id Argo Wilis / Turangga; INKA product page",
+      "source_url": "https://money.kompas.com/read/2025/12/01/132628926/mulai-hari-ini-ka-argo-wilis-dan-ka-turangga-pakai-kereta-stainless-steel-new",
+      "reference_date": "2025-12-01",
+      "confidence": "high (stock type), REFERENCE_REQUIRED (livery of the actual sets)",
+      "notes": "Since 1 Dec 2025 both trains use INKA 'Stainless Steel New Generation' executive cars (replacing the 2018/2019 stainless sets). INKA spec: length 20,000 mm body / 20,920 mm max, width 2,990 mm, bogie centres 14,000 mm, roof height incl. AC 3,815 mm, coupler height 775 mm, electric sliding doors, tempered double glass, corrugated gangway, 50 seats. Commons photo (2024, K1 0 24 16, Lodaya) shows the New Gen livery: bare stainless body with a magenta/red window band and magenta doors. Whether the Argo Wilis/Turangga sets wear the same livery: REFERENCE_REQUIRED."
+    },
+    {
+      "object_name": "LOCOMOTIVE_CC206",
+      "real_world_location": "KA Argo Wilis / Turangga",
+      "source": "Wikipedia en Argo Wilis / Turangga; Wikipedia id Lokomotif CC206",
+      "source_url": "https://id.wikipedia.org/wiki/Lokomotif_CC206",
+      "reference_date": "read 2026-10-03",
+      "confidence": "high (class), medium (dimensions from secondary sources)",
+      "notes": "GE CM20EMP, Co-Co, 1067 mm. Length 15,849 mm, width 2,743 mm, height 3,695 mm, 90 t, 120 km/h. Single cab with short hood front. Livery: white body, red lower front, KAI logo (Commons 2023 photo). Exact unit number and current livery state: REFERENCE_REQUIRED."
+    },
+    {
+      "object_name": "TRAIN_PANORAMIC_REAR",
+      "real_world_location": "KA Argo Wilis / Turangga Panoramic",
+      "source": "Wikipedia en 'Panoramic coach (Indonesia)'; Commons 'Panoramic KA Papandayan.jpg' (2025-05-31, CC BY-SA 4.0); Commons 'Argo Muria + Kereta Panoramic.jpg' (2023-03-27)",
+      "source_url": "https://en.wikipedia.org/wiki/Panoramic_coach_(Indonesia)",
+      "reference_date": "2025-05-31 (newest photo)",
+      "confidence": "medium",
+      "notes": "Rebuilt by KAI (Balai Yasa Surabaya Gubeng) from 1999/2001/2002 INKA executive cars: LIGHT STEEL, PAINTED (not stainless). 20,920 x 2,990 x 3,810 mm, TB1014 bogies, 38 seats, large side glass, glazed roof strip with automatic sunroof. 2025 photo: dark navy/teal body, white roof band, gold line below windows, KAI logo, normal gangway ends (no glazed observation end). 2023 Argo Muria photo caption: panoramic 'ada di belakang'. Position in the Argo Wilis/Turangga consist: secondary source says loco + 4 K1 + dining + 3 K1 + panoramic + power car (panoramic second from the rear): REFERENCE_REQUIRED."
+    },
+    {
+      "object_name": "TRAIN_SCHEDULE",
+      "real_world_location": "Stasiun Bandung (BD)",
+      "source": "detikJogja 2026-02-05; keretaapikita.com (GAPEKA 2025, change 2026-05-01); Wikipedia en Turangga",
+      "source_url": "https://www.detik.com/jogja/bisnis/d-8341735/2-kereta-panoramic-tujuan-jogja-ini-jadwal-rute-tarif-dan-cara-belinya",
+      "reference_date": "2026-02-05 / 2026-05-01",
+      "confidence": "medium (secondary sources disagree by 10 min)",
+      "notes": "KA 10 Argo Wilis dep BD 07:35 (detik) or 07:45 (keretaapikita, 2026-05). KA 9 Argo Wilis arr BD 18:17. KA 12 Turangga dep BD 17:40. KA 11 Turangga arr BD 06:10. Times are at Bandung station, not at the crossing. Verify in Access by KAI before labelling anything as a real schedule."
+    },
+    {
+      "object_name": "CSP_TRACK_SCRIPT_API",
+      "real_world_location": "Local CSP install D:/SteamLibrary/steamapps/common/assettocorsa/extension/internal/lua-sdk/ac_track_script/lib.lua",
+      "source": "CSP 0.2.11 build 3465 Lua SDK (installed)",
+      "source_url": "local file",
+      "reference_date": "2026-10-03",
+      "confidence": "high",
+      "notes": "Verified present: ac.findNodes, SceneReference:setPosition/setOrientation/setRotation/setMaterialProperty, ac.getSim().timeHours/timeMinutes/timeSeconds, ac.getTrackDateTime, ac.getCar, ac.AudioEvent.fromFile, ac.LightSource, physics.RigidBody (semiDynamic), physics.setGentleStop. Track scripts are declared in extension/ext_config.ini as [SCRIPT_...] SCRIPT = lua/<file>.lua (example on disk: hw_hiroshima tolls.lua)."
+    }
+  ]
+}
