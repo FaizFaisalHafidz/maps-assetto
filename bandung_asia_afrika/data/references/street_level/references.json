@@ -1,0 +1,76 @@
+{
+  "_readme": [
+    "Street-level references (photos / Street View). Visual reference ONLY: imagery from Google, Esri,",
+    "Bing etc. must never be copied into the map (textures). Own photos may be used as textures.",
+    "status: observed = visible in the image; inferred = interpretation, still REQUIRES_REFERENCE."
+  ],
+  "references": [
+    {
+      "id": "SV_202405_AA77",
+      "source": "Google Street View in Google Earth web (screenshot supplied by the user, 2026-10-02)",
+      "imagery_date": "2024-05",
+      "label": "77 Jl. Asia Afrika",
+      "camera": {"lat": -6.92155975, "lon": 107.61031766, "altitude_m": 705.39, "heading_deg": 285.72, "tilt_deg": 87.26},
+      "local": {"x": 145.6, "y": -61.9, "road_id": "OSM_1232501589", "s_m": 620.0, "lateral_m": 4.22,
+                "note": "Camera is 4.2 m SOUTH of the OSM centerline while driving in a traffic lane."},
+      "view": "Looking west (with the one-way traffic). Left = south side, right = north side.",
+      "observations": [
+        {"item": "street lamps", "status": "observed",
+         "text": "Ornamental dark cast-iron style lamp posts with globe lanterns and decorative tops, standing close to the curb on BOTH sides."},
+        {"item": "road width / centerline", "status": "inferred",
+         "text": "Lamps at the curb on both sides support the WRI-2023 lamp evidence: carriageway likely ~10 m and centred south of the OSM line. Needs a ruler measurement."},
+        {"item": "curbs", "status": "observed",
+         "text": "Curbs painted in alternating black and white blocks on both sides."},
+        {"item": "stone spheres", "status": "observed",
+         "text": "Large stone spheres placed along the curb edge on both sides (not in OSM; spacing UNKNOWN)."},
+        {"item": "planters", "status": "observed",
+         "text": "Large square planters with shrubs on both sidewalks."},
+        {"item": "signs", "status": "observed",
+         "text": "Yellow diamond pedestrian-crossing warning signs and a 'Kurangi Kecepatan' plate on poles with horizontal arms; several red no-parking (P) signs on the north side."},
+        {"item": "zebra crossing at s ~632 m", "status": "observed",
+         "text": "No zebra stripes visible on the asphalt ahead of the camera. OSM node n10793588323 (crossing=uncontrolled) is ~12 m ahead."},
+        {"item": "traffic signals", "status": "observed", "text": "Signal heads visible further ahead (Braga junction direction)."},
+        {"item": "overhead cables", "status": "observed", "text": "Cables cross the road above."},
+        {"item": "vegetation", "status": "observed", "text": "Palm tree and shrubs on the north sidewalk."},
+        {"item": "lane markings", "status": "observed",
+         "text": "No lane lines visible in this view. (The large chevrons and 'Jl. Asia Afrika' text are Street View UI, not road paint.)"},
+        {"item": "buildings / shop signs", "status": "observed",
+         "text": "South: Savoy Homann (banner on a pole). North: CIMB Niaga and Circle K shop fronts."}
+      ]
+    },
+    {
+      "id": "USERPHOTOS_20261002",
+      "source": "10 photos supplied by the user 2026-10-02 (files: Claude session images 18.jpg - 27.jpg; 26.jpg carries a detik.com watermark)",
+      "imagery_date": "UNKNOWN (lane markings visible that Street View 2024-05 did not show -> probably newer than 2024-05)",
+      "usage": "visual reference for modelling only; not used as textures",
+      "observations": [
+        {"item": "lamp finial", "status": "observed", "photos": "20, 24, 26, 27",
+         "text": "A standing tiger (maung) sculpture on top of the decorative lamp poles and of sign poles."},
+        {"item": "lamp pole filigree", "status": "observed", "photos": "19, 20, 24",
+         "text": "Vertical wrought-iron scroll panel along the pole below the main arm."},
+        {"item": "hanging flower basket", "status": "observed", "photos": "19, 20, 25",
+         "text": "Flower basket hanging on chains from a small bracket on the lamp pole (road side)."},
+        {"item": "lamp variants", "status": "observed", "photos": "24",
+         "text": "Some double-arm lamps are symmetric (two big arms); other poles carry square lantern heads. Which pole is which: REQUIRES_REFERENCE."},
+        {"item": "stone spheres", "status": "observed", "photos": "21, 23, 26, 27",
+         "text": "Rough grey stone spheres ~0.6 m diameter on the sidewalk near the curb, in rows; some engraved with letters."},
+        {"item": "bowl planters", "status": "observed", "photos": "18, 19, 22, 25",
+         "text": "Black bowl planters on square pedestals (white / dark), bowl resting on stone turtle sculptures."},
+        {"item": "benches", "status": "observed", "photos": "18, 21, 22",
+         "text": "Benches with orange-brown wooden slats and black cast-iron ends (bank bjb logo); red cast-iron benches near Gedung Merdeka."},
+        {"item": "lane markings", "status": "observed", "photos": "25, 26, 27",
+         "text": "White dashed lane lines (three car lanes) and a cycle lane with green paint and bicycle symbols along the SOUTH curb, separated by a solid white line."},
+        {"item": "JPO Asia Afrika", "status": "observed", "photos": "25, 26",
+         "text": "A white bridge building spans the road (towers on both sides, BCA banner). A box truck (~3 m) passes underneath with clearance."},
+        {"item": "sidewalk paving", "status": "observed", "photos": "18, 19, 22, 23, 27",
+         "text": "Light grey granite tiles with maroon bands and a yellow tactile strip in several places; small dark grey pavers on the north side near Circle K."},
+        {"item": "signs", "status": "observed", "photos": "25, 26, 27",
+         "text": "'Sepanjang Jalan Asia Afrika' plate and round no-parking signs hanging from arms on poles topped by a tiger; 'Menuju Jalan Braga' and no-right-turn signs."},
+        {"item": "facades", "status": "observed", "photos": "18, 22, 27",
+         "text": "Gedung Merdeka: white walls, pilasters, cream/yellow window frames, black plinth. Corner building with tower and red tile roof opposite (27)."},
+        {"item": "flag poles", "status": "observed", "photos": "20",
+         "text": "Row of tall flag poles along a fence (Asia-Africa conference flags)."}
+      ]
+    }
+  ]
+}

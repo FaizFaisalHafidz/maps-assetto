@@ -1,0 +1,41 @@
+{
+  "_readme": [
+    "Measurements taken on imagery or on site. Each record: what, value, where, tool, imagery date, by whom.",
+    "Locations given as along-distance s on a road are approximate unless endpoint coordinates are recorded."
+  ],
+  "measurements": [
+    {
+      "id": "M001_AA_carriageway_width",
+      "what": "carriageway width, curb to curb (perpendicular to Jl. Asia Afrika)",
+      "value_m": 10.05,
+      "road_id": "OSM_1232501589",
+      "approx_s_m": 645,
+      "approx_s_note": "estimated from the screenshot (east of the Google 'Gedung Merdeka' pin), uncertainty about +-10 m",
+      "line_bearing_deg": 7.77,
+      "endpoints": {
+        "south": {"dms": "6°55'17.71\"S 107°36'36.35\"E", "lat": -6.9215861, "lon": 107.6100972,
+                  "local_s_m": 643.8, "local_lateral_m": 9.85, "read_precision_m": 0.31},
+        "north": "not read (follows from width and bearing: lateral ~ -0.20 m)"
+      },
+      "imagery_offset_finding": "In the OSM frame the WRI-2023 lamp pairs at s 458-644 fit the 10.05 m width only with the carriageway centre at +1.55 m. Google's south curb (+9.85 m) implies +4.83 m, i.e. Google imagery here is ~3.3 m south of the OSM/WRI frame. Use Google measurements for relative sizes (widths, lengths) only.",
+      "tool": "Google Earth web - Measure tool (2D view)",
+      "imagery_date": "2026-07-09 (shown as 9/7/2026, Indonesian d/m/y)",
+      "measured_by": "user, 2026-10-02",
+      "side_note": "Google Earth elevation profile along the line: 700.47 .. 700.83 m (median 700.54 m). Model road elevation near s 645: ~702.8 m (Copernicus DSM based)."
+    },
+    {
+      "id": "M002_AA_north_sidewalk_to_canopy",
+      "what": "north sidewalk: curb to the canopy edge of the building east of Jl. Braga (OSM w185228018)",
+      "value_m": 4.51,
+      "road_id": "OSM_1232501589",
+      "side": "R (north)",
+      "approx_s_m": 650,
+      "line_bearing_deg": 5.64,
+      "tool": "Google Earth web - Measure tool (2D view)",
+      "imagery_date": "2026-07-09 (shown as 9/7/2026)",
+      "measured_by": "user, 2026-10-02",
+      "consistency_finding": "With the current model (centre +1.55 m from WRI lamps) the OSM footprint face of w185228018 is only ~1.8 m from the north curb, not 4.51 m. Either that footprint is ~2.7 m too far south, or the road is ~2.7 m further south (then OSM 'CIMB Niaga' w166968565 on the south side would stand on the curb). Not applied yet; needs a south-side measurement at the same place.",
+      "side_note": "Google elevation along the line 700.9 .. 701.6 m; slope estimate up to 11.5 deg suggests the line crosses the curb step / canopy edge."
+    }
+  ]
+}
