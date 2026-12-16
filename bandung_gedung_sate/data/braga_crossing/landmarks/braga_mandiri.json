@@ -1,0 +1,227 @@
+{
+ "_readme": [
+  "Bank Mandiri KCP Braga, OSM w119880915 (5 levels). Shape read off sv2024_mandiri_ne / sv2024_mandiri_viaduct /",
+  "sv2024_crossing_south_near: white block, recessed glazed ground floor under a canopy slab (art band), three office",
+  "floors with continuous blue ribbon windows, each floor stepping slightly outwards, deep white roof fascia with the logo."
+ ],
+ "status": "RECONSTRUCTED from photos; storey heights and the step-outs ESTIMATED (3.6 m storeys, 0.4 m steps)",
+ "buildings": [
+  "w119880915"
+ ],
+ "materials": {
+  "wall": "plaster_white_aged",
+  "frame": "window_frame_white",
+  "glass": "glass_curtain_blue",
+  "plinth": "plinth_black",
+  "extra_3": "window_lit_warm"
+ },
+ "weathering": {
+  "base_m": 0.8,
+  "streaks_m": 0.9,
+  "sill_streaks_m": 0.5,
+  "soot_m": 0.6,
+  "blotches_per_10m": 1.0
+ },
+ "lit_windows": {
+  "fraction": 0.3,
+  "slot": "extra_3",
+  "min_z_m": 3.0,
+  "status": "ESTIMATED: some offices lit at night (deterministic choice)"
+ },
+ "parts": [
+  {
+   "name": "GROUND",
+   "building_id": "w119880915",
+   "height_m": 3.5,
+   "inset_m": 1.2,
+   "facade": "mdr_ground",
+   "materials": {
+    "glass": "window_glass",
+    "frame": "metal_dark"
+   }
+  },
+  {
+   "name": "CANOPY",
+   "building_id": "w119880915",
+   "base_m": 3.4,
+   "height_m": 4.6,
+   "inset_m": -0.8,
+   "facade": "plain",
+   "weathering": false
+  },
+  {
+   "name": "F2",
+   "building_id": "w119880915",
+   "base_m": 4.6,
+   "height_m": 8.2,
+   "facade": "mdr_f2"
+  },
+  {
+   "name": "F3",
+   "building_id": "w119880915",
+   "base_m": 8.2,
+   "height_m": 11.8,
+   "inset_m": -0.4,
+   "facade": "mdr_f3"
+  },
+  {
+   "name": "F4",
+   "building_id": "w119880915",
+   "base_m": 11.8,
+   "height_m": 15.0,
+   "inset_m": -0.8,
+   "facade": "mdr_f4"
+  },
+  {
+   "name": "FASCIA",
+   "building_id": "w119880915",
+   "base_m": 15.0,
+   "height_m": 18.4,
+   "inset_m": -1.6,
+   "facade": "mdr_fascia"
+  },
+  {
+   "name": "ROOF_LIFT",
+   "building_id": "w119880915",
+   "rect": {
+    "center": [
+     -32.0,
+     624.0
+    ],
+    "size": [
+     6.0,
+     5.0
+    ],
+    "align_to_edge": 0
+   },
+   "base_m": 18.4,
+   "height_m": 21.2,
+   "facade": "plain",
+   "weathering": false,
+   "status": "ESTIMATED lift / tank room"
+  }
+ ],
+ "facades": {
+  "mdr_ground": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.3,
+   "bay_m": 3.4,
+   "min_edge_m": 3.0,
+   "pilaster": {
+    "w": 0.5,
+    "d": 0.15
+   },
+   "floors": [
+    {
+     "z": [
+      0.3,
+      3.5
+     ],
+     "window": {
+      "w": 3.0,
+      "h": 2.8,
+      "sill_m": 0.1,
+      "lights": 2
+     }
+    }
+   ]
+  },
+  "plain": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.0,
+   "bay_m": 99,
+   "min_edge_m": 99,
+   "floors": [],
+   "pilaster": null
+  },
+  "mdr_f2": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.0,
+   "bay_m": 3.2,
+   "min_edge_m": 3.0,
+   "pilaster": null,
+   "floors": [
+    {
+     "z": [
+      4.6,
+      8.2
+     ],
+     "window": {
+      "w": 3.2,
+      "h": 1.9,
+      "sill_m": 1.05,
+      "lights": 2
+     }
+    }
+   ]
+  },
+  "mdr_f3": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.0,
+   "bay_m": 3.2,
+   "min_edge_m": 3.0,
+   "pilaster": null,
+   "floors": [
+    {
+     "z": [
+      8.2,
+      11.8
+     ],
+     "window": {
+      "w": 3.2,
+      "h": 1.9,
+      "sill_m": 1.05,
+      "lights": 2
+     }
+    }
+   ]
+  },
+  "mdr_f4": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.0,
+   "bay_m": 3.2,
+   "min_edge_m": 3.0,
+   "pilaster": null,
+   "floors": [
+    {
+     "z": [
+      11.8,
+      15.0
+     ],
+     "window": {
+      "w": 3.2,
+      "h": 1.7,
+      "sill_m": 0.9,
+      "lights": 2
+     }
+    }
+   ]
+  },
+  "mdr_fascia": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.0,
+   "bay_m": 99,
+   "min_edge_m": 99,
+   "floors": [],
+   "pilaster": null
+  }
+ }
+}

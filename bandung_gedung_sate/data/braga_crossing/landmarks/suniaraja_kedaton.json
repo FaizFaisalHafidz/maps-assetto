@@ -1,0 +1,198 @@
+{
+ "_readme": [
+  "Hotel Kedaton, Jl. Suniaraja 14, OSM w513325733 (7 levels, built 1994-96). From user screenshot 39 (16 Jl. Suniaraja,",
+  "May 2024) + sv2024_x-135_north_kedaton_hedge_gate: white 7-storey block, punched windows with white frames, dark blue-grey",
+  "tiled pent roofs over the 2-storey podium, hipped roof, 'KEDATON HOTEL' letters on the SW wing (edge 0)."
+ ],
+ "status": "RECONSTRUCTED from photos; storeys 3.2 m ESTIMATED",
+ "buildings": [
+  "w513325733"
+ ],
+ "materials": {
+  "wall": "plaster_white_aged",
+  "frame": "window_frame_white",
+  "glass": "window_glass",
+  "plinth": "plinth_black",
+  "roof": "roof_grey_slate",
+  "extra_3": "window_lit_warm"
+ },
+ "weathering": {
+  "base_m": 0.8,
+  "streaks_m": 1.4,
+  "sill_streaks_m": 0.6,
+  "soot_m": 0.6,
+  "blotches_per_10m": 1.5
+ },
+ "lit_windows": {
+  "fraction": 0.35,
+  "slot": "extra_3",
+  "min_z_m": 3.0,
+  "status": "ESTIMATED: occupied rooms lit at night"
+ },
+ "parts": [
+  {
+   "name": "PODIUM",
+   "building_id": "w513325733",
+   "height_m": 7.0,
+   "facade": "kd_podium",
+   "materials": {
+    "glass": "window_glass",
+    "frame": "metal_dark"
+   }
+  },
+  {
+   "name": "PENT",
+   "building_id": "w513325733",
+   "base_m": 6.8,
+   "height_m": 7.4,
+   "inset_m": -0.9,
+   "facade": "plain",
+   "weathering": false,
+   "roof": {
+    "type": "hip",
+    "rise_m": 1.1,
+    "overhang_m": 0.3,
+    "top_inset_m": 1.4
+   },
+   "wall_material": "roof_grey_slate"
+  },
+  {
+   "name": "TOWER",
+   "building_id": "w513325733",
+   "base_m": 7.4,
+   "height_m": 24.2,
+   "inset_m": 1.6,
+   "facade": "kd_tower",
+   "roof": {
+    "type": "hip",
+    "rise_m": 2.8,
+    "overhang_m": 0.6,
+    "top_inset_m": 5.0
+   }
+  }
+ ],
+ "facades": {
+  "plain": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.0,
+   "bay_m": 99,
+   "min_edge_m": 99,
+   "floors": [],
+   "pilaster": null
+  },
+  "kd_podium": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.4,
+   "bay_m": 3.4,
+   "min_edge_m": 3.0,
+   "pilaster": {
+    "w": 0.45,
+    "d": 0.12
+   },
+   "floors": [
+    {
+     "z": [
+      0.0,
+      3.5
+     ],
+     "window": {
+      "w": 2.0,
+      "h": 2.0,
+      "sill_m": 0.6,
+      "lights": 2
+     }
+    },
+    {
+     "z": [
+      3.5,
+      7.0
+     ],
+     "window": {
+      "w": 2.0,
+      "h": 2.0,
+      "sill_m": 0.6,
+      "lights": 2
+     }
+    }
+   ]
+  },
+  "kd_tower": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.0,
+   "bay_m": 3.0,
+   "min_edge_m": 3.0,
+   "pilaster": null,
+   "floors": [
+    {
+     "z": [
+      7.4,
+      10.6
+     ],
+     "window": {
+      "w": 1.5,
+      "h": 1.5,
+      "sill_m": 0.9,
+      "lights": 2
+     }
+    },
+    {
+     "z": [
+      10.6,
+      13.8
+     ],
+     "window": {
+      "w": 1.5,
+      "h": 1.5,
+      "sill_m": 0.9,
+      "lights": 2
+     }
+    },
+    {
+     "z": [
+      13.8,
+      17.0
+     ],
+     "window": {
+      "w": 1.5,
+      "h": 1.5,
+      "sill_m": 0.9,
+      "lights": 2
+     }
+    },
+    {
+     "z": [
+      17.0,
+      20.2
+     ],
+     "window": {
+      "w": 1.5,
+      "h": 1.5,
+      "sill_m": 0.9,
+      "lights": 2
+     }
+    },
+    {
+     "z": [
+      20.2,
+      23.4
+     ],
+     "window": {
+      "w": 1.5,
+      "h": 1.5,
+      "sill_m": 0.9,
+      "lights": 2
+     }
+    }
+   ]
+  }
+ }
+}

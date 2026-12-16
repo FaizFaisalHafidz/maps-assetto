@@ -1,0 +1,183 @@
+{
+ "_readme": [
+  "BNI Kantor Cabang 46, Jl. Perintis Kemerdekaan, OSM w119880472 (8 levels). From sv2024_bni_tower_palms /",
+  "sv2024_bni_front_joglo_canopy: blue-tinted glass curtain wall with white corner pylons and floor bands, 8 storeys,",
+  "rooftop BNI sign; red joglo canopy at the entrance and royal palms are added by the Suniaraja extras block."
+ ],
+ "status": "RECONSTRUCTED from photos; storeys 3.8 m ESTIMATED",
+ "buildings": [
+  "w119880472"
+ ],
+ "materials": {
+  "wall": "plaster_white_aged",
+  "frame": "metal_box_grey",
+  "glass": "glass_curtain_blue",
+  "plinth": "stone_batukali",
+  "extra_3": "window_lit_warm"
+ },
+ "weathering": {
+  "base_m": 0.5,
+  "streaks_m": 0.6,
+  "sill_streaks_m": 0.2,
+  "soot_m": 0.3,
+  "blotches_per_10m": 0.6
+ },
+ "lit_windows": {
+  "fraction": 0.25,
+  "slot": "extra_3",
+  "min_z_m": 4.0,
+  "status": "ESTIMATED"
+ },
+ "parts": [
+  {
+   "name": "BASE",
+   "building_id": "w119880472",
+   "height_m": 4.2,
+   "facade": "bni_base"
+  },
+  {
+   "name": "GLASS",
+   "building_id": "w119880472",
+   "base_m": 4.2,
+   "height_m": 31.0,
+   "inset_m": -0.25,
+   "facade": "bni_curtain"
+  },
+  {
+   "name": "CROWN",
+   "building_id": "w119880472",
+   "base_m": 31.0,
+   "height_m": 33.2,
+   "inset_m": -0.4,
+   "facade": "plain",
+   "weathering": false
+  }
+ ],
+ "facades": {
+  "plain": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.0,
+   "bay_m": 99,
+   "min_edge_m": 99,
+   "floors": [],
+   "pilaster": null
+  },
+  "bni_base": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.5,
+   "bay_m": 3.8,
+   "min_edge_m": 3.0,
+   "pilaster": {
+    "w": 0.7,
+    "d": 0.2
+   },
+   "floors": [
+    {
+     "z": [
+      0.0,
+      4.2
+     ],
+     "window": {
+      "w": 3.4,
+      "h": 3.4,
+      "sill_m": 0.2,
+      "lights": 2
+     }
+    }
+   ]
+  },
+  "bni_curtain": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.0,
+   "bay_m": 3.8,
+   "min_edge_m": 3.0,
+   "pilaster": {
+    "w": 0.25,
+    "d": 0.08
+   },
+   "floors": [
+    {
+     "z": [
+      4.2,
+      8.03
+     ],
+     "window": {
+      "w": 3.6,
+      "h": 3.5,
+      "sill_m": 0.15,
+      "lights": 3
+     }
+    },
+    {
+     "z": [
+      8.03,
+      11.86
+     ],
+     "window": {
+      "w": 3.6,
+      "h": 3.5,
+      "sill_m": 0.15,
+      "lights": 3
+     }
+    },
+    {
+     "z": [
+      11.86,
+      15.69
+     ],
+     "window": {
+      "w": 3.6,
+      "h": 3.5,
+      "sill_m": 0.15,
+      "lights": 3
+     }
+    },
+    {
+     "z": [
+      15.69,
+      19.52
+     ],
+     "window": {
+      "w": 3.6,
+      "h": 3.5,
+      "sill_m": 0.15,
+      "lights": 3
+     }
+    },
+    {
+     "z": [
+      19.52,
+      23.35
+     ],
+     "window": {
+      "w": 3.6,
+      "h": 3.5,
+      "sill_m": 0.15,
+      "lights": 3
+     }
+    },
+    {
+     "z": [
+      23.35,
+      27.18
+     ],
+     "window": {
+      "w": 3.6,
+      "h": 3.5,
+      "sill_m": 0.15,
+      "lights": 3
+     }
+    }
+   ]
+  }
+ }
+}

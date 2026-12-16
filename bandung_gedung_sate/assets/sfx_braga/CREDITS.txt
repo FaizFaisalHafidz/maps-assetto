@@ -1,0 +1,8 @@
+Sounds for the bandung_braga_crossing track script
+
+crossing_bell.wav - from 'Il segnale acustico di un passaggio a livello automatico.wav', Wikimedia Commons,
+  CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Il_segnale_acustico_di_un_passaggio_a_livello_automatico.wav
+  (trimmed, made loopable). Italian automatic crossing bell, NOT a recording of JPL 162.
+train_horn.wav - from 'CC203 Horn.wav' by GETAS Productions, Wikimedia Commons, CC BY-SA 4.0,
+  https://commons.wikimedia.org/wiki/File:CC203_Horn.wav (mono, fade-out).
+train_rumble_loop.wav, diesel_loop.wav, wheel_clack.wav - synthesised by scripts/tools/make_braga_sfx.py.

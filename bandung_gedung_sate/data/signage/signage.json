@@ -1,0 +1,15 @@
+{
+  "_readme": [
+    "Signage is built ONLY from references (street-level photos, survey). OSM has no traffic_sign data here.",
+    "One entry per physical sign. Entries without reference_source are rejected by the generator.",
+    "Position: lat / lon of the sign (or of its pole). facing_bearing_deg: compass direction the sign FACE looks",
+    "towards (0 = North, 90 = East, 180 = South, 270 = West); a sign read by westbound drivers faces East (90).",
+    "mount: pole | wall | none. bottom_height_m: plate bottom above the ground / sidewalk.",
+    "texture: optional image in assets/signage/ (front face, UV 0..1). Use high resolution for signs near the road.",
+    "Unknown values: write \"UNKNOWN\" (text, font, colours, weathering) - never guess.",
+    "The entry below is a FORMAT EXAMPLE ONLY (enabled: false, not a real sign).",
+    "xy_local [x, y] (project metres) may replace lat / lon. shape: circle -> round plate (plate_size_m[0] = diameter). mount arm: pole at the position, plate at the end of a horizontal arm {length_m, bearing_deg}. offset_m shifts the plate along its facing direction. Textures: scripts/tools/make_sign_textures.py.",
+    "Positions of the 2026-10-02 entries: rays from the user's Street View screenshots (camera lat / lon / heading / pixel, Google->OSM +3.3 m north) to the sidewalk behind the north kerb (scratchpad sv_ray.py); +-1.5 m."
+  ],
+  "signs": []
+}

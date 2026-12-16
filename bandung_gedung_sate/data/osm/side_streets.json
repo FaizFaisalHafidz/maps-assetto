@@ -1,0 +1,7 @@
+{
+  "name": "side_streets",
+  "description": "R3: side street stubs at the route junctions (Cimandiri, Banda, Trunojoyo, Sentot Alibasyah, Surapati link, Cilaki, Pusdai). Closed with water barriers in the track.",
+  "bbox_south_west_north_east": [-6.9032, 107.6158, -6.8998, 107.6275],
+  "way_filter": "[\"highway\"~\"^(primary|secondary|tertiary|unclassified|residential)$\"][\"name\"][\"name\"!=\"Jalan Diponegoro\"]",
+  "output_geojson": "data/roads/side_streets_osm.geojson"
+}

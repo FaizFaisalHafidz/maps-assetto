@@ -1,0 +1,6 @@
+{
+  "name": "gedung_sate_buildings",
+  "description": "R3: OSM building footprints inside the terrain area.",
+  "bbox_south_west_north_east": [-6.9040, 107.6150, -6.8990, 107.6285],
+  "output_geojson": "data/buildings/gedung_sate_buildings_osm.geojson"
+}

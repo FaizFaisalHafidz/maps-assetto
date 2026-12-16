@@ -1,0 +1,1370 @@
+{
+  "asphalt": {
+    "pixels": [
+      2048,
+      2048
+    ],
+    "files": {
+      "albedo": "assets\\textures\\asphalt_albedo.png",
+      "normal": "assets\\textures\\asphalt_normal.png",
+      "roughness": "assets\\textures\\asphalt_roughness.png"
+    },
+    "status": "PROCEDURAL (2026-10-04, user reference photo): coarse old asphalt - aggregate stones 1-2 cm in dark bitumen, polished exposed tops, sand, alligator cracks in patches. 2048 px over 4 m (2 mm/px); 4096 crashed ksEditor (32-bit, getTexture)."
+  },
+  "sidewalk_andesite": {
+    "pixels": [
+      2048,
+      2048
+    ],
+    "files": {
+      "albedo": "assets\\textures\\sidewalk_andesite_albedo.png",
+      "normal": "assets\\textures\\sidewalk_andesite_normal.png",
+      "roughness": "assets\\textures\\sidewalk_andesite_roughness.png"
+    },
+    "status": "PROCEDURAL. Dark stone paving seen in Google Earth / Street View; stone size 0.4 x 0.2 m is a GUESS - REQUIRES_REFERENCE."
+  },
+  "curb_painted": {
+    "pixels": [
+      2048,
+      256
+    ],
+    "files": {
+      "albedo": "assets\\textures\\curb_painted_albedo.png",
+      "normal": "assets\\textures\\curb_painted_normal.png",
+      "roughness": "assets\\textures\\curb_painted_roughness.png"
+    },
+    "status": "Weathered black / white kerb from the user's photos 2026-10-08: real concrete scan (catalog 'concrete') under faded, dirty, chipped paint, open joints with moss, grime band at the gutter; block length 1.0 m GUESS"
+  },
+  "concrete": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\concrete_albedo.png",
+      "normal": "assets\\textures\\concrete_normal.png",
+      "roughness": "assets\\textures\\concrete_roughness.png"
+    },
+    "status": "PROCEDURAL generic concrete."
+  },
+  "terrain": {
+    "pixels": [
+      2048,
+      2048
+    ],
+    "files": {
+      "albedo": "assets\\textures\\terrain_albedo.png",
+      "normal": "assets\\textures\\terrain_normal.png",
+      "roughness": "assets\\textures\\terrain_roughness.png"
+    },
+    "status": "PROCEDURAL weathered 50 cm concrete slabs: old-town Bandung open ground is paved (user 2026-10-03)"
+  },
+  "wall_plaster_1": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\wall_plaster_1_albedo.png",
+      "normal": "assets\\textures\\wall_plaster_1_normal.png",
+      "roughness": "assets\\textures\\wall_plaster_1_roughness.png"
+    },
+    "status": "PROCEDURAL VARIANT. Real facade colour UNKNOWN - REQUIRES_REFERENCE."
+  },
+  "wall_plaster_2": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\wall_plaster_2_albedo.png",
+      "normal": "assets\\textures\\wall_plaster_2_normal.png",
+      "roughness": "assets\\textures\\wall_plaster_2_roughness.png"
+    },
+    "status": "PROCEDURAL VARIANT. Real facade colour UNKNOWN - REQUIRES_REFERENCE."
+  },
+  "wall_plaster_3": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\wall_plaster_3_albedo.png",
+      "normal": "assets\\textures\\wall_plaster_3_normal.png",
+      "roughness": "assets\\textures\\wall_plaster_3_roughness.png"
+    },
+    "status": "PROCEDURAL VARIANT. Real facade colour UNKNOWN - REQUIRES_REFERENCE."
+  },
+  "wall_plaster_4": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\wall_plaster_4_albedo.png",
+      "normal": "assets\\textures\\wall_plaster_4_normal.png",
+      "roughness": "assets\\textures\\wall_plaster_4_roughness.png"
+    },
+    "status": "PROCEDURAL VARIANT. Real facade colour UNKNOWN - REQUIRES_REFERENCE."
+  },
+  "wall_landmark": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\wall_landmark_albedo.png",
+      "normal": "assets\\textures\\wall_landmark_normal.png",
+      "roughness": "assets\\textures\\wall_landmark_roughness.png"
+    },
+    "status": "PROCEDURAL. Placeholder for landmark facades until modelled from photos."
+  },
+  "roof_flat": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\roof_flat_albedo.png",
+      "normal": "assets\\textures\\roof_flat_normal.png",
+      "roughness": "assets\\textures\\roof_flat_roughness.png"
+    },
+    "status": "PROCEDURAL. Roofs are flat placeholders; many real roofs are red/brown tile - roof shape and colour REQUIRES_REFERENCE."
+  },
+  "metal_lamp_paint": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\metal_lamp_paint_albedo.png",
+      "normal": "assets\\textures\\metal_lamp_paint_normal.png",
+      "roughness": "assets\\textures\\metal_lamp_paint_roughness.png"
+    },
+    "status": "PROCEDURAL. Dark painted cast-iron look observed in Street View 2024-05; exact colour REQUIRES_REFERENCE. + rust patches / run-off streaks (user wants CSP-level detail)"
+  },
+  "road_paint_white": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\road_paint_white_albedo.png",
+      "normal": "assets\\textures\\road_paint_white_normal.png",
+      "roughness": "assets\\textures\\road_paint_white_roughness.png"
+    },
+    "status": "PROCEDURAL worn road paint: asphalt shows through in patches"
+  },
+  "stone_rough": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\stone_rough_albedo.png",
+      "normal": "assets\\textures\\stone_rough_normal.png",
+      "roughness": "assets\\textures\\stone_rough_roughness.png"
+    },
+    "status": "PROCEDURAL. Rough grey stone of the sidewalk spheres / turtles (photos 18, 23)."
+  },
+  "wood_slats": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\wood_slats_albedo.png",
+      "normal": "assets\\textures\\wood_slats_normal.png",
+      "roughness": "assets\\textures\\wood_slats_roughness.png"
+    },
+    "status": "PROCEDURAL. Orange-brown varnished bench slats (photo 18)."
+  },
+  "bike_lane_green": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\bike_lane_green_albedo.png",
+      "normal": "assets\\textures\\bike_lane_green_normal.png",
+      "roughness": "assets\\textures\\bike_lane_green_roughness.png"
+    },
+    "status": "PROCEDURAL. Green cycle-lane paint (photos 25, 26, 27); exact colour REQUIRES_REFERENCE."
+  },
+  "leaf_green": {
+    "pixels": [
+      256,
+      64
+    ],
+    "files": {
+      "albedo": "assets\\textures\\leaf_green_albedo.png",
+      "normal": "assets\\textures\\leaf_green_normal.png",
+      "roughness": "assets\\textures\\leaf_green_roughness.png"
+    },
+    "status": "PROCEDURAL. Small-leaved green shrub in the bowl planters (photo 28); species UNKNOWN. | 2026-10-07 greener (user: tanaman kering)"
+  },
+  "leaf_red": {
+    "pixels": [
+      256,
+      64
+    ],
+    "files": {
+      "albedo": "assets\\textures\\leaf_red_albedo.png",
+      "normal": "assets\\textures\\leaf_red_normal.png",
+      "roughness": "assets\\textures\\leaf_red_roughness.png"
+    },
+    "status": "PROCEDURAL. Burgundy-leaved plant with a light centre streak (photo 28); species UNKNOWN."
+  },
+  "soil_mulch": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\soil_mulch_albedo.png",
+      "normal": "assets\\textures\\soil_mulch_normal.png",
+      "roughness": "assets\\textures\\soil_mulch_roughness.png"
+    },
+    "status": "PROCEDURAL. Brown mulch / soil with light pebbles (photo 28)."
+  },
+  "facade_plaster": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\facade_plaster_albedo.png",
+      "normal": "assets\\textures\\facade_plaster_normal.png",
+      "roughness": "assets\\textures\\facade_plaster_roughness.png"
+    },
+    "status": "PROCEDURAL. White painted plaster of Gedung Merdeka / Museum KAA (Street View 2024-05, photos 18, 22)."
+  },
+  "roof_tile_red": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\roof_tile_red_albedo.png",
+      "normal": "assets\\textures\\roof_tile_red_normal.png",
+      "roughness": "assets\\textures\\roof_tile_red_roughness.png"
+    },
+    "status": "PROCEDURAL. Red / brown clay roof tiles (Warenhuis De Vries tower and roof, JPO; Street View + photos 25-27)."
+  },
+  "plaster_grey": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\plaster_grey_albedo.png",
+      "normal": "assets\\textures\\plaster_grey_normal.png",
+      "roughness": "assets\\textures\\plaster_grey_roughness.png"
+    },
+    "status": "PROCEDURAL. Grey concrete / plaster of Savoy Homann (Street View 2024-05)."
+  },
+  "grime_decals": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\grime_decals_albedo.png",
+      "normal": "assets\\textures\\grime_decals_normal.png",
+      "roughness": "assets\\textures\\grime_decals_roughness.png"
+    },
+    "status": "PROCEDURAL weathering decals (alpha-blended quads 12 mm in front of walls, no shadows). Look based on Street View 2024-05 of De Vries, Savoy Homann and the JPO (rain streaks, rising damp, soot under eaves). AC export: alpha blend, no shadow casting."
+  },
+  "plaster_cream_aged": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\plaster_cream_aged_albedo.png",
+      "normal": "assets\\textures\\plaster_cream_aged_normal.png",
+      "roughness": "assets\\textures\\plaster_cream_aged_roughness.png"
+    },
+    "status": "PROCEDURAL. Off-white / cream paint of Warenhuis De Vries, slightly faded (Street View 2024-05)."
+  },
+  "plaster_white_aged": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\plaster_white_aged_albedo.png",
+      "normal": "assets\\textures\\plaster_white_aged_normal.png",
+      "roughness": "assets\\textures\\plaster_white_aged_roughness.png"
+    },
+    "status": "PROCEDURAL. White paint of the JPO upper parts with grey soiling (user photo 2026-10-02, Street View)."
+  },
+  "stone_blocks_light": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\stone_blocks_light_albedo.png",
+      "normal": "assets\\textures\\stone_blocks_light_normal.png",
+      "roughness": "assets\\textures\\stone_blocks_light_roughness.png"
+    },
+    "status": "PROCEDURAL. Light ashlar cladding of the JPO pylons (Street View pano Yp2kxwNa0vC8bwi1Lo4SAA); block size ESTIMATED."
+  },
+  "roof_dark_grey": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\roof_dark_grey_albedo.png",
+      "normal": "assets\\textures\\roof_dark_grey_normal.png",
+      "roughness": "assets\\textures\\roof_dark_grey_roughness.png"
+    },
+    "status": "PROCEDURAL. Dark grey tiered roofs of the JPO tower and turret (user photo 2026-10-02)."
+  },
+  "statue_stone": {
+    "pixels": [
+      256,
+      256
+    ],
+    "files": {
+      "albedo": "assets\\textures\\statue_stone_albedo.png",
+      "normal": "assets\\textures\\statue_stone_normal.png",
+      "roughness": "assets\\textures\\statue_stone_roughness.png"
+    },
+    "status": "White painted maung (tiger) statues on the JPO roof, weathered (user photos 2026-10-02)."
+  },
+  "minaret_panels": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\minaret_panels_albedo.png",
+      "normal": "assets\\textures\\minaret_panels_normal.png",
+      "roughness": "assets\\textures\\minaret_panels_roughness.png"
+    },
+    "status": "PROCEDURAL. White / light grey stone panels of the Masjid Raya Bandung minarets (photosphere at Alun-alun); panel size ESTIMATED."
+  },
+  "sandstone_tan": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\sandstone_tan_albedo.png",
+      "normal": "assets\\textures\\sandstone_tan_normal.png",
+      "roughness": "assets\\textures\\sandstone_tan_roughness.png"
+    },
+    "status": "PROCEDURAL. Tan / sand-coloured walls and arcade of Masjid Raya Bandung (photosphere at Alun-alun)."
+  },
+  "dome_white_pattern": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\dome_white_pattern_albedo.png",
+      "normal": "assets\\textures\\dome_white_pattern_normal.png",
+      "roughness": "assets\\textures\\dome_white_pattern_roughness.png"
+    },
+    "status": "PROCEDURAL. White main dome with a green geometric pattern (Masjid Raya Bandung, photosphere); pattern approximated by a tile grid."
+  },
+  "roof_grey_slate": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\roof_grey_slate_albedo.png",
+      "normal": "assets\\textures\\roof_grey_slate_normal.png",
+      "roughness": "assets\\textures\\roof_grey_slate_roughness.png"
+    },
+    "status": "PROCEDURAL. Grey hipped roof of Gedung PLN (Street View pano BVf8hw2NpvNW1rVoLiKqLA)."
+  },
+  "tree_leaves": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\tree_leaves_albedo.png",
+      "normal": "assets\\textures\\tree_leaves_normal.png",
+      "roughness": "assets\\textures\\tree_leaves_roughness.png"
+    },
+    "status": "PROCEDURAL leaf-cluster cards for broadleaf street / park trees. Species UNKNOWN (Street View shows mixed shade trees)."
+  },
+  "tree_leaves_dark": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\tree_leaves_dark_albedo.png",
+      "normal": "assets\\textures\\tree_leaves_dark_normal.png",
+      "roughness": "assets\\textures\\tree_leaves_dark_roughness.png"
+    },
+    "status": "PROCEDURAL dense dark foliage for the columnar cypress-like trees (Savoy Homann forecourt, Street View)."
+  },
+  "bark": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\bark_albedo.png",
+      "normal": "assets\\textures\\bark_normal.png",
+      "roughness": "assets\\textures\\bark_roughness.png"
+    },
+    "status": "PROCEDURAL grey-brown bark."
+  },
+  "mural_bandoeng": {
+    "pixels": [
+      384,
+      4096
+    ],
+    "files": {
+      "albedo": "assets\\textures\\mural_bandoeng_albedo.png",
+      "normal": "assets\\textures\\mural_bandoeng_normal.png",
+      "roughness": "assets\\textures\\mural_bandoeng_roughness.png"
+    },
+    "status": "PROCEDURAL mural in the spirit of the hoarding mural on Gedung PLN (Street View 2024-05); NOT a copy - replace assets/textures/mural_bandoeng_albedo.png with an own photo if available."
+  },
+  "road_wear": {
+    "pixels": [
+      2048,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\road_wear_albedo.png",
+      "normal": "assets\\textures\\road_wear_normal.png",
+      "roughness": "assets\\textures\\road_wear_roughness.png"
+    },
+    "status": "PROCEDURAL road wear decal: wheel paths, oil drips, kerb grit. Lane positions approximate the 3 lanes of Jl. Asia Afrika."
+  },
+  "driveway_pavers": {
+    "pixels": [
+      2048,
+      2048
+    ],
+    "files": {
+      "albedo": "assets\\textures\\driveway_pavers_albedo.png",
+      "normal": "assets\\textures\\driveway_pavers_normal.png",
+      "roughness": "assets\\textures\\driveway_pavers_roughness.png"
+    },
+    "status": "PROCEDURAL grey paving blocks of the Savoy Homann driveway (Street View 2024-05, user screenshots 75 / 77 Jl. Asia Afrika); block size GUESS"
+  },
+  "hedge_leaves": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\hedge_leaves_albedo.png",
+      "normal": "assets\\textures\\hedge_leaves_normal.png",
+      "roughness": "assets\\textures\\hedge_leaves_roughness.png"
+    },
+    "status": "PROCEDURAL trimmed hedge with red-tipped leaves (photinia-like, user screenshot 75 Jl. Asia Afrika 2024-05); species UNKNOWN"
+  },
+  "train_stainless": {
+    "pixels": [
+      1024,
+      2048
+    ],
+    "files": {
+      "albedo": "assets\\textures\\train_stainless_albedo.png",
+      "normal": "assets\\textures\\train_stainless_normal.png",
+      "roughness": "assets\\textures\\train_stainless_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). Brushed stainless SS New Generation body (INKA; Commons 2026-01-18 KA 10 plain livery): fine streaks along the car, dirt film over the lowest ~1.1 m. Shiny for CSP reflections, not mirror chrome."
+  },
+  "train_roof_dirty": {
+    "pixels": [
+      512,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\train_roof_dirty_albedo.png",
+      "normal": "assets\\textures\\train_roof_dirty_normal.png",
+      "roughness": "assets\\textures\\train_roof_dirty_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). Roof / AC unit covers: dusty stainless."
+  },
+  "train_paint_magenta": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\train_paint_magenta_albedo.png",
+      "normal": "assets\\textures\\train_paint_magenta_normal.png",
+      "roughness": "assets\\textures\\train_paint_magenta_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). SS NG window band / doors (Commons K1 0 24 16, 2024; KA 10 2026-01-18). Exact colour REFERENCE_REQUIRED."
+  },
+  "train_paint_navy": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\train_paint_navy_albedo.png",
+      "normal": "assets\\textures\\train_paint_navy_normal.png",
+      "roughness": "assets\\textures\\train_paint_navy_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). Panoramic coach dark navy paint (Commons 2025-05-31 Papandayan)."
+  },
+  "train_paint_white": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\train_paint_white_albedo.png",
+      "normal": "assets\\textures\\train_paint_white_normal.png",
+      "roughness": "assets\\textures\\train_paint_white_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). White paint (panoramic roof band, CC206 body) with road dirt."
+  },
+  "loco_paint_red": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\loco_paint_red_albedo.png",
+      "normal": "assets\\textures\\loco_paint_red_normal.png",
+      "roughness": "assets\\textures\\loco_paint_red_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). CC206 red lower front / pilot (Commons 2026)."
+  },
+  "loco_paint_orange": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\loco_paint_orange_albedo.png",
+      "normal": "assets\\textures\\loco_paint_orange_normal.png",
+      "roughness": "assets\\textures\\loco_paint_orange_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). CC206 orange side band (Commons C61329ArgoWilis.jpg 2026-08-31)."
+  },
+  "loco_paint_blue": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\loco_paint_blue_albedo.png",
+      "normal": "assets\\textures\\loco_paint_blue_normal.png",
+      "roughness": "assets\\textures\\loco_paint_blue_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). CC206 blue side swoosh."
+  },
+  "train_underbody": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\train_underbody_albedo.png",
+      "normal": "assets\\textures\\train_underbody_normal.png",
+      "roughness": "assets\\textures\\train_underbody_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). Underframe equipment: dark paint, brake dust, rust."
+  },
+  "bogie_steel": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\bogie_steel_albedo.png",
+      "normal": "assets\\textures\\bogie_steel_normal.png",
+      "roughness": "assets\\textures\\bogie_steel_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). Bogie frames: brake dust and rust."
+  },
+  "loco_louver": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\loco_louver_albedo.png",
+      "normal": "assets\\textures\\loco_louver_normal.png",
+      "roughness": "assets\\textures\\loco_louver_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). Hood louvres / grilles."
+  },
+  "rail_head_steel": {
+    "pixels": [
+      256,
+      256
+    ],
+    "files": {
+      "albedo": "assets\\textures\\rail_head_steel_albedo.png",
+      "normal": "assets\\textures\\rail_head_steel_normal.png",
+      "roughness": "assets\\textures\\rail_head_steel_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). Polished rail head (wheel contact band)."
+  },
+  "rail_rust": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\rail_rust_albedo.png",
+      "normal": "assets\\textures\\rail_rust_normal.png",
+      "roughness": "assets\\textures\\rail_rust_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). Rusty rail web / foot and fastenings."
+  },
+  "sleeper_concrete": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\sleeper_concrete_albedo.png",
+      "normal": "assets\\textures\\sleeper_concrete_normal.png",
+      "roughness": "assets\\textures\\sleeper_concrete_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). Concrete sleepers with rust / oil stains."
+  },
+  "ballast_stone": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\ballast_stone_albedo.png",
+      "normal": "assets\\textures\\ballast_stone_normal.png",
+      "roughness": "assets\\textures\\ballast_stone_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). Crushed stone ballast with brake-dust staining (SV 2024: grey ballast, grass between tracks)."
+  },
+  "crossing_paint_yellow": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\crossing_paint_yellow_albedo.png",
+      "normal": "assets\\textures\\crossing_paint_yellow_normal.png",
+      "roughness": "assets\\textures\\crossing_paint_yellow_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). Crossing posts / crossbuck: yellow paint, chipped, rust run-off (SV 2026 close-ups)."
+  },
+  "crossing_paint_black": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\crossing_paint_black_albedo.png",
+      "normal": "assets\\textures\\crossing_paint_black_normal.png",
+      "roughness": "assets\\textures\\crossing_paint_black_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). Black bands / light backplates."
+  },
+  "barrier_paint_red": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\barrier_paint_red_albedo.png",
+      "normal": "assets\\textures\\barrier_paint_red_normal.png",
+      "roughness": "assets\\textures\\barrier_paint_red_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). Barrier boom red bands."
+  },
+  "barrier_paint_white": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\barrier_paint_white_albedo.png",
+      "normal": "assets\\textures\\barrier_paint_white_normal.png",
+      "roughness": "assets\\textures\\barrier_paint_white_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). Barrier boom white bands."
+  },
+  "plinth_brick": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\plinth_brick_albedo.png",
+      "normal": "assets\\textures\\plinth_brick_normal.png",
+      "roughness": "assets\\textures\\plinth_brick_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). Red brick plinth under the crossing posts (SV 2026)."
+  },
+  "mechanism_grey": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\mechanism_grey_albedo.png",
+      "normal": "assets\\textures\\mechanism_grey_normal.png",
+      "roughness": "assets\\textures\\mechanism_grey_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). Barrier mechanism cabinet."
+  },
+  "utility_pole_rust": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\utility_pole_rust_albedo.png",
+      "normal": "assets\\textures\\utility_pole_rust_normal.png",
+      "roughness": "assets\\textures\\utility_pole_rust_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). Old steel utility poles, heavy rust streaks (user reference photo + SV 2024/2026)."
+  },
+  "speaker_white": {
+    "pixels": [
+      256,
+      256
+    ],
+    "files": {
+      "albedo": "assets\\textures\\speaker_white_albedo.png",
+      "normal": "assets\\textures\\speaker_white_normal.png",
+      "roughness": "assets\\textures\\speaker_white_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). Crossing horn speaker."
+  },
+  "ground_dirt_grass": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\ground_dirt_grass_albedo.png",
+      "normal": "assets\\textures\\ground_dirt_grass_normal.png",
+      "roughness": "assets\\textures\\ground_dirt_grass_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). Verges / trackside ground: patchy grass on dirt (SV 2024: grass between and beside the tracks)."
+  },
+  "plaster_yellow_aged": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\plaster_yellow_aged_albedo.png",
+      "normal": "assets\\textures\\plaster_yellow_aged_normal.png",
+      "roughness": "assets\\textures\\plaster_yellow_aged_roughness.png"
+    },
+    "status": "PROCEDURAL (R4 Braga slice). Pale yellow paint of the 3-storey block SE of JPL 162 (SV 2026), faded."
+  },
+  "iron_fence": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\iron_fence_albedo.png",
+      "normal": "assets\\textures\\iron_fence_normal.png",
+      "roughness": "assets\\textures\\iron_fence_roughness.png"
+    },
+    "status": "PROCEDURAL (R6 Braga details). Black wrought-iron bars with gold spear tips (SV 2024 BI / bjb syariah fences)"
+  },
+  "bike_symbol": {
+    "pixels": [
+      384,
+      256
+    ],
+    "files": {
+      "albedo": "assets\\textures\\bike_symbol_albedo.png",
+      "normal": "assets\\textures\\bike_symbol_normal.png",
+      "roughness": "assets\\textures\\bike_symbol_roughness.png"
+    },
+    "status": "PROCEDURAL (R6 Braga details). White bicycle symbol in the green bike lane (SV 2024 / 2026)"
+  },
+  "paint_green_aged": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\paint_green_aged_albedo.png",
+      "normal": "assets\\textures\\paint_green_aged_normal.png",
+      "roughness": "assets\\textures\\paint_green_aged_roughness.png"
+    },
+    "status": "PROCEDURAL (R6 Braga details). Faded green painted concrete canopy / cornice of the yellow block (SV 2024)"
+  },
+  "shutter_metal": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\shutter_metal_albedo.png",
+      "normal": "assets\\textures\\shutter_metal_normal.png",
+      "roughness": "assets\\textures\\shutter_metal_roughness.png"
+    },
+    "status": "PROCEDURAL (R6 Braga details). Rolling shop shutters, beige, rusty (SV 2024 yellow block)"
+  },
+  "tarp_blue": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\tarp_blue_albedo.png",
+      "normal": "assets\\textures\\tarp_blue_normal.png",
+      "roughness": "assets\\textures\\tarp_blue_roughness.png"
+    },
+    "status": "PROCEDURAL (R6 Braga details). Blue plastic tarps of the street vendors (SV 2024)"
+  },
+  "vendor_cart_wood": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\vendor_cart_wood_albedo.png",
+      "normal": "assets\\textures\\vendor_cart_wood_normal.png",
+      "roughness": "assets\\textures\\vendor_cart_wood_roughness.png"
+    },
+    "status": "PROCEDURAL (R6 Braga details). Street vendor cart body"
+  },
+  "tactile_yellow": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\tactile_yellow_albedo.png",
+      "normal": "assets\\textures\\tactile_yellow_normal.png",
+      "roughness": "assets\\textures\\tactile_yellow_roughness.png"
+    },
+    "status": "PROCEDURAL (R6). Yellow tactile guiding strip on the Braga sidewalks (sv2024_bjbsyariah_facade / crossing_south_far)"
+  },
+  "sidewalk_braga_striped": {
+    "pixels": [
+      2048,
+      2048
+    ],
+    "files": {
+      "albedo": "assets\\textures\\sidewalk_braga_striped_albedo.png",
+      "normal": "assets\\textures\\sidewalk_braga_striped_normal.png",
+      "roughness": "assets\\textures\\sidewalk_braga_striped_roughness.png"
+    },
+    "status": "PROCEDURAL (R6). Braga sidewalk: grey andesite with bands of red-brown and dark / light stone across the walk (sv2024_bjbsyariah_facade / sv2024_crossing_south_far); band order and widths ESTIMATED, repeat 4 m."
+  },
+  "utility_rust_heavy": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\utility_rust_heavy_albedo.png",
+      "normal": "assets\\textures\\utility_rust_heavy_normal.png",
+      "roughness": "assets\\textures\\utility_rust_heavy_roughness.png"
+    },
+    "status": "PROCEDURAL (R6). Heavily corroded steel: pole bands, brackets, transformers (user: 'lengkap dengan karat')"
+  },
+  "concrete_pole": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\concrete_pole_albedo.png",
+      "normal": "assets\\textures\\concrete_pole_normal.png",
+      "roughness": "assets\\textures\\concrete_pole_roughness.png"
+    },
+    "status": "PROCEDURAL (R6). Spun-concrete PLN pole with rust / dirt streaks"
+  },
+  "metal_box_grey": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\metal_box_grey_albedo.png",
+      "normal": "assets\\textures\\metal_box_grey_normal.png",
+      "roughness": "assets\\textures\\metal_box_grey_roughness.png"
+    },
+    "status": "PROCEDURAL (R6). Weathered junction / splice boxes on the poles"
+  },
+  "concrete_wall_rough": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\concrete_wall_rough_albedo.png",
+      "normal": "assets\\textures\\concrete_wall_rough_normal.png",
+      "roughness": "assets\\textures\\concrete_wall_rough_roughness.png"
+    },
+    "status": "PROCEDURAL: rough weathered concrete (SPBU boundary wall back)"
+  },
+  "spbu_shop_interior": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\spbu_shop_interior_albedo.png",
+      "normal": "assets\\textures\\spbu_shop_interior_normal.png",
+      "roughness": "assets\\textures\\spbu_shop_interior_roughness.png"
+    },
+    "status": "PROCEDURAL (2026-10-04): shop seen through the glass - shelves with oil bottles (Pertamina lubricant colours), counter, ceiling light; glassy reflection on top"
+  },
+  "glass_clear": {
+    "pixels": [
+      256,
+      256
+    ],
+    "files": {
+      "albedo": "assets\\textures\\glass_clear_albedo.png",
+      "normal": "assets\\textures\\glass_clear_normal.png",
+      "roughness": "assets\\textures\\glass_clear_roughness.png"
+    },
+    "status": "PROCEDURAL (2026-10-04): transparent shop glass (alpha blend) - the interior stays visible"
+  },
+  "spbu_interior_wall": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\spbu_interior_wall_albedo.png",
+      "normal": "assets\\textures\\spbu_interior_wall_normal.png",
+      "roughness": "assets\\textures\\spbu_interior_wall_roughness.png"
+    },
+    "status": "SPBU shop interior wall (own material for the night emissive)"
+  },
+  "spbu_chevron_blue": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\spbu_chevron_blue_albedo.png",
+      "normal": "assets\\textures\\spbu_chevron_blue_normal.png",
+      "roughness": "assets\\textures\\spbu_chevron_blue_roughness.png"
+    },
+    "status": "Enduro booth floor marking (user photo)"
+  },
+  "spbu_soffit": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\spbu_soffit_albedo.png",
+      "normal": "assets\\textures\\spbu_soffit_normal.png",
+      "roughness": "assets\\textures\\spbu_soffit_roughness.png"
+    },
+    "status": "SPBU canopy soffit (own material: night glow)"
+  },
+  "plaster_stained_white": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\plaster_stained_white_albedo.png",
+      "normal": "assets\\textures\\plaster_stained_white_normal.png",
+      "roughness": "assets\\textures\\plaster_stained_white_roughness.png"
+    },
+    "status": "PROCEDURAL (2026-10-05) worn white render with dark run-off (Tamblong row)"
+  },
+  "plaster_stained_tan": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\plaster_stained_tan_albedo.png",
+      "normal": "assets\\textures\\plaster_stained_tan_normal.png",
+      "roughness": "assets\\textures\\plaster_stained_tan_roughness.png"
+    },
+    "status": "PROCEDURAL (2026-10-05) tan-stained concrete window hoods (Tamblong row)"
+  },
+  "plaster_dark_grey": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\plaster_dark_grey_albedo.png",
+      "normal": "assets\\textures\\plaster_dark_grey_normal.png",
+      "roughness": "assets\\textures\\plaster_dark_grey_roughness.png"
+    },
+    "status": "PROCEDURAL (2026-10-05) dark grey painted render (36 Jl. Tamblong)"
+  },
+  "plaster_green_aged": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\plaster_green_aged_albedo.png",
+      "normal": "assets\\textures\\plaster_green_aged_normal.png",
+      "roughness": "assets\\textures\\plaster_green_aged_roughness.png"
+    },
+    "status": "PROCEDURAL (2026-10-05) pale green render (ASKRIDA, 37 Jl. Tamblong)"
+  },
+  "plaster_green_light": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\plaster_green_light_albedo.png",
+      "normal": "assets\\textures\\plaster_green_light_normal.png",
+      "roughness": "assets\\textures\\plaster_green_light_roughness.png"
+    },
+    "status": "PROCEDURAL (2026-10-05) light green spandrel bands (ASKRIDA)"
+  },
+  "concrete_stained": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\concrete_stained_albedo.png",
+      "normal": "assets\\textures\\concrete_stained_normal.png",
+      "roughness": "assets\\textures\\concrete_stained_roughness.png"
+    },
+    "status": "PROCEDURAL (2026-10-05) stained concrete balconies"
+  },
+  "shutter_grey": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\shutter_grey_albedo.png",
+      "normal": "assets\\textures\\shutter_grey_normal.png",
+      "roughness": "assets\\textures\\shutter_grey_roughness.png"
+    },
+    "status": "PROCEDURAL (2026-10-05) roller shutter"
+  },
+  "shutter_brown": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\shutter_brown_albedo.png",
+      "normal": "assets\\textures\\shutter_brown_normal.png",
+      "roughness": "assets\\textures\\shutter_brown_roughness.png"
+    },
+    "status": "PROCEDURAL (2026-10-05) roller shutter"
+  },
+  "shutter_navy": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\shutter_navy_albedo.png",
+      "normal": "assets\\textures\\shutter_navy_normal.png",
+      "roughness": "assets\\textures\\shutter_navy_roughness.png"
+    },
+    "status": "PROCEDURAL (2026-10-05) roller shutter"
+  },
+  "steel_grating": {
+    "pixels": [
+      256,
+      256
+    ],
+    "files": {
+      "albedo": "assets\\textures\\steel_grating_albedo.png",
+      "normal": "assets\\textures\\steel_grating_normal.png",
+      "roughness": "assets\\textures\\steel_grating_roughness.png"
+    },
+    "status": "PROCEDURAL (2026-10-05) steel drain grating (SPBU entrances)"
+  },
+  "tin_roof_brown": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\tin_roof_brown_albedo.png",
+      "normal": "assets\\textures\\tin_roof_brown_normal.png",
+      "roughness": "assets\\textures\\tin_roof_brown_roughness.png"
+    },
+    "status": "PROCEDURAL rusty brown tin roof (38 Jl. Tamblong)"
+  },
+  "cafe_hex_paver": {
+    "pixels": [
+      1182,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\cafe_hex_paver_albedo.png",
+      "normal": "assets\\textures\\cafe_hex_paver_normal.png",
+      "roughness": "assets\\textures\\cafe_hex_paver_roughness.png"
+    },
+    "status": "hexagonal cement pavers, 1994 Coffee Naripan (user photos 2026-10-05)"
+  },
+  "cafe_rug": {
+    "pixels": [
+      1366,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\cafe_rug_albedo.png",
+      "normal": "assets\\textures\\cafe_rug_normal.png",
+      "roughness": "assets\\textures\\cafe_rug_roughness.png"
+    },
+    "status": "red persian rug (whole rug over 0..1 UV), 1994 Coffee Naripan (user photos 2026-10-05)"
+  },
+  "cafe_wall_beige": {
+    "pixels": [
+      2048,
+      2048
+    ],
+    "files": {
+      "albedo": "assets\\textures\\cafe_wall_beige_albedo.png",
+      "normal": "assets\\textures\\cafe_wall_beige_normal.png",
+      "roughness": "assets\\textures\\cafe_wall_beige_roughness.png"
+    },
+    "status": "warm beige trowelled cement, soft (user: speckled texture looked unreal), 1994 Coffee Naripan (user photos 2026-10-05)"
+  },
+  "shutter_braga_cream": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\shutter_braga_cream_albedo.png",
+      "normal": "assets\\textures\\shutter_braga_cream_normal.png",
+      "roughness": "assets\\textures\\shutter_braga_cream_roughness.png"
+    },
+    "status": "PROCEDURAL (2026-10-06 round 2, user: real textures, rust, vandalism): cream roller shutter of the yellow block"
+  },
+  "shutter_braga_grey": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\shutter_braga_grey_albedo.png",
+      "normal": "assets\\textures\\shutter_braga_grey_normal.png",
+      "roughness": "assets\\textures\\shutter_braga_grey_roughness.png"
+    },
+    "status": "PROCEDURAL (2026-10-06 round 2, user: real textures, rust, vandalism): galvanised shutter (Korner, Heritage arcade)"
+  },
+  "shutter_braga_red": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\shutter_braga_red_albedo.png",
+      "normal": "assets\\textures\\shutter_braga_red_normal.png",
+      "roughness": "assets\\textures\\shutter_braga_red_roughness.png"
+    },
+    "status": "PROCEDURAL (2026-10-06 round 2, user: real textures, rust, vandalism): red painted shutter (Momoyo, Indische)"
+  },
+  "stone_batukali": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\stone_batukali_albedo.png",
+      "normal": "assets\\textures\\stone_batukali_normal.png",
+      "roughness": "assets\\textures\\stone_batukali_roughness.png"
+    },
+    "status": "PROCEDURAL (2026-10-06 round 2, user: real textures, rust, vandalism): batu kali masonry of the Viaduk abutments / river walls (sv2024_viaduk_perintis)"
+  },
+  "graffiti_tags": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\graffiti_tags_albedo.png",
+      "normal": "assets\\textures\\graffiti_tags_normal.png",
+      "roughness": "assets\\textures\\graffiti_tags_roughness.png"
+    },
+    "status": "PROCEDURAL (2026-10-06 round 2, user: real textures, rust, vandalism): spray tag decal atlas (4 bands)"
+  },
+  "products_shelf": {
+    "pixels": [
+      512,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\products_shelf_albedo.png",
+      "normal": "assets\\textures\\products_shelf_normal.png",
+      "roughness": "assets\\textures\\products_shelf_roughness.png"
+    },
+    "status": "PROCEDURAL (2026-10-06 round 2, user: real textures, rust, vandalism): shop product faces, no real brands (Circle K shelves)"
+  },
+  "floor_tiles_cream": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\floor_tiles_cream_albedo.png",
+      "normal": "assets\\textures\\floor_tiles_cream_normal.png",
+      "roughness": "assets\\textures\\floor_tiles_cream_roughness.png"
+    },
+    "status": "PROCEDURAL (2026-10-06 round 2, user: real textures, rust, vandalism): shop floor tiles"
+  },
+  "zinc_corrugated": {
+    "pixels": [
+      512,
+      512
+    ],
+    "files": {
+      "albedo": "assets\\textures\\zinc_corrugated_albedo.png",
+      "normal": "assets\\textures\\zinc_corrugated_normal.png",
+      "roughness": "assets\\textures\\zinc_corrugated_roughness.png"
+    },
+    "status": "PROCEDURAL (2026-10-06 round 2, user: real textures, rust, vandalism): corrugated zinc (tyre stall under the Viaduk)"
+  },
+  "shelter_plastic": {
+    "pixels": [
+      256,
+      256
+    ],
+    "files": {
+      "albedo": "assets\\textures\\shelter_plastic_albedo.png",
+      "normal": "assets\\textures\\shelter_plastic_normal.png",
+      "roughness": "assets\\textures\\shelter_plastic_roughness.png"
+    },
+    "status": "clear PVC side curtains of the police tent"
+  },
+  "plaster_pink_aged": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\plaster_pink_aged_albedo.png",
+      "normal": "assets\\textures\\plaster_pink_aged_normal.png",
+      "roughness": "assets\\textures\\plaster_pink_aged_roughness.png"
+    },
+    "status": "PROCEDURAL 2026-10-06: faded peach/pink shophouse paint, Braga south (sv2024_y411_east)"
+  },
+  "plaster_lightblue_aged": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\plaster_lightblue_aged_albedo.png",
+      "normal": "assets\\textures\\plaster_lightblue_aged_normal.png",
+      "roughness": "assets\\textures\\plaster_lightblue_aged_roughness.png"
+    },
+    "status": "PROCEDURAL 2026-10-06: pale blue band, Braga south (sv2024_y411_east)"
+  },
+  "plaster_terracotta": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\plaster_terracotta_albedo.png",
+      "normal": "assets\\textures\\plaster_terracotta_normal.png",
+      "roughness": "assets\\textures\\plaster_terracotta_roughness.png"
+    },
+    "status": "PROCEDURAL 2026-10-06: terracotta wall, Braga Permai side (sv2024_y392_east)"
+  },
+  "braga_road_pavers": {
+    "pixels": [
+      2048,
+      2048
+    ],
+    "files": {
+      "albedo": "assets\\textures\\braga_road_pavers_albedo.png",
+      "normal": "assets\\textures\\braga_road_pavers_normal.png",
+      "roughness": "assets\\textures\\braga_road_pavers_roughness.png"
+    },
+    "status": "PROCEDURAL 2026-10-06 (user: Jl. Braga is dark stone paving blocks, not asphalt; perum road as reference). Stone size ESTIMATED"
+  },
+  "braga_paintings": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\braga_paintings_albedo.png",
+      "normal": "assets\\textures\\braga_paintings_normal.png",
+      "roughness": "assets\\textures\\braga_paintings_roughness.png"
+    },
+    "status": "PROCEDURAL 2026-10-06: Braga street paintings (own art), explicit UV atlas 4 x 4"
+  },
+  "paint_teal": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\paint_teal_albedo.png",
+      "normal": "assets\\textures\\paint_teal_normal.png",
+      "roughness": "assets\\textures\\paint_teal_roughness.png"
+    },
+    "status": "Tiramisusu teal painted render (user photo 2026-10-07)"
+  },
+  "paint_mint": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\paint_mint_albedo.png",
+      "normal": "assets\\textures\\paint_mint_normal.png",
+      "roughness": "assets\\textures\\paint_mint_roughness.png"
+    },
+    "status": "Jumuso mint painted render (user photo 2026-10-07)"
+  },
+  "stone_beige_clad": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\stone_beige_clad_albedo.png",
+      "normal": "assets\\textures\\stone_beige_clad_normal.png",
+      "roughness": "assets\\textures\\stone_beige_clad_roughness.png"
+    },
+    "status": "Tahilalats beige stone-look render (user photo 2026-10-07)"
+  },
+  "paint_cream_deco": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\paint_cream_deco_albedo.png",
+      "normal": "assets\\textures\\paint_cream_deco_normal.png",
+      "roughness": "assets\\textures\\paint_cream_deco_roughness.png"
+    },
+    "status": "Mardika cream deco top"
+  },
+  "spbu_slab": {
+    "pixels": [
+      2048,
+      2048
+    ],
+    "files": {
+      "albedo": "assets\\textures\\spbu_slab_albedo.png",
+      "normal": "assets\\textures\\spbu_slab_normal.png",
+      "roughness": "assets\\textures\\spbu_slab_roughness.png"
+    },
+    "status": "SPBU forecourt: concrete slabs 1.5 m with saw-cut joints (user 2026-10-08: lantai pom dikasih texture)"
+  }
+}

@@ -1,0 +1,317 @@
+{
+ "_readme": [
+  "Bank Indonesia Jawa Barat, OSM w32388795 (OSM says 8 levels: wrong for the old bank; sv2024_bi_facade shows two tall",
+  "storeys + a central tower). Tower over the projecting middle bay on Braga (edges 19-21): bearing from the camera",
+  "(-4.7, 694.4) heading 84 deg = 58 deg; cornice ~14 m and tower top ~26 m from the elevation angles (90 deg vertical fov).",
+  "Roof: 4 hipped rectangles (front wing, middle, east, north) sitting 1 m inside the walls, behind the balustrade."
+ ],
+ "status": "RECONSTRUCTED from one photo: white neoclassical block, pilasters, tall windows, central tower with lantern; heights ESTIMATED",
+ "buildings": [
+  "w32388795"
+ ],
+ "materials": {
+  "wall": "plaster_white_aged",
+  "frame": "window_frame_white",
+  "glass": "window_glass",
+  "plinth": "plaster_grey",
+  "tile": "roof_dark_grey",
+  "extra_3": "window_lit_warm"
+ },
+ "weathering": {
+  "base_m": 0.8,
+  "streaks_m": 0.9,
+  "sill_streaks_m": 0.5,
+  "soot_m": 0.6,
+  "blotches_per_10m": 1.0
+ },
+ "lit_windows": {
+  "fraction": 0.2,
+  "slot": "extra_3",
+  "min_z_m": 3.0,
+  "status": "ESTIMATED: some offices lit at night (deterministic choice)"
+ },
+ "parts": [
+  {
+   "name": "MAIN",
+   "building_id": "w32388795",
+   "height_m": 13.6,
+   "facade": "bi_main"
+  },
+  {
+   "name": "TOWER",
+   "building_id": "w32388795",
+   "rect": {
+    "center": [
+     25.5,
+     719.0
+    ],
+    "size": [
+     8.0,
+     8.0
+    ],
+    "align_to_edge": 19
+   },
+   "height_m": 20.5,
+   "facade": "bi_tower"
+  },
+  {
+   "name": "LANTERN",
+   "building_id": "w32388795",
+   "rect": {
+    "center": [
+     25.5,
+     719.0
+    ],
+    "size": [
+     5.0,
+     5.0
+    ],
+    "align_to_edge": 19
+   },
+   "base_m": 20.5,
+   "height_m": 24.0,
+   "facade": "bi_lantern",
+   "roof": {
+    "type": "pyramid",
+    "rise_m": 1.8,
+    "overhang_m": 0.4,
+    "finial_m": 1.2
+   }
+  },
+  {
+   "name": "ROOF_FRONT",
+   "building_id": "w32388795",
+   "rect": {
+    "center": [
+     34.5,
+     718.3
+    ],
+    "size": [
+     46.0,
+     21.0
+    ],
+    "align_to_edge": 19
+   },
+   "base_m": 13.6,
+   "height_m": 13.7,
+   "facade": "plain",
+   "weathering": false,
+   "roof": {
+    "type": "hip",
+    "rise_m": 4.0,
+    "overhang_m": 0.0,
+    "top_inset_m": 10.1
+   },
+   "status": "ESTIMATED: hipped dark-grey roof seen behind the balustrade (sv2024_bi_facade); the concave OSM outline is covered by 4 rectangles 1 m inside the walls"
+  },
+  {
+   "name": "ROOF_MID",
+   "building_id": "w32388795",
+   "rect": {
+    "center": [
+     53.5,
+     697.5
+    ],
+    "size": [
+     37.0,
+     15.0
+    ],
+    "align_to_edge": 19
+   },
+   "base_m": 13.6,
+   "height_m": 13.7,
+   "facade": "plain",
+   "weathering": false,
+   "roof": {
+    "type": "hip",
+    "rise_m": 3.2,
+    "overhang_m": 0.0,
+    "top_inset_m": 7.1
+   },
+   "status": "ESTIMATED: hipped dark-grey roof seen behind the balustrade (sv2024_bi_facade); the concave OSM outline is covered by 4 rectangles 1 m inside the walls"
+  },
+  {
+   "name": "ROOF_EAST",
+   "building_id": "w32388795",
+   "rect": {
+    "center": [
+     86.3,
+     667.0
+    ],
+    "size": [
+     34.0,
+     34.0
+    ],
+    "align_to_edge": 19
+   },
+   "base_m": 13.6,
+   "height_m": 13.7,
+   "facade": "plain",
+   "weathering": false,
+   "roof": {
+    "type": "hip",
+    "rise_m": 4.0,
+    "overhang_m": 0.0,
+    "top_inset_m": 16.6
+   },
+   "status": "ESTIMATED: hipped dark-grey roof seen behind the balustrade (sv2024_bi_facade); the concave OSM outline is covered by 4 rectangles 1 m inside the walls"
+  },
+  {
+   "name": "ROOF_NORTH",
+   "building_id": "w32388795",
+   "rect": {
+    "center": [
+     91.0,
+     703.0
+    ],
+    "size": [
+     24.0,
+     56.0
+    ],
+    "align_to_edge": 19
+   },
+   "base_m": 13.6,
+   "height_m": 13.7,
+   "facade": "plain",
+   "weathering": false,
+   "roof": {
+    "type": "hip",
+    "rise_m": 3.5,
+    "overhang_m": 0.0,
+    "top_inset_m": 11.6
+   },
+   "status": "ESTIMATED: hipped dark-grey roof seen behind the balustrade (sv2024_bi_facade); the concave OSM outline is covered by 4 rectangles 1 m inside the walls"
+  }
+ ],
+ "facades": {
+  "bi_main": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 1.2,
+   "bay_m": 3.8,
+   "min_edge_m": 3.0,
+   "pilaster": {
+    "w": 0.7,
+    "d": 0.22
+   },
+   "floors": [
+    {
+     "z": [
+      1.2,
+      7.0
+     ],
+     "window": {
+      "w": 1.6,
+      "h": 3.4,
+      "sill_m": 0.9,
+      "lights": 2
+     }
+    },
+    {
+     "z": [
+      7.0,
+      12.6
+     ],
+     "window": {
+      "w": 1.6,
+      "h": 3.2,
+      "sill_m": 1.0,
+      "lights": 2
+     }
+    }
+   ],
+   "cornices_z": [
+    6.8,
+    12.7
+   ],
+   "cornice_depth_m": 0.45,
+   "cornice_height_m": 0.45,
+   "balustrade": {
+    "z_m": 13.6,
+    "h_m": 0.9,
+    "d_m": 0.0,
+    "post_every_m": 0.35
+   }
+  },
+  "bi_tower": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 1.2,
+   "bay_m": 2.6,
+   "min_edge_m": 3.0,
+   "pilaster": {
+    "w": 0.6,
+    "d": 0.25
+   },
+   "floors": [
+    {
+     "z": [
+      14.6,
+      19.6
+     ],
+     "window": {
+      "w": 1.2,
+      "h": 3.2,
+      "sill_m": 0.8,
+      "lights": 2,
+      "arched": true
+     }
+    }
+   ],
+   "cornices_z": [
+    13.6,
+    19.8
+   ],
+   "cornice_depth_m": 0.5,
+   "cornice_height_m": 0.5,
+   "parapet_m": 0.7
+  },
+  "bi_lantern": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.0,
+   "bay_m": 1.6,
+   "min_edge_m": 2.0,
+   "pilaster": {
+    "w": 0.35,
+    "d": 0.15
+   },
+   "floors": [
+    {
+     "z": [
+      20.6,
+      23.6
+     ],
+     "window": {
+      "w": 0.9,
+      "h": 2.3,
+      "sill_m": 0.3,
+      "lights": 1,
+      "arched": true
+     }
+    }
+   ],
+   "cornices_z": [
+    23.7
+   ],
+   "cornice_depth_m": 0.35
+  },
+  "plain": {
+   "bearing_range": [
+    0,
+    360
+   ],
+   "plinth_m": 0.0,
+   "bay_m": 99,
+   "min_edge_m": 99,
+   "floors": [],
+   "pilaster": null
+  }
+ }
+}

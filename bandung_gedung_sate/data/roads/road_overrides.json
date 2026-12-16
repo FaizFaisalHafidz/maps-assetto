@@ -1,0 +1,87 @@
+{
+  "_readme": [
+    "Measured / referenced values that override OSM data and defaults.",
+    "Every override should have source, reference_date and confidence.",
+    "left / right are relative to the road's drawing direction (OSM way direction).",
+    "Jalan Asia Afrika (OSM) is drawn westwards, so LEFT = SOUTH side, RIGHT = NORTH side.",
+    "The DEBUG_ROAD collection shows L / R labels at the start of every road.",
+    "Lengths in metres. A value of 0 for a sidewalk means: no sidewalk on that side.",
+    "centerline_offset_m: [[s, offset], ...] shifts the OSM centerline sideways (+ = left) where the OSM line",
+    "is not in the middle of the real carriageway. s = metres along the ORIGINAL OSM line from its start;",
+    "values between control points are interpolated linearly, beyond the first/last point they stay constant.",
+    "Empty list = no shift.",
+    "sidewalk_left_segments / sidewalk_right_segments: [[s0, s1, width_m, note], ...] measured widths for parts",
+    "of the road (s along the road from its start, see DEBUG_ROAD); elsewhere the side's default width is used."
+  ],
+  "defaults": {
+    "curb_height_m": 0.15,
+    "curb_width_m": 0.15,
+    "sidewalk_left_m": 4.0,
+    "sidewalk_right_m": 4.0,
+    "corner_radius_m": 6.0,
+    "side_road_default_width_m": 8.0,
+    "status": "R2 survey defaults (ESTIMATED)",
+    "note": "Diponegoro sidewalks 3-5 m, kerb painted black/white."
+  },
+  "roads": {
+    "OSM_1545094387": {
+      "width_m": 14.0,
+      "sidewalk_left_m": 4.0,
+      "sidewalk_right_m": 4.0,
+      "source": "R2 survey 2026-10-09 (Esri ortho z19 + Street View 2024); ESTIMATED +-1 m",
+      "confidence": "medium",
+      "_name": "Jl. Diponegoro west of Cimandiri (two-way, 2+2)"
+    },
+    "OSM_320423244": {
+      "width_m": 14.0,
+      "sidewalk_left_m": 4.0,
+      "sidewalk_right_m": 4.0,
+      "source": "R2 survey 2026-10-09 (Esri ortho z19 + Street View 2024); ESTIMATED +-1 m",
+      "confidence": "medium",
+      "_name": "Jl. Diponegoro Cimandiri light -> Gedung Sate (two-way, 2+2)"
+    },
+    "OSM_1537034993": {
+      "width_m": 14.0,
+      "sidewalk_left_m": 4.0,
+      "sidewalk_right_m": 4.0,
+      "source": "R2 survey 2026-10-09 (Esri ortho z19 + Street View 2024); ESTIMATED +-1 m",
+      "confidence": "medium",
+      "_name": "Jl. Diponegoro short piece in front of Gedung Sate"
+    },
+    "OSM_318052006": {
+      "width_m": 14.0,
+      "sidewalk_left_m": 4.0,
+      "sidewalk_right_m": 4.0,
+      "source": "R2 survey 2026-10-09 (Esri ortho z19 + Street View 2024); ESTIMATED +-1 m",
+      "confidence": "medium",
+      "_name": "Jl. Diponegoro Gedung Sate -> Sentot Alibasyah (two-way, 2+2)"
+    },
+    "OSM_1218970842": {
+      "width_m": 7.6,
+      "sidewalk_left_m": 4.0,
+      "sidewalk_right_m": 0.0,
+      "_note": "north carriageway, eastbound; right side = median kerb strip | 2026-10-09: median side has no paving (grass median with palms, built by build_landmarks) | 2026-10-09 user: one-way carriageway must fit two cars side by side (dashed centre line in real life) -> 7.6 m",
+      "source": "R2 survey 2026-10-09 (Esri ortho z19 + Street View 2024); ESTIMATED +-1 m",
+      "confidence": "medium"
+    },
+    "OSM_154007027": {
+      "width_m": 7.6,
+      "sidewalk_left_m": 4.0,
+      "sidewalk_right_m": 0.0,
+      "_note": "south carriageway, westbound; right side = median kerb strip | 2026-10-09: median side has no paving (grass median with palms, built by build_landmarks) | 2026-10-09 user: one-way carriageway must fit two cars side by side (dashed centre line in real life) -> 7.6 m",
+      "source": "R2 survey 2026-10-09 (Esri ortho z19 + Street View 2024); ESTIMATED +-1 m",
+      "confidence": "medium"
+    },
+    "OSM_318051980": {
+      "width_m": 7.6,
+      "sidewalk_left_m": 4.0,
+      "sidewalk_right_m": 0.0,
+      "_note": "eastbound link at Sentot Alibasyah | 2026-10-09: median side has no paving (grass median with palms, built by build_landmarks) | 2026-10-09 user: one-way carriageway must fit two cars side by side (dashed centre line in real life) -> 7.6 m",
+      "source": "R2 survey 2026-10-09 (Esri ortho z19 + Street View 2024); ESTIMATED +-1 m",
+      "confidence": "medium"
+    }
+  },
+  "surfaces": {
+    "_note": "road_id -> catalog material"
+  }
+}

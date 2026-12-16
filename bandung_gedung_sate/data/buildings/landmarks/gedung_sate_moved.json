@@ -1,0 +1,28 @@
+{
+ "_readme": [
+  "Gedung Sate + neighbours built by scripts/gedung_sate.py / sekitar.py (R4). enabled=false -> build_map skips these OSM boxes."
+ ],
+ "enabled": false,
+ "buildings": [
+  "w634270768",
+  "w125174070",
+  "w119762183",
+  "w1062636867",
+  "w1062641403",
+  "w548114601",
+  "w174042249",
+  "w320596674",
+  "w547922940",
+  "w548114607",
+  "w548114629",
+  "w548114630",
+  "w548114641",
+  "w548114638",
+  "w547922943",
+  "w547922944",
+  "w547922956",
+  "w547922957",
+  "w548332169",
+  "w548332170"
+ ]
+}

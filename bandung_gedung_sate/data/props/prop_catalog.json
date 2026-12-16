@@ -1,0 +1,54 @@
+{
+  "_readme": [
+    "Procedural prop models. ALL sizes are GENERIC placeholders (status REQUIRES_REFERENCE)",
+    "until a reference photo / measurement replaces them. Positions always come from data (OSM).",
+    "Local model frame: origin at the base on the ground, +Y = the side the prop faces, +Z up.",
+    "Indonesia drives on the LEFT: signals snapped off the carriageway go to the left kerb of travel."
+  ],
+  "types": {
+    "street_lamp_asia_afrika": {
+      "asset_file": "data/props/lamp_asia_afrika.json",
+      "status": "RECONSTRUCTED from Street View 2024-05 (sizes ESTIMATED, finial PROXY)",
+      "note": "Used for OSM lamps on the sidewalks of the roads listed in the asset file (applies_to_roads)."
+    },
+    "street_lamp": {
+      "pole_height_m": 7.0, "pole_radius_m": 0.08, "arm_length_m": 1.5, "head_size_m": [0.25, 0.6, 0.15],
+      "status": "GENERIC - REQUIRES_REFERENCE",
+      "note": "Jl. Asia Afrika is known for ornamental lamp posts; replace with an asset modelled from photos."
+    },
+    "traffic_signal": {
+      "pole_height_m": 4.5, "pole_radius_m": 0.1, "head_size_m": [0.35, 0.3, 1.0],
+      "status": "GENERIC - REQUIRES_REFERENCE",
+      "note": "Real installations may be cantilever / overhead; position snapped to kerb is DERIVED."
+    },
+    "bus_stop_pole": {
+      "pole_height_m": 2.6, "pole_radius_m": 0.04, "plate_size_m": [0.5, 0.5],
+      "status": "GENERIC - REQUIRES_REFERENCE"
+    },
+    "bus_shelter": {
+      "size_m": [4.0, 1.8, 2.5],
+      "status": "GENERIC - REQUIRES_REFERENCE",
+      "note": "Only built where OSM says shelter=yes."
+    },
+    "bench": {
+      "size_m": [1.8, 0.5, 0.45],
+      "status": "GENERIC - REQUIRES_REFERENCE"
+    },
+    "bollard": {
+      "height_m": 0.9, "radius_m": 0.1,
+      "status": "GENERIC - REQUIRES_REFERENCE"
+    },
+    "cctv": {
+      "pole_height_m": 5.0, "pole_radius_m": 0.07, "camera_size_m": [0.15, 0.35, 0.15],
+      "status": "GENERIC - REQUIRES_REFERENCE",
+      "note": "Mount type (pole / wall / signal arm) UNKNOWN."
+    }
+  },
+  "zebra_crossing": {
+    "length_along_road_m": 3.0, "stripe_width_m": 0.3, "gap_m": 0.45, "edge_margin_m": 0.3,
+    "mark_uncontrolled": false,
+    "mark_uncontrolled_note": "false: Street View 2024-05 (references SV_202405_AA77) shows no stripes at OSM crossing=uncontrolled node n10793588323.",
+    "status": "GENERIC - REQUIRES_REFERENCE",
+    "note": "Stripe layout from typical Indonesian practice, not measured on site."
+  }
+}

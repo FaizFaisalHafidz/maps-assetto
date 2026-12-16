@@ -1,0 +1,7 @@
+{
+  "name": "diponegoro",
+  "description": "R3: Jl. Diponegoro ways from west of the Cimandiri light to past the Pusdai junction.",
+  "bbox_south_west_north_east": [-6.9025, 107.6155, -6.8995, 107.6280],
+  "way_filter": "[\"highway\"][\"name\"=\"Jalan Diponegoro\"]",
+  "output_geojson": "data/roads/diponegoro_osm.geojson"
+}

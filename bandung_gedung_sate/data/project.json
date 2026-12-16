@@ -1,0 +1,40 @@
+{
+  "project_name": "bandung_gedung_sate",
+  "origin": {
+    "lat": -6.9024715,
+    "lon": 107.6187018,
+    "ele": 730.0,
+    "status": "FIXED project origin = Gedung Sate centre (Google Maps pin, 2026-10-09). Blender Z = elevation above sea level - 730 m. X = east, Y = north. Do not change once manual work exists."
+  },
+  "default_road_width_m": 7.0,
+  "default_lane_width_m": 3.5,
+  "default_lane_width_note": "R2 survey 2026-10-09: lanes about 3.5 m. Used only when a road has a lane count but no width tag.",
+  "road_files": [
+    "data/roads/diponegoro_osm.geojson",
+    "data/roads/side_streets_osm.geojson"
+  ],
+  "road_overrides_file": "data/roads/road_overrides.json",
+  "building_files": [
+    "data/buildings/gedung_sate_buildings_osm.geojson"
+  ],
+  "building_overrides_file": "data/buildings/building_overrides.json",
+  "landmark_specs_dir": "data/buildings/landmarks",
+  "prop_files": [
+    "data/props/gedung_sate_props_osm.geojson"
+  ],
+  "prop_catalog_file": "data/props/prop_catalog.json",
+  "street_furniture_file": "data/props/street_furniture.json",
+  "tree_config_file": "data/vegetation/tree_config.json",
+  "signage_file": "data/signage/signage.json",
+  "terrain": {
+    "aoi_south_west_north_east": [-6.9040, 107.6150, -6.8990, 107.6285],
+    "aoi_note": "R3 blockout: route Cimandiri light (X -195) to Pusdai (X +880) + ~120 m each side, Gedung Sate to its rear wing.",
+    "dem_file": "data/terrain/dem_copernicus_glo30.json",
+    "dem_margin_px": 6,
+    "ground_filter_radius_px": 2,
+    "cell_size_m": 5.0,
+    "road_profile_sigma_m": 45.0,
+    "blend_distance_m": 20.0,
+    "under_road_depth_m": 0.25
+  }
+}

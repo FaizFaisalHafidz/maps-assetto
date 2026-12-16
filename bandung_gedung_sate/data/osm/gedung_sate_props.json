@@ -1,0 +1,24 @@
+{
+ "name": "gedung_sate_props",
+ "description": "R3: street furniture / signals / crossings / trees mapped in OSM.",
+ "bbox_south_west_north_east": [
+  -6.904,
+  107.615,
+  -6.899,
+  107.6285
+ ],
+ "selectors": [
+  "node[\"highway\"~\"^(traffic_signals|street_lamp|crossing|stop|give_way|bus_stop|speed_camera)$\"]",
+  "node[\"traffic_sign\"]",
+  "node[\"amenity\"~\"^(bench|waste_basket|bicycle_parking|post_box|telephone|drinking_water|clock)$\"]",
+  "node[\"barrier\"]",
+  "node[\"man_made\"~\"^(surveillance|street_cabinet|flagpole|utility_pole)$\"]",
+  "node[\"advertising\"]",
+  "node[\"power\"~\"^(pole|tower)$\"]",
+  "node[\"emergency\"]",
+  "node[\"tourism\"~\"^(artwork|information)$\"]",
+  "node[\"historic\"]",
+  "node[\"natural\"=\"tree\"]"
+ ],
+ "output_geojson": "data/props/gedung_sate_props_osm.geojson"
+}

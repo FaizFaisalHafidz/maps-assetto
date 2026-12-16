@@ -1,0 +1,33 @@
+{
+  "_readme": [
+    "Measured / referenced building values that override OSM data and defaults.",
+    "Keys are building ids from the GeoJSON: w<way id> or r<relation id>.",
+    "Height priority: height_m here > levels here x level_height_m > OSM height > OSM building:levels x level_height_m > placeholder.",
+    "Every override should have source, reference_date and confidence.",
+    "landmark: true forces a building into the LANDMARKS collection.",
+    "align_to_sidewalk: true pushes the footprint straight away from the road until it no longer overlaps",
+    "the sidewalk (facade_gap_m extra space, default 0). The original OSM position is kept in the metadata."
+  ],
+  "defaults": {
+    "level_height_m": 3.5,
+    "level_height_note": "ESTIMATE used to turn a level count into a height. Colonial-era buildings often have taller floors.",
+    "placeholder_levels": 2,
+    "placeholder_note": "Used when OSM has neither height nor building:levels. Result is PLACEHOLDER - REQUIRES_REFERENCE.",
+    "foundation_depth_m": 1.0,
+    "detail_tier_high_max_m": 25.0,
+    "detail_tier_medium_max_m": 80.0,
+    "visibility_cull": {
+      "frontage_m": 60.0,
+      "tall_min_height_m": 9.0,
+      "tall_max_dist_m": 200.0,
+      "note": "R3 2026-10-09: Diponegoro buildings stand 20-60 m behind fences and gardens; keep footprints within 60 m of a road edge, anything >= 9 m within 200 m."
+    }
+  },
+  "buildings": {
+    "w634270768": {
+      "height_m": 12.0,
+      "_name": "Gedung Sate (blockout height to eave; tower comes with the landmark spec in R4)",
+      "source": "R2 survey 2026-10-09 ESTIMATED"
+    }
+  }
+}

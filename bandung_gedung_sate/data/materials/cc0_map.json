@@ -1,0 +1,334 @@
+{
+ "_readme": "catalog material -> ambientCG CC0 set (assets/cc0). tile_m = metres per texture repeat; target_rgb = mean albedo colour (sRGB) to keep each wall's paint colour. Run scripts/tools/import_cc0.py after editing.",
+ "braga_road_pavers": {
+  "asset": "PavingStones070",
+  "tile_m": 2.0,
+  "target_rgb": [
+   70,
+   70,
+   72
+  ]
+ },
+ "asphalt": {
+  "asset": "Asphalt026C",
+  "tile_m": 4.0
+ },
+ "plaster_white_aged": {
+  "asset": "Plaster003",
+  "tile_m": 3.0,
+  "target_rgb": [
+   214,
+   210,
+   200
+  ]
+ },
+ "plaster_stained_white": {
+  "asset": "PaintedPlaster017",
+  "tile_m": 3.0,
+  "target_rgb": [
+   200,
+   196,
+   186
+  ]
+ },
+ "plaster_cream_aged": {
+  "asset": "Plaster003",
+  "tile_m": 3.0,
+  "target_rgb": [
+   222,
+   208,
+   172
+  ]
+ },
+ "plaster_yellow_aged": {
+  "asset": "PaintedPlaster017",
+  "tile_m": 3.0,
+  "target_rgb": [
+   214,
+   194,
+   120
+  ]
+ },
+ "plaster_pink_aged": {
+  "asset": "Plaster003",
+  "tile_m": 3.0,
+  "target_rgb": [
+   210,
+   172,
+   156
+  ]
+ },
+ "plaster_dark_grey": {
+  "asset": "Concrete034",
+  "tile_m": 3.0,
+  "target_rgb": [
+   92,
+   92,
+   94
+  ]
+ },
+ "plaster_grey": {
+  "asset": "Concrete034",
+  "tile_m": 3.0,
+  "target_rgb": [
+   150,
+   150,
+   150
+  ]
+ },
+ "concrete": {
+  "asset": "Concrete034",
+  "tile_m": 3.0
+ },
+ "concrete_stained": {
+  "asset": "Concrete031",
+  "tile_m": 2.5
+ },
+ "plinth_brick": {
+  "asset": "Bricks076C",
+  "tile_m": 2.0
+ },
+ "brick_white_painted": {
+  "asset": "Bricks076C",
+  "tile_m": 2.0,
+  "target_rgb": [
+   214,
+   212,
+   206
+  ]
+ },
+ "stone_batukali": {
+  "asset": "Rock035",
+  "tile_m": 2.5
+ },
+ "wood_slats": {
+  "asset": "WoodSiding008",
+  "tile_m": 2.0
+ },
+ "zinc_corrugated": {
+  "asset": "CorrugatedSteel007B",
+  "tile_m": 2.0
+ },
+ "metal_box_grey": {
+  "asset": "Metal034",
+  "tile_m": 1.5,
+  "target_rgb": [
+   120,
+   122,
+   124
+  ]
+ },
+ "utility_rust_heavy": {
+  "asset": "Rust004",
+  "tile_m": 1.5
+ },
+ "roof_tile_red": {
+  "asset": "RoofingTiles013A",
+  "tile_m": 2.0,
+  "target_rgb": [
+   150,
+   72,
+   52
+  ]
+ },
+ "ground_dirt_grass": {
+  "asset": "Ground037",
+  "tile_m": 4.0
+ },
+ "floor_tiles_cream": {
+  "asset": "Tiles101",
+  "tile_m": 1.2
+ },
+ "roof_tile_sate": {
+  "asset": "RoofingTiles013A",
+  "tile_m": 1.6,
+  "target_rgb": [
+   88,
+   64,
+   50
+  ]
+ },
+ "sate_eave_wood": {
+  "asset": "WoodSiding008",
+  "tile_m": 1.2,
+  "target_rgb": [
+   58,
+   40,
+   30
+  ]
+ },
+ "sate_wall_white": {
+  "asset": "Plaster003",
+  "tile_m": 3.0,
+  "target_rgb": [
+   232,
+   230,
+   222
+  ]
+ },
+ "rri_stone_clad": {
+  "asset": "Bricks076C",
+  "tile_m": 2.4,
+  "target_rgb": [
+   196,
+   186,
+   168
+  ]
+ },
+ "granite_dark": {
+  "asset": "Marble016",
+  "tile_m": 1.2,
+  "target_rgb": [
+   52,
+   52,
+   54
+  ]
+ },
+ "plinth_black": {
+  "asset": "Rock030",
+  "tile_m": 1.5,
+  "target_rgb": [
+   46,
+   46,
+   46
+  ]
+ },
+ "gasibu_wall_stone": {
+  "asset": "Rock030",
+  "tile_m": 1.5,
+  "target_rgb": [
+   52,
+   52,
+   50
+  ]
+ },
+ "turf_green": {
+  "asset": "Grass004",
+  "tile_m": 3.0
+ },
+ "hedge_core": {
+  "asset": "Foliage001",
+  "tile_m": 1.5
+ },
+ "sate_window_wood": {
+  "asset": "Wood049",
+  "tile_m": 1.0,
+  "target_rgb": [
+   72,
+   46,
+   32
+  ]
+ },
+ "window_frame_dark_wood": {
+  "asset": "Wood049",
+  "tile_m": 1.0,
+  "target_rgb": [
+   84,
+   62,
+   46
+  ]
+ },
+ "cafe_wood_top": {
+  "asset": "Wood049",
+  "tile_m": 1.0,
+  "target_rgb": [
+   110,
+   78,
+   52
+  ]
+ },
+ "metal_dark": {
+  "asset": "Metal034",
+  "tile_m": 1.0,
+  "target_rgb": [
+   40,
+   40,
+   42
+  ]
+ },
+ "sidewalk_andesite": {
+  "asset": "PavingStones092",
+  "tile_m": 2.0,
+  "target_rgb": [
+   112,
+   112,
+   110
+  ]
+ },
+ "terrain": {
+  "asset": "Ground037",
+  "tile_m": 4.0
+ },
+ "concrete_pole": {
+  "asset": "Concrete031",
+  "tile_m": 2.0,
+  "target_rgb": [
+   150,
+   148,
+   142
+  ]
+ },
+ "sate_candi_grey": {
+  "asset": "Concrete031",
+  "tile_m": 2.0,
+  "target_rgb": [
+   118,
+   116,
+   108
+  ]
+ },
+ "geologi_roof_shingle": {
+  "asset": "RoofingTiles013A",
+  "tile_m": 1.6,
+  "target_rgb": [
+   92,
+   86,
+   80
+  ]
+ },
+ "stone_beige_clad": {
+  "asset": "Tiles074",
+  "tile_m": 1.5,
+  "target_rgb": [
+   200,
+   190,
+   170
+  ]
+ },
+ "plaster_terracotta": {
+  "asset": "Plaster003",
+  "tile_m": 3.0,
+  "target_rgb": [
+   200,
+   130,
+   110
+  ]
+ },
+ "plaster_green_light": {
+  "asset": "Plaster003",
+  "tile_m": 3.0,
+  "target_rgb": [
+   176,
+   214,
+   190
+  ]
+ },
+ "rri_blue": {
+  "asset": "Plaster001",
+  "tile_m": 2.0,
+  "target_rgb": [
+   44,
+   86,
+   176
+  ]
+ },
+ "asphalt_patch": {
+  "asset": "Asphalt026C",
+  "tile_m": 2.0,
+  "target_rgb": [
+   46,
+   46,
+   48
+  ]
+ }
+}

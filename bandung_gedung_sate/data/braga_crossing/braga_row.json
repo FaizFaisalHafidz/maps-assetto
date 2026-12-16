@@ -1,0 +1,6031 @@
+{
+ "_readme": [
+  "Modelled Jl. Braga buildings (2026-10-06, user: 'se detail mungkin kayak Tamblong, bukan tempelan, lusuh, atap bolong').",
+  "scripts/braga_row_buildings.py draws them; build_braga_crossing.py section 'BRAGA ROW'. Facade frame: A = facade start (x, y),",
+  "N = outward normal (toward Braga), u runs along U = (N.y, -N.x), length L. Sizes read off the user's Street View screenshots 2024",
+  "(sv2024_yellow_derelict_*, sv2024_ccb_front2, sv2024_venetian_front, sv2024_braga98_wide, sv2024_momoyo_front2,",
+  "sv2024_circlek_front2, sv2024_heritage_shooters, sv2024_indische_cafe): ESTIMATED.",
+  "replaces_osm: these OSM footprints are no longer built as generic facade boxes."
+ ],
+ "buildings": [
+  {
+   "name": "YELLOW_DERELICT",
+   "style": "yellow_derelict",
+   "A": [
+    6.6,
+    601.5
+   ],
+   "N": [
+    -1,
+    0
+   ],
+   "length": 27.5,
+   "height": 12.2,
+   "depth": 18.0,
+   "bays": 8,
+   "tall_red_bays": [
+    2,
+    6
+   ],
+   "ac_bays": [
+    1,
+    4
+   ],
+   "eave_depth": 1.6,
+   "lit_pct": 12,
+   "replaces_osm": [
+    "513325730"
+   ],
+   "uplights": true
+  },
+  {
+   "name": "CCB",
+   "style": "ccb",
+   "A": [
+    6.2,
+    593.0
+   ],
+   "N": [
+    -1,
+    0
+   ],
+   "length": 8.5,
+   "height": 11.4,
+   "depth": 18.0,
+   "lit_pct": 30,
+   "replaces_osm": [
+    "519673110"
+   ],
+   "uplights": true
+  },
+  {
+   "name": "VENETIAN",
+   "style": "venetian",
+   "A": [
+    6.9,
+    576.5
+   ],
+   "N": [
+    -1,
+    0
+   ],
+   "length": 16.5,
+   "height": 29.0,
+   "depth": 20.0,
+   "grid_cols": 6,
+   "grid_rows": 7,
+   "lit_pct": 35,
+   "replaces_osm": [
+    "194735559"
+   ],
+   "uplights": true
+  },
+  {
+   "name": "MOMOYO",
+   "style": "momoyo",
+   "A": [
+    6.8,
+    570.4
+   ],
+   "N": [
+    -1,
+    0
+   ],
+   "length": 6.1,
+   "height": 10.2,
+   "depth": 17.0,
+   "lit_pct": 30,
+   "replaces_osm": [],
+   "uplights": true
+  },
+  {
+   "name": "CIRCLEK",
+   "style": "circlek",
+   "A": [
+    5.9,
+    542.2
+   ],
+   "N": [
+    -1,
+    0
+   ],
+   "length": 28.2,
+   "height": 8.9,
+   "depth": 20.0,
+   "lit_pct": 30,
+   "replaces_osm": [
+    "1081794783"
+   ],
+   "glass_u": [
+    6.6,
+    25.6
+   ],
+   "tables_u": [
+    8.2,
+    11.0,
+    14.6,
+    18.2,
+    21.8
+   ],
+   "machine_u": 24.6,
+   "poster_u": 19.6,
+   "mural_u": [
+    3.2,
+    6.4
+   ],
+   "piers_u": [
+    3.0,
+    6.5,
+    25.7
+   ],
+   "band_joints_u": [
+    9.5,
+    13.0,
+    19.0,
+    22.5
+   ],
+   "logo_u": 16.0,
+   "upper_windows": 6,
+   "upper_u": [
+    2.2,
+    27.2
+   ],
+   "source": "sv2024_circlek_front3.webp (round 2)",
+   "lights_udz": [
+    [
+     9,
+     -5,
+     3.0
+    ],
+    [
+     14,
+     -5,
+     3.0
+    ],
+    [
+     19,
+     -5,
+     3.0
+    ],
+    [
+     24,
+     -5,
+     3.0
+    ],
+    [
+     8,
+     -1,
+     3.1
+    ],
+    [
+     16,
+     -1,
+     3.1
+    ],
+    [
+     24,
+     -1,
+     3.1
+    ]
+   ],
+   "light_cfg": {
+    "color": "1, 0.97, 0.92, 2.2",
+    "range": 8,
+    "fade_at": 200
+   },
+   "weathering": false,
+   "weathering_note": "2026-10-06: footprint grime floated in front of the recessed terrace / glass",
+   "uplights": true
+  },
+  {
+   "name": "HERITAGE",
+   "style": "heritage",
+   "A": [
+    -11.0,
+    587.0
+   ],
+   "N": [
+    1,
+    0
+   ],
+   "length": 37.0,
+   "height": 9.6,
+   "depth": 22.0,
+   "arcade_depth": 3.5,
+   "pillars": [
+    0.4,
+    5.6,
+    10.8,
+    16.0,
+    21.2,
+    26.4,
+    31.6,
+    36.6
+   ],
+   "shops": [
+    [
+     0.9,
+     5.1
+    ],
+    [
+     6.1,
+     10.3
+    ],
+    [
+     11.3,
+     15.5
+    ],
+    [
+     16.5,
+     20.7
+    ],
+    [
+     21.7,
+     25.9
+    ],
+    [
+     26.9,
+     31.1
+    ],
+    [
+     32.1,
+     36.1
+    ]
+   ],
+   "shop_kinds": [
+    "glass",
+    "shutter",
+    "glass",
+    "door",
+    "shutter",
+    "glass",
+    "shutter"
+   ],
+   "upper_windows": [
+    [
+     1.2,
+     4.8
+    ],
+    [
+     6.3999999999999995,
+     10.0
+    ],
+    [
+     11.600000000000001,
+     15.2
+    ],
+    [
+     16.8,
+     20.4
+    ],
+    [
+     22.0,
+     25.599999999999998
+    ],
+    [
+     27.2,
+     30.8
+    ],
+    [
+     32.4,
+     35.800000000000004
+    ]
+   ],
+   "fins": [
+    0.4,
+    5.6,
+    10.8,
+    16.0,
+    21.2,
+    26.4,
+    31.6,
+    36.6
+   ],
+   "heritage_sign_u": 23.0,
+   "lit_pct": 30,
+   "replaces_osm": [
+    "519673103",
+    "519673105",
+    "519673106",
+    "519673107"
+   ],
+   "uplights": true
+  },
+  {
+   "name": "INDISCHE",
+   "style": "indische",
+   "back": [
+    [
+     -15.0,
+     491.5
+    ]
+   ],
+   "height": 7.7,
+   "roof_rise": 2.4,
+   "lit_pct": 35,
+   "replaces_osm": [
+    "1145013048"
+   ],
+   "path_start": [
+    -15.0,
+    511.7
+   ],
+   "arc": {
+    "center": [
+     -6.3,
+     504.7
+    ],
+    "r": 7.0
+   },
+   "path_end": [
+    0.7,
+    491.5
+   ],
+   "bays": [
+    [
+     0,
+     3,
+     "glass"
+    ],
+    [
+     3,
+     6,
+     "shutter"
+    ],
+    [
+     6,
+     9,
+     "warung"
+    ],
+    [
+     9,
+     12,
+     "glass"
+    ],
+    [
+     12,
+     15,
+     "glass"
+    ],
+    [
+     15,
+     18,
+     "shutter"
+    ],
+    [
+     18,
+     21,
+     "glass"
+    ],
+    [
+     21,
+     24,
+     "warung"
+    ],
+    [
+     24,
+     27,
+     "glass"
+    ],
+    [
+     27,
+     32.7,
+     "shutter"
+    ]
+   ],
+   "letters": {
+    "text": "INDISCHE CAFE",
+    "size": 0.78,
+    "spacing": 1.45,
+    "depth": 0.12,
+    "z": 6.75,
+    "s_center": 12.0,
+    "font": "C:/Windows/Fonts/georgia.ttf"
+   },
+   "mld": {
+    "s": 10.0,
+    "out": 0.45,
+    "z": 3.6,
+    "w": 5.2,
+    "h": 2.9,
+    "warning": "crossing_paint_black",
+    "screen": "braga_mld_amild"
+   },
+   "signs": [
+    {
+     "s": 4.5,
+     "out": 0.12,
+     "z": 2.6,
+     "w": 4.0,
+     "h": 0.5,
+     "material": "braga_miejowo_banner"
+    },
+    {
+     "s": 7.6,
+     "out": 0.5,
+     "z": 4.6,
+     "w": 0.9,
+     "h": 0.6,
+     "material": "braga_indische_bookstore",
+     "blade": true
+    }
+   ],
+   "source": "sv2024_indische_wide.webp + sv2026_indische_front.webp (round 2); 2026-10-06 user: building was too wide - Indische = the round corner only; 2026-10-06 user photo sv2024_junction_south_view: MLD flush on the north front under the letters",
+   "uplights": true
+  },
+  {
+   "name": "GREEN_SHOP",
+   "style": "green_shop",
+   "A": [
+    -22.0,
+    511.7
+   ],
+   "N": [
+    0,
+    1
+   ],
+   "length": 6.8,
+   "height": 7.4,
+   "depth": 11.0,
+   "lit_pct": 30,
+   "replaces_osm": [],
+   "source": "sv2024_junction_south_view: green shophouse WEST of Indische on the north frontage (user)",
+   "uplights": true
+  },
+  {
+   "name": "INDISCHE_WEST",
+   "style": "brick_bar",
+   "A": [
+    -27.2,
+    511.7
+   ],
+   "N": [
+    0,
+    1
+   ],
+   "length": 5.0,
+   "height": 7.0,
+   "depth": 11.0,
+   "lit_pct": 20,
+   "replaces_osm": [],
+   "source": "sv2024_junction_south_view / sv2024_indische_wide: brick building 'i am beer' west of the green shophouse",
+   "uplights": true
+  },
+  {
+   "name": "BS_E_RED46",
+   "style": "shoprow",
+   "A": [
+    52.84,
+    352.36
+   ],
+   "N": [
+    -0.9674,
+    -0.2531
+   ],
+   "length": 8.73,
+   "depth": 18.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "519672878"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 8.6,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "pil_slot": "barrier_paint_red",
+   "pilasters": [
+    0.2,
+    2.9,
+    5.8,
+    8.5
+   ],
+   "full_pilasters": true,
+   "units": [
+    {
+     "w": 1,
+     "kind": "doors",
+     "leaves": 2
+    },
+    {
+     "w": 1,
+     "kind": "doors",
+     "leaves": 2
+    },
+    {
+     "w": 1,
+     "kind": "doors",
+     "leaves": 2
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 4,
+    "frame": "window_frame_white",
+    "cols": 2,
+    "rows": 2,
+    "glass": "window_glass"
+   },
+   "cornice_slot": "plaster_white_aged",
+   "uplights": true
+  },
+  {
+   "name": "BS_E_YELLOW",
+   "style": "shoprow",
+   "A": [
+    50.63,
+    360.81
+   ],
+   "N": [
+    -0.9605,
+    -0.2784
+   ],
+   "length": 8.61,
+   "depth": 18.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "519672871"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 9.2,
+   "floors": 2,
+   "wall": "plaster_yellow_aged",
+   "ground_wall": "plaster_yellow_aged",
+   "pil_slot": "paint_yellow",
+   "pilasters": [
+    0.2,
+    4.3,
+    8.4
+   ],
+   "full_pilasters": true,
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "paint_yellow"
+    },
+    {
+     "w": 1,
+     "kind": "open",
+     "interior": "cafe_wall_beige"
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 3,
+    "frame": "window_frame_white",
+    "cols": 2,
+    "transom": 0.5,
+    "balconette": true
+   },
+   "cornice_slot": "paint_yellow",
+   "balustrade": true,
+   "uplights": true
+  },
+  {
+   "name": "BS_E_INDOMARET",
+   "style": "shoprow",
+   "A": [
+    48.23,
+    369.08
+   ],
+   "N": [
+    -0.965,
+    -0.2623
+   ],
+   "length": 9.0,
+   "depth": 16.5,
+   "lit_pct": 60,
+   "replaces_osm": [
+    "519672870"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 7.6,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "mart",
+     "brand": "indomaret",
+     "door": "right",
+     "frame": "metal_box_grey",
+     "back": 12.0,
+     "lintel": 0.4,
+     "awning": {
+      "kind": "slab",
+      "depth": 1.4,
+      "slot": "sign_blue"
+     }
+    }
+   ],
+   "upper": {
+    "kind": "none"
+   },
+   "stripes": [
+    [
+     "sign_red",
+     5.1,
+     5.6
+    ],
+    [
+     "sign_blue",
+     5.6,
+     6.1
+    ],
+    [
+     "sign_board_yellow",
+     6.1,
+     6.5
+    ]
+   ],
+   "signs": [
+    {
+     "u": 4.5,
+     "z": 4.35,
+     "w": 2.6,
+     "h": 0.91,
+     "mat": "logo_indomaret",
+     "box": "plaster_white_aged",
+     "out": 0.25
+    }
+   ],
+   "uplights": true
+  },
+  {
+   "name": "BS_E_BRAGA_BAR",
+   "style": "shoprow",
+   "A": [
+    45.87,
+    377.76
+   ],
+   "N": [
+    -0.965,
+    -0.2623
+   ],
+   "length": 13.5,
+   "depth": 16.5,
+   "lit_pct": 50,
+   "replaces_osm": [
+    "519672870"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 8.4,
+   "floors": 2,
+   "wall": "plaster_dark_grey",
+   "ground_wall": "plaster_dark_grey",
+   "units": [
+    {
+     "w": 1,
+     "kind": "open",
+     "interior": "cafe_interior_dark",
+     "counter": "cafe_wood_top",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "cafe_steel_black",
+     "interior": "cafe_interior_dark",
+     "shelves": false,
+     "sign": {
+      "mat": "sign_green",
+      "w": 3.2,
+      "h": 0.45,
+      "z": 3.2,
+      "box": "sign_green",
+      "out": 0.15
+     }
+    }
+   ],
+   "upper": {
+    "kind": "none"
+   },
+   "stripes": [
+    [
+     "zinc_corrugated",
+     3.7,
+     7.5
+    ]
+   ],
+   "signs": [
+    {
+     "u": 6.7,
+     "z": 7.0,
+     "w": 3.6,
+     "h": 0.6,
+     "mat": "bs_braga_bar",
+     "box": "crossing_paint_black",
+     "out": 0.3
+    }
+   ],
+   "pilasters": [
+    0.2,
+    13.3
+   ],
+   "pil_slot": "plaster_white_aged",
+   "full_pilasters": true,
+   "uplights": true
+  },
+  {
+   "name": "BS_E_BRAGA_PERMAI",
+   "style": "braga_permai",
+   "A": [
+    46.97,
+    392.02
+   ],
+   "N": [
+    -0.9637,
+    -0.267
+   ],
+   "length": 15.69,
+   "depth": 18.0,
+   "lit_pct": 60,
+   "replaces_osm": [
+    "519672860"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 8.8,
+   "terrace": 4.3,
+   "umbrellas_u": [
+    2.0,
+    5.2,
+    10.6
+   ],
+   "uplights": true
+  },
+  {
+   "name": "BS_E_FEEL_MATCHA",
+   "style": "shoprow",
+   "A": [
+    38.41,
+    406.01
+   ],
+   "N": [
+    -0.9667,
+    -0.2558
+   ],
+   "length": 18.32,
+   "depth": 15.3,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "519672859"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 8.6,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 5.5,
+     "kind": "shutter",
+     "slot": "shutter_braga_cream",
+     "rust": 0.4
+    },
+    {
+     "w": 7.0,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey"
+    },
+    {
+     "w": 5.8,
+     "kind": "open",
+     "interior": "cafe_wall_beige",
+     "sign": {
+      "mat": "bs_feel_matcha",
+      "w": 4.6,
+      "h": 0.55,
+      "z": 3.15,
+      "box": "sign_green",
+      "out": 0.2
+     },
+     "awning": {
+      "kind": "slab",
+      "depth": 1.2,
+      "slot": "sign_green"
+     }
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 6,
+    "frame": "window_frame_white",
+    "cols": 1,
+    "rows": 3,
+    "glass": "glass_curtain_blue",
+    "gap": 0.45
+   },
+   "cornice_slot": "plaster_lightblue_aged",
+   "pilasters": [
+    5.5,
+    12.5
+   ],
+   "uplights": true
+  },
+  {
+   "name": "BS_E_NO66",
+   "style": "shoprow",
+   "A": [
+    33.73,
+    423.72
+   ],
+   "N": [
+    -0.9737,
+    -0.2277
+   ],
+   "length": 6.55,
+   "depth": 18.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "1409926105"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 8.0,
+   "floors": 2,
+   "wall": "plaster_cream_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_cream",
+     "rust": 0.6,
+     "tags": true
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 2,
+    "frame": "window_frame_dark_wood",
+    "cols": 2,
+    "transom": 0.45,
+    "broken": 0.3
+   },
+   "pipe": true,
+   "uplights": true
+  },
+  {
+   "name": "BS_E_BRAGA_ART",
+   "style": "shoprow",
+   "A": [
+    32.24,
+    430.1
+   ],
+   "N": [
+    -0.9768,
+    -0.2142
+   ],
+   "length": 10.47,
+   "depth": 18.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "1409926108"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 8.2,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "balustrade": true,
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "window_frame_dark_wood",
+     "shelves": false,
+     "interior": "cafe_wall_beige"
+    },
+    {
+     "w": 0.8,
+     "kind": "doors",
+     "leaves": 2,
+     "slot": "window_frame_dark_wood"
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "window_frame_dark_wood",
+     "shelves": false,
+     "interior": "cafe_wall_beige"
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 3,
+    "frame": "window_frame_dark_wood",
+    "cols": 2,
+    "rows": 2,
+    "gap": 0.6
+   },
+   "pilasters": [
+    0.2,
+    3.6,
+    6.9,
+    10.3
+   ],
+   "full_pilasters": true,
+   "signs": [
+    {
+     "u": 5.2,
+     "z": 7.0,
+     "w": 4.2,
+     "h": 0.5,
+     "mat": "bs_braga_art",
+     "out": 0.12
+    }
+   ],
+   "uplights": true
+  },
+  {
+   "name": "BS_E_BANDUNG_SUKI",
+   "style": "shoprow",
+   "A": [
+    29.25,
+    440.14
+   ],
+   "N": [
+    -0.972,
+    -0.2349
+   ],
+   "length": 10.4,
+   "depth": 18.0,
+   "lit_pct": 60,
+   "replaces_osm": [
+    "1409926110"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 9.4,
+   "floors": 2,
+   "wall": "plaster_cream_aged",
+   "ground_wall": "plaster_cream_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_wall",
+     "shelves": false,
+     "awning": {
+      "kind": "slab",
+      "depth": 1.8,
+      "slot": "plaster_cream_aged"
+     },
+     "sign": {
+      "mat": "bs_bandung_suki",
+      "w": 5.6,
+      "h": 0.85,
+      "z": 3.95,
+      "box": "plaster_cream_aged",
+      "out": 1.85
+     }
+    },
+    {
+     "w": 0.35,
+     "kind": "doors",
+     "leaves": 2,
+     "slot": "metal_dark"
+    }
+   ],
+   "upper": {
+    "kind": "glassblock",
+    "sill": 1.6,
+    "head": 0.6,
+    "u0": 1.5,
+    "u1": 2.5
+   },
+   "gf": 3.4,
+   "uplights": true
+  },
+  {
+   "name": "BS_E_NO72",
+   "style": "shoprow",
+   "A": [
+    26.81,
+    450.25
+   ],
+   "N": [
+    -0.9747,
+    -0.2235
+   ],
+   "length": 9.0,
+   "depth": 18.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "1409926111"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 8.2,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "pil_slot": "plinth_brick",
+   "pilasters": [
+    0.2,
+    3.1,
+    5.9,
+    8.8
+   ],
+   "full_pilasters": true,
+   "units": [
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey"
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey"
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "rust": 0.5
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 3,
+    "frame": "window_frame_white",
+    "cols": 3,
+    "rows": 1,
+    "sill": 1.6,
+    "head": 0.5
+   },
+   "pipe": true,
+   "uplights": true
+  },
+  {
+   "name": "BS_E_MBIRA",
+   "style": "shoprow",
+   "A": [
+    24.8,
+    459.02
+   ],
+   "N": [
+    -0.9663,
+    -0.2573
+   ],
+   "length": 8.72,
+   "depth": 18.0,
+   "lit_pct": 60,
+   "replaces_osm": [
+    "1409926112"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 8.4,
+   "floors": 2,
+   "wall": "concrete_stained",
+   "ground_wall": "concrete_stained",
+   "units": [
+    {
+     "w": 1,
+     "kind": "open",
+     "interior": "cafe_wall_beige",
+     "shelves": false
+    },
+    {
+     "w": 0.4,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "shelves": false,
+     "sign": {
+      "mat": "bs_photo_booth",
+      "w": 0.4,
+      "h": 2.2,
+      "z": 1.6,
+      "out": 0.05
+     }
+    }
+   ],
+   "upper": {
+    "kind": "ribbon",
+    "frame": "metal_dark",
+    "glass": "glass_curtain_blue",
+    "sill": 0.6,
+    "head": 0.3,
+    "u0": 0.3,
+    "u1": 0.3
+   },
+   "planters_top": true,
+   "signs": [
+    {
+     "u": 4.4,
+     "z": 5.6,
+     "w": 2.0,
+     "h": 0.5,
+     "mat": "bs_mbira",
+     "out": 0.1
+    }
+   ],
+   "uplights": true
+  },
+  {
+   "name": "BS_E_STAIR_CAFE",
+   "style": "shoprow",
+   "A": [
+    22.56,
+    467.44
+   ],
+   "N": [
+    -0.9703,
+    -0.242
+   ],
+   "length": 6.58,
+   "depth": 18.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "1409926114"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 9.0,
+   "floors": 2,
+   "wall": "concrete_stained",
+   "ground_wall": "concrete_stained",
+   "units": [
+    {
+     "w": 1,
+     "kind": "open",
+     "interior": "cafe_wood_top",
+     "shelves": false
+    }
+   ],
+   "upper": {
+    "kind": "ribbon",
+    "frame": "metal_dark",
+    "glass": "glass_curtain_blue",
+    "sill": 0.8,
+    "head": 0.4
+   },
+   "planters_top": true,
+   "uplights": true
+  },
+  {
+   "name": "BS_E_NARROW",
+   "style": "shoprow",
+   "A": [
+    20.96,
+    473.82
+   ],
+   "N": [
+    -0.957,
+    -0.2901
+   ],
+   "length": 3.85,
+   "depth": 18.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "1409926113"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 10.5,
+   "floors": 3,
+   "wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "awning": {
+      "kind": "fabric",
+      "slot": "cafe_fabric_black",
+      "depth": 1.2
+     }
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 1,
+    "frame": "window_frame_dark_wood",
+    "cols": 2,
+    "transom": 0.4
+   },
+   "awning_box": true,
+   "uplights": true
+  },
+  {
+   "name": "BS_E_BAYWIN",
+   "style": "shoprow",
+   "A": [
+    18.74,
+    482.3
+   ],
+   "N": [
+    -0.9536,
+    -0.3012
+   ],
+   "length": 7.41,
+   "depth": 14.3,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "1409926116"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 11.0,
+   "floors": 3,
+   "wall": "plaster_stained_white",
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "awning": {
+      "kind": "fabric",
+      "slot": "cafe_fabric_black",
+      "depth": 1.4
+     }
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey"
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 2,
+    "frame": "window_frame_dark_wood",
+    "cols": 3,
+    "transom": 0.45
+   },
+   "awning_box": true,
+   "ac": [
+    2.0
+   ],
+   "uplights": true
+  },
+  {
+   "name": "BS_E_CREAM3",
+   "style": "shoprow",
+   "A": [
+    16.51,
+    489.36
+   ],
+   "N": [
+    -0.9689,
+    -0.2475
+   ],
+   "length": 8.66,
+   "depth": 18.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "1409926115"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 10.6,
+   "floors": 3,
+   "wall": "plaster_cream_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_cream",
+     "rust": 0.5
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark"
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 3,
+    "frame": "window_frame_white",
+    "cols": 2,
+    "broken": 0.15
+   },
+   "pipe": true,
+   "uplights": true
+  },
+  {
+   "name": "BS_E_AWNINGS",
+   "style": "shoprow",
+   "A": [
+    14.37,
+    497.76
+   ],
+   "N": [
+    -0.9636,
+    -0.2672
+   ],
+   "length": 11.37,
+   "depth": 18.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "1409926117"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 9.4,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "awning": {
+      "kind": "fabric",
+      "slot": "cafe_fabric_black"
+     }
+    },
+    {
+     "w": 1,
+     "kind": "open",
+     "interior": "cafe_wall_beige",
+     "awning": {
+      "kind": "fabric",
+      "slot": "cafe_fabric_black"
+     }
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey"
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 4,
+    "frame": "window_frame_dark_wood",
+    "cols": 2,
+    "transom": 0.4
+   },
+   "ac": [
+    3.0,
+    8.0
+   ],
+   "uplights": true
+  },
+  {
+   "name": "BS_E_CORNER",
+   "style": "shoprow",
+   "A": [
+    10.66,
+    508.49
+   ],
+   "N": [
+    -0.9594,
+    -0.2821
+   ],
+   "length": 7.37,
+   "depth": 15.2,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "1409926120"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 8.6,
+   "floors": 2,
+   "wall": "plaster_stained_white",
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark"
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_red"
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 2,
+    "frame": "window_frame_white",
+    "cols": 2
+   },
+   "uplights": true
+  },
+  {
+   "name": "BS_W_AWAY_ROW",
+   "style": "shoprow",
+   "A": [
+    22.16,
+    422.43
+   ],
+   "N": [
+    0.9651,
+    0.262
+   ],
+   "length": 17.0,
+   "depth": 18.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "421572136"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 8.4,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 5.0,
+     "kind": "gate",
+     "sign": {
+      "mat": "sign_blue",
+      "w": 3.4,
+      "h": 0.9,
+      "z": 2.5,
+      "out": 0.08
+     }
+    },
+    {
+     "w": 6.0,
+     "kind": "open",
+     "interior": "cafe_interior_wall",
+     "fit": "products_shelf",
+     "frame": "paint_yellow",
+     "sign": {
+      "mat": "bs_away",
+      "w": 4.4,
+      "h": 0.5,
+      "z": 3.15,
+      "box": "paint_yellow",
+      "out": 0.15
+     },
+     "awning": {
+      "kind": "slab",
+      "depth": 1.6,
+      "slot": "plaster_dark_grey"
+     }
+    },
+    {
+     "w": 6.0,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_wall",
+     "shelves": false
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 5,
+    "frame": "window_frame_white",
+    "cols": 2,
+    "broken": 0.1
+   },
+   "pilasters": [
+    5.0,
+    11.0
+   ],
+   "ac": [
+    8.0
+   ],
+   "uplights": true
+  },
+  {
+   "name": "BS_W_LAKKER_ROW",
+   "style": "shoprow",
+   "A": [
+    26.61,
+    406.02
+   ],
+   "N": [
+    0.9651,
+    0.262
+   ],
+   "length": 20.0,
+   "depth": 18.0,
+   "lit_pct": 50,
+   "replaces_osm": [
+    "421572136"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 8.0,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 6.5,
+     "kind": "glass",
+     "frame": "plaster_dark_grey",
+     "interior": "cafe_interior_wall"
+    },
+    {
+     "w": 7.0,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_wall_beige",
+     "shelves": false
+    },
+    {
+     "w": 6.5,
+     "kind": "glass",
+     "frame": "sign_red",
+     "interior": "spbu_interior_wall",
+     "sign": {
+      "mat": "bs_lakker",
+      "w": 4.8,
+      "h": 0.5,
+      "z": 3.15,
+      "box": "plaster_white_aged",
+      "out": 0.15
+     }
+    }
+   ],
+   "upper": {
+    "kind": "ribbon",
+    "frame": "metal_dark",
+    "glass": "window_glass",
+    "sill": 1.0,
+    "head": 0.6
+   },
+   "pilasters": [
+    6.5,
+    13.5
+   ],
+   "pil_slot": "plinth_black",
+   "full_pilasters": true,
+   "uplights": true
+  },
+  {
+   "name": "BS_W_WELKOM_ROW",
+   "style": "shoprow",
+   "A": [
+    31.85,
+    386.72
+   ],
+   "N": [
+    0.9651,
+    0.262
+   ],
+   "length": 17.71,
+   "depth": 18.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "421572136"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 8.6,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 6.5,
+     "kind": "open",
+     "interior": "cafe_interior_dark",
+     "shelves": false,
+     "sign": {
+      "mat": "bs_welkom_bij",
+      "w": 3.4,
+      "h": 0.4,
+      "z": 3.3,
+      "box": "plaster_white_aged",
+      "out": 0.1
+     }
+    },
+    {
+     "w": 5.0,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "tags": true,
+     "rust": 0.4
+    },
+    {
+     "w": 6.2,
+     "kind": "shutter",
+     "slot": "shutter_braga_cream",
+     "rust": 0.5
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 5,
+    "frame": "window_frame_dark_wood",
+    "cols": 3,
+    "rows": 1,
+    "sill": 1.1
+   },
+   "pilasters": [
+    6.5,
+    11.5
+   ],
+   "pil_slot": "crossing_paint_black",
+   "full_pilasters": true,
+   "eave": 1.0,
+   "uplights": true
+  },
+  {
+   "name": "BS_W_BCW_SOUTH",
+   "style": "shoprow",
+   "A": [
+    18.58,
+    434.93
+   ],
+   "N": [
+    0.9613,
+    0.2754
+   ],
+   "length": 13.0,
+   "depth": 18.0,
+   "lit_pct": 40,
+   "replaces_osm": [
+    "168567654"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 11.8,
+   "floors": 3,
+   "wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_wall"
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 4,
+    "frame": "metal_dark",
+    "cols": 1,
+    "rows": 2,
+    "glass": "glass_curtain_blue"
+   },
+   "uplights": true
+  },
+  {
+   "name": "BS_W_BCW_FRONT",
+   "style": "shoprow",
+   "A": [
+    3.9,
+    484.78
+   ],
+   "N": [
+    0.9608,
+    0.2771
+   ],
+   "length": 30.28,
+   "depth": 17.0,
+   "lit_pct": 40,
+   "replaces_osm": [
+    "413427325"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 12.4,
+   "floors": 3,
+   "wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 7.0,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "awning": {
+      "kind": "fabric",
+      "slot": "awning_maroon"
+     }
+    },
+    {
+     "w": 5.5,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_wall_beige",
+     "shelves": false,
+     "sign": {
+      "mat": "bs_konro_daeng",
+      "w": 4.0,
+      "h": 0.7,
+      "z": 2.7,
+      "out": 0.05
+     },
+     "awning": {
+      "kind": "fabric",
+      "slot": "awning_maroon",
+      "depth": 2.2
+     }
+    },
+    {
+     "w": 5.5,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_wall_beige",
+     "shelves": false,
+     "sign": {
+      "mat": "bs_mie_kocok",
+      "w": 4.0,
+      "h": 0.7,
+      "z": 2.7,
+      "out": 0.05
+     },
+     "awning": {
+      "kind": "fabric",
+      "slot": "awning_maroon",
+      "depth": 2.2
+     }
+    },
+    {
+     "w": 2.0,
+     "kind": "doors",
+     "leaves": 1,
+     "slot": "metal_box_grey"
+    },
+    {
+     "w": 6.0,
+     "kind": "open",
+     "interior": "cafe_interior_dark",
+     "shelves": false,
+     "sign": {
+      "mat": "bs_triangle",
+      "w": 4.6,
+      "h": 0.9,
+      "z": 3.4,
+      "box": "plaster_terracotta",
+      "out": 0.2
+     }
+    },
+    {
+     "w": 4.3,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "fit": "products_shelf",
+     "sign": {
+      "mat": "bs_braga_kafe",
+      "w": 3.4,
+      "h": 0.6,
+      "z": 3.3,
+      "box": "barrier_paint_red",
+      "out": 0.2
+     }
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 9,
+    "frame": "window_frame_dark_wood",
+    "cols": 1,
+    "rows": 1,
+    "sill": 1.2,
+    "head": 1.0,
+    "gap": 0.6
+   },
+   "gf": 3.8,
+   "uplights": true
+  },
+  {
+   "name": "BS_W_BCW_ENTRANCE",
+   "style": "citywalk_gate",
+   "A": [
+    12.29,
+    455.69
+   ],
+   "N": [
+    0.9608,
+    0.2771
+   ],
+   "length": 21.6,
+   "depth": 30.0,
+   "lit_pct": 40,
+   "replaces_osm": [],
+   "group": "BRAGA_SOUTH",
+   "source": "user photo 63 (Braga Citywalk entrance, SV 2019-2025); OSM node 4365960649",
+   "height": 34.0,
+   "walk_u": 9.5,
+   "walk_w": 7.0,
+   "tower_h": 34.0,
+   "weathering": false,
+   "uplights": true
+  },
+  {
+   "name": "BS_W_FOOD1",
+   "style": "shoprow",
+   "A": [
+    -0.5,
+    492.77
+   ],
+   "N": [
+    0.9609,
+    0.2768
+   ],
+   "length": 8.59,
+   "depth": 18.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "1411162464"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 9.0,
+   "floors": 2,
+   "wall": "plaster_stained_white",
+   "units": [
+    {
+     "w": 1,
+     "kind": "open",
+     "interior": "cafe_wall_beige",
+     "shelves": false,
+     "awning": {
+      "kind": "fabric",
+      "slot": "awning_maroon"
+     }
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 3,
+    "frame": "window_frame_white",
+    "cols": 2
+   },
+   "uplights": true
+  },
+  {
+   "name": "BS_W_FOOD2",
+   "style": "shoprow",
+   "A": [
+    -2.19,
+    505.54
+   ],
+   "N": [
+    0.9757,
+    0.2192
+   ],
+   "length": 12.81,
+   "depth": 18.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "1145013048"
+   ],
+   "group": "BRAGA_SOUTH",
+   "source": "Street View 2024 survey data/references/photos/braga_south (2026-10-06); sizes ESTIMATED",
+   "height": 9.6,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_wall"
+    },
+    {
+     "w": 1,
+     "kind": "open",
+     "interior": "cafe_wall_beige",
+     "shelves": false,
+     "awning": {
+      "kind": "metal",
+      "depth": 1.4
+     }
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 4,
+    "frame": "window_frame_dark_wood",
+    "cols": 2,
+    "transom": 0.4
+   },
+   "ac": [
+    4.0
+   ],
+   "uplights": true
+  },
+  {
+   "name": "BS2_E_DARKWOOD",
+   "style": "shoprow",
+   "A": [
+    81.75,
+    246.93
+   ],
+   "N": [
+    -0.996,
+    -0.089
+   ],
+   "length": 9.19,
+   "depth": 18.0,
+   "lit_pct": 60,
+   "replaces_osm": [
+    "519673023"
+   ],
+   "group": "BRAGA_SOUTH2",
+   "source": "Google Earth Street View May 2024 (data/references/photos/braga_south); sizes ESTIMATED",
+   "height": 8.6,
+   "floors": 2,
+   "wall": "plaster_dark_grey",
+   "ground_wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "window_frame_dark_wood",
+     "fit": "products_shelf"
+    },
+    {
+     "w": 0.6,
+     "kind": "doors",
+     "leaves": 2,
+     "slot": "window_frame_dark_wood"
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "window_frame_dark_wood",
+     "fit": "products_shelf"
+    }
+   ],
+   "upper": {
+    "kind": "none"
+   },
+   "stripes": [
+    [
+     "wood_slats",
+     4.2,
+     7.6
+    ]
+   ],
+   "signs": [
+    {
+     "u": 4.6,
+     "z": 3.95,
+     "w": 2.6,
+     "h": 0.6,
+     "mat": "bs_dropping_asia",
+     "out": 0.08
+    }
+   ],
+   "uplights": true
+  },
+  {
+   "name": "BS2_E_AYAM_GEPREK",
+   "A": [
+    77.71,
+    261.66
+   ],
+   "N": [
+    -0.9939,
+    -0.1104
+   ],
+   "length": 14.0,
+   "depth": 18.0,
+   "lit_pct": 70,
+   "replaces_osm": [
+    "519673021"
+   ],
+   "group": "BRAGA_SOUTH2",
+   "style": "ayam_corner",
+   "height": 11.5,
+   "weathering": false,
+   "source": "Street View May 2024 survey 2026-10-07 (braga_south/README.md round 4); sizes ESTIMATED",
+   "uplights": true
+  },
+  {
+   "name": "BS2_E_WHITE_A",
+   "A": [
+    74.19,
+    275.8
+   ],
+   "N": [
+    -0.9692,
+    -0.2464
+   ],
+   "length": 12.1,
+   "depth": 17.2,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "519672899"
+   ],
+   "group": "BRAGA_SOUTH2",
+   "style": "shoprow",
+   "height": 10.2,
+   "floors": 3,
+   "wall": "plaster_white_aged",
+   "weathering": true,
+   "units": [
+    {
+     "w": 1,
+     "kind": "open",
+     "interior": "cafe_interior_wall",
+     "shelves": true,
+     "awning": {
+      "kind": "fabric",
+      "slot": "awning_maroon",
+      "depth": 1.3
+     }
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 2,
+    "frame": "window_frame_white",
+    "cols": 2,
+    "rail": true
+   },
+   "ac": [
+    1.2,
+    3.8
+   ],
+   "signs": [
+    {
+     "u": 0.6,
+     "z": 5.6,
+     "w": 1.1,
+     "h": 1.1,
+     "mat": "limaraja_round",
+     "box": "plaster_white_aged",
+     "out": 0.6
+    }
+   ],
+   "source": "Street View May 2024 survey 2026-10-07 (braga_south/README.md round 4); sizes ESTIMATED",
+   "uplights": true
+  },
+  {
+   "name": "BS2_E_CANOPY_SHUTTERS",
+   "A": [
+    72.08,
+    287.86
+   ],
+   "N": [
+    -0.9595,
+    -0.2818
+   ],
+   "length": 7.02,
+   "depth": 18.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "519672889"
+   ],
+   "group": "BRAGA_SOUTH2",
+   "style": "shoprow",
+   "height": 8.6,
+   "floors": 2,
+   "wall": "plaster_stained_white",
+   "weathering": true,
+   "units": [
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_cream",
+     "rust": 0.2,
+     "awning": {
+      "kind": "slab",
+      "depth": 2.2,
+      "slot": "plaster_white_aged"
+     }
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_cream",
+     "rust": 0.2,
+     "awning": {
+      "kind": "slab",
+      "depth": 2.2,
+      "slot": "plaster_white_aged"
+     }
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 2,
+    "frame": "window_frame_white",
+    "cols": 2,
+    "broken": 0.1
+   },
+   "pipe": true,
+   "source": "Street View May 2024 survey 2026-10-07 (braga_south/README.md round 4); sizes ESTIMATED",
+   "uplights": true
+  },
+  {
+   "name": "BS2_E_GELATO_ROW",
+   "style": "shoprow",
+   "A": [
+    69.2,
+    295.73
+   ],
+   "N": [
+    -0.9616,
+    -0.2744
+   ],
+   "length": 23.2,
+   "depth": 18.0,
+   "lit_pct": 50,
+   "replaces_osm": [
+    "519672896"
+   ],
+   "group": "BRAGA_SOUTH2",
+   "source": "Google Earth Street View May 2024 (data/references/photos/braga_south); sizes ESTIMATED",
+   "height": 7.8,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 6.0,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "sign": {
+      "mat": "sign_red",
+      "w": 2.0,
+      "h": 0.5,
+      "z": 2.9,
+      "out": 0.05
+     }
+    },
+    {
+     "w": 7.0,
+     "kind": "glass",
+     "frame": "window_frame_dark_wood",
+     "interior": "cafe_wall_beige",
+     "shelves": false,
+     "sign": {
+      "mat": "bs_pasblock",
+      "w": 2.2,
+      "h": 0.5,
+      "z": 1.9,
+      "out": -0.25
+     },
+     "awning": {
+      "kind": "slab",
+      "depth": 0.6,
+      "slot": "shutter_brown"
+     }
+    },
+    {
+     "w": 3.0,
+     "kind": "none"
+    },
+    {
+     "w": 7.2,
+     "kind": "open",
+     "interior": "cafe_wood_top",
+     "shelves": false,
+     "sign": {
+      "mat": "bs_gelato",
+      "w": 2.0,
+      "h": 0.5,
+      "z": 3.3,
+      "box": "shutter_brown",
+      "out": 0.12
+     }
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 6,
+    "frame": "window_frame_white",
+    "cols": 2,
+    "sill": 1.2
+   },
+   "pilasters": [
+    0.2,
+    6.0,
+    13.0,
+    16.0,
+    23.0
+   ],
+   "full_pilasters": true,
+   "pil_slot": "plaster_white_aged",
+   "uplights": true
+  },
+  {
+   "name": "BS2_E_BOARDED",
+   "style": "shoprow",
+   "A": [
+    62.26,
+    321.59
+   ],
+   "N": [
+    -0.9571,
+    -0.2899
+   ],
+   "length": 8.54,
+   "depth": 18.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "519672885"
+   ],
+   "group": "BRAGA_SOUTH2",
+   "source": "Google Earth Street View May 2024 (data/references/photos/braga_south); sizes ESTIMATED",
+   "height": 8.2,
+   "floors": 2,
+   "wall": "plaster_stained_white",
+   "units": [
+    {
+     "w": 1,
+     "kind": "doors",
+     "leaves": 4,
+     "slot": "vendor_cart_wood"
+    }
+   ],
+   "upper": {
+    "kind": "ribbon",
+    "frame": "metal_dark",
+    "glass": "window_glass",
+    "sill": 1.0,
+    "head": 1.4,
+    "u0": 0.6,
+    "u1": 0.6
+   },
+   "ac": [
+    5.0
+   ],
+   "pipe": true,
+   "uplights": true
+  },
+  {
+   "name": "BS2_E_ICECREAM",
+   "style": "shoprow",
+   "A": [
+    58.4,
+    329.34
+   ],
+   "N": [
+    -0.9696,
+    -0.2446
+   ],
+   "length": 8.09,
+   "depth": 18.0,
+   "lit_pct": 60,
+   "replaces_osm": [
+    "519672886"
+   ],
+   "group": "BRAGA_SOUTH2",
+   "source": "Google Earth Street View May 2024 (data/references/photos/braga_south); sizes ESTIMATED",
+   "height": 8.0,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "open",
+     "interior": "cafe_interior_dark",
+     "shelves": false,
+     "awning": {
+      "kind": "slab",
+      "depth": 1.2,
+      "slot": "metal_dark"
+     }
+    }
+   ],
+   "upper": {
+    "kind": "none"
+   },
+   "pilasters": [
+    0.2
+   ],
+   "pil_slot": "plinth_brick",
+   "full_pilasters": true,
+   "uplights": true
+  },
+  {
+   "name": "BS2_E_NO46",
+   "style": "shoprow",
+   "A": [
+    56.1,
+    338.9
+   ],
+   "N": [
+    -0.9662,
+    -0.2579
+   ],
+   "length": 13.84,
+   "depth": 18.0,
+   "lit_pct": 50,
+   "replaces_osm": [
+    "519672881"
+   ],
+   "group": "BRAGA_SOUTH2",
+   "source": "Google Earth Street View May 2024 (data/references/photos/braga_south); sizes ESTIMATED",
+   "height": 8.4,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "plaster_white_aged",
+     "interior": "cafe_interior_wall"
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "plaster_white_aged",
+     "interior": "cafe_interior_wall"
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 3,
+    "frame": "metal_dark",
+    "cols": 1,
+    "sill": 1.4,
+    "head": 0.8
+   },
+   "uplights": true
+  },
+  {
+   "name": "BS2_W_KALIBRE",
+   "style": "shoprow",
+   "A": [
+    40.42,
+    351.41
+   ],
+   "N": [
+    0.9605,
+    0.2783
+   ],
+   "length": 7.86,
+   "depth": 17.0,
+   "lit_pct": 60,
+   "replaces_osm": [
+    "519672877"
+   ],
+   "group": "BRAGA_SOUTH2",
+   "source": "Google Earth Street View May 2024 (data/references/photos/braga_south); sizes ESTIMATED",
+   "height": 8.8,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_wall_beige",
+     "shelves": false,
+     "sign": {
+      "mat": "bs_libre",
+      "w": 2.6,
+      "h": 0.6,
+      "z": 3.15,
+      "box": "crossing_paint_black",
+      "out": 0.12
+     }
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 2,
+    "frame": "window_frame_white",
+    "cols": 2
+   },
+   "signs": [
+    {
+     "u": 1.0,
+     "z": 5.6,
+     "w": 1.6,
+     "h": 0.4,
+     "mat": "bs_kanigara",
+     "box": "crossing_paint_black",
+     "out": 0.6
+    }
+   ],
+   "uplights": true
+  },
+  {
+   "name": "BS2_W_NARROW",
+   "style": "shoprow",
+   "A": [
+    43.02,
+    343.28
+   ],
+   "N": [
+    0.967,
+    0.2547
+   ],
+   "length": 5.08,
+   "depth": 18.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "1477776012"
+   ],
+   "group": "BRAGA_SOUTH2",
+   "source": "Google Earth Street View May 2024 (data/references/photos/braga_south); sizes ESTIMATED",
+   "height": 8.0,
+   "floors": 2,
+   "wall": "plaster_cream_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_cream",
+     "rust": 0.5
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 1,
+    "cols": 2
+   },
+   "uplights": true
+  },
+  {
+   "name": "BS2_W_BAHAGIA_ROW",
+   "style": "shoprow",
+   "A": [
+    43.69,
+    337.79
+   ],
+   "N": [
+    0.9676,
+    0.2523
+   ],
+   "length": 17.52,
+   "depth": 18.0,
+   "lit_pct": 50,
+   "replaces_osm": [
+    "519672882"
+   ],
+   "group": "BRAGA_SOUTH2",
+   "source": "Google Earth Street View May 2024 (data/references/photos/braga_south); sizes ESTIMATED",
+   "height": 8.8,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 5.0,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "sign": {
+      "mat": "sign_blue",
+      "w": 2.6,
+      "h": 0.6,
+      "z": 3.15,
+      "box": "sign_blue",
+      "out": 0.15
+     }
+    },
+    {
+     "w": 7.5,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_wall_beige",
+     "shelves": false,
+     "sign": {
+      "mat": "bs_bahagia",
+      "w": 2.4,
+      "h": 0.6,
+      "z": 3.15,
+      "out": 0.05
+     }
+    },
+    {
+     "w": 5.0,
+     "kind": "glass",
+     "frame": "window_frame_dark_wood",
+     "interior": "cafe_wall_beige",
+     "shelves": false,
+     "sign": {
+      "mat": "bs_sinsin",
+      "w": 2.4,
+      "h": 0.6,
+      "z": 3.15,
+      "box": "plaster_terracotta",
+      "out": 0.12
+     }
+    }
+   ],
+   "plinth": "plinth_brick",
+   "upper": {
+    "kind": "ribbon",
+    "frame": "metal_dark",
+    "glass": "window_glass",
+    "sill": 1.1,
+    "head": 1.2
+   },
+   "uplights": true
+  },
+  {
+   "name": "BS2_W_MIXUE",
+   "style": "shoprow",
+   "A": [
+    51.15,
+    313.74
+   ],
+   "N": [
+    0.9794,
+    0.2018
+   ],
+   "length": 6.24,
+   "depth": 18.0,
+   "lit_pct": 40,
+   "replaces_osm": [
+    "519672876"
+   ],
+   "group": "BRAGA_SOUTH2",
+   "source": "Google Earth Street View May 2024 (data/references/photos/braga_south); sizes ESTIMATED",
+   "height": 8.6,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey"
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey"
+    }
+   ],
+   "upper": {
+    "kind": "none"
+   },
+   "signs": [
+    {
+     "u": 3.1,
+     "z": 4.6,
+     "w": 5.8,
+     "h": 1.4,
+     "mat": "bs_mixue",
+     "box": "barrier_paint_red",
+     "out": 0.2
+    }
+   ],
+   "uplights": true
+  },
+  {
+   "name": "BS2_W_BRAGA55",
+   "style": "shoprow",
+   "A": [
+    52.41,
+    307.63
+   ],
+   "N": [
+    0.9693,
+    0.2458
+   ],
+   "length": 8.99,
+   "depth": 18.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "517806356"
+   ],
+   "group": "BRAGA_SOUTH2",
+   "source": "Google Earth Street View May 2024 (data/references/photos/braga_south); sizes ESTIMATED",
+   "height": 8.4,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "tags": true
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey"
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 2,
+    "frame": "window_frame_dark_wood",
+    "cols": 2,
+    "broken": 0.2
+   },
+   "signs": [
+    {
+     "u": 4.5,
+     "z": 3.75,
+     "w": 2.2,
+     "h": 0.5,
+     "mat": "bs_braga55",
+     "box": "plaster_dark_grey",
+     "out": 0.5
+    }
+   ],
+   "uplights": true
+  },
+  {
+   "name": "BS2_W_GREY_CURVE",
+   "A": [
+    54.62,
+    298.91
+   ],
+   "N": [
+    0.9715,
+    0.2371
+   ],
+   "length": 12.86,
+   "depth": 18.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "517806354"
+   ],
+   "group": "BRAGA_SOUTH2",
+   "style": "concurrent",
+   "height": 9.4,
+   "weathering": false,
+   "source": "Street View May 2024 survey 2026-10-07 (braga_south/README.md round 4); sizes ESTIMATED",
+   "uplights": true
+  },
+  {
+   "name": "BS2_W_WHITE_SHUTTERS",
+   "A": [
+    57.67,
+    286.42
+   ],
+   "N": [
+    0.9492,
+    0.3147
+   ],
+   "length": 7.4,
+   "depth": 18.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "519672901"
+   ],
+   "group": "BRAGA_SOUTH2",
+   "style": "deco_tower",
+   "height": 11.5,
+   "weathering": false,
+   "source": "Street View May 2024 survey 2026-10-07 (braga_south/README.md round 4); sizes ESTIMATED",
+   "uplights": true
+  },
+  {
+   "name": "BS2_W_GREEN_GATE",
+   "A": [
+    60.0,
+    279.4
+   ],
+   "N": [
+    0.9492,
+    0.3147
+   ],
+   "length": 5.0,
+   "depth": 16.0,
+   "lit_pct": 20,
+   "replaces_osm": [],
+   "group": "BRAGA_SOUTH2",
+   "style": "fin_block",
+   "part": "green",
+   "height": 11.0,
+   "weathering": false,
+   "source": "Street View May 2024 survey 2026-10-07 (braga_south/README.md round 4); sizes ESTIMATED",
+   "uplights": true
+  },
+  {
+   "name": "BS2_W_SAMBAL",
+   "A": [
+    61.57,
+    274.65
+   ],
+   "N": [
+    0.9657,
+    0.2595
+   ],
+   "length": 5.45,
+   "depth": 18.0,
+   "lit_pct": 70,
+   "replaces_osm": [
+    "519672910"
+   ],
+   "group": "BRAGA_SOUTH2",
+   "style": "fin_block",
+   "part": "sambal",
+   "height": 11.0,
+   "weathering": false,
+   "source": "Street View May 2024 survey 2026-10-07 (braga_south/README.md round 4); sizes ESTIMATED",
+   "uplights": true
+  },
+  {
+   "name": "BS2_W_GOLDBRICKS",
+   "A": [
+    62.98,
+    269.39
+   ],
+   "N": [
+    0.9701,
+    0.2426
+   ],
+   "length": 11.25,
+   "depth": 18.0,
+   "lit_pct": 60,
+   "replaces_osm": [
+    "519672909"
+   ],
+   "group": "BRAGA_SOUTH2",
+   "style": "goldbricks",
+   "height": 9.4,
+   "weathering": false,
+   "popolaire_w": 3.0,
+   "source": "user photo data/references/photos/braga/user_goldbricks.webp (2026-10-07); sizes ESTIMATED",
+   "uplights": true
+  },
+  {
+   "name": "BS2_W_NEON_COLONIAL",
+   "A": [
+    65.71,
+    258.47
+   ],
+   "N": [
+    0.9562,
+    0.2929
+   ],
+   "length": 8.91,
+   "depth": 18.0,
+   "lit_pct": 60,
+   "replaces_osm": [
+    "519672911"
+   ],
+   "group": "BRAGA_SOUTH2",
+   "style": "neon_shop",
+   "height": 8.4,
+   "weathering": false,
+   "source": "user photo data/references/photos/braga/user_blue_neon_shop.png (2026-10-07); sizes ESTIMATED",
+   "uplights": true
+  },
+  {
+   "name": "BS2_W_BUTCHER",
+   "A": [
+    68.5,
+    248.74
+   ],
+   "N": [
+    0.9693,
+    0.2461
+   ],
+   "length": 8.49,
+   "depth": 18.0,
+   "lit_pct": 60,
+   "replaces_osm": [
+    "519672912"
+   ],
+   "group": "BRAGA_SOUTH2",
+   "style": "suis_butcher",
+   "height": 10.0,
+   "weathering": false,
+   "source": "user photo data/references/photos/braga/user_suis_butcher.webp (2026-10-07); sizes ESTIMATED",
+   "uplights": true
+  },
+  {
+   "name": "BS2_W_MARDIKA",
+   "A": [
+    70.59,
+    240.51
+   ],
+   "N": [
+    0.9693,
+    0.2461
+   ],
+   "length": 13.6,
+   "depth": 16.0,
+   "lit_pct": 25,
+   "replaces_osm": [],
+   "group": "BRAGA_SOUTH2",
+   "style": "mardika",
+   "height": 8.0,
+   "weathering": false,
+   "source": "user photo data/references/photos/braga/user_mardika.webp (2026-10-07); sizes ESTIMATED",
+   "uplights": true
+  },
+  {
+   "name": "BS3_E_COLONNADE_CORNER",
+   "style": "shoprow",
+   "A": [
+    107.83,
+    158.69
+   ],
+   "N": [
+    -0.9594,
+    -0.282
+   ],
+   "length": 13.0,
+   "depth": 14.1,
+   "lit_pct": 50,
+   "replaces_osm": [],
+   "group": "BRAGA_SOUTH3",
+   "source": "Google Earth Street View May 2024 (data/references/photos/braga_south); sizes ESTIMATED",
+   "height": 9.6,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "gf": 4.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_wall_beige",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "open",
+     "interior": "cafe_interior_wall",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "window_frame_dark_wood",
+     "interior": "cafe_wall_beige",
+     "shelves": false
+    }
+   ],
+   "pilasters": [
+    0.3,
+    6.9,
+    13.6,
+    20.1
+   ],
+   "full_pilasters": true,
+   "pil_slot": "plaster_white_aged",
+   "upper": {
+    "kind": "windows",
+    "n": 5,
+    "frame": "window_frame_dark_wood",
+    "cols": 2,
+    "rows": 2,
+    "balconette": true
+   },
+   "balustrade": true,
+   "cornice_slot": "plaster_white_aged",
+   "signs": [
+    {
+     "u": 17.0,
+     "z": 3.6,
+     "w": 2.0,
+     "h": 0.45,
+     "mat": "bs_braga55",
+     "out": 0.15
+    }
+   ],
+   "uplights": true
+  },
+  {
+   "name": "BS3_E_COLUMNS",
+   "style": "shoprow",
+   "A": [
+    104.16,
+    171.16
+   ],
+   "N": [
+    -0.9594,
+    -0.282
+   ],
+   "length": 7.41,
+   "depth": 14.1,
+   "lit_pct": 30,
+   "replaces_osm": [],
+   "group": "BRAGA_SOUTH3",
+   "source": "Google Earth Street View May 2024 (data/references/photos/braga_south); sizes ESTIMATED",
+   "height": 9.0,
+   "floors": 2,
+   "wall": "plaster_stained_white",
+   "gf": 3.8,
+   "units": [
+    {
+     "w": 1,
+     "kind": "gate"
+    },
+    {
+     "w": 1.4,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    }
+   ],
+   "pilasters": [
+    2.6,
+    5.2
+   ],
+   "full_pilasters": true,
+   "upper": {
+    "kind": "windows",
+    "n": 2,
+    "frame": "metal_dark",
+    "cols": 3,
+    "balconette": true
+   },
+   "plinth": "plinth_brick",
+   "uplights": true
+  },
+  {
+   "name": "BS3_E_SEWA_PAINTINGS",
+   "style": "shoprow",
+   "A": [
+    102.07,
+    178.27
+   ],
+   "N": [
+    -0.9578,
+    -0.2875
+   ],
+   "length": 14.61,
+   "depth": 16.0,
+   "lit_pct": 30,
+   "replaces_osm": [],
+   "group": "BRAGA_SOUTH3",
+   "source": "Google Earth Street View May 2024 (data/references/photos/braga_south); sizes ESTIMATED",
+   "height": 8.4,
+   "floors": 2,
+   "wall": "plaster_stained_white",
+   "units": [
+    {
+     "w": 1,
+     "kind": "gate",
+     "paintings": 2
+    },
+    {
+     "w": 1,
+     "kind": "gate",
+     "paintings": 2
+    },
+    {
+     "w": 0.8,
+     "kind": "open",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    }
+   ],
+   "upper": {
+    "kind": "none"
+   },
+   "signs": [
+    {
+     "u": 3.2,
+     "z": 5.6,
+     "w": 3.0,
+     "h": 0.6,
+     "mat": "sign_board_yellow",
+     "out": 0.05
+    },
+    {
+     "u": 10.0,
+     "z": 5.6,
+     "w": 3.0,
+     "h": 0.6,
+     "mat": "sign_board_yellow",
+     "out": 0.05
+    }
+   ],
+   "uplights": true
+  },
+  {
+   "name": "BS3_E_JUICE",
+   "style": "shoprow",
+   "A": [
+    97.87,
+    192.26
+   ],
+   "N": [
+    -0.9573,
+    -0.2891
+   ],
+   "length": 13.11,
+   "depth": 16.0,
+   "lit_pct": 60,
+   "replaces_osm": [],
+   "group": "BRAGA_SOUTH3",
+   "source": "Google Earth Street View May 2024 (data/references/photos/braga_south); sizes ESTIMATED",
+   "height": 8.6,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "open",
+     "interior": "cafe_wall_beige",
+     "shelves": false,
+     "awning": {
+      "kind": "slab",
+      "depth": 1.2,
+      "slot": "sign_green"
+     }
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_cream",
+     "paintings": 1
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 3,
+    "frame": "window_frame_white",
+    "cols": 2
+   },
+   "uplights": true
+  },
+  {
+   "name": "BS3_E_GLASSBLOCK_ROW",
+   "style": "shoprow",
+   "A": [
+    94.08,
+    204.81
+   ],
+   "N": [
+    -0.9619,
+    -0.2735
+   ],
+   "length": 39.15,
+   "depth": 16.0,
+   "lit_pct": 30,
+   "replaces_osm": [],
+   "group": "BRAGA_SOUTH3",
+   "source": "Google Earth Street View May 2024 (data/references/photos/braga_south); sizes ESTIMATED",
+   "height": 8.2,
+   "floors": 2,
+   "wall": "plaster_stained_white",
+   "units": [
+    {
+     "w": 1,
+     "kind": "doors",
+     "leaves": 2,
+     "slot": "plaster_white_aged",
+     "paintings": 2
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_brown",
+     "paintings": 2,
+     "tags": true
+    },
+    {
+     "w": 1,
+     "kind": "doors",
+     "leaves": 2,
+     "slot": "plaster_white_aged",
+     "paintings": 2
+    },
+    {
+     "w": 1,
+     "kind": "gate",
+     "paintings": 1
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "tags": true
+    }
+   ],
+   "upper": {
+    "kind": "glassblock",
+    "sill": 0.5,
+    "head": 0.4,
+    "u0": 0.4,
+    "u1": 0.4
+   },
+   "signs": [
+    {
+     "u": 19.5,
+     "z": 3.75,
+     "w": 39.0,
+     "h": 0.5,
+     "mat": "zinc_corrugated",
+     "box": "zinc_corrugated",
+     "out": 1.0
+    }
+   ],
+   "uplights": true
+  },
+  {
+   "name": "BS3_W_SNOW_MOUNTAIN",
+   "style": "tiramisusu",
+   "A": [
+    88.83,
+    179.21
+   ],
+   "N": [
+    0.9578,
+    0.2874
+   ],
+   "length": 13.96,
+   "depth": 16.0,
+   "lit_pct": 60,
+   "replaces_osm": [],
+   "group": "BRAGA_SOUTH3",
+   "source": "user photos user_tiramisusu_a/b (2026-10-07); sizes ESTIMATED",
+   "height": 12.0,
+   "floors": 2,
+   "wall": "plaster_lightblue_aged",
+   "ground_wall": "plaster_lightblue_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_wall_beige",
+     "shelves": false
+    },
+    {
+     "w": 1.4,
+     "kind": "open",
+     "interior": "spbu_interior_wall",
+     "fit": "products_shelf",
+     "awning": {
+      "kind": "slab",
+      "depth": 1.6,
+      "slot": "paint_yellow"
+     }
+    }
+   ],
+   "pilasters": [
+    0.3,
+    5.8,
+    13.6
+   ],
+   "full_pilasters": true,
+   "pil_slot": "plaster_lightblue_aged",
+   "upper": {
+    "kind": "none"
+   },
+   "weathering": false,
+   "uplights": true
+  },
+  {
+   "name": "BS3_W_CIRCLEK_ANTARA",
+   "A": [
+    92.84,
+    165.84
+   ],
+   "N": [
+    0.9656,
+    0.2599
+   ],
+   "length": 11.86,
+   "lit_pct": 60,
+   "replaces_osm": [],
+   "group": "BRAGA_SOUTH3",
+   "style": "antara",
+   "path_corner": {
+    "r": 4.0,
+    "side_m": 9.5
+   },
+   "height": 10.6,
+   "depth": 9.0,
+   "door_s": 11.0,
+   "korner_s": 1.0,
+   "antara_s": 11.0,
+   "posters": [
+    [
+     9.6,
+     "braga_ck_poster_red"
+    ],
+    [
+     12.5,
+     "braga_ck_poster_asik"
+    ]
+   ],
+   "letters": {
+    "text": "CIRCLE K",
+    "size": 1.0,
+    "spacing": 1.12,
+    "depth": 0.2,
+    "s_center": 11.0,
+    "z": 3.95,
+    "d": 0.12,
+    "font": "C:/Windows/Fonts/arialbd.ttf",
+    "material": "plaster_white_aged"
+   },
+   "weathering": false,
+   "source": "user photos user_circlek_antara_corner_a/b (2026-10-07); art-deco corner, sizes ESTIMATED",
+   "uplights": true
+  },
+  {
+   "name": "BS3_W_TEAL_SHOP",
+   "A": [
+    85.94,
+    188.53
+   ],
+   "N": [
+    0.955,
+    0.2966
+   ],
+   "length": 9.76,
+   "depth": 16.0,
+   "lit_pct": 30,
+   "replaces_osm": [],
+   "group": "BRAGA_SOUTH3",
+   "style": "jumuso",
+   "height": 11.0,
+   "weathering": false,
+   "source": "user photo data/references/photos/braga/user_jumuso.webp (2026-10-07); sizes ESTIMATED",
+   "uplights": true
+  },
+  {
+   "name": "BS3_W_NONGKOPI_DIMSUM",
+   "A": [
+    82.29,
+    200.71
+   ],
+   "N": [
+    0.958,
+    0.2869
+   ],
+   "length": 12.71,
+   "depth": 16.0,
+   "lit_pct": 60,
+   "replaces_osm": [],
+   "group": "BRAGA_SOUTH3",
+   "style": "nongkopi",
+   "height": 8.2,
+   "weathering": true,
+   "source": "user photo data/references/photos/braga/user_nongkopi_dimsum.webp (2026-10-07); sizes ESTIMATED",
+   "uplights": true
+  },
+  {
+   "name": "BS3_W_PAINTINGS_A",
+   "A": [
+    78.56,
+    212.16
+   ],
+   "N": [
+    0.9509,
+    0.3094
+   ],
+   "length": 12.04,
+   "depth": 16.0,
+   "lit_pct": 30,
+   "replaces_osm": [],
+   "group": "BRAGA_SOUTH3",
+   "style": "tahilalats",
+   "height": 9.6,
+   "weathering": false,
+   "source": "user photo data/references/photos/braga/user_tahilalats.webp (2026-10-07); sizes ESTIMATED",
+   "uplights": true
+  },
+  {
+   "name": "BS3_W_TERIMA_KOST",
+   "A": [
+    77.12,
+    218.27
+   ],
+   "N": [
+    0.9731,
+    0.2304
+   ],
+   "length": 6.28,
+   "depth": 16.0,
+   "lit_pct": 30,
+   "replaces_osm": [],
+   "group": "BRAGA_SOUTH3",
+   "style": "kost_row",
+   "height": 8.6,
+   "weathering": false,
+   "part": "paint",
+   "source": "user photo data/references/photos/braga/user_terima_kost.webp (2026-10-07); sizes ESTIMATED",
+   "uplights": true
+  },
+  {
+   "name": "BS3_W_PLAIN",
+   "A": [
+    75.44,
+    224.4
+   ],
+   "N": [
+    0.9644,
+    0.2644
+   ],
+   "length": 6.35,
+   "depth": 16.0,
+   "lit_pct": 30,
+   "replaces_osm": [],
+   "group": "BRAGA_SOUTH3",
+   "style": "kost_row",
+   "height": 8.6,
+   "weathering": false,
+   "part": "food",
+   "source": "user photo data/references/photos/braga/user_terima_kost.webp (2026-10-07); sizes ESTIMATED",
+   "uplights": true
+  },
+  {
+   "name": "SUNI_N_519673085",
+   "style": "shoprow",
+   "A": [
+    -108.99,
+    548.26
+   ],
+   "N": [
+    -0.6607,
+    -0.7507
+   ],
+   "length": 7.33,
+   "depth": 14.8,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "519673085"
+   ],
+   "group": "SUNI_N",
+   "source": "Street View May 2024 (Google Earth, user link) data/references/photos/suniaraja; sizes ESTIMATED",
+   "height": 8.4,
+   "floors": 2,
+   "wall": "plaster_cream_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_navy",
+     "tags": true
+    },
+    {
+     "w": 0.6,
+     "kind": "doors",
+     "leaves": 2,
+     "slot": "sign_blue"
+    }
+   ],
+   "upper": {
+    "kind": "none"
+   },
+   "arcade": 1.8,
+   "front_pad": 0.0,
+   "gf": 3.6,
+   "uplights": true
+  },
+  {
+   "name": "SUNI_N_1145013046",
+   "style": "shoprow",
+   "A": [
+    -102.5,
+    543.39
+   ],
+   "N": [
+    -0.6009,
+    -0.7993
+   ],
+   "length": 8.12,
+   "depth": 16.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "1145013046"
+   ],
+   "group": "SUNI_N",
+   "source": "Street View May 2024 (Google Earth, user link) data/references/photos/suniaraja; sizes ESTIMATED",
+   "height": 8.4,
+   "floors": 2,
+   "wall": "plaster_cream_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "tags": true
+    },
+    {
+     "w": 0.7,
+     "kind": "doors",
+     "leaves": 2,
+     "slot": "shutter_brown"
+    }
+   ],
+   "upper": {
+    "kind": "none"
+   },
+   "arcade": 1.8,
+   "front_pad": 0.5,
+   "gf": 3.6,
+   "uplights": true
+  },
+  {
+   "name": "SUNI_N_1411443698",
+   "style": "shoprow",
+   "A": [
+    -95.71,
+    539.23
+   ],
+   "N": [
+    -0.5219,
+    -0.853
+   ],
+   "length": 7.97,
+   "depth": 16.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "1411443698"
+   ],
+   "group": "SUNI_N",
+   "source": "Street View May 2024 (Google Earth, user link) data/references/photos/suniaraja; sizes ESTIMATED",
+   "height": 8.2,
+   "floors": 2,
+   "wall": "plaster_stained_white",
+   "units": [
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "tags": true
+    },
+    {
+     "w": 0.6,
+     "kind": "doors",
+     "leaves": 1,
+     "slot": "sign_green"
+    }
+   ],
+   "upper": {
+    "kind": "none"
+   },
+   "arcade": 1.8,
+   "front_pad": 0.4,
+   "gf": 3.6,
+   "uplights": true
+  },
+  {
+   "name": "SUNI_N_1411443699",
+   "style": "shoprow",
+   "A": [
+    -79.68,
+    531.74
+   ],
+   "N": [
+    -0.364,
+    -0.9314
+   ],
+   "length": 9.48,
+   "depth": 16.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "1411443699"
+   ],
+   "group": "SUNI_N",
+   "source": "Street View May 2024 (Google Earth, user link) data/references/photos/suniaraja; sizes ESTIMATED",
+   "height": 8.2,
+   "floors": 2,
+   "wall": "plaster_stained_white",
+   "units": [
+    {
+     "w": 1,
+     "kind": "open",
+     "interior": "cafe_wall_beige",
+     "shelves": false,
+     "sign": {
+      "mat": "sign_board_yellow",
+      "w": 1.8,
+      "h": 0.6,
+      "z": 1.6,
+      "out": 0.6
+     }
+    },
+    {
+     "w": 1.4,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "rust": 0.6
+    }
+   ],
+   "upper": {
+    "kind": "none"
+   },
+   "arcade": 1.8,
+   "front_pad": 0.0,
+   "gf": 3.6,
+   "uplights": true
+  },
+  {
+   "name": "SUNI_N_519673095",
+   "style": "shoprow",
+   "A": [
+    -75.53,
+    530.21
+   ],
+   "N": [
+    -0.3448,
+    -0.9387
+   ],
+   "length": 4.43,
+   "depth": 16.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "519673095"
+   ],
+   "group": "SUNI_N",
+   "source": "Street View May 2024 (Google Earth, user link) data/references/photos/suniaraja; sizes ESTIMATED",
+   "height": 8.6,
+   "floors": 2,
+   "wall": "plaster_pink_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "tags": true
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 1,
+    "cols": 2
+   },
+   "arcade": 1.8,
+   "front_pad": 0.0,
+   "gf": 3.6,
+   "uplights": true
+  },
+  {
+   "name": "SUNI_N_519673094",
+   "style": "shoprow",
+   "A": [
+    -50.41,
+    527.98
+   ],
+   "N": [
+    -0.0487,
+    -0.9988
+   ],
+   "length": 11.35,
+   "depth": 16.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "519673094"
+   ],
+   "group": "SUNI_N",
+   "source": "Street View May 2024 (Google Earth, user link) data/references/photos/suniaraja; sizes ESTIMATED",
+   "height": 8.6,
+   "floors": 2,
+   "wall": "plaster_pink_aged",
+   "ground_wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_wall",
+     "sign": {
+      "mat": "sign_red",
+      "w": 2.4,
+      "h": 0.5,
+      "z": 3.1,
+      "out": 0.05
+     }
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey"
+    }
+   ],
+   "upper": {
+    "kind": "ribbon",
+    "frame": "metal_dark",
+    "glass": "window_glass",
+    "sill": 1.1,
+    "head": 0.9
+   },
+   "arcade": 1.8,
+   "front_pad": 1.1,
+   "gf": 3.6,
+   "uplights": true
+  },
+  {
+   "name": "SUNI_N_519673098",
+   "style": "shoprow",
+   "A": [
+    -36.48,
+    528.58
+   ],
+   "N": [
+    -0.0017,
+    -1.0
+   ],
+   "length": 12.87,
+   "depth": 15.9,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "519673098"
+   ],
+   "group": "SUNI_N",
+   "source": "Street View May 2024 (Google Earth, user link) data/references/photos/suniaraja; sizes ESTIMATED",
+   "height": 8.8,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "open",
+     "interior": "cafe_interior_wall",
+     "shelves": true
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark"
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_cream"
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 4,
+    "frame": "metal_dark",
+    "cols": 2
+   },
+   "arcade": 1.8,
+   "front_pad": 2.1,
+   "gf": 3.6,
+   "uplights": true
+  },
+  {
+   "name": "SUNI_N_519673101",
+   "style": "shoprow",
+   "A": [
+    -23.48,
+    526.65
+   ],
+   "N": [
+    -0.0344,
+    -0.9994
+   ],
+   "length": 9.33,
+   "depth": 16.0,
+   "lit_pct": 25,
+   "replaces_osm": [
+    "519673101"
+   ],
+   "group": "SUNI_N",
+   "source": "Street View May 2024 (Google Earth, user link) data/references/photos/suniaraja; sizes ESTIMATED",
+   "height": 8.4,
+   "floors": 2,
+   "wall": "plaster_stained_white",
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_wall_beige",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey"
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 3,
+    "frame": "window_frame_white",
+    "cols": 2
+   },
+   "arcade": 1.8,
+   "front_pad": 1.2,
+   "gf": 3.6,
+   "uplights": true
+  },
+  {
+   "name": "AA_SBUX_CIRCLEK",
+   "style": "aa_corner",
+   "lit_pct": 60,
+   "height": 5.6,
+   "weathering": false,
+   "source": "Street View pano lmI9h4GA7x-8S78YOSx7ng (2024) yaw 0/60/-35 + night photos (Google images 2026-10-08); replaces the AA landmark circlek_braga_corner (OSM w185228018)",
+   "ring": [
+    [
+     105.63,
+     -4.78
+    ],
+    [
+     118.79,
+     -6.37
+    ],
+    [
+     119.22,
+     -2.92
+    ],
+    [
+     133.9,
+     -4.71
+    ],
+    [
+     130.72,
+     -30.45
+    ],
+    [
+     115.7,
+     -28.61
+    ],
+    [
+     114.72,
+     -36.49
+    ],
+    [
+     130.75,
+     -38.45
+    ],
+    [
+     129.26,
+     -50.51
+    ],
+    [
+     113.27,
+     -48.56
+    ],
+    [
+     103.23,
+     -47.33
+    ],
+    [
+     100.81,
+     -43.84
+    ]
+   ],
+   "fronts": [
+    {
+     "part": "AA",
+     "A": [
+      129.26,
+      -50.51
+     ],
+     "N": [
+      -0.1208,
+      -0.9927
+     ],
+     "L": 26.11,
+     "gz": 2.85,
+     "bays": [
+      [
+       "pier",
+       0.6
+      ],
+      [
+       "ck_glass",
+       3.0
+      ],
+      [
+       "pier",
+       0.5
+      ],
+      [
+       "ck_door",
+       2.6
+      ],
+      [
+       "pier",
+       0.5
+      ],
+      [
+       "ck_glass",
+       3.0
+      ],
+      [
+       "pier",
+       0.7
+      ],
+      [
+       "ck_glass",
+       2.8
+      ],
+      [
+       "pier",
+       0.8
+      ],
+      [
+       "sbux",
+       3.0
+      ],
+      [
+       "pier",
+       0.9
+      ],
+      [
+       "sbux",
+       3.0
+      ],
+      [
+       "pier",
+       0.9
+      ],
+      [
+       "sbux",
+       3.0
+      ],
+      [
+       "pier",
+       0.5
+      ]
+     ],
+     "interiors": [
+      [
+       "mart",
+       0.5,
+       13.6,
+       9.0
+      ],
+      [
+       "cafe",
+       14.6,
+       25.5,
+       8.0
+      ]
+     ],
+     "door": "right",
+     "signs": [
+      {
+       "u": 6.95,
+       "z": 3.15,
+       "w": 0.9,
+       "h": 0.62,
+       "mat": "logo_circlek",
+       "blade": true
+      },
+      {
+       "u": 18.2,
+       "z": 3.3,
+       "w": 0.55,
+       "h": 0.55,
+       "mat": "logo_starbucks"
+      },
+      {
+       "u": 22.1,
+       "z": 3.3,
+       "w": 0.55,
+       "h": 0.55,
+       "mat": "logo_starbucks"
+      }
+     ],
+     "props": [
+      [
+       "aframe",
+       14.1
+      ]
+     ],
+     "shell": {
+      "depth": 12.0,
+      "ends": [
+       0.0
+      ],
+      "rise": 3.0,
+      "chimneys": [
+       [
+        5.0,
+        -6.0
+       ],
+       [
+        19.0,
+        -6.0
+       ]
+      ]
+     }
+    },
+    {
+     "part": "CORNER",
+     "A": [
+      103.23,
+      -47.33
+     ],
+     "N": [
+      -0.8221,
+      -0.5693
+     ],
+     "L": 4.25,
+     "gz": 2.85,
+     "bays": [
+      [
+       "pier",
+       0.5
+      ],
+      [
+       "sbux_door",
+       3.2
+      ],
+      [
+       "pier",
+       0.55
+      ]
+     ],
+     "interiors": [
+      [
+       "cafe",
+       0.6,
+       3.7,
+       3.0
+      ]
+     ]
+    },
+    {
+     "part": "BRAGA1",
+     "A": [
+      100.81,
+      -43.84
+     ],
+     "N": [
+      -0.9925,
+      0.1224
+     ],
+     "L": 13.12,
+     "gz": 2.93,
+     "bays": [
+      [
+       "pier",
+       0.6
+      ],
+      [
+       "sbux",
+       3.0
+      ],
+      [
+       "pier",
+       0.9
+      ],
+      [
+       "sbux",
+       3.0
+      ],
+      [
+       "pier",
+       0.9
+      ],
+      [
+       "sbux",
+       3.0
+      ],
+      [
+       "pier",
+       0.6
+      ]
+     ],
+     "interiors": [
+      [
+       "cafe",
+       0.4,
+       12.7,
+       7.0
+      ]
+     ],
+     "signs": [
+      {
+       "u": 0.35,
+       "z": 3.0,
+       "w": 0.75,
+       "h": 0.75,
+       "mat": "logo_starbucks",
+       "blade": true,
+       "box": "metal_dark"
+      }
+     ],
+     "shell": {
+      "depth": 14.5,
+      "ends": [
+       13.12
+      ],
+      "rise": 2.6,
+      "chimneys": [
+       [
+        7.0,
+        -7.0
+       ]
+      ]
+     }
+    },
+    {
+     "part": "BRAGA2",
+     "A": [
+      102.416,
+      -30.818
+     ],
+     "N": [
+      -0.9925,
+      0.1224
+     ],
+     "L": 13.12,
+     "gz": 3.58,
+     "bays": [
+      [
+       "pier",
+       0.6
+      ],
+      [
+       "sbux",
+       3.0
+      ],
+      [
+       "pier",
+       0.9
+      ],
+      [
+       "sbux",
+       3.0
+      ],
+      [
+       "pier",
+       0.9
+      ],
+      [
+       "sbux",
+       3.0
+      ],
+      [
+       "pier",
+       0.6
+      ]
+     ],
+     "interiors": [
+      [
+       "cafe",
+       0.4,
+       12.7,
+       7.0
+      ]
+     ],
+     "shell": {
+      "depth": 14.5,
+      "ends": [
+       0.0,
+       13.12
+      ],
+      "rise": 2.6,
+      "chimneys": [
+       [
+        6.5,
+        -7.0
+       ]
+      ]
+     }
+    },
+    {
+     "part": "BRAGA3",
+     "A": [
+      104.022,
+      -17.797
+     ],
+     "N": [
+      -0.9925,
+      0.1224
+     ],
+     "L": 13.12,
+     "gz": 4.04,
+     "bays": [
+      [
+       "pier",
+       0.6
+      ],
+      [
+       "sbux",
+       3.0
+      ],
+      [
+       "pier",
+       0.9
+      ],
+      [
+       "sbux",
+       3.0
+      ],
+      [
+       "pier",
+       0.9
+      ],
+      [
+       "sbux",
+       3.0
+      ],
+      [
+       "pier",
+       0.6
+      ]
+     ],
+     "interiors": [
+      [
+       "cafe",
+       0.4,
+       12.7,
+       7.0
+      ]
+     ],
+     "signs": [
+      {
+       "u": 6.5,
+       "z": 3.3,
+       "w": 1.4,
+       "h": 0.5,
+       "mat": "logo_kimiafarma"
+      }
+     ],
+     "shell": {
+      "depth": 14.5,
+      "ends": [
+       0.0,
+       13.12
+      ],
+      "rise": 2.6,
+      "chimneys": [
+       [
+        6.5,
+        -7.0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "AA_S_PENDOPO_WALL",
+   "A": [
+    -88.0,
+    -39.68
+   ],
+   "N": [
+    0.1121,
+    0.9937
+   ],
+   "length": 46.29,
+   "gz": 1.95,
+   "lit_pct": 50,
+   "source": "Street View 2024 (AA south side panos, AA detail stage 3, 2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "style": "pendopo_wall",
+   "depth": 6.0,
+   "height": 3.0,
+   "panel_m": 6.0,
+   "gates": [
+    [
+     14.0,
+     3.6
+    ],
+    [
+     33.0,
+     3.6
+    ]
+   ],
+   "trees_u": [
+    5.0,
+    20.0,
+    38.0
+   ]
+  },
+  {
+   "name": "AA_S_HERITAGE_CAFE",
+   "A": [
+    -42.0,
+    -44.87
+   ],
+   "N": [
+    0.1121,
+    0.9937
+   ],
+   "length": 18.11,
+   "gz": 1.78,
+   "lit_pct": 50,
+   "source": "Street View 2024 (AA south side panos, AA detail stage 3, 2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "style": "shoprow",
+   "depth": 14.0,
+   "height": 8.6,
+   "floors": 2,
+   "gf": 4.0,
+   "wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "open",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "window_frame_white",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "open",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 4,
+    "frame": "window_frame_white",
+    "cols": 2,
+    "transom": 0.5
+   },
+   "pilasters": [
+    0.3,
+    6.0,
+    12.0,
+    17.7
+   ],
+   "full_pilasters": true,
+   "props": [
+    {
+     "type": "pole_sign",
+     "u": 15.5,
+     "d": 1.4,
+     "w": 1.1,
+     "h": 1.3,
+     "z": 1.7,
+     "posts": 1,
+     "box": "sign_board_yellow",
+     "mat": "sign_board_yellow"
+    }
+   ],
+   "signs": [
+    {
+     "u": 9.0,
+     "z": 4.6,
+     "w": 4.0,
+     "h": 0.7,
+     "mat": "sign_board_yellow",
+     "box": "plaster_white_aged",
+     "out": 0.15
+    }
+   ]
+  },
+  {
+   "name": "AA_S_MODERN_CAFE",
+   "A": [
+    -24.0,
+    -46.9
+   ],
+   "N": [
+    0.1121,
+    0.9937
+   ],
+   "length": 32.2,
+   "gz": 2.01,
+   "lit_pct": 50,
+   "source": "Street View 2024 (AA south side panos, AA detail stage 3, 2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "style": "shoprow",
+   "depth": 16.0,
+   "height": 9.0,
+   "floors": 2,
+   "gf": 4.2,
+   "wall": "plaster_white_aged",
+   "arcade": 2.4,
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "open",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    }
+   ],
+   "upper": {
+    "kind": "ribbon",
+    "frame": "metal_dark",
+    "u0": 0.6,
+    "u1": 9.0,
+    "sill": 0.5,
+    "head": 0.4
+   },
+   "louvers": [
+    [
+     23.0,
+     31.2,
+     4.6,
+     8.0,
+     "window_frame_dark_wood"
+    ]
+   ]
+  },
+  {
+   "name": "AA_S_SHUTTER_1950",
+   "A": [
+    8.0,
+    -50.51
+   ],
+   "N": [
+    0.1121,
+    0.9937
+   ],
+   "length": 22.14,
+   "gz": 2.26,
+   "lit_pct": 50,
+   "source": "Street View 2024 (AA south side panos, AA detail stage 3, 2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "style": "shoprow",
+   "depth": 14.0,
+   "height": 8.4,
+   "floors": 2,
+   "gf": 3.8,
+   "wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "rust": 0.2
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "rust": 0.2
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "rust": 0.3,
+     "tags": true
+    },
+    {
+     "w": 0.6,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "rust": 0.4,
+     "tags": true
+    }
+   ],
+   "upper": {
+    "kind": "glassblock",
+    "u0": 0.8,
+    "u1": 5.5,
+    "sill": 0.7,
+    "head": 0.6
+   }
+  },
+  {
+   "name": "AA_S_OCBC_PLAZA",
+   "A": [
+    30.0,
+    -52.99
+   ],
+   "N": [
+    0.1121,
+    0.9937
+   ],
+   "length": 26.16,
+   "gz": 2.48,
+   "lit_pct": 50,
+   "source": "Street View 2024 (AA south side panos, AA detail stage 3, 2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "style": "ocbc_plaza",
+   "depth": 52.0,
+   "height": 33.0,
+   "tower": [
+    5.0,
+    21.0,
+    -36.0,
+    -50.0,
+    32.4
+   ],
+   "monument_u": 11.0,
+   "pylon_u": 21.5
+  },
+  {
+   "name": "AA_KAA_PLAQUE",
+   "style": "wall_plaque",
+   "A": [
+    37.22,
+    -33.72
+   ],
+   "N": [
+    -0.171,
+    -0.985
+   ],
+   "length": 1.2,
+   "depth": 0.1,
+   "gz": 2.6,
+   "z": 2.05,
+   "w": 1.1,
+   "h": 0.84,
+   "mat": "plaque_museum_kaa",
+   "lit_pct": 0,
+   "weathering": false,
+   "source": "Gedung Merdeka heritage plaque: position ray-cast from Street View pano LLrxs-tv9Isnm8ObW9g4dw yaw 0.3 (2024) onto the KAA wall",
+   "note": "on the blank wall between the GM side portico and the first KAA window (Street View LLrxs-tv9Isnm8ObW9g4dw)"
+  },
+  {
+   "name": "SUK_VILLA_A",
+   "A": [
+    -10.25,
+    20.0
+   ],
+   "N": [
+    -0.9923,
+    0.124
+   ],
+   "length": 24,
+   "gz": 2.14,
+   "lit_pct": 45,
+   "source": "Street View 2024 loop survey (AA detail loop, 2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_LOOP",
+   "style": "fenced_villa",
+   "gates": [
+    [
+     3.6,
+     2.4
+    ]
+   ],
+   "fence": "white",
+   "house_u": [
+    3.0,
+    21.5
+   ],
+   "setback": 4.5,
+   "height": 7.6,
+   "house_depth": 12,
+   "depth": 16.5
+  },
+  {
+   "name": "SUK_VILLA_B",
+   "A": [
+    -7.27,
+    43.81
+   ],
+   "N": [
+    -0.9923,
+    0.124
+   ],
+   "length": 26,
+   "gz": 2.44,
+   "lit_pct": 45,
+   "source": "Street View 2024 loop survey (AA detail loop, 2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_LOOP",
+   "style": "fenced_villa",
+   "gates": [
+    [
+     2.4,
+     2.4
+    ]
+   ],
+   "fence": "white",
+   "house_u": [
+    5.0,
+    24.0
+   ],
+   "setback": 5.0,
+   "height": 7.4,
+   "house_depth": 12,
+   "depth": 17.0
+  },
+  {
+   "name": "SUK_TEAL_A",
+   "A": [
+    -4.05,
+    69.61
+   ],
+   "N": [
+    -0.9923,
+    0.124
+   ],
+   "length": 30,
+   "gz": 2.78,
+   "lit_pct": 45,
+   "source": "Street View 2024 loop survey (AA detail loop, 2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_LOOP",
+   "style": "fenced_villa",
+   "gates": [
+    [
+     12.0,
+     2.4
+    ]
+   ],
+   "fence": "teal",
+   "house_u": [
+    4.0,
+    27.0
+   ],
+   "setback": 7.0,
+   "height": 6.4,
+   "trees": [
+    [
+     4.0,
+     "shade_round"
+    ],
+    [
+     16.0,
+     "shade_spreading"
+    ],
+    [
+     26.0,
+     "shade_round"
+    ]
+   ],
+   "benches": [
+    9.0,
+    21.0
+   ],
+   "house_depth": 12,
+   "depth": 19.0
+  },
+  {
+   "name": "SUK_TEAL_B",
+   "A": [
+    -0.33,
+    99.38
+   ],
+   "N": [
+    -0.9923,
+    0.124
+   ],
+   "length": 27,
+   "gz": 3.12,
+   "lit_pct": 45,
+   "source": "Street View 2024 loop survey (AA detail loop, 2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_LOOP",
+   "style": "fenced_villa",
+   "gates": [
+    [
+     7.2,
+     2.4
+    ]
+   ],
+   "fence": "teal",
+   "house_u": [
+    3.0,
+    25.0
+   ],
+   "setback": 5.0,
+   "height": 7.0,
+   "trees": [
+    [
+     3.0,
+     "shade_round"
+    ],
+    [
+     15.0,
+     "shade_spreading"
+    ]
+   ],
+   "benches": [
+    10.0
+   ],
+   "house_depth": 12,
+   "depth": 17.0
+  },
+  {
+   "name": "ABC_S_STREAMLINE",
+   "A": [
+    4,
+    134.91
+   ],
+   "N": [
+    -0.0156,
+    0.9999
+   ],
+   "length": 22.0,
+   "gz": 4.15,
+   "lit_pct": 45,
+   "source": "Street View 2024 loop survey (AA detail loop, 2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_LOOP",
+   "style": "streamline_corner",
+   "depth": 12.0,
+   "corner": "start",
+   "radius": 3.5,
+   "height": 8.4,
+   "screen": [
+    17.0,
+    5.6,
+    5.0,
+    2.8
+   ]
+  },
+  {
+   "name": "ABC_S_OLD_SHUTTERS",
+   "A": [
+    26,
+    135.25
+   ],
+   "N": [
+    -0.0156,
+    0.9999
+   ],
+   "length": 20.0,
+   "gz": 4.79,
+   "lit_pct": 45,
+   "source": "Street View 2024 loop survey (AA detail loop, 2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_LOOP",
+   "style": "shoprow",
+   "depth": 12.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "rust": 0.3
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "rust": 0.3
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "rust": 0.3
+    }
+   ],
+   "height": 7.4,
+   "floors": 2,
+   "wall": "plaster_cream_aged",
+   "upper": {
+    "kind": "windows",
+    "n": 4,
+    "frame": "window_frame_dark_wood"
+   }
+  },
+  {
+   "name": "ABC_S_ARCH_CAFE",
+   "A": [
+    46,
+    135.56
+   ],
+   "N": [
+    -0.0156,
+    0.9999
+   ],
+   "length": 18.0,
+   "gz": 5.29,
+   "lit_pct": 45,
+   "source": "Street View 2024 loop survey (AA detail loop, 2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_LOOP",
+   "style": "shoprow",
+   "depth": 12.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    }
+   ],
+   "height": 8.2,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "upper": {
+    "kind": "windows",
+    "n": 3,
+    "frame": "metal_dark",
+    "cols": 2,
+    "transom": 0.8
+   },
+   "stripes": [
+    [
+     "crossing_paint_black",
+     3.6,
+     4.0
+    ]
+   ]
+  },
+  {
+   "name": "ABC_S_SHOPS_A",
+   "A": [
+    64,
+    135.84
+   ],
+   "N": [
+    -0.0156,
+    0.9999
+   ],
+   "length": 22.0,
+   "gz": 5.6,
+   "lit_pct": 45,
+   "source": "Street View 2024 loop survey (AA detail loop, 2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_LOOP",
+   "style": "shoprow",
+   "depth": 12.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "rust": 0.3
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "rust": 0.3
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    }
+   ],
+   "height": 7.8,
+   "floors": 2,
+   "upper": {
+    "kind": "ribbon",
+    "frame": "metal_dark",
+    "u0": 0.5,
+    "u1": 0.5
+   }
+  },
+  {
+   "name": "ABC_S_SHOPS_B",
+   "A": [
+    86,
+    136.19
+   ],
+   "N": [
+    -0.0156,
+    0.9999
+   ],
+   "length": 17.0,
+   "gz": 5.85,
+   "lit_pct": 45,
+   "source": "Street View 2024 loop survey (AA detail loop, 2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_LOOP",
+   "style": "shoprow",
+   "depth": 12.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "rust": 0.3
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    }
+   ],
+   "height": 7.4,
+   "floors": 2,
+   "upper": {
+    "kind": "windows",
+    "n": 3,
+    "frame": "window_frame_white"
+   }
+  },
+  {
+   "name": "ABC_N_PARTY_OFFICE",
+   "A": [
+    92.0,
+    150.28
+   ],
+   "N": [
+    0.0156,
+    -0.9999
+   ],
+   "length": 16.0,
+   "gz": 5.85,
+   "lit_pct": 45,
+   "source": "Street View 2024 loop survey (AA detail loop, 2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_LOOP",
+   "style": "shoprow",
+   "depth": 12.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "window_frame_white",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "window_frame_white",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    }
+   ],
+   "height": 8.0,
+   "floors": 2,
+   "upper": {
+    "kind": "windows",
+    "n": 4,
+    "frame": "window_frame_white"
+   },
+   "props": [
+    {
+     "type": "flag_banner",
+     "u": 2.0,
+     "d": 1.2,
+     "slot": "paint_yellow"
+    },
+    {
+     "type": "flag_banner",
+     "u": 6.0,
+     "d": 1.2,
+     "slot": "paint_yellow"
+    },
+    {
+     "type": "flag_banner",
+     "u": 10.0,
+     "d": 1.2,
+     "slot": "paint_yellow"
+    },
+    {
+     "type": "flag_banner",
+     "u": 14.0,
+     "d": 1.2,
+     "slot": "paint_yellow"
+    }
+   ],
+   "signs": [],
+   "letters": [
+    {
+     "text": "AMS DISTRIK",
+     "u": 8.0,
+     "z": 4.75,
+     "size": 0.5,
+     "slot": "cafe_logo_gold",
+     "out": 0.06
+    },
+    {
+     "text": "KOTA BANDUNG",
+     "u": 8.0,
+     "z": 4.1,
+     "size": 0.5,
+     "slot": "cafe_logo_gold",
+     "out": 0.06
+    }
+   ]
+  },
+  {
+   "name": "ABC_N_MOTOR",
+   "A": [
+    76.0,
+    150.03
+   ],
+   "N": [
+    0.0156,
+    -0.9999
+   ],
+   "length": 18.0,
+   "gz": 5.58,
+   "lit_pct": 45,
+   "source": "Street View 2024 loop survey (AA detail loop, 2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_LOOP",
+   "style": "shoprow",
+   "depth": 12.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    }
+   ],
+   "height": 8.6,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "upper": {
+    "kind": "ribbon",
+    "frame": "metal_box_grey",
+    "u0": 0.5,
+    "u1": 0.5
+   },
+   "stripes": [
+    [
+     "barrier_paint_red",
+     7.7,
+     8.1
+    ]
+   ],
+   "signs": [],
+   "letters": [
+    {
+     "text": "NARIPAN MOTOR",
+     "u": 7.0,
+     "z": 4.2,
+     "size": 0.75,
+     "slot": "sign_red",
+     "out": 0.08
+    }
+   ]
+  },
+  {
+   "name": "ABC_N_THREE_STOREY",
+   "A": [
+    58.0,
+    149.75
+   ],
+   "N": [
+    0.0156,
+    -0.9999
+   ],
+   "length": 20.0,
+   "gz": 5.21,
+   "lit_pct": 45,
+   "source": "Street View 2024 loop survey (AA detail loop, 2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_LOOP",
+   "style": "shoprow",
+   "depth": 12.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "rust": 0.3
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "rust": 0.3
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "rust": 0.3
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "rust": 0.3
+    }
+   ],
+   "height": 11.4,
+   "floors": 3,
+   "wall": "plaster_white_aged",
+   "upper": {
+    "kind": "windows",
+    "n": 5,
+    "frame": "metal_dark",
+    "cols": 2
+   },
+   "signs": []
+  },
+  {
+   "name": "ABC_N_SHOPS",
+   "A": [
+    38,
+    149.44
+   ],
+   "N": [
+    0.0156,
+    -0.9999
+   ],
+   "length": 24.0,
+   "gz": 4.48,
+   "lit_pct": 45,
+   "source": "Street View 2024 loop survey (AA detail loop, 2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_LOOP",
+   "style": "shoprow",
+   "depth": 12.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "rust": 0.3
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "rust": 0.3
+    }
+   ],
+   "height": 7.6,
+   "floors": 2,
+   "upper": {
+    "kind": "windows",
+    "n": 4,
+    "frame": "window_frame_white"
+   },
+   "signs": [
+    {
+     "u": 8.0,
+     "z": 4.6,
+     "w": 3.4,
+     "h": 1.6,
+     "mat": "sv_sign_nusantara",
+     "box": "metal_dark",
+     "out": 0.4
+    },
+    {
+     "u": 14.0,
+     "z": 5.1,
+     "w": 2.8,
+     "h": 2.0,
+     "mat": "sv_sign_dadeng",
+     "box": "metal_dark",
+     "out": 0.3
+    }
+   ]
+  },
+  {
+   "name": "ABC_N_TOKO_CORNER",
+   "A": [
+    14,
+    149.06
+   ],
+   "N": [
+    0.0156,
+    -0.9999
+   ],
+   "length": 20.0,
+   "gz": 3.88,
+   "lit_pct": 45,
+   "source": "Street View 2024 loop survey (AA detail loop, 2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_LOOP",
+   "style": "shoprow",
+   "depth": 12.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "sign_blue",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "sign_blue",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "rust": 0.3
+    }
+   ],
+   "height": 8.0,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "upper": {
+    "kind": "ribbon",
+    "frame": "sign_blue",
+    "u0": 0.5,
+    "u1": 0.5
+   },
+   "stripes": [
+    [
+     "sign_blue",
+     3.7,
+     4.3
+    ]
+   ],
+   "signs": [
+    {
+     "u": 5.0,
+     "z": 4.45,
+     "w": 6.0,
+     "h": 1.6,
+     "mat": "sv_banner_taurus",
+     "box": "metal_dark",
+     "out": 0.3
+    },
+    {
+     "u": 5.0,
+     "z": 6.1,
+     "w": 4.4,
+     "h": 1.3,
+     "mat": "sv_sign_clasmild",
+     "box": "plaster_white_aged",
+     "out": 0.35
+    },
+    {
+     "u": 16.0,
+     "z": 4.5,
+     "w": 3.0,
+     "h": 1.4,
+     "mat": "sv_banner_cmar",
+     "box": "metal_dark",
+     "out": 0.25
+    }
+   ],
+   "letters": [
+    {
+     "text": "Toko TAURUS",
+     "u": 5.0,
+     "z": 6.95,
+     "size": 0.75,
+     "slot": "sign_blue",
+     "out": 0.4
+    }
+   ]
+  },
+  {
+   "name": "BRW_DARK_DOORS",
+   "A": [
+    102.0,
+    128.0
+   ],
+   "N": [
+    0.9976,
+    -0.0692
+   ],
+   "length": 12,
+   "gz": 5.85,
+   "lit_pct": 45,
+   "source": "Street View 2024 loop survey (AA detail loop, 2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_LOOP",
+   "style": "shoprow",
+   "depth": 12.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "doors",
+     "leaves": 6,
+     "slot": "metal_dark"
+    }
+   ],
+   "height": 7.6,
+   "floors": 2,
+   "upper": {
+    "kind": "windows",
+    "n": 3,
+    "frame": "window_frame_white"
+   },
+   "stripes": [
+    [
+     "barrier_paint_red",
+     0.0,
+     0.2
+    ]
+   ],
+   "signs": [
+    {
+     "u": 6.0,
+     "z": 4.4,
+     "w": 7.0,
+     "h": 1.1,
+     "mat": "crossing_paint_black",
+     "box": "metal_dark",
+     "out": 0.1
+    }
+   ]
+  },
+  {
+   "name": "BRW_COLONIAL_CAFE",
+   "A": [
+    101.16,
+    116.03
+   ],
+   "N": [
+    0.9976,
+    -0.0692
+   ],
+   "length": 14,
+   "gz": 5.79,
+   "lit_pct": 45,
+   "source": "Street View 2024 loop survey (AA detail loop, 2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_LOOP",
+   "style": "shoprow",
+   "depth": 12.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    }
+   ],
+   "height": 7.8,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "upper": {
+    "kind": "windows",
+    "n": 4,
+    "frame": "window_frame_white",
+    "cols": 2
+   },
+   "pilasters": [
+    0.3,
+    4.9,
+    9.4,
+    13.7
+   ],
+   "full_pilasters": true
+  },
+  {
+   "name": "BRW_MODERN_ROW",
+   "A": [
+    100.2,
+    102.06
+   ],
+   "N": [
+    0.9976,
+    -0.0692
+   ],
+   "length": 34,
+   "gz": 5.6,
+   "lit_pct": 45,
+   "source": "Street View 2024 loop survey (AA detail loop, 2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_LOOP",
+   "style": "shoprow",
+   "depth": 12.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "rust": 0.3
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": true
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "rust": 0.3
+    }
+   ],
+   "height": 8.4,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "upper": {
+    "kind": "ribbon",
+    "frame": "metal_dark",
+    "u0": 0.5,
+    "u1": 0.5
+   },
+   "signs": [
+    {
+     "u": 4.0,
+     "z": 4.45,
+     "w": 6.0,
+     "h": 1.6,
+     "mat": "sv_sign_hipmi",
+     "box": "plaster_white_aged",
+     "out": 0.15
+    },
+    {
+     "u": 15.0,
+     "z": 4.6,
+     "w": 7.0,
+     "h": 1.9,
+     "mat": "sv_sign_jabar",
+     "box": "plaster_white_aged",
+     "out": 0.15
+    },
+    {
+     "u": 27.0,
+     "z": 4.4,
+     "w": 6.0,
+     "h": 1.4,
+     "mat": "sv_sign_videi",
+     "box": "plaster_white_aged",
+     "out": 0.15
+    },
+    {
+     "u": 4.0,
+     "z": 2.6,
+     "w": 2.2,
+     "h": 0.8,
+     "mat": "sv_banner_bakmi",
+     "out": 0.06
+    }
+   ]
+  },
+  {
+   "name": "BRW_DE_MAJESTIC",
+   "A": [
+    97.7,
+    66.15
+   ],
+   "N": [
+    0.9976,
+    -0.0692
+   ],
+   "length": 36,
+   "gz": 5.15,
+   "lit_pct": 45,
+   "source": "Street View 2024 loop survey (AA detail loop, 2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_LOOP",
+   "style": "majestic",
+   "depth": 28.0,
+   "height": 11.5,
+   "entrance_u": [
+    13.0,
+    23.0
+   ],
+   "pilasters_u": [
+    0.6,
+    8.0,
+    12.6,
+    23.4,
+    28.0,
+    35.4
+   ],
+   "windows_u": [
+    4.2,
+    31.8
+   ]
+  },
+  {
+   "name": "CKB_W_ABANDONED",
+   "A": [
+    -82.55,
+    145
+   ],
+   "N": [
+    0.9708,
+    -0.24
+   ],
+   "length": 43.26,
+   "gz": 3.18,
+   "lit_pct": 45,
+   "source": "Street View 2024 Jl. Cikapundung Barat survey (2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_CKB",
+   "style": "abandoned_block",
+   "height": 18.0,
+   "depth": 45.0
+  },
+  {
+   "name": "CKB_W_CIKAPUNDUNG",
+   "A": [
+    -95.63,
+    90
+   ],
+   "N": [
+    0.989,
+    -0.1479
+   ],
+   "length": 17.19,
+   "gz": 3.07,
+   "lit_pct": 45,
+   "source": "Street View 2024 Jl. Cikapundung Barat survey (2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_CKB",
+   "style": "streamline_corner",
+   "depth": 12.0,
+   "corner": "start",
+   "radius": 3.5,
+   "height": 8.0,
+   "letters": [
+    {
+     "text": "CIKAPUNDUNG",
+     "u": 7.5,
+     "z": 7.1,
+     "size": 0.6,
+     "slot": "plaster_dark_grey",
+     "out": 0.1,
+     "font": "C:/Windows/Fonts/georgiab.ttf"
+    }
+   ]
+  },
+  {
+   "name": "CKB_W_LOW_DADO",
+   "A": [
+    -98.3,
+    72
+   ],
+   "N": [
+    0.9923,
+    -0.124
+   ],
+   "length": 31.24,
+   "gz": 2.98,
+   "lit_pct": 45,
+   "source": "Street View 2024 Jl. Cikapundung Barat survey (2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_CKB",
+   "style": "shoprow",
+   "depth": 12.0,
+   "height": 7.0,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "units": [
+    {
+     "w": 2,
+     "kind": "none"
+    },
+    {
+     "w": 1,
+     "kind": "doors",
+     "leaves": 2,
+     "slot": "window_frame_dark_wood"
+    },
+    {
+     "w": 2,
+     "kind": "none"
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_braga_grey",
+     "rust": 0.3
+    }
+   ],
+   "upper": {
+    "kind": "windows",
+    "n": 6,
+    "frame": "window_frame_white"
+   }
+  },
+  {
+   "name": "CKB_W_BJB_UNIV",
+   "A": [
+    -102.3,
+    40
+   ],
+   "N": [
+    0.9899,
+    -0.1421
+   ],
+   "length": 27.28,
+   "gz": 2.87,
+   "lit_pct": 45,
+   "source": "Street View 2024 Jl. Cikapundung Barat survey (2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_CKB",
+   "style": "bjb_university",
+   "depth": 18.0,
+   "height": 12.5,
+   "tower_w": 4.0,
+   "entrance_u": [
+    12.0,
+    15.0
+   ],
+   "letters": [
+    {
+     "text": "bjb university",
+     "u": 15.5,
+     "z": 10.55,
+     "size": 0.9,
+     "slot": "train_paint_navy",
+     "out": 0.1
+    }
+   ]
+  },
+  {
+   "name": "CKB_W_COLONIAL",
+   "A": [
+    -106.17,
+    13
+   ],
+   "N": [
+    0.9908,
+    -0.1353
+   ],
+   "length": 18.17,
+   "gz": 2.82,
+   "lit_pct": 45,
+   "source": "Street View 2024 Jl. Cikapundung Barat survey (2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_CKB",
+   "style": "fenced_villa",
+   "depth": 15.0,
+   "fence": "white",
+   "gates": [
+    [
+     9.0,
+     2.4
+    ]
+   ],
+   "house_u": [
+    1.0,
+    17.0
+   ],
+   "setback": 3.0,
+   "height": 8.0,
+   "house_depth": 12.0,
+   "roof_rise": 3.0,
+   "trees": [
+    [
+     3.0,
+     "palm"
+    ],
+    [
+     15.0,
+     "palm"
+    ]
+   ]
+  },
+  {
+   "name": "CKB_W_CORNER",
+   "A": [
+    -108.63,
+    -5
+   ],
+   "N": [
+    0.9864,
+    -0.1644
+   ],
+   "length": 9.12,
+   "gz": 2.73,
+   "lit_pct": 45,
+   "source": "Street View 2024 Jl. Cikapundung Barat survey (2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_CKB",
+   "style": "piloti_corner",
+   "depth": 10.0,
+   "height": 7.0
+  },
+  {
+   "name": "CKB_E_FOODCOURT",
+   "A": [
+    -81.8,
+    72
+   ],
+   "N": [
+    -0.9859,
+    0.1672
+   ],
+   "length": 46.66,
+   "gz": 3.0,
+   "lit_pct": 45,
+   "source": "Street View 2024 Jl. Cikapundung Barat survey (2026-10-08); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "AA_CKB",
+   "style": "warung_row",
+   "depth": 4.0,
+   "eave": 2.5,
+   "ridge": 3.1,
+   "banners": [
+    {
+     "u": 10.0,
+     "w": 2.0,
+     "h": 0.85,
+     "mat": "sv_banner_soto"
+    },
+    {
+     "u": 22.0,
+     "w": 2.6,
+     "h": 1.2,
+     "z": 1.7,
+     "mat": "sv_banner_ayam"
+    },
+    {
+     "u": 34.0,
+     "w": 2.0,
+     "h": 0.85,
+     "mat": "sv_banner_soto"
+    }
+   ],
+   "trees": [
+    [
+     5.0,
+     "shade_spreading"
+    ],
+    [
+     20.0,
+     "shade_round"
+    ],
+    [
+     35.0,
+     "shade_spreading"
+    ]
+   ]
+  },
+  {
+   "name": "AA_S_PENDOPO_WALL_W",
+   "A": [
+    -110.46,
+    -37.15
+   ],
+   "N": [
+    0.1121,
+    0.9937
+   ],
+   "length": 22.6,
+   "gz": 1.95,
+   "lit_pct": 45,
+   "source": "2026-10-09 in-game test fixes (user screenshots + Street View cGLGFGmWFLiYdfjVTL0Hlg); sizes ESTIMATED",
+   "uplights": false,
+   "weathering": false,
+   "group": "AA_S",
+   "style": "pendopo_wall",
+   "depth": 6.0,
+   "height": 3.0,
+   "panel_m": 6.0,
+   "gates": [],
+   "trees_u": [
+    6.0,
+    16.0
+   ]
+  },
+  {
+   "name": "CKB_PASAR_LOAK_W",
+   "A": [
+    -45.0,
+    154.0
+   ],
+   "N": [
+    -0.3752,
+    -0.9269
+   ],
+   "length": 22.66,
+   "gz": 2.75,
+   "lit_pct": 45,
+   "source": "2026-10-09 in-game test fixes (user screenshots + Street View cGLGFGmWFLiYdfjVTL0Hlg); sizes ESTIMATED",
+   "uplights": false,
+   "weathering": false,
+   "group": "AA_CKB",
+   "style": "kiosk_row",
+   "depth": 14.0,
+   "kiosks": [
+    [
+     1.5,
+     6.5
+    ],
+    [
+     8.0,
+     15.0
+    ],
+    [
+     16.0,
+     20.0
+    ]
+   ],
+   "back_house": [
+    2.0,
+    19.0,
+    7.0,
+    9.0
+   ],
+   "billboard": [
+    20.0,
+    15.0,
+    8.0,
+    4.0
+   ],
+   "trees": [
+    [
+     4.0,
+     -11.0,
+     "shade_spreading"
+    ],
+    [
+     12.0,
+     -12.0,
+     "shade_round"
+    ]
+   ]
+  },
+  {
+   "name": "CKB_PASAR_LOAK_E",
+   "A": [
+    -18.0,
+    152.0
+   ],
+   "N": [
+    -0.0775,
+    -0.997
+   ],
+   "length": 18.05,
+   "gz": 3.0,
+   "lit_pct": 45,
+   "source": "2026-10-09 in-game test fixes (user screenshots + Street View cGLGFGmWFLiYdfjVTL0Hlg); sizes ESTIMATED",
+   "uplights": false,
+   "weathering": false,
+   "group": "AA_CKB",
+   "style": "kiosk_row",
+   "depth": 14.0,
+   "kiosks": [
+    [
+     9.0,
+     17.0
+    ]
+   ],
+   "back_house": [
+    1.0,
+    8.0,
+    7.0,
+    9.0
+   ],
+   "trees": [
+    [
+     11.0,
+     -6.0,
+     "shade_spreading"
+    ],
+    [
+     15.0,
+     -10.0,
+     "shade_round"
+    ],
+    [
+     4.0,
+     -12.0,
+     "shade_spreading"
+    ]
+   ]
+  },
+  {
+   "name": "CKB_RIVERBANK_TREES",
+   "A": [
+    0.0,
+    0.0
+   ],
+   "N": [
+    0.0,
+    1.0
+   ],
+   "length": 1.0,
+   "gz": 0.0,
+   "lit_pct": 45,
+   "source": "2026-10-09 in-game test fixes (user screenshots + Street View cGLGFGmWFLiYdfjVTL0Hlg); sizes ESTIMATED",
+   "uplights": false,
+   "weathering": false,
+   "group": "AA_CKB",
+   "style": "tree_grove",
+   "depth": 1.0,
+   "z": 2.7,
+   "trees_xy": [
+    [
+     -62.0,
+     102.0,
+     "shade_round"
+    ],
+    [
+     -48.0,
+     102.0,
+     "shade_round"
+    ],
+    [
+     -30.0,
+     102.0,
+     "shade_spreading"
+    ],
+    [
+     -20.0,
+     102.0,
+     "shade_spreading"
+    ],
+    [
+     -61.0,
+     110.0,
+     "shade_spreading"
+    ],
+    [
+     -52.0,
+     110.0,
+     "shade_spreading"
+    ],
+    [
+     -29.0,
+     110.0,
+     "shade_round"
+    ],
+    [
+     -19.0,
+     110.0,
+     "shade_round"
+    ],
+    [
+     -60.0,
+     118.0,
+     "shade_round"
+    ],
+    [
+     -51.0,
+     118.0,
+     "shade_round"
+    ],
+    [
+     -33.0,
+     118.0,
+     "shade_spreading"
+    ],
+    [
+     -23.0,
+     118.0,
+     "shade_spreading"
+    ],
+    [
+     -64.0,
+     126.0,
+     "shade_spreading"
+    ],
+    [
+     -50.0,
+     126.0,
+     "shade_spreading"
+    ],
+    [
+     -32.0,
+     126.0,
+     "shade_round"
+    ],
+    [
+     -22.0,
+     126.0,
+     "shade_round"
+    ],
+    [
+     -63.0,
+     134.0,
+     "shade_round"
+    ],
+    [
+     -49.0,
+     134.0,
+     "shade_round"
+    ],
+    [
+     -31.0,
+     134.0,
+     "shade_spreading"
+    ],
+    [
+     -21.0,
+     134.0,
+     "shade_spreading"
+    ],
+    [
+     -62.0,
+     142.0,
+     "shade_spreading"
+    ],
+    [
+     -48.0,
+     142.0,
+     "shade_spreading"
+    ],
+    [
+     -30.0,
+     142.0,
+     "shade_round"
+    ],
+    [
+     -20.0,
+     142.0,
+     "shade_round"
+    ]
+   ]
+  }
+ ]
+}

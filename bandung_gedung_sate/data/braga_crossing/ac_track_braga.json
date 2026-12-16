@@ -1,0 +1,456 @@
+{
+  "_readme": [
+    "R5 export of the bandung_braga_crossing slice (scripts/tools/export_braga_kn5.py).",
+    "The exporter writes the KN5 directly (format checked against the user's ksEditor-saved bandung_asia_afrika.kn5),",
+    "the track folder (surfaces, ui, map, CSP ext_config) and the Lua track script for the train / crossing.",
+    "AC coordinates = (Blender x, Blender z, -Blender y), triangles kept counter-clockwise, UV v negated."
+  ],
+  "track_id": "bandung_braga_crossing",
+  "game_tracks_dir": "D:/SteamLibrary/steamapps/common/assettocorsa/content/tracks",
+  "blend": "output/braga_crossing/bandung_braga_crossing_R4.blend",
+  "merge_cell_m": 80.0,
+  "physics": {
+    "COLLISION_ROAD": "1ROAD_BRAGA",
+    "COLLISION_SIDEWALK": "1SIDEWALK_BRAGA",
+    "COLLISION_RAILWAY": "1GRASS_BALLAST",
+    "GROUND_TERRAIN": "1GRASS_GROUND"
+  },
+  "walls": {
+    "height_m": 6.0,
+    "status": "invisible 1WALL prisms on building footprints + crossing plinths (cars cannot drive into them)"
+  },
+  "surfaces_from": "data/ac_track.json",
+  "spawn": {
+    "start": [
+      [
+        1.6,
+        742.0
+      ],
+      [
+        1.6,
+        734.0
+      ]
+    ],
+    "pit": [
+      [
+        4.5,
+        760.0
+      ],
+      [
+        4.5,
+        752.0
+      ]
+    ],
+    "hotlap": [
+      1.6,
+      742.0
+    ],
+    "heading": "south",
+    "status": "Jl. Braga north approach, southbound (one-way), ~85 m before JPL 162"
+  },
+  "ui": {
+    "name": "Bandung - Braga JPL 162 (cinematic)",
+    "description": "Cinematic slice of Jl. Braga at level crossing JPL 162 with the KA 10 Argo Wilis Panoramic hero train (CSP required for the train and the crossing). Ctrl+B calls a test train (75 s lead).",
+    "tags": [
+      "city",
+      "indonesia",
+      "cinematic",
+      "railway crossing"
+    ],
+    "country": "Indonesia",
+    "city": "Bandung",
+    "author": "Bandung AC map project",
+    "version": "0.5",
+    "year": 2026,
+    "run": "clockwise"
+  },
+  "train": {
+    "speed_kmh": 35.0,
+    "speed_status": "ESTIMATED (R2: 30-40 km/h near Bandung station)",
+    "corridor_s": [
+      -360.0,
+      360.0
+    ],
+    "warning_lead_s": 70.0,
+    "barrier_close_start_s": -60.0,
+    "barrier_move_s": 8.0,
+    "clear_margin_m": 12.0,
+    "reopen_delay_s": 5.0,
+    "lamp_period_s": 1.0,
+    "headlight_emissive": [
+      40.0,
+      38.0,
+      32.0
+    ],
+    "lamp_emissive": [
+      60.0,
+      4.0,
+      2.0
+    ],
+    "trigger_key": "Ctrl+B",
+    "trigger_lead_s": 75.0,
+    "horn_tau_s": -12.0,
+    "crossing_angle_deg": 83.0,
+    "volumes": {
+      "bell": 1.0,
+      "engine": 0.9,
+      "rumble": 1.0,
+      "clack": 1.0,
+      "horn": 1.0
+    },
+    "status": "user 2026-10-03: barriers close 1 minute before the train; lamps + bell 10 s earlier. Horn 12 s before the crossing (semboyan 35). Real JPL 162 timing REFERENCE_REQUIRED"
+  },
+  "schedule": {
+    "type": "CINEMATIC_TEST_SCHEDULE",
+    "note": "fictional / test times; NOT the real KAI timetable. Times = sim time when the locomotive front is on the crossing.",
+    "entries": [
+      {
+        "id": "T01",
+        "time": "07:37:00",
+        "direction": "EAST",
+        "enabled": 1
+      },
+      {
+        "id": "T02",
+        "time": "09:30:00",
+        "direction": "EAST",
+        "enabled": 1
+      },
+      {
+        "id": "T03",
+        "time": "12:00:00",
+        "direction": "EAST",
+        "enabled": 1
+      },
+      {
+        "id": "T04",
+        "time": "15:00:00",
+        "direction": "EAST",
+        "enabled": 1
+      },
+      {
+        "id": "T05",
+        "time": "17:20:00",
+        "direction": "EAST",
+        "enabled": 1
+      },
+      {
+        "id": "T06",
+        "time": "18:45:00",
+        "direction": "EAST",
+        "enabled": 1
+      }
+    ]
+  },
+  "ext": {
+    "lit_mult": 0.8,
+    "puddles": [
+      "MAT_asphalt",
+      "MAT_sidewalk_andesite",
+      "MAT_sidewalk_braga_striped",
+      "MAT_bike_lane_green",
+      "MAT_ground_dirt_grass",
+      "MAT_braga_road_pavers",
+      "MAT_spbu_slab"
+    ],
+    "soaking": [
+      "MAT_plaster_white_aged",
+      "MAT_plaster_cream_aged",
+      "MAT_plaster_yellow_aged",
+      "MAT_plaster_grey",
+      "MAT_wall_plaster_1",
+      "MAT_wall_plaster_2",
+      "MAT_wall_plaster_3",
+      "MAT_roof_dark_grey",
+      "MAT_roof_flat",
+      "MAT_curb_painted",
+      "MAT_bark",
+      "MAT_sleeper_concrete",
+      "MAT_ballast_stone",
+      "MAT_plinth_brick",
+      "MAT_utility_pole_rust",
+      "MAT_concrete"
+    ],
+    "smooth": [
+      "MAT_train_stainless",
+      "MAT_train_paint_navy",
+      "MAT_train_paint_white",
+      "MAT_train_paint_magenta",
+      "MAT_loco_paint_red",
+      "MAT_loco_paint_orange",
+      "MAT_train_window_glass",
+      "MAT_window_glass",
+      "MAT_crossing_paint_yellow",
+      "MAT_barrier_paint_red",
+      "MAT_barrier_paint_white",
+      "MAT_metal_lamp_paint",
+      "MAT_rail_head_steel"
+    ],
+    "lines": [
+      "MAT_road_paint_white"
+    ],
+    "bounce": [
+      "MAT_asphalt",
+      "MAT_sidewalk_andesite",
+      "MAT_sidewalk_braga_striped",
+      "MAT_braga_road_pavers"
+    ],
+    "night_emissive": [
+      {
+        "materials": [
+          "MAT_lamp_glass",
+          "MAT_lantern_glass_warm"
+        ],
+        "value": "255, 214, 160, 0.7",
+        "visibility": 8,
+        "note": " | 2026-10-04 user: night too bright, toned down"
+      },
+      {
+        "materials": [
+          "MAT_window_lit_warm"
+        ],
+        "value": "205, 150, 80, 0.12",
+        "visibility": 8,
+        "note": " | 2026-10-04 user: night too bright, toned down"
+      },
+      {
+        "materials": [
+          "MAT_shop_glass_lit"
+        ],
+        "value": "255, 240, 215, 0.18",
+        "visibility": 8,
+        "note": " | 2026-10-04 user: night too bright, toned down"
+      },
+      {
+        "materials": [
+          "MAT_gold"
+        ],
+        "value": "255, 186, 90, 0.25",
+        "visibility": 8
+      },
+      {
+        "materials": [
+          "MAT_braga_bjbs_videotron",
+          "MAT_braga_mld_screen"
+        ],
+        "value": "255, 255, 255, 0.22",
+        "visibility": 8,
+        "note": "screens: ksEmissive x diffuse; 0.9 burned to plain white at night (user 2026-10-03)"
+      },
+      {
+        "materials": [
+          "MAT_braga_imperial_sign",
+          "MAT_braga_f3x_billboard",
+          "MAT_braga_bjbs_roof_sign",
+          "MAT_braga_atm_pylon",
+          "MAT_braga_atm_bjb_pylon",
+          "MAT_braga_circlek_logo",
+          "MAT_braga_circlek_blade",
+          "MAT_braga_momoyo_sign",
+          "MAT_braga_prima_sign",
+          "MAT_braga_venetian_sign",
+          "MAT_braga_indische_letters",
+          "MAT_braga_gino_feruci_sign"
+        ],
+        "value": "255, 245, 230, 0.12",
+        "visibility": 8,
+        "note": "back-lit signs (PROVISIONAL brightness)"
+      },
+      {
+        "materials": [
+          "MAT_spbu_led_white"
+        ],
+        "value": "255, 255, 255, 0.25",
+        "visibility": 8,
+        "note": "SPBU fascia LED strip"
+      },
+      {
+        "materials": [
+          "MAT_spbu_downlight"
+        ],
+        "value": "255, 250, 240, 0.6",
+        "visibility": 8,
+        "note": "SPBU downlight discs"
+      },
+      {
+        "materials": [
+          "MAT_spbu_soffit"
+        ],
+        "value": "255, 255, 252, 0.03",
+        "visibility": 8,
+        "note": "canopy soffit glow (reference photo)"
+      },
+      {
+        "materials": [
+          "MAT_braga_spbu_pyl_price_turbo",
+          "MAT_braga_spbu_pyl_price_pmx",
+          "MAT_braga_spbu_pyl_price_ptl",
+          "MAT_braga_spbu_pyl_price_dex",
+          "MAT_braga_spbu_ticker"
+        ],
+        "value": "255,255,255,0.6",
+        "visibility": 8,
+        "note": "pylon LED prices + running text (black background, only the digits glow)"
+      },
+      {
+        "materials": [
+          "MAT_spbu_pylon_white"
+        ],
+        "value": "238,238,234,0.035",
+        "visibility": 8,
+        "note": "back-lit SPBU pylon panel"
+      },
+      {
+        "materials": [
+          "MAT_spbu_pylon_red"
+        ],
+        "value": "255,30,36,0.02",
+        "visibility": 8,
+        "note": "back-lit SPBU pylon panel"
+      },
+      {
+        "materials": [
+          "MAT_pertamina_logo_red"
+        ],
+        "value": "255,30,36,0.02",
+        "visibility": 8,
+        "note": "back-lit SPBU pylon panel"
+      },
+      {
+        "materials": [
+          "MAT_pertamina_logo_blue"
+        ],
+        "value": "30,110,255,0.035",
+        "visibility": 8,
+        "note": "back-lit SPBU pylon panel"
+      },
+      {
+        "materials": [
+          "MAT_pertamina_logo_green"
+        ],
+        "value": "140,220,70,0.035",
+        "visibility": 8,
+        "note": "back-lit SPBU pylon panel"
+      },
+      {
+        "materials": [
+          "MAT_cafe_bulb_warm"
+        ],
+        "value": "255,200,130,1.2",
+        "visibility": 8,
+        "note": "1994 Coffee bulb strings + wall lamps"
+      },
+      {
+        "materials": [
+          "MAT_cafe_sign_fdt"
+        ],
+        "value": "255,250,240,0.08",
+        "visibility": 8,
+        "note": "1994 Coffee FOOD DRINK TALKS box sign"
+      },
+      {
+        "materials": [
+          "MAT_cafe_logo_gold"
+        ],
+        "value": "255,190,110,0.3",
+        "visibility": 8,
+        "note": "1994 Coffee house logo outline"
+      },
+      {
+        "materials": [
+          "MAT_cafe_interior_wall"
+        ],
+        "value": "255,220,170,0.12",
+        "visibility": 8,
+        "note": "1994 Coffee lit rooms"
+      },
+      {
+        "materials": [
+          "MAT_cafe_tv"
+        ],
+        "value": "120,170,255,0.4",
+        "visibility": 8,
+        "note": "1994 Coffee TV"
+      },
+      {
+        "materials": [
+          "MAT_neon_blue"
+        ],
+        "value": "60, 120, 255, 0.6",
+        "visibility": 8,
+        "note": "Braga neon outlines (2026-10-07)"
+      },
+      {
+        "materials": [
+          "MAT_neon_orange"
+        ],
+        "value": "255, 140, 60, 0.6",
+        "visibility": 8,
+        "note": "Braga neon outlines (2026-10-07)"
+      },
+      {
+        "materials": [
+          "MAT_spbu_interior_wall"
+        ],
+        "value": "255, 240, 220, 0.25",
+        "visibility": 8,
+        "note": "SPBU office interior (marts no longer use this material)"
+      }
+    ],
+    "lights": {
+      "lamp": {
+        "color": "1, 0.86, 0.66, 6.5",
+        "range": 30,
+        "fade_at": 300,
+        "offset_z": -0.3,
+        "note": "one light per double-arm lamp (both globes), so a bit stronger / wider than per globe | 2026-10-09 user: Braga / AA night still dark -> 4.2 / 22 m to 6.5 / 30 m"
+      },
+      "lantern": {
+        "color": "1, 0.8, 0.55, 1.5",
+        "range": 7,
+        "fade_at": 150
+      },
+      "shadows": {
+        "max": 28,
+        "radius": 45,
+        "centers": [
+          [
+            0,
+            648
+          ],
+          [
+            8,
+            580
+          ],
+          [
+            -10,
+            560
+          ],
+          [
+            -170,
+            665
+          ],
+          [
+            5,
+            535
+          ]
+        ],
+        "note": "2026-10-06: perum-style shadowed lights only near the crossing, Braga row, Circle K, Viaduk, tugu (performance)"
+      }
+    },
+    "light_pollution": {
+      "pos": "0, 0, -400",
+      "density": 3.0,
+      "radius_km": 2,
+      "color": "255, 214, 170, 2"
+    },
+    "vao": {
+      "opacity": 1.07,
+      "multiplier": 0.82,
+      "note": "2026-10-06 copied from perum ext_config [VAO] (user: adopt perum VAO)"
+    },
+    "glass": [
+      "MAT_glass_clear"
+    ]
+  }
+}
