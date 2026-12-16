@@ -1,0 +1,7871 @@
+{
+ "ways": [
+  {
+   "id": "561410889",
+   "len_m": 27,
+   "a": [
+    -6.9885234,
+    107.5477235
+   ],
+   "b": [
+    -6.9887656,
+    107.5477355
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "lanes": "1",
+    "layer": "1"
+   }
+  },
+  {
+   "id": "561410890",
+   "len_m": 909,
+   "a": [
+    -6.9796379,
+    107.5503641
+   ],
+   "b": [
+    -6.986962,
+    107.5478892
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "1"
+   }
+  },
+  {
+   "id": "569266401",
+   "len_m": 305,
+   "a": [
+    -6.9885181,
+    107.5458323
+   ],
+   "b": [
+    -6.986962,
+    107.5478892
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "1"
+   }
+  },
+  {
+   "id": "571601373",
+   "len_m": 297,
+   "a": [
+    -6.9894561,
+    107.5475148
+   ],
+   "b": [
+    -6.9905553,
+    107.5499725
+   ],
+   "tags": {
+    "highway": "tertiary"
+   }
+  },
+  {
+   "id": "702889575",
+   "len_m": 1485,
+   "a": [
+    -6.9961403,
+    107.5373075
+   ],
+   "b": [
+    -6.9885181,
+    107.5458323
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "import": "yes",
+    "lanes": "1",
+    "source": "digitalglobe",
+    "surface": "unpaved"
+   }
+  },
+  {
+   "id": "1203896490",
+   "len_m": 178,
+   "a": [
+    -6.986962,
+    107.5478892
+   ],
+   "b": [
+    -6.9885234,
+    107.5477235
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "1"
+   }
+  },
+  {
+   "id": "1204792336",
+   "len_m": 697,
+   "a": [
+    -6.992841,
+    107.5461996
+   ],
+   "b": [
+    -6.9887656,
+    107.5477355
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "1"
+   }
+  },
+  {
+   "id": "400353568",
+   "len_m": 28,
+   "a": [
+    -6.9740238,
+    107.5469612
+   ],
+   "b": [
+    -6.9738105,
+    107.5468315
+   ],
+   "tags": {
+    "highway": "secondary",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "400353569",
+   "len_m": 27,
+   "a": [
+    -6.9738105,
+    107.5468315
+   ],
+   "b": [
+    -6.9739447,
+    107.5470295
+   ],
+   "tags": {
+    "highway": "secondary",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "400353570",
+   "len_m": 14,
+   "a": [
+    -6.9740889,
+    107.547177
+   ],
+   "b": [
+    -6.9740768,
+    107.5470516
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "499740630",
+   "len_m": 776,
+   "a": [
+    -6.9796379,
+    107.5503641
+   ],
+   "b": [
+    -6.9740889,
+    107.547177
+   ],
+   "tags": {
+    "alt_name": "Jl. Pameuntasan",
+    "highway": "tertiary",
+    "name": "Jalan Pameuntasan"
+   }
+  },
+  {
+   "id": "520773271",
+   "len_m": 14,
+   "a": [
+    -6.9726218,
+    107.5480748
+   ],
+   "b": [
+    -6.9727253,
+    107.5479997
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "no",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "561403262",
+   "len_m": 16,
+   "a": [
+    -6.9739793,
+    107.5470885
+   ],
+   "b": [
+    -6.9740889,
+    107.547177
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "561403263",
+   "len_m": 13,
+   "a": [
+    -6.9739793,
+    107.5470885
+   ],
+   "b": [
+    -6.9740768,
+    107.5470516
+   ],
+   "tags": {
+    "highway": "secondary",
+    "junction": "roundabout",
+    "name": "Bundaran Pameuntasan",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "561403264",
+   "len_m": 5,
+   "a": [
+    -6.973949,
+    107.5470529
+   ],
+   "b": [
+    -6.9739209,
+    107.5470912
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "yes",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "561403270",
+   "len_m": 2772,
+   "a": [
+    -6.9947733,
+    107.5354867
+   ],
+   "b": [
+    -6.9722326,
+    107.5460445
+   ],
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "motorcycle": "no",
+    "name": "Jalan Tol Soreang\u2013Pasirkoja",
+    "oneway": "yes",
+    "operator": "PT Citra Marga Lintas Jabar",
+    "ref": "4",
+    "short_name": "Jalan Tol Soroja",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "561403272",
+   "len_m": 2778,
+   "a": [
+    -6.9722339,
+    107.5461625
+   ],
+   "b": [
+    -6.9948222,
+    107.5355731
+   ],
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "motorcycle": "no",
+    "name": "Jalan Tol Soreang\u2013Pasirkoja",
+    "oneway": "yes",
+    "operator": "PT Citra Marga Lintas Jabar",
+    "ref": "4",
+    "short_name": "Jalan Tol Soroja",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "569266395",
+   "len_m": 162,
+   "a": [
+    -6.9707723,
+    107.5463032
+   ],
+   "b": [
+    -6.9722339,
+    107.5461625
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "motorcycle": "no",
+    "name": "Jalan Tol Soreang\u2013Pasirkoja",
+    "oneway": "yes",
+    "operator": "PT Citra Marga Lintas Jabar",
+    "ref": "4",
+    "short_name": "Jalan Tol Soroja",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "569512451",
+   "len_m": 107,
+   "a": [
+    -6.9731172,
+    107.5477154
+   ],
+   "b": [
+    -6.973881,
+    107.5471216
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "name": "Jalan Taman Kopo Indah 3",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "569512455",
+   "len_m": 163,
+   "a": [
+    -6.9722326,
+    107.5460445
+   ],
+   "b": [
+    -6.9707668,
+    107.5461875
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "2",
+    "layer": "1",
+    "motorcycle": "no",
+    "name": "Jalan Tol Soreang\u2013Pasirkoja",
+    "oneway": "yes",
+    "operator": "PT Citra Marga Lintas Jabar",
+    "ref": "4",
+    "short_name": "Jalan Tol Soroja",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "569512461",
+   "len_m": 39,
+   "a": [
+    -6.9730772,
+    107.5460981
+   ],
+   "b": [
+    -6.9729008,
+    107.5457957
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "layer": "-1",
+    "tunnel": "yes"
+   }
+  },
+  {
+   "id": "569512462",
+   "len_m": 124,
+   "a": [
+    -6.9738105,
+    107.5468315
+   ],
+   "b": [
+    -6.9730772,
+    107.5460981
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2"
+   }
+  },
+  {
+   "id": "892383709",
+   "len_m": 218,
+   "a": [
+    -6.9710739,
+    107.5493866
+   ],
+   "b": [
+    -6.9725962,
+    107.5481531
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "yes",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "892383711",
+   "len_m": 188,
+   "a": [
+    -6.9725425,
+    107.5480758
+   ],
+   "b": [
+    -6.9711742,
+    107.5490975
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "yes",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "1136866250",
+   "len_m": 6,
+   "a": [
+    -6.973881,
+    107.5471216
+   ],
+   "b": [
+    -6.9739209,
+    107.5470912
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "name": "Jalan Taman Kopo Indah 3",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "1136866253",
+   "len_m": 5,
+   "a": [
+    -6.9739209,
+    107.5470912
+   ],
+   "b": [
+    -6.973961,
+    107.5470734
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "yes",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "1203894248",
+   "len_m": 622,
+   "a": [
+    -6.9729008,
+    107.5457957
+   ],
+   "b": [
+    -6.9743472,
+    107.5405982
+   ],
+   "tags": {
+    "alt_name": "Jl. Pameuntasan",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Pameuntasan"
+   }
+  },
+  {
+   "id": "1301228981",
+   "len_m": 9,
+   "a": [
+    -6.9726218,
+    107.5480748
+   ],
+   "b": [
+    -6.9725425,
+    107.5480758
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "yes",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "1301228982",
+   "len_m": 9,
+   "a": [
+    -6.9725962,
+    107.5481531
+   ],
+   "b": [
+    -6.9726218,
+    107.5480748
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "yes",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "1459653843",
+   "len_m": 53,
+   "a": [
+    -6.9727253,
+    107.5479997
+   ],
+   "b": [
+    -6.9731172,
+    107.5477154
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "no",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "1464539182",
+   "len_m": 3,
+   "a": [
+    -6.973961,
+    107.5470734
+   ],
+   "b": [
+    -6.9739793,
+    107.5470885
+   ],
+   "tags": {
+    "highway": "secondary",
+    "junction": "roundabout",
+    "name": "Bundaran Pameuntasan",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "1464539184",
+   "len_m": 13,
+   "a": [
+    -6.9740768,
+    107.5470516
+   ],
+   "b": [
+    -6.9740238,
+    107.5469612
+   ],
+   "tags": {
+    "highway": "secondary",
+    "junction": "roundabout",
+    "name": "Bundaran Pameuntasan",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "1464539185",
+   "len_m": 13,
+   "a": [
+    -6.9740238,
+    107.5469612
+   ],
+   "b": [
+    -6.9739447,
+    107.5470295
+   ],
+   "tags": {
+    "highway": "secondary",
+    "junction": "roundabout",
+    "name": "Bundaran Pameuntasan",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "1464539186",
+   "len_m": 3,
+   "a": [
+    -6.9739447,
+    107.5470295
+   ],
+   "b": [
+    -6.973949,
+    107.5470529
+   ],
+   "tags": {
+    "highway": "secondary",
+    "junction": "roundabout",
+    "name": "Bundaran Pameuntasan",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "1464539187",
+   "len_m": 3,
+   "a": [
+    -6.973949,
+    107.5470529
+   ],
+   "b": [
+    -6.973961,
+    107.5470734
+   ],
+   "tags": {
+    "highway": "secondary",
+    "junction": "roundabout",
+    "name": "Bundaran Pameuntasan",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "400353559",
+   "len_m": 950,
+   "a": [
+    -6.9702166,
+    107.5508979
+   ],
+   "b": [
+    -6.9632077,
+    107.5554342
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "yes",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "400353563",
+   "len_m": 951,
+   "a": [
+    -6.9632483,
+    107.5555167
+   ],
+   "b": [
+    -6.97027,
+    107.5509886
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "yes",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "505549715",
+   "len_m": 353,
+   "a": [
+    -6.9685053,
+    107.5453377
+   ],
+   "b": [
+    -6.9656401,
+    107.5451801
+   ],
+   "tags": {
+    "destination": "Cileunyi;Jakarta",
+    "destination:ref": "TOL 10",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxheight": "4.2",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Marga Asih",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "505549729",
+   "len_m": 333,
+   "a": [
+    -6.9673507,
+    107.5475748
+   ],
+   "b": [
+    -6.9692427,
+    107.5494797
+   ],
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "2",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Marga Asih",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "544616740",
+   "len_m": 316,
+   "a": [
+    -6.9691853,
+    107.549423
+   ],
+   "b": [
+    -6.9674324,
+    107.5475385
+   ],
+   "tags": {
+    "destination:ref": "TOL 10",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Marga Asih",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "561403265",
+   "len_m": 35,
+   "a": [
+    -6.9670922,
+    107.546925
+   ],
+   "b": [
+    -6.9669613,
+    107.5466304
+   ],
+   "tags": {
+    "destination:ref": "TOL 10",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Marga Asih",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "561403266",
+   "len_m": 36,
+   "a": [
+    -6.967021,
+    107.5469725
+   ],
+   "b": [
+    -6.9671767,
+    107.5472588
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "layer": "1",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Marga Asih",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "561403267",
+   "len_m": 38,
+   "a": [
+    -6.9672539,
+    107.5472287
+   ],
+   "b": [
+    -6.9670922,
+    107.546925
+   ],
+   "tags": {
+    "bridge": "yes",
+    "destination:ref": "TOL 10",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "layer": "1",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Marga Asih",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "561403268",
+   "len_m": 26,
+   "a": [
+    -6.9669134,
+    107.5467669
+   ],
+   "b": [
+    -6.967021,
+    107.5469725
+   ],
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Marga Asih",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "561403273",
+   "len_m": 43,
+   "a": [
+    -6.9691934,
+    107.5485107
+   ],
+   "b": [
+    -6.9690111,
+    107.5481634
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "561403274",
+   "len_m": 41,
+   "a": [
+    -6.9689165,
+    107.54817
+   ],
+   "b": [
+    -6.9690857,
+    107.5485027
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "561403275",
+   "len_m": 144,
+   "a": [
+    -6.9696708,
+    107.5497047
+   ],
+   "b": [
+    -6.9702166,
+    107.5508979
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "561403276",
+   "len_m": 150,
+   "a": [
+    -6.9701787,
+    107.5505304
+   ],
+   "b": [
+    -6.9695825,
+    107.5493039
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "561403280",
+   "len_m": 810,
+   "a": [
+    -6.9596826,
+    107.5505174
+   ],
+   "b": [
+    -6.9635505,
+    107.5452599
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Mahmud",
+    "ref": "173"
+   }
+  },
+  {
+   "id": "569266398",
+   "len_m": 354,
+   "a": [
+    -6.9669613,
+    107.5466304
+   ],
+   "b": [
+    -6.9698098,
+    107.5462992
+   ],
+   "tags": {
+    "destination:ref": "TOL 10",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "maxheight": "4.2",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Marga Asih",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "569495700",
+   "len_m": 78,
+   "a": [
+    -6.9635505,
+    107.5452599
+   ],
+   "b": [
+    -6.9640031,
+    107.5447173
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Mahmud",
+    "ref": "173"
+   }
+  },
+  {
+   "id": "569512452",
+   "len_m": 347,
+   "a": [
+    -6.964571,
+    107.5448012
+   ],
+   "b": [
+    -6.9669134,
+    107.5467669
+   ],
+   "tags": {
+    "destination": "Marga Asih;Cipatik;Nanjung",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Marga Asih",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "569512457",
+   "len_m": 297,
+   "a": [
+    -6.9707629,
+    107.5461078
+   ],
+   "b": [
+    -6.9685239,
+    107.5450913
+   ],
+   "tags": {
+    "destination": "Marga Asih;Kopo;Nanjung",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Marga Asih",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "569792807",
+   "len_m": 216,
+   "a": [
+    -6.96801,
+    107.5464306
+   ],
+   "b": [
+    -6.9689165,
+    107.54817
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "569792808",
+   "len_m": 119,
+   "a": [
+    -6.9675124,
+    107.5454707
+   ],
+   "b": [
+    -6.96801,
+    107.5464306
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "569792809",
+   "len_m": 117,
+   "a": [
+    -6.968116,
+    107.5464501
+   ],
+   "b": [
+    -6.9676275,
+    107.5455028
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "569792810",
+   "len_m": 213,
+   "a": [
+    -6.9690111,
+    107.5481634
+   ],
+   "b": [
+    -6.968116,
+    107.5464501
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "571946362",
+   "len_m": 97,
+   "a": [
+    -6.9695825,
+    107.5493039
+   ],
+   "b": [
+    -6.9691934,
+    107.5485107
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "571946363",
+   "len_m": 61,
+   "a": [
+    -6.9690857,
+    107.5485027
+   ],
+   "b": [
+    -6.9693321,
+    107.5489994
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "686665112",
+   "len_m": 9,
+   "a": [
+    -6.9687768,
+    107.5528465
+   ],
+   "b": [
+    -6.968742,
+    107.5527684
+   ],
+   "tags": {
+    "highway": "secondary_link",
+    "lanes": "2"
+   }
+  },
+  {
+   "id": "725729999",
+   "len_m": 58,
+   "a": [
+    -6.9692427,
+    107.5494797
+   ],
+   "b": [
+    -6.9696708,
+    107.5497047
+   ],
+   "tags": {
+    "destination": "Marga Asih",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Marga Asih",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "725730000",
+   "len_m": 53,
+   "a": [
+    -6.9693321,
+    107.5489994
+   ],
+   "b": [
+    -6.9691853,
+    107.549423
+   ],
+   "tags": {
+    "destination:ref": "TOL 10",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Marga Asih",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "780124199",
+   "len_m": 582,
+   "a": [
+    -6.9707668,
+    107.5461875
+   ],
+   "b": [
+    -6.9656401,
+    107.5451801
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "highway": "motorway",
+    "lanes": "2",
+    "maxheight": "4.2",
+    "motorcycle": "no",
+    "name": "Jalan Tol Soreang\u2013Pasirkoja",
+    "oneway": "yes",
+    "operator": "PT Citra Marga Lintas Jabar",
+    "ref": "4",
+    "short_name": "Jalan Tol Soroja",
+    "source": "Bing",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "782885201",
+   "len_m": 20,
+   "a": [
+    -6.9695965,
+    107.5521342
+   ],
+   "b": [
+    -6.9694183,
+    107.5521014
+   ],
+   "tags": {
+    "highway": "secondary_link",
+    "lanes": "1",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "817307319",
+   "len_m": 32,
+   "a": [
+    -6.9692427,
+    107.5494797
+   ],
+   "b": [
+    -6.9695009,
+    107.5493458
+   ],
+   "tags": {
+    "destination": "Nanjung",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Marga Asih",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "817307320",
+   "len_m": 57,
+   "a": [
+    -6.9712728,
+    107.5461464
+   ],
+   "b": [
+    -6.9707629,
+    107.5461078
+   ],
+   "tags": {
+    "bridge": "yes",
+    "destination": "Marga Asih;Kopo;Nanjung",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "layer": "1",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Marga Asih",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "892144292",
+   "len_m": 11,
+   "a": [
+    -6.970988,
+    107.5493442
+   ],
+   "b": [
+    -6.9710739,
+    107.5493866
+   ],
+   "tags": {
+    "highway": "secondary_link"
+   }
+  },
+  {
+   "id": "892383710",
+   "len_m": 34,
+   "a": [
+    -6.9711742,
+    107.5490975
+   ],
+   "b": [
+    -6.970988,
+    107.5493442
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "yes",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "909004989",
+   "len_m": 404,
+   "a": [
+    -6.9703742,
+    107.5482818
+   ],
+   "b": [
+    -6.9703742,
+    107.5482818
+   ],
+   "tags": {
+    "amenity": "hospital",
+    "building": "yes",
+    "healthcare": "hospital",
+    "name": "RS Maranatha"
+   }
+  },
+  {
+   "id": "1111199693",
+   "len_m": 40,
+   "a": [
+    -6.9671767,
+    107.5472588
+   ],
+   "b": [
+    -6.9673507,
+    107.5475748
+   ],
+   "tags": {
+    "highway": "motorway_link",
+    "lanes": "1",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Marga Asih",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "1111199694",
+   "len_m": 39,
+   "a": [
+    -6.9674324,
+    107.5475385
+   ],
+   "b": [
+    -6.9672539,
+    107.5472287
+   ],
+   "tags": {
+    "destination:ref": "TOL 10",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Marga Asih",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "1111199696",
+   "len_m": 149,
+   "a": [
+    -6.9679013,
+    107.5441286
+   ],
+   "b": [
+    -6.9685053,
+    107.5453377
+   ],
+   "tags": {
+    "destination": "Cileunyi;Jakarta",
+    "destination:ref": "TOL 10",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Marga Asih",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "1111199698",
+   "len_m": 118,
+   "a": [
+    -6.9685239,
+    107.5450913
+   ],
+   "b": [
+    -6.9680216,
+    107.5441399
+   ],
+   "tags": {
+    "destination": "Marga Asih;Kopo;Nanjung",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Marga Asih",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "1111631796",
+   "len_m": 25,
+   "a": [
+    -6.9703788,
+    107.5505855
+   ],
+   "b": [
+    -6.9701787,
+    107.5505304
+   ],
+   "tags": {
+    "highway": "secondary_link",
+    "lanes": "1",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "1111632863",
+   "len_m": 35,
+   "a": [
+    -6.9694759,
+    107.5492929
+   ],
+   "b": [
+    -6.9691853,
+    107.549423
+   ],
+   "tags": {
+    "destination:ref": "TOL 10",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Marga Asih",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "1111632864",
+   "len_m": 10,
+   "a": [
+    -6.9695583,
+    107.5492555
+   ],
+   "b": [
+    -6.9694759,
+    107.5492929
+   ],
+   "tags": {
+    "destination:ref": "TOL 10",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "name": "Jalan Akses Tol Marga Asih",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "1111632865",
+   "len_m": 36,
+   "a": [
+    -6.9693321,
+    107.5489994
+   ],
+   "b": [
+    -6.9694759,
+    107.5492929
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "1111632866",
+   "len_m": 6,
+   "a": [
+    -6.9694759,
+    107.5492929
+   ],
+   "b": [
+    -6.9695009,
+    107.5493458
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "1111632867",
+   "len_m": 44,
+   "a": [
+    -6.9695009,
+    107.5493458
+   ],
+   "b": [
+    -6.9696708,
+    107.5497047
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "1111632868",
+   "len_m": 10,
+   "a": [
+    -6.9695009,
+    107.5493458
+   ],
+   "b": [
+    -6.9695825,
+    107.5493039
+   ],
+   "tags": {
+    "destination": "Nanjung",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "name": "Jalan Akses Tol Marga Asih",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "1111634182",
+   "len_m": 360,
+   "a": [
+    -6.9676275,
+    107.5455028
+   ],
+   "b": [
+    -6.9661269,
+    107.5425873
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "1115011590",
+   "len_m": 181,
+   "a": [
+    -6.9703324,
+    107.5508609
+   ],
+   "b": [
+    -6.9710739,
+    107.5493866
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "yes",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "1115011591",
+   "len_m": 152,
+   "a": [
+    -6.970988,
+    107.5493442
+   ],
+   "b": [
+    -6.9703788,
+    107.5505855
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "yes",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "1115012255",
+   "len_m": 398,
+   "a": [
+    -6.9658456,
+    107.5422594
+   ],
+   "b": [
+    -6.9675124,
+    107.5454707
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "1301227844",
+   "len_m": 16,
+   "a": [
+    -6.97027,
+    107.5509886
+   ],
+   "b": [
+    -6.9703324,
+    107.5508609
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "yes",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "1301227845",
+   "len_m": 16,
+   "a": [
+    -6.9702866,
+    107.5507669
+   ],
+   "b": [
+    -6.9702166,
+    107.5508979
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "yes",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "1301227846",
+   "len_m": 12,
+   "a": [
+    -6.9702166,
+    107.5508979
+   ],
+   "b": [
+    -6.97027,
+    107.5509886
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "1301228983",
+   "len_m": 22,
+   "a": [
+    -6.9703788,
+    107.5505855
+   ],
+   "b": [
+    -6.9702866,
+    107.5507669
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "yes",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "1301228984",
+   "len_m": 40,
+   "a": [
+    -6.9703324,
+    107.5508609
+   ],
+   "b": [
+    -6.9701787,
+    107.5505304
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "1464539188",
+   "len_m": 607,
+   "a": [
+    -6.964571,
+    107.5448012
+   ],
+   "b": [
+    -6.9698098,
+    107.5462992
+   ],
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "maxheight": "4.2",
+    "motorcycle": "no",
+    "name": "Jalan Tol Soreang\u2013Pasirkoja",
+    "oneway": "yes",
+    "operator": "PT Citra Marga Lintas Jabar",
+    "ref": "4",
+    "short_name": "Jalan Tol Soroja",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "1464539189",
+   "len_m": 106,
+   "a": [
+    -6.9698098,
+    107.5462992
+   ],
+   "b": [
+    -6.9707723,
+    107.5463032
+   ],
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "motorcycle": "no",
+    "name": "Jalan Tol Soreang\u2013Pasirkoja",
+    "oneway": "yes",
+    "operator": "PT Citra Marga Lintas Jabar",
+    "ref": "4",
+    "short_name": "Jalan Tol Soroja",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "1464540799",
+   "len_m": 532,
+   "a": [
+    -6.9656401,
+    107.5451801
+   ],
+   "b": [
+    -6.9613859,
+    107.542925
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "highway": "motorway",
+    "lanes": "2",
+    "motorcycle": "no",
+    "name": "Jalan Tol Soreang\u2013Pasirkoja",
+    "oneway": "yes",
+    "operator": "PT Citra Marga Lintas Jabar",
+    "ref": "4",
+    "short_name": "Jalan Tol Soroja",
+    "source": "Bing",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "306626093",
+   "len_m": 1296,
+   "a": [
+    -6.9557166,
+    107.5590422
+   ],
+   "b": [
+    -6.9597452,
+    107.5505908
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Mahmud",
+    "ref": "173"
+   }
+  },
+  {
+   "id": "561403279",
+   "len_m": 11,
+   "a": [
+    -6.9597452,
+    107.5505908
+   ],
+   "b": [
+    -6.9596826,
+    107.5505174
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Jalan Mahmud",
+    "ref": "173"
+   }
+  },
+  {
+   "id": "569160787",
+   "len_m": 2397,
+   "a": [
+    -6.9618026,
+    107.5459915
+   ],
+   "b": [
+    -6.9433676,
+    107.5560303
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Cigondewah Hilir",
+    "ref": "174"
+   }
+  },
+  {
+   "id": "505549733",
+   "len_m": 2025,
+   "a": [
+    -6.94328,
+    107.547289
+   ],
+   "b": [
+    -6.9607529,
+    107.5427674
+   ],
+   "tags": {
+    "highway": "motorway",
+    "lanes": "2",
+    "maxheight": "4.2",
+    "name": "Jalan Tol Soreang\u2013Pasirkoja",
+    "oneway": "yes",
+    "operator": "PT Citra Marga Lintas Jabar",
+    "ref": "4",
+    "short_name": "Jalan Tol Soroja",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "505549734",
+   "len_m": 2118,
+   "a": [
+    -6.9608414,
+    107.542689
+   ],
+   "b": [
+    -6.9425753,
+    107.5474078
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "highway": "motorway",
+    "lanes": "2",
+    "maxheight": "4.2",
+    "name": "Jalan Tol Soreang\u2013Pasirkoja",
+    "oneway": "yes",
+    "operator": "PT Citra Marga Lintas Jabar",
+    "ref": "4",
+    "short_name": "Jalan Tol Soroja",
+    "source": "Bing",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "569160818",
+   "len_m": 932,
+   "a": [
+    -6.9589524,
+    107.5425697
+   ],
+   "b": [
+    -6.9514571,
+    107.5455707
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Cibisoro-Peuris",
+    "ref": "176",
+    "width": "5"
+   }
+  },
+  {
+   "id": "685683368",
+   "len_m": 1254,
+   "a": [
+    -6.9497709,
+    107.5474734
+   ],
+   "b": [
+    -6.9409713,
+    107.5518287
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "name": "Jalan Cibisoro-Peuris",
+    "ref": "176"
+   }
+  },
+  {
+   "id": "685683371",
+   "len_m": 13,
+   "a": [
+    -6.9497203,
+    107.5473627
+   ],
+   "b": [
+    -6.9497709,
+    107.5474734
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "name": "Jalan Cibisoro-Peuris",
+    "ref": "176"
+   }
+  },
+  {
+   "id": "1205383340",
+   "len_m": 339,
+   "a": [
+    -6.9514571,
+    107.5455707
+   ],
+   "b": [
+    -6.9497203,
+    107.5473627
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "name": "Jalan Cibisoro-Peuris",
+    "ref": "176"
+   }
+  },
+  {
+   "id": "28040929",
+   "len_m": 578,
+   "a": [
+    -6.9766092,
+    107.5616424
+   ],
+   "b": [
+    -6.9812958,
+    107.5624229
+   ],
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "ref": "106"
+   }
+  },
+  {
+   "id": "176009308",
+   "len_m": 3899,
+   "a": [
+    -6.9849508,
+    107.5624123
+   ],
+   "b": [
+    -7.0161311,
+    107.5483679
+   ],
+   "tags": {
+    "alt_name": "Jl. Raya Kopo Katapang",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Raya Kopo Katapang",
+    "ref": "106",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "id": "176009312",
+   "len_m": 61,
+   "a": [
+    -6.9847046,
+    107.5629078
+   ],
+   "b": [
+    -6.9849508,
+    107.5624123
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Jalan Raya Bandung - Soreang",
+    "ref": "106"
+   }
+  },
+  {
+   "id": "572953691",
+   "len_m": 216,
+   "a": [
+    -6.9832779,
+    107.5637615
+   ],
+   "b": [
+    -6.9847046,
+    107.5629078
+   ],
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "ref": "106"
+   }
+  },
+  {
+   "id": "909405685",
+   "len_m": 142,
+   "a": [
+    -6.9836665,
+    107.5639652
+   ],
+   "b": [
+    -6.9836665,
+    107.5639652
+   ],
+   "tags": {
+    "amenity": "hospital",
+    "building": "yes",
+    "healthcare": "hospital",
+    "name": "RS Lanud Sulaiman"
+   }
+  },
+  {
+   "id": "1112150886",
+   "len_m": 264,
+   "a": [
+    -6.9812958,
+    107.5624229
+   ],
+   "b": [
+    -6.9832779,
+    107.5637615
+   ],
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "ref": "106"
+   }
+  },
+  {
+   "id": "255003253",
+   "len_m": 157,
+   "a": [
+    -6.9757215,
+    107.5616208
+   ],
+   "b": [
+    -6.9750784,
+    107.5603961
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Permai Raya",
+    "oneway": "no",
+    "ref": "167",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "4"
+   }
+  },
+  {
+   "id": "255004146",
+   "len_m": 261,
+   "a": [
+    -6.9750784,
+    107.5603961
+   ],
+   "b": [
+    -6.9741409,
+    107.5582091
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Permai Raya",
+    "oneway": "no",
+    "ref": "167",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "4"
+   }
+  },
+  {
+   "id": "255004147",
+   "len_m": 112,
+   "a": [
+    -6.973737,
+    107.5573138
+   ],
+   "b": [
+    -6.9732571,
+    107.5564115
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Permai Raya",
+    "ref": "167",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "3.5"
+   }
+  },
+  {
+   "id": "407109585",
+   "len_m": 352,
+   "a": [
+    -6.9727392,
+    107.561581
+   ],
+   "b": [
+    -6.9757837,
+    107.5622837
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Cilokotot",
+    "ref": "145"
+   }
+  },
+  {
+   "id": "561403486",
+   "len_m": 9,
+   "a": [
+    -6.9758547,
+    107.5646434
+   ],
+   "b": [
+    -6.9758399,
+    107.5645624
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Jalan Kopo Sayati",
+    "ref": "106"
+   }
+  },
+  {
+   "id": "561403487",
+   "len_m": 1130,
+   "a": [
+    -6.9724538,
+    107.5731324
+   ],
+   "b": [
+    -6.9758547,
+    107.5646434
+   ],
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "ref": "106"
+   }
+  },
+  {
+   "id": "569801650",
+   "len_m": 101,
+   "a": [
+    -6.9724071,
+    107.5567279
+   ],
+   "b": [
+    -6.9732571,
+    107.5564115
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Permai Raya",
+    "ref": "167",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "3"
+   }
+  },
+  {
+   "id": "570112581",
+   "len_m": 34,
+   "a": [
+    -6.9724071,
+    107.5567279
+   ],
+   "b": [
+    -6.9722181,
+    107.5564944
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Burujul",
+    "ref": "167",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "3"
+   }
+  },
+  {
+   "id": "572986013",
+   "len_m": 11,
+   "a": [
+    -6.9758024,
+    107.5616865
+   ],
+   "b": [
+    -6.9757215,
+    107.5616208
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Jalan Permai Raya",
+    "oneway": "no",
+    "ref": "167",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "width": "4"
+   }
+  },
+  {
+   "id": "572986014",
+   "len_m": 39,
+   "a": [
+    -6.9761089,
+    107.5619742
+   ],
+   "b": [
+    -6.9758585,
+    107.5617359
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "name": "Jalan Permai Raya",
+    "oneway": "yes",
+    "ref": "167",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "width": "2.5"
+   }
+  },
+  {
+   "id": "682419517",
+   "len_m": 108,
+   "a": [
+    -6.9741409,
+    107.5582091
+   ],
+   "b": [
+    -6.973737,
+    107.5573138
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Permai Raya",
+    "oneway": "no",
+    "ref": "167",
+    "width": "3.5"
+   }
+  },
+  {
+   "id": "1063897550",
+   "len_m": 66,
+   "a": [
+    -6.9761089,
+    107.5619742
+   ],
+   "b": [
+    -6.9766092,
+    107.5616424
+   ],
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "ref": "106"
+   }
+  },
+  {
+   "id": "1063897551",
+   "len_m": 308,
+   "a": [
+    -6.9758399,
+    107.5645624
+   ],
+   "b": [
+    -6.9761089,
+    107.5619742
+   ],
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "ref": "106"
+   }
+  },
+  {
+   "id": "1112121489",
+   "len_m": 8,
+   "a": [
+    -6.9758585,
+    107.5617359
+   ],
+   "b": [
+    -6.9758024,
+    107.5616865
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Permai Raya",
+    "oneway": "no",
+    "ref": "167",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "width": "4"
+   }
+  },
+  {
+   "id": "1205181311",
+   "len_m": 42,
+   "a": [
+    -6.9722181,
+    107.5564944
+   ],
+   "b": [
+    -6.9718577,
+    107.5565606
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Burujul",
+    "ref": "167",
+    "smoothness": "good",
+    "surface": "asphalt",
+    "width": "3"
+   }
+  },
+  {
+   "id": "1362961469",
+   "len_m": 316,
+   "a": [
+    -6.9700854,
+    107.562673
+   ],
+   "b": [
+    -6.9727105,
+    107.561588
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Cilokotot",
+    "ref": "145"
+   }
+  },
+  {
+   "id": "1362961470",
+   "len_m": 3,
+   "a": [
+    -6.9727105,
+    107.561588
+   ],
+   "b": [
+    -6.9727392,
+    107.561581
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Jalan Cilokotot",
+    "ref": "145"
+   }
+  },
+  {
+   "id": "1414096150",
+   "len_m": 38,
+   "a": [
+    -6.9758585,
+    107.5617359
+   ],
+   "b": [
+    -6.9760749,
+    107.5619959
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "name": "Jalan Permai Raya",
+    "oneway": "yes",
+    "ref": "167",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "width": "2.5"
+   }
+  },
+  {
+   "id": "306090871",
+   "len_m": 381,
+   "a": [
+    -6.9699843,
+    107.5580192
+   ],
+   "b": [
+    -6.9670686,
+    107.5597412
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "name": "Jalan Burujul",
+    "ref": "164"
+   }
+  },
+  {
+   "id": "306091324",
+   "len_m": 483,
+   "a": [
+    -6.9631455,
+    107.5614515
+   ],
+   "b": [
+    -6.9670686,
+    107.5597412
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "name": "Jalan Burujul",
+    "ref": "164",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "id": "306572671",
+   "len_m": 849,
+   "a": [
+    -6.969978,
+    107.571474
+   ],
+   "b": [
+    -6.9689502,
+    107.5638666
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Manglid",
+    "ref": "150"
+   }
+  },
+  {
+   "id": "306593158",
+   "len_m": 1222,
+   "a": [
+    -6.953638,
+    107.5651004
+   ],
+   "b": [
+    -6.9630666,
+    107.561506
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "name": "Jalan Sekekukumbung",
+    "ref": "177"
+   }
+  },
+  {
+   "id": "306626043",
+   "len_m": 1476,
+   "a": [
+    -6.9689502,
+    107.5638666
+   ],
+   "b": [
+    -6.9595733,
+    107.5684477
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "name": "Jalan Sadangsari",
+    "ref": "153"
+   }
+  },
+  {
+   "id": "306626118",
+   "len_m": 257,
+   "a": [
+    -6.9631455,
+    107.5614515
+   ],
+   "b": [
+    -6.9621082,
+    107.5593549
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 2",
+    "oneway": "yes",
+    "ref": "169"
+   }
+  },
+  {
+   "id": "306626119",
+   "len_m": 258,
+   "a": [
+    -6.962001,
+    107.5594191
+   ],
+   "b": [
+    -6.9630666,
+    107.561506
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 2",
+    "oneway": "yes",
+    "ref": "169"
+   }
+  },
+  {
+   "id": "506588804",
+   "len_m": 110,
+   "a": [
+    -6.9645706,
+    107.5641016
+   ],
+   "b": [
+    -6.9636531,
+    107.5644948
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 1",
+    "ref": "158"
+   }
+  },
+  {
+   "id": "569520491",
+   "len_m": 145,
+   "a": [
+    -6.9638541,
+    107.5658269
+   ],
+   "b": [
+    -6.9634541,
+    107.5646166
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 1",
+    "ref": "158"
+   }
+  },
+  {
+   "id": "569572502",
+   "len_m": 26,
+   "a": [
+    -6.9634541,
+    107.5646166
+   ],
+   "b": [
+    -6.9636531,
+    107.5644948
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 1",
+    "ref": "158"
+   }
+  },
+  {
+   "id": "570112580",
+   "len_m": 264,
+   "a": [
+    -6.9718577,
+    107.5565606
+   ],
+   "b": [
+    -6.9699843,
+    107.5580192
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Burujul",
+    "ref": "164",
+    "width": "3"
+   }
+  },
+  {
+   "id": "572244756",
+   "len_m": 10,
+   "a": [
+    -6.9641147,
+    107.5634407
+   ],
+   "b": [
+    -6.9641575,
+    107.5635253
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "name": "Jalan Taman Kopo Indah 2",
+    "oneway": "yes",
+    "ref": "169"
+   }
+  },
+  {
+   "id": "572244757",
+   "len_m": 71,
+   "a": [
+    -6.9641768,
+    107.5635673
+   ],
+   "b": [
+    -6.9644518,
+    107.5641517
+   ],
+   "tags": {
+    "highway": "secondary",
+    "name": "Jalan Taman Kopo Indah 1",
+    "oneway": "yes",
+    "ref": "158"
+   }
+  },
+  {
+   "id": "572244758",
+   "len_m": 11,
+   "a": [
+    -6.9642758,
+    107.5635117
+   ],
+   "b": [
+    -6.9642328,
+    107.5634194
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "name": "Jalan Taman Kopo Indah 2",
+    "oneway": "yes",
+    "ref": "169"
+   }
+  },
+  {
+   "id": "572244759",
+   "len_m": 67,
+   "a": [
+    -6.9645706,
+    107.5641016
+   ],
+   "b": [
+    -6.9642965,
+    107.5635545
+   ],
+   "tags": {
+    "highway": "secondary",
+    "name": "Jalan Taman Kopo Indah 1",
+    "oneway": "yes",
+    "ref": "158"
+   }
+  },
+  {
+   "id": "1016843672",
+   "len_m": 155,
+   "a": [
+    -6.9690829,
+    107.5636484
+   ],
+   "b": [
+    -6.9700854,
+    107.562673
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Cilokotot",
+    "ref": "145"
+   }
+  },
+  {
+   "id": "1016843673",
+   "len_m": 20,
+   "a": [
+    -6.9689891,
+    107.5638087
+   ],
+   "b": [
+    -6.9690829,
+    107.5636484
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Jalan Cilokotot",
+    "ref": "145"
+   }
+  },
+  {
+   "id": "1113048701",
+   "len_m": 294,
+   "a": [
+    -6.9608561,
+    107.5566838
+   ],
+   "b": [
+    -6.9632483,
+    107.5555167
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "yes",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "1113048702",
+   "len_m": 295,
+   "a": [
+    -6.9632077,
+    107.5554342
+   ],
+   "b": [
+    -6.9608108,
+    107.5566103
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "yes",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "1301228978",
+   "len_m": 247,
+   "a": [
+    -6.9642328,
+    107.5634194
+   ],
+   "b": [
+    -6.9631455,
+    107.5614515
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 2",
+    "oneway": "yes",
+    "ref": "169"
+   }
+  },
+  {
+   "id": "1301228987",
+   "len_m": 242,
+   "a": [
+    -6.9630666,
+    107.561506
+   ],
+   "b": [
+    -6.9641147,
+    107.5634407
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 2",
+    "oneway": "yes",
+    "ref": "169"
+   }
+  },
+  {
+   "id": "1466292807",
+   "len_m": 5,
+   "a": [
+    -6.9642965,
+    107.5635545
+   ],
+   "b": [
+    -6.9642758,
+    107.5635117
+   ],
+   "tags": {
+    "highway": "secondary",
+    "name": "Jalan Taman Kopo Indah 2",
+    "oneway": "yes",
+    "ref": "169"
+   }
+  },
+  {
+   "id": "1466292808",
+   "len_m": 5,
+   "a": [
+    -6.9641575,
+    107.5635253
+   ],
+   "b": [
+    -6.9641768,
+    107.5635673
+   ],
+   "tags": {
+    "highway": "secondary",
+    "name": "Jalan Taman Kopo Indah 2",
+    "oneway": "yes",
+    "ref": "169"
+   }
+  },
+  {
+   "id": "1466387253",
+   "len_m": 8,
+   "a": [
+    -6.9689502,
+    107.5638666
+   ],
+   "b": [
+    -6.9689891,
+    107.5638087
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Cilokotot",
+    "ref": "145"
+   }
+  },
+  {
+   "id": "306091677",
+   "len_m": 1104,
+   "a": [
+    -6.9618072,
+    107.5592914
+   ],
+   "b": [
+    -6.9525435,
+    107.562966
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 2",
+    "oneway": "yes",
+    "ref": "169"
+   }
+  },
+  {
+   "id": "306626041",
+   "len_m": 17,
+   "a": [
+    -6.9618611,
+    107.5593794
+   ],
+   "b": [
+    -6.962001,
+    107.5594191
+   ],
+   "tags": {
+    "highway": "secondary",
+    "junction": "roundabout",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 2",
+    "oneway": "yes",
+    "ref": "169"
+   }
+  },
+  {
+   "id": "306626042",
+   "len_m": 1105,
+   "a": [
+    -6.9525884,
+    107.5630578
+   ],
+   "b": [
+    -6.9618611,
+    107.5593794
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 2",
+    "oneway": "yes",
+    "ref": "169"
+   }
+  },
+  {
+   "id": "400353554",
+   "len_m": 90,
+   "a": [
+    -6.9619372,
+    107.5590804
+   ],
+   "b": [
+    -6.9615776,
+    107.5583404
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "yes",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "400353556",
+   "len_m": 51,
+   "a": [
+    -6.9608108,
+    107.5566103
+   ],
+   "b": [
+    -6.960747,
+    107.556832
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "junction": "roundabout",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 3",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "400353557",
+   "len_m": 92,
+   "a": [
+    -6.9614818,
+    107.5583806
+   ],
+   "b": [
+    -6.9618503,
+    107.5591288
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "yes",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "686619073",
+   "len_m": 10,
+   "a": [
+    -6.9547717,
+    107.5621348
+   ],
+   "b": [
+    -6.9547917,
+    107.5622199
+   ],
+   "tags": {
+    "highway": "secondary_link",
+    "lanes": "2"
+   }
+  },
+  {
+   "id": "686619075",
+   "len_m": 11,
+   "a": [
+    -6.9604196,
+    107.5599721
+   ],
+   "b": [
+    -6.9604698,
+    107.5600544
+   ],
+   "tags": {
+    "highway": "secondary_link",
+    "lanes": "2"
+   }
+  },
+  {
+   "id": "1266673546",
+   "len_m": 6,
+   "a": [
+    -6.9614558,
+    107.5583276
+   ],
+   "b": [
+    -6.9614818,
+    107.5583806
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "yes",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "1266673547",
+   "len_m": 182,
+   "a": [
+    -6.960747,
+    107.556832
+   ],
+   "b": [
+    -6.9614558,
+    107.5583276
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "yes",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "1266673548",
+   "len_m": 183,
+   "a": [
+    -6.9615523,
+    107.5582914
+   ],
+   "b": [
+    -6.9608323,
+    107.556787
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "yes",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "1266673549",
+   "len_m": 6,
+   "a": [
+    -6.9615776,
+    107.5583404
+   ],
+   "b": [
+    -6.9615523,
+    107.5582914
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Jalan Taman Kopo Indah 3",
+    "oneway": "yes",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "1301227837",
+   "len_m": 19,
+   "a": [
+    -6.9618503,
+    107.5591288
+   ],
+   "b": [
+    -6.9618072,
+    107.5592914
+   ],
+   "tags": {
+    "highway": "secondary",
+    "junction": "roundabout",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 2",
+    "oneway": "yes",
+    "ref": "169"
+   }
+  },
+  {
+   "id": "1301227838",
+   "len_m": 16,
+   "a": [
+    -6.962074,
+    107.5591097
+   ],
+   "b": [
+    -6.9619372,
+    107.5590804
+   ],
+   "tags": {
+    "highway": "secondary",
+    "junction": "roundabout",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 2",
+    "oneway": "yes",
+    "ref": "169"
+   }
+  },
+  {
+   "id": "1301227839",
+   "len_m": 11,
+   "a": [
+    -6.9619372,
+    107.5590804
+   ],
+   "b": [
+    -6.9618503,
+    107.5591288
+   ],
+   "tags": {
+    "highway": "secondary",
+    "junction": "roundabout",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 2",
+    "oneway": "yes",
+    "ref": "169"
+   }
+  },
+  {
+   "id": "1301227840",
+   "len_m": 11,
+   "a": [
+    -6.9618072,
+    107.5592914
+   ],
+   "b": [
+    -6.9618611,
+    107.5593794
+   ],
+   "tags": {
+    "highway": "secondary",
+    "junction": "roundabout",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 2",
+    "oneway": "yes",
+    "ref": "169"
+   }
+  },
+  {
+   "id": "1301227841",
+   "len_m": 11,
+   "a": [
+    -6.960747,
+    107.556832
+   ],
+   "b": [
+    -6.9608323,
+    107.556787
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "junction": "roundabout",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 3",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "1301227842",
+   "len_m": 10,
+   "a": [
+    -6.9608561,
+    107.5566838
+   ],
+   "b": [
+    -6.9608108,
+    107.5566103
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "junction": "roundabout",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 3",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "1301227843",
+   "len_m": 12,
+   "a": [
+    -6.9608323,
+    107.556787
+   ],
+   "b": [
+    -6.9608561,
+    107.5566838
+   ],
+   "tags": {
+    "alt_name": "Jalan Tembus Pameuntasan",
+    "highway": "secondary",
+    "junction": "roundabout",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 3",
+    "ref": "170"
+   }
+  },
+  {
+   "id": "1301228977",
+   "len_m": 30,
+   "a": [
+    -6.9621082,
+    107.5593549
+   ],
+   "b": [
+    -6.962074,
+    107.5591097
+   ],
+   "tags": {
+    "highway": "secondary",
+    "junction": "roundabout",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 2",
+    "oneway": "yes",
+    "ref": "169"
+   }
+  },
+  {
+   "id": "1301228985",
+   "len_m": 14,
+   "a": [
+    -6.962001,
+    107.5594191
+   ],
+   "b": [
+    -6.9621082,
+    107.5593549
+   ],
+   "tags": {
+    "highway": "secondary",
+    "junction": "roundabout",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 2",
+    "oneway": "yes",
+    "ref": "169"
+   }
+  },
+  {
+   "id": "1420919288",
+   "len_m": 460,
+   "a": [
+    -6.9521542,
+    107.5610147
+   ],
+   "b": [
+    -6.9557166,
+    107.5590422
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Mahmud",
+    "ref": "173"
+   }
+  },
+  {
+   "id": "306091676",
+   "len_m": 88,
+   "a": [
+    -6.9522319,
+    107.5641471
+   ],
+   "b": [
+    -6.9529069,
+    107.5637249
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Cigondewah Kaler"
+   }
+  },
+  {
+   "id": "306556222",
+   "len_m": 50,
+   "a": [
+    -6.9518503,
+    107.5643974
+   ],
+   "b": [
+    -6.9522319,
+    107.5641471
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Jalan Cigondewah Kaler"
+   }
+  },
+  {
+   "id": "551004984",
+   "len_m": 1415,
+   "a": [
+    -6.9447945,
+    107.5577566
+   ],
+   "b": [
+    -6.9535049,
+    107.5669398
+   ],
+   "tags": {
+    "avgspeed": "70",
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "80",
+    "motorcycle": "no",
+    "name": "Jalan Tol Padalarang\u2013Cileunyi",
+    "oneway": "yes",
+    "operator": "PT Jasa Marga",
+    "ref": "4",
+    "short_name": "Jalan Tol Padaleunyi",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "572244749",
+   "len_m": 1422,
+   "a": [
+    -6.9536245,
+    107.5668959
+   ],
+   "b": [
+    -6.9448865,
+    107.5576607
+   ],
+   "tags": {
+    "avgspeed": "70",
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "80",
+    "motorcycle": "no",
+    "name": "Jalan Tol Padalarang\u2013Cileunyi",
+    "oneway": "yes",
+    "operator": "PT Jasa Marga",
+    "ref": "4",
+    "short_name": "Jalan Tol Padaleunyi",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "686619072",
+   "len_m": 10,
+   "a": [
+    -6.9531576,
+    107.5627156
+   ],
+   "b": [
+    -6.9531915,
+    107.5628016
+   ],
+   "tags": {
+    "highway": "secondary_link",
+    "lanes": "2"
+   }
+  },
+  {
+   "id": "1007369197",
+   "len_m": 11849,
+   "a": [
+    -6.9622427,
+    107.5857899
+   ],
+   "b": [
+    -6.8829422,
+    107.5200142
+   ],
+   "tags": {
+    "alt_name": "\u96c5\u842c\u9ad8\u9435",
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "2",
+    "level": "0",
+    "maxspeed": "200",
+    "name": "Jalur Kereta Cepat Jakarta\u2013Bandung",
+    "name:en": "Jakarta-Bandung high-speed railway",
+    "name:zh": "\u96c5\u52a0\u9054\uff0d\u842c\u9686\u9ad8\u901f\u9435\u8def",
+    "operator": "Kereta Cepat Indonesia China",
+    "railway": "rail",
+    "railway:ctcs": "3",
+    "usage": "main",
+    "voltage": "25000"
+   }
+  },
+  {
+   "id": "1007369199",
+   "len_m": 11856,
+   "a": [
+    -6.882943,
+    107.5199521
+   ],
+   "b": [
+    -6.9622793,
+    107.585784
+   ],
+   "tags": {
+    "alt_name": "\u96c5\u842c\u9ad8\u9435",
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "2",
+    "level": "0",
+    "maxspeed": "200",
+    "name": "Jalur Kereta Cepat Jakarta\u2013Bandung",
+    "name:en": "Jakarta-Bandung high-speed railway",
+    "name:zh": "\u96c5\u52a0\u9054\uff0d\u842c\u9686\u9ad8\u901f\u9435\u8def",
+    "operator": "Kereta Cepat Indonesia China",
+    "railway": "rail",
+    "railway:ctcs": "3",
+    "usage": "main",
+    "voltage": "25000"
+   }
+  },
+  {
+   "id": "1042521967",
+   "len_m": 708,
+   "a": [
+    -6.943717,
+    107.5656869
+   ],
+   "b": [
+    -6.9491371,
+    107.5653879
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "motorcycle": "yes",
+    "name": "Jalan Cigondewah Kaler"
+   }
+  },
+  {
+   "id": "1115011592",
+   "len_m": 178,
+   "a": [
+    -6.9523945,
+    107.5625813
+   ],
+   "b": [
+    -6.9521542,
+    107.5610147
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Mahmud",
+    "ref": "173"
+   }
+  },
+  {
+   "id": "1207357814",
+   "len_m": 384,
+   "a": [
+    -6.9539001,
+    107.5668773
+   ],
+   "b": [
+    -6.9529069,
+    107.5637249
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2"
+   }
+  },
+  {
+   "id": "1266368121",
+   "len_m": 4,
+   "a": [
+    -6.9523955,
+    107.5626171
+   ],
+   "b": [
+    -6.9523945,
+    107.5625813
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Jalan Mahmud",
+    "ref": "173"
+   }
+  },
+  {
+   "id": "1266368122",
+   "len_m": 42,
+   "a": [
+    -6.9525435,
+    107.562966
+   ],
+   "b": [
+    -6.9523955,
+    107.5626171
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Mahmud",
+    "ref": "173"
+   }
+  },
+  {
+   "id": "1301227834",
+   "len_m": 81,
+   "a": [
+    -6.9529069,
+    107.5637249
+   ],
+   "b": [
+    -6.9525884,
+    107.5630578
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2"
+   }
+  },
+  {
+   "id": "1301227836",
+   "len_m": 11,
+   "a": [
+    -6.9525884,
+    107.5630578
+   ],
+   "b": [
+    -6.9525435,
+    107.562966
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2"
+   }
+  },
+  {
+   "id": "1301559465",
+   "len_m": 330,
+   "a": [
+    -6.9491371,
+    107.5653879
+   ],
+   "b": [
+    -6.9518503,
+    107.5643974
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "motorcycle": "yes",
+    "name": "Jalan Cigondewah Kaler"
+   }
+  },
+  {
+   "id": "569261022",
+   "len_m": 120,
+   "a": [
+    -6.9757461,
+    107.5687265
+   ],
+   "b": [
+    -6.9760916,
+    107.5697096
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2"
+   }
+  },
+  {
+   "id": "569261024",
+   "len_m": 6,
+   "a": [
+    -6.972407,
+    107.5731575
+   ],
+   "b": [
+    -6.9724538,
+    107.5731324
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Jalan Kopo Sayati",
+    "ref": "106"
+   }
+  },
+  {
+   "id": "569261457",
+   "len_m": 137,
+   "a": [
+    -6.9753333,
+    107.5675532
+   ],
+   "b": [
+    -6.9757461,
+    107.5687265
+   ],
+   "tags": {
+    "highway": "tertiary"
+   }
+  },
+  {
+   "id": "569261462",
+   "len_m": 88,
+   "a": [
+    -6.9745966,
+    107.5678562
+   ],
+   "b": [
+    -6.9753333,
+    107.5675532
+   ],
+   "tags": {
+    "highway": "tertiary"
+   }
+  },
+  {
+   "id": "569261463",
+   "len_m": 28,
+   "a": [
+    -6.9743534,
+    107.5679229
+   ],
+   "b": [
+    -6.9745966,
+    107.5678562
+   ],
+   "tags": {
+    "highway": "tertiary"
+   }
+  },
+  {
+   "id": "569261465",
+   "len_m": 102,
+   "a": [
+    -6.9730486,
+    107.5682973
+   ],
+   "b": [
+    -6.9721666,
+    107.5685642
+   ],
+   "tags": {
+    "highway": "tertiary"
+   }
+  },
+  {
+   "id": "569261466",
+   "len_m": 80,
+   "a": [
+    -6.9721666,
+    107.5685642
+   ],
+   "b": [
+    -6.9714745,
+    107.5687675
+   ],
+   "tags": {
+    "highway": "tertiary"
+   }
+  },
+  {
+   "id": "569261509",
+   "len_m": 150,
+   "a": [
+    -6.9743534,
+    107.5679229
+   ],
+   "b": [
+    -6.9730486,
+    107.5682973
+   ],
+   "tags": {
+    "highway": "tertiary"
+   }
+  },
+  {
+   "id": "870989724",
+   "len_m": 78,
+   "a": [
+    -6.972132,
+    107.5733336
+   ],
+   "b": [
+    -6.9715049,
+    107.5736458
+   ],
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "oneway": "yes",
+    "ref": "106"
+   }
+  },
+  {
+   "id": "1249782252",
+   "len_m": 36,
+   "a": [
+    -6.972132,
+    107.5733336
+   ],
+   "b": [
+    -6.972407,
+    107.5731575
+   ],
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "ref": "106"
+   }
+  },
+  {
+   "id": "1249782257",
+   "len_m": 79,
+   "a": [
+    -6.9715049,
+    107.5736458
+   ],
+   "b": [
+    -6.972132,
+    107.5733336
+   ],
+   "tags": {
+    "highway": "primary",
+    "name": "Jalan Kopo Sayati",
+    "oneway": "yes",
+    "ref": "106"
+   }
+  },
+  {
+   "id": "306572673",
+   "len_m": 521,
+   "a": [
+    -6.966346,
+    107.5722409
+   ],
+   "b": [
+    -6.9647349,
+    107.5678022
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 1",
+    "ref": "158"
+   }
+  },
+  {
+   "id": "561404695",
+   "len_m": 301,
+   "a": [
+    -6.9714102,
+    107.577549
+   ],
+   "b": [
+    -6.9714711,
+    107.5748044
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "motorcycle": "yes",
+    "name": "Jalan Sukamenak",
+    "ref": "159",
+    "source": "Bing"
+   }
+  },
+  {
+   "id": "569261027",
+   "len_m": 592,
+   "a": [
+    -6.9665131,
+    107.5758887
+   ],
+   "b": [
+    -6.9714025,
+    107.5736932
+   ],
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "ref": "106"
+   }
+  },
+  {
+   "id": "569520441",
+   "len_m": 251,
+   "a": [
+    -6.9706165,
+    107.5740487
+   ],
+   "b": [
+    -6.9700686,
+    107.5718311
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "motorcycle": "yes",
+    "name": "Jalan Pasar Sayati Lama",
+    "ref": "150"
+   }
+  },
+  {
+   "id": "569520480",
+   "len_m": 238,
+   "a": [
+    -6.9647349,
+    107.5678022
+   ],
+   "b": [
+    -6.9638541,
+    107.5658269
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 1",
+    "ref": "158"
+   }
+  },
+  {
+   "id": "569520560",
+   "len_m": 91,
+   "a": [
+    -6.9705337,
+    107.5684819
+   ],
+   "b": [
+    -6.9713178,
+    107.5682406
+   ],
+   "tags": {
+    "highway": "tertiary"
+   }
+  },
+  {
+   "id": "569520562",
+   "len_m": 118,
+   "a": [
+    -6.9695198,
+    107.5688079
+   ],
+   "b": [
+    -6.9705337,
+    107.5684819
+   ],
+   "tags": {
+    "highway": "tertiary"
+   }
+  },
+  {
+   "id": "569520671",
+   "len_m": 8,
+   "a": [
+    -6.9700686,
+    107.5718311
+   ],
+   "b": [
+    -6.9700527,
+    107.5717637
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Jalan Pasar Sayati Lama",
+    "ref": "150"
+   }
+  },
+  {
+   "id": "569520717",
+   "len_m": 60,
+   "a": [
+    -6.9713178,
+    107.5682406
+   ],
+   "b": [
+    -6.9714745,
+    107.5687675
+   ],
+   "tags": {
+    "highway": "tertiary"
+   }
+  },
+  {
+   "id": "572970663",
+   "len_m": 75,
+   "a": [
+    -6.9667154,
+    107.5755038
+   ],
+   "b": [
+    -6.9666256,
+    107.5748296
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 1",
+    "ref": "158"
+   }
+  },
+  {
+   "id": "897873307",
+   "len_m": 10,
+   "a": [
+    -6.9714025,
+    107.5736932
+   ],
+   "b": [
+    -6.9714842,
+    107.5736553
+   ],
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "ref": "106"
+   }
+  },
+  {
+   "id": "897873308",
+   "len_m": 12,
+   "a": [
+    -6.9715577,
+    107.5737562
+   ],
+   "b": [
+    -6.9715433,
+    107.5736468
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "motorcycle": "yes",
+    "name": "Jalan Sukamenak",
+    "ref": "159",
+    "source": "Bing"
+   }
+  },
+  {
+   "id": "1111600766",
+   "len_m": 1770,
+   "a": [
+    -6.966346,
+    107.5722409
+   ],
+   "b": [
+    -6.9541965,
+    107.567443
+   ],
+   "tags": {
+    "alt_name": "Jl. Sadang",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Sadang"
+   }
+  },
+  {
+   "id": "1207140497",
+   "len_m": 33,
+   "a": [
+    -6.9700527,
+    107.5717637
+   ],
+   "b": [
+    -6.969978,
+    107.571474
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Pasar Sayati Lama",
+    "ref": "150"
+   }
+  },
+  {
+   "id": "1207357815",
+   "len_m": 415,
+   "a": [
+    -6.969978,
+    107.571474
+   ],
+   "b": [
+    -6.966346,
+    107.5722409
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Sekeloa",
+    "ref": "155"
+   }
+  },
+  {
+   "id": "1207357816",
+   "len_m": 287,
+   "a": [
+    -6.9666256,
+    107.5748296
+   ],
+   "b": [
+    -6.966346,
+    107.5722409
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Taman Kopo Indah 1",
+    "ref": "158"
+   }
+  },
+  {
+   "id": "1249782254",
+   "len_m": 3,
+   "a": [
+    -6.9715308,
+    107.5736192
+   ],
+   "b": [
+    -6.9715433,
+    107.5736468
+   ],
+   "tags": {
+    "highway": "secondary",
+    "name": "Jalan Sukamenak",
+    "oneway": "yes",
+    "ref": "159"
+   }
+  },
+  {
+   "id": "1249782255",
+   "len_m": 3,
+   "a": [
+    -6.9714842,
+    107.5736553
+   ],
+   "b": [
+    -6.9715049,
+    107.5736458
+   ],
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "ref": "106"
+   }
+  },
+  {
+   "id": "1365088953",
+   "len_m": 116,
+   "a": [
+    -6.9714711,
+    107.5748044
+   ],
+   "b": [
+    -6.9715577,
+    107.5737562
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "motorcycle": "yes",
+    "name": "Jalan Sukamenak",
+    "ref": "159",
+    "source": "Bing"
+   }
+  },
+  {
+   "id": "46141322",
+   "len_m": 835,
+   "a": [
+    -6.9576429,
+    107.5741028
+   ],
+   "b": [
+    -6.9546758,
+    107.5688438
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "description": "Simpang Susun Kopo",
+    "destination": "Soroja;Pasteur;Padalarang",
+    "destination:ref": "AH2",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "motorcycle": "no",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "46141323",
+   "len_m": 48,
+   "a": [
+    -6.9573033,
+    107.5743715
+   ],
+   "b": [
+    -6.9576429,
+    107.5741028
+   ],
+   "tags": {
+    "bridge": "yes",
+    "destination": "Soroja;Pasteur;Padalarang",
+    "destination:ref": "AH2",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "layer": "1",
+    "motorcycle": "no",
+    "name": "Simpang Susun Kopo",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "46141327",
+   "len_m": 46,
+   "a": [
+    -6.9575947,
+    107.574054
+   ],
+   "b": [
+    -6.9572684,
+    107.5743143
+   ],
+   "tags": {
+    "bridge": "yes",
+    "destination": "Kopo;Soreang",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "layer": "1",
+    "motorcycle": "no",
+    "name": "Simpang Susun Kopo",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "46141328",
+   "len_m": 737,
+   "a": [
+    -6.9573169,
+    107.5737333
+   ],
+   "b": [
+    -6.9575947,
+    107.574054
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "description": "Simpang Susun Kopo",
+    "destination": "Kopo;Soreang",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "motorcycle": "no",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "46141329",
+   "len_m": 509,
+   "a": [
+    -6.9559431,
+    107.5714677
+   ],
+   "b": [
+    -6.9555984,
+    107.5756147
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "description": "Simpang Susun Kopo",
+    "destination": "Kopo;Soreang",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Kopo",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "551004983",
+   "len_m": 1544,
+   "a": [
+    -6.960383,
+    107.5794324
+   ],
+   "b": [
+    -6.9537214,
+    107.5670741
+   ],
+   "tags": {
+    "avgspeed": "70",
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "80",
+    "motorcycle": "no",
+    "name": "Jalan Tol Padalarang\u2013Cileunyi",
+    "oneway": "yes",
+    "operator": "PT Jasa Marga",
+    "ref": "4",
+    "short_name": "Jalan Tol Padaleunyi",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "572244751",
+   "len_m": 1549,
+   "a": [
+    -6.9536086,
+    107.5671287
+   ],
+   "b": [
+    -6.9602819,
+    107.5795324
+   ],
+   "tags": {
+    "avgspeed": "70",
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "80",
+    "motorcycle": "no",
+    "name": "Jalan Tol Padalarang\u2013Cileunyi",
+    "oneway": "yes",
+    "operator": "PT Jasa Marga",
+    "ref": "4",
+    "short_name": "Jalan Tol Padaleunyi",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "572266243",
+   "len_m": 233,
+   "a": [
+    -6.9572684,
+    107.5743143
+   ],
+   "b": [
+    -6.9555984,
+    107.5756147
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "destination": "Kopo;Soreang",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "motorcycle": "no",
+    "name": "Simpang Susun Kopo",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "572266244",
+   "len_m": 225,
+   "a": [
+    -6.9556927,
+    107.5756244
+   ],
+   "b": [
+    -6.9573033,
+    107.5743715
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "destination": "Soroja;Pasteur;Padalarang",
+    "destination:ref": "AH2",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "motorcycle": "no",
+    "name": "Simpang Susun Kopo",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "1362961477",
+   "len_m": 61,
+   "a": [
+    -6.9541965,
+    107.567443
+   ],
+   "b": [
+    -6.9539384,
+    107.5669505
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2"
+   }
+  },
+  {
+   "id": "306556211",
+   "len_m": 350,
+   "a": [
+    -6.9495311,
+    107.568724
+   ],
+   "b": [
+    -6.9487566,
+    107.565655
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Cibolerang"
+   }
+  },
+  {
+   "id": "306586879",
+   "len_m": 1434,
+   "a": [
+    -6.9495311,
+    107.568724
+   ],
+   "b": [
+    -6.9527302,
+    107.5809132
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Cibolerang"
+   }
+  },
+  {
+   "id": "572244748",
+   "len_m": 22,
+   "a": [
+    -6.9537214,
+    107.5670741
+   ],
+   "b": [
+    -6.9536245,
+    107.5668959
+   ],
+   "tags": {
+    "avgspeed": "70",
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "80",
+    "motorcycle": "no",
+    "name": "Jalan Tol Padalarang\u2013Cileunyi",
+    "oneway": "yes",
+    "operator": "PT Jasa Marga",
+    "ref": "4",
+    "short_name": "Jalan Tol Padaleunyi",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "572244750",
+   "len_m": 24,
+   "a": [
+    -6.9535049,
+    107.5669398
+   ],
+   "b": [
+    -6.9536086,
+    107.5671287
+   ],
+   "tags": {
+    "avgspeed": "70",
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "80",
+    "motorcycle": "no",
+    "name": "Jalan Tol Padalarang\u2013Cileunyi",
+    "oneway": "yes",
+    "operator": "PT Jasa Marga",
+    "ref": "4",
+    "short_name": "Jalan Tol Padaleunyi",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "1362961478",
+   "len_m": 9,
+   "a": [
+    -6.9539384,
+    107.5669505
+   ],
+   "b": [
+    -6.9539001,
+    107.5668773
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "lanes": "2",
+    "layer": "1"
+   }
+  },
+  {
+   "id": "1364641902",
+   "len_m": 54,
+   "a": [
+    -6.9491371,
+    107.5653879
+   ],
+   "b": [
+    -6.9487566,
+    107.565655
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Cibolerang"
+   }
+  },
+  {
+   "id": "359542630",
+   "len_m": 1425,
+   "a": [
+    -6.9882957,
+    107.5838374
+   ],
+   "b": [
+    -6.997583,
+    107.5794472
+   ],
+   "tags": {
+    "avgspeed": "15",
+    "highway": "tertiary",
+    "name": "Jalan Katapang-Cicangkudu",
+    "ref": "190",
+    "source": "Yahoo hires"
+   }
+  },
+  {
+   "id": "1205110660",
+   "len_m": 1214,
+   "a": [
+    -6.9851055,
+    107.5932659
+   ],
+   "b": [
+    -6.9881779,
+    107.583875
+   ],
+   "tags": {
+    "avgspeed": "15",
+    "highway": "tertiary",
+    "name": "Jalan Katapang Andir",
+    "ref": "088",
+    "source": "Yahoo hires"
+   }
+  },
+  {
+   "id": "1267103864",
+   "len_m": 14,
+   "a": [
+    -6.9881779,
+    107.583875
+   ],
+   "b": [
+    -6.9882957,
+    107.5838374
+   ],
+   "tags": {
+    "avgspeed": "15",
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "name": "Jalan Katapang Andir",
+    "ref": "088"
+   }
+  },
+  {
+   "id": "569261212",
+   "len_m": 137,
+   "a": [
+    -6.9798053,
+    107.5787624
+   ],
+   "b": [
+    -6.9800925,
+    107.5776228
+   ],
+   "tags": {
+    "highway": "tertiary"
+   }
+  },
+  {
+   "id": "561404694",
+   "len_m": 11,
+   "a": [
+    -6.9714162,
+    107.5776529
+   ],
+   "b": [
+    -6.9714102,
+    107.577549
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "name": "Jalan Sukamenak",
+    "ref": "159",
+    "source": "Bing"
+   }
+  },
+  {
+   "id": "571511872",
+   "len_m": 73,
+   "a": [
+    -6.9668643,
+    107.5798415
+   ],
+   "b": [
+    -6.9663697,
+    107.5800907
+   ],
+   "tags": {
+    "access": "private",
+    "bicycle": "yes",
+    "foot": "yes",
+    "highway": "residential",
+    "horse": "no",
+    "motor_vehicle": "yes",
+    "name": "Kopo Permai 1 Blok MM",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "id": "571865177",
+   "len_m": 12,
+   "a": [
+    -6.9714745,
+    107.5804485
+   ],
+   "b": [
+    -6.9714717,
+    107.5803364
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "name": "Jalan Sukamenak",
+    "ref": "159",
+    "source": "Bing"
+   }
+  },
+  {
+   "id": "571865180",
+   "len_m": 295,
+   "a": [
+    -6.9714717,
+    107.5803364
+   ],
+   "b": [
+    -6.9714162,
+    107.5776529
+   ],
+   "tags": {
+    "highway": "secondary",
+    "motorcycle": "yes",
+    "name": "Jalan Sukamenak",
+    "ref": "159",
+    "source": "Bing"
+   }
+  },
+  {
+   "id": "571865186",
+   "len_m": 12,
+   "a": [
+    -6.9717427,
+    107.5840775
+   ],
+   "b": [
+    -6.9717433,
+    107.5839648
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "name": "Jalan Sukamenak",
+    "ref": "159",
+    "source": "Bing"
+   }
+  },
+  {
+   "id": "571865189",
+   "len_m": 328,
+   "a": [
+    -6.9720053,
+    107.5870446
+   ],
+   "b": [
+    -6.9717427,
+    107.5840775
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Sukamenak",
+    "ref": "159",
+    "source": "Bing"
+   }
+  },
+  {
+   "id": "572970614",
+   "len_m": 391,
+   "a": [
+    -6.9717433,
+    107.5839648
+   ],
+   "b": [
+    -6.9714745,
+    107.5804485
+   ],
+   "tags": {
+    "highway": "secondary",
+    "name": "Jalan Sukamenak",
+    "ref": "159"
+   }
+  },
+  {
+   "id": "1111885177",
+   "len_m": 192,
+   "a": [
+    -6.9623755,
+    107.5782984
+   ],
+   "b": [
+    -6.9637864,
+    107.5772846
+   ],
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "ref": "106"
+   }
+  },
+  {
+   "id": "1113014099",
+   "len_m": 29,
+   "a": [
+    -6.9668275,
+    107.5757473
+   ],
+   "b": [
+    -6.9667154,
+    107.5755038
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "1",
+    "name": "Jalan Taman Kopo Indah 1",
+    "oneway": "yes",
+    "ref": "158"
+   }
+  },
+  {
+   "id": "1113014100",
+   "len_m": 32,
+   "a": [
+    -6.9667154,
+    107.5755038
+   ],
+   "b": [
+    -6.9667093,
+    107.5757991
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "1",
+    "name": "Jalan Taman Kopo Indah 1",
+    "oneway": "yes",
+    "ref": "158"
+   }
+  },
+  {
+   "id": "1270770364",
+   "len_m": 30,
+   "a": [
+    -6.9637864,
+    107.5772846
+   ],
+   "b": [
+    -6.9640011,
+    107.5771205
+   ],
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "ref": "106"
+   }
+  },
+  {
+   "id": "1358916038",
+   "len_m": 309,
+   "a": [
+    -6.9640011,
+    107.5771205
+   ],
+   "b": [
+    -6.9665131,
+    107.5758887
+   ],
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "ref": "106"
+   }
+  },
+  {
+   "id": "46141320",
+   "len_m": 565,
+   "a": [
+    -6.9555984,
+    107.5756147
+   ],
+   "b": [
+    -6.9554547,
+    107.5799851
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "destination": "Kopo;Soreang",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Kopo",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "46141361",
+   "len_m": 78,
+   "a": [
+    -6.9568531,
+    107.581801
+   ],
+   "b": [
+    -6.9564589,
+    107.5812167
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "destination": "Soroja;Pasteur;Padalarang;Moh. Toha;Buah Batu;Cileunyi",
+    "highway": "motorway_link",
+    "lanes": "3",
+    "motorcycle": "yes",
+    "name": "Jalan Akses Tol Kopo",
+    "oneway": "yes",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "id": "46141363",
+   "len_m": 504,
+   "a": [
+    -6.9556927,
+    107.5756244
+   ],
+   "b": [
+    -6.9591312,
+    107.5773738
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "destination": "Mohammad Toha;Buah Batu;Cileunyi",
+    "destination:ref": "AH2",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Kopo",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "166752488",
+   "len_m": 45,
+   "a": [
+    -6.9564589,
+    107.5812167
+   ],
+   "b": [
+    -6.9562561,
+    107.5812756
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "highway": "motorway_link",
+    "lanes": "1",
+    "motorcycle": "yes",
+    "name": "Jalan Akses Tol Kopo",
+    "oneway": "yes",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "id": "166752490",
+   "len_m": 1064,
+   "a": [
+    -6.9620911,
+    107.5837638
+   ],
+   "b": [
+    -6.9623365,
+    107.5933969
+   ],
+   "tags": {
+    "avgspeed": "70",
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "80",
+    "motorcycle": "no",
+    "name": "Jalan Tol Padalarang\u2013Cileunyi",
+    "oneway": "yes",
+    "operator": "PT Jasa Marga",
+    "ref": "4",
+    "short_name": "Jalan Tol Padaleunyi",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "166752492",
+   "len_m": 1071,
+   "a": [
+    -6.9624646,
+    107.5934091
+   ],
+   "b": [
+    -6.9622329,
+    107.5837142
+   ],
+   "tags": {
+    "avgspeed": "70",
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "80",
+    "motorcycle": "no",
+    "name": "Jalan Tol Padalarang\u2013Cileunyi",
+    "oneway": "yes",
+    "operator": "PT Jasa Marga",
+    "ref": "4",
+    "short_name": "Jalan Tol Padaleunyi",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "166752496",
+   "len_m": 51,
+   "a": [
+    -6.9606093,
+    107.579838
+   ],
+   "b": [
+    -6.960383,
+    107.5794324
+   ],
+   "tags": {
+    "avgspeed": "70",
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "80",
+    "motorcycle": "no",
+    "name": "Jalan Tol Padalarang\u2013Cileunyi",
+    "oneway": "yes",
+    "operator": "PT Jasa Marga",
+    "ref": "4",
+    "short_name": "Jalan Tol Padaleunyi",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "166752497",
+   "len_m": 47,
+   "a": [
+    -6.9602819,
+    107.5795324
+   ],
+   "b": [
+    -6.9604885,
+    107.5799118
+   ],
+   "tags": {
+    "avgspeed": "70",
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "80",
+    "motorcycle": "no",
+    "name": "Jalan Tol Padalarang\u2013Cileunyi",
+    "oneway": "yes",
+    "operator": "PT Jasa Marga",
+    "ref": "4",
+    "short_name": "Jalan Tol Padaleunyi",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "255737209",
+   "len_m": 55,
+   "a": [
+    -6.9557908,
+    107.5804907
+   ],
+   "b": [
+    -6.9560634,
+    107.580914
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "destination": "Kopo;Soreang",
+    "highway": "motorway_link",
+    "lanes": "3",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Kopo",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "255737210",
+   "len_m": 393,
+   "a": [
+    -6.9546569,
+    107.5786819
+   ],
+   "b": [
+    -6.9556927,
+    107.5756244
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "destination": "Soroja;Pasteur;Padalarang;Mohammad Toha;Buah Batu;Cileunyi",
+    "destination:ref": "AH2",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Kopo",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "306581944",
+   "len_m": 123,
+   "a": [
+    -6.9597459,
+    107.5835778
+   ],
+   "b": [
+    -6.9596075,
+    107.5824621
+   ],
+   "tags": {
+    "highway": "residential",
+    "name": "Taman Kopo Melati 1"
+   }
+  },
+  {
+   "id": "306627174",
+   "len_m": 386,
+   "a": [
+    -6.9581461,
+    107.5778437
+   ],
+   "b": [
+    -6.9556689,
+    107.5797115
+   ],
+   "tags": {
+    "access": "private",
+    "highway": "residential",
+    "name": "Jalan Kopo Mas Regency Blok C-D",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "id": "318899347",
+   "len_m": 358,
+   "a": [
+    -6.9562265,
+    107.5826744
+   ],
+   "b": [
+    -6.9535253,
+    107.584475
+   ],
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K"
+   }
+  },
+  {
+   "id": "570831113",
+   "len_m": 82,
+   "a": [
+    -6.9563648,
+    107.5849396
+   ],
+   "b": [
+    -6.9556454,
+    107.585089
+   ],
+   "tags": {
+    "access": "private",
+    "highway": "residential",
+    "name": "Jalan Kopo Sari III"
+   }
+  },
+  {
+   "id": "570831115",
+   "len_m": 29,
+   "a": [
+    -6.9596075,
+    107.5824621
+   ],
+   "b": [
+    -6.9595856,
+    107.5822017
+   ],
+   "tags": {
+    "highway": "residential",
+    "name": "Taman Kopo Melati 1"
+   }
+  },
+  {
+   "id": "570831180",
+   "len_m": 98,
+   "a": [
+    -6.9562265,
+    107.5826744
+   ],
+   "b": [
+    -6.9569734,
+    107.5822054
+   ],
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "oneway": "yes",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K"
+   }
+  },
+  {
+   "id": "570831181",
+   "len_m": 45,
+   "a": [
+    -6.9567719,
+    107.5819029
+   ],
+   "b": [
+    -6.9567101,
+    107.5822904
+   ],
+   "tags": {
+    "destination": "Kopo;Bandung",
+    "highway": "primary_link",
+    "lanes": "1",
+    "name": "Jalan Akses Tol Kopo",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "570831182",
+   "len_m": 45,
+   "a": [
+    -6.9572181,
+    107.5819373
+   ],
+   "b": [
+    -6.9568531,
+    107.581801
+   ],
+   "tags": {
+    "destination": "Soroja;Pasteur;Padalarang;Moh. Toha;Buah Batu;Cileunyi",
+    "highway": "primary_link",
+    "lanes": "2",
+    "name": "Jalan Akses Tol Kopo",
+    "oneway": "yes",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "id": "571511904",
+   "len_m": 86,
+   "a": [
+    -6.9598177,
+    107.5843579
+   ],
+   "b": [
+    -6.9597459,
+    107.5835778
+   ],
+   "tags": {
+    "highway": "residential",
+    "name": "Taman Kopo Melati 1"
+   }
+  },
+  {
+   "id": "571594707",
+   "len_m": 26,
+   "a": [
+    -6.9620217,
+    107.5835389
+   ],
+   "b": [
+    -6.9620911,
+    107.5837638
+   ],
+   "tags": {
+    "avgspeed": "70",
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "80",
+    "motorcycle": "no",
+    "name": "Jalan Tol Padalarang\u2013Cileunyi",
+    "oneway": "yes",
+    "operator": "PT Jasa Marga",
+    "ref": "4",
+    "short_name": "Jalan Tol Padaleunyi",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "571594708",
+   "len_m": 434,
+   "a": [
+    -6.9604885,
+    107.5799118
+   ],
+   "b": [
+    -6.9620217,
+    107.5835389
+   ],
+   "tags": {
+    "avgspeed": "70",
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "80",
+    "motorcycle": "no",
+    "name": "Jalan Tol Padalarang\u2013Cileunyi",
+    "oneway": "yes",
+    "operator": "PT Jasa Marga",
+    "ref": "4",
+    "short_name": "Jalan Tol Padaleunyi",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "571594710",
+   "len_m": 436,
+   "a": [
+    -6.9621613,
+    107.5834762
+   ],
+   "b": [
+    -6.9606093,
+    107.579838
+   ],
+   "tags": {
+    "avgspeed": "70",
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "80",
+    "motorcycle": "no",
+    "name": "Jalan Tol Padalarang\u2013Cileunyi",
+    "oneway": "yes",
+    "operator": "PT Jasa Marga",
+    "ref": "4",
+    "short_name": "Jalan Tol Padaleunyi",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "571594711",
+   "len_m": 27,
+   "a": [
+    -6.9622329,
+    107.5837142
+   ],
+   "b": [
+    -6.9621613,
+    107.5834762
+   ],
+   "tags": {
+    "avgspeed": "70",
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "80",
+    "motorcycle": "no",
+    "name": "Jalan Tol Padalarang\u2013Cileunyi",
+    "oneway": "yes",
+    "operator": "PT Jasa Marga",
+    "ref": "4",
+    "short_name": "Jalan Tol Padaleunyi",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "618711493",
+   "len_m": 24,
+   "a": [
+    -6.9572181,
+    107.5819373
+   ],
+   "b": [
+    -6.9570355,
+    107.5820558
+   ],
+   "tags": {
+    "access": "no",
+    "avgspeed": "30",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "oneway": "yes",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "id": "618711497",
+   "len_m": 292,
+   "a": [
+    -6.9602106,
+    107.5798512
+   ],
+   "b": [
+    -6.958054,
+    107.5813811
+   ],
+   "tags": {
+    "avgspeed": "30",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K"
+   }
+  },
+  {
+   "id": "686006671",
+   "len_m": 77,
+   "a": [
+    -6.9558562,
+    107.5802572
+   ],
+   "b": [
+    -6.9554195,
+    107.5797152
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "destination": "Soroja;Pasteur;Padalarang;Mohammad Toha;Buah Batu;Cileunyi",
+    "destination:ref": "AH2",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "motorcycle": "no",
+    "motor_vehicle": "yes",
+    "name": "Jalan Akses Tol Kopo",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "686006674",
+   "len_m": 35,
+   "a": [
+    -6.9554547,
+    107.5799851
+   ],
+   "b": [
+    -6.9556224,
+    107.5802513
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "destination": "Kopo;Soreang",
+    "highway": "motorway_link",
+    "lanes": "4",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Kopo",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "686006677",
+   "len_m": 10,
+   "a": [
+    -6.9556445,
+    107.5802822
+   ],
+   "b": [
+    -6.955695,
+    107.5803586
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "covered": "yes",
+    "destination": "Kopo;Soreang",
+    "highway": "motorway_link",
+    "lanes": "4",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Kopo",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "686006769",
+   "len_m": 4,
+   "a": [
+    -6.9556224,
+    107.5802513
+   ],
+   "b": [
+    -6.9556445,
+    107.5802822
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "covered": "yes",
+    "highway": "motorway_link",
+    "lanes": "4",
+    "name": "Jalan Akses Tol Kopo",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "686006770",
+   "len_m": 18,
+   "a": [
+    -6.955695,
+    107.5803586
+   ],
+   "b": [
+    -6.9557908,
+    107.5804907
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "destination": "Kopo;Soreang",
+    "highway": "motorway_link",
+    "lanes": "4",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Kopo",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "773764920",
+   "len_m": 60,
+   "a": [
+    -6.9554195,
+    107.5797152
+   ],
+   "b": [
+    -6.9550887,
+    107.5792771
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "destination": "Soroja;Pasteur;Padalarang;Mohammad Toha;Buah Batu;Cileunyi",
+    "destination:ref": "AH2",
+    "highway": "motorway_link",
+    "lanes": "3",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Kopo",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "773764921",
+   "len_m": 81,
+   "a": [
+    -6.9550887,
+    107.5792771
+   ],
+   "b": [
+    -6.9546569,
+    107.5786819
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "destination": "Soroja;Pasteur;Padalarang;Mohammad Toha;Buah Batu;Cileunyi",
+    "destination:ref": "AH2",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Kopo",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "777207339",
+   "len_m": 444,
+   "a": [
+    -6.9596627,
+    107.5805926
+   ],
+   "b": [
+    -6.9596627,
+    107.5805926
+   ],
+   "tags": {
+    "addr:city": "Margasuka",
+    "addr:postcode": "40225",
+    "addr:street": "Jalan Kopo Sayati",
+    "building": "yes",
+    "description": "Mall with local and international food chains (KFC, Starbucks), complete with movie theatres.",
+    "full_name": "Milan Kopo Mall",
+    "layer": "-1",
+    "name": "Miko Mall",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "payment:cash": "yes",
+    "payment:coins": "yes",
+    "payment:debit_cards": "yes",
+    "payment:electronic_purses": "yes",
+    "shop": "mall"
+   }
+  },
+  {
+   "id": "784165614",
+   "len_m": 40,
+   "a": [
+    -6.9623755,
+    107.5782984
+   ],
+   "b": [
+    -6.9620754,
+    107.5784989
+   ],
+   "tags": {
+    "avgspeed": "30",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "ref": "106"
+   }
+  },
+  {
+   "id": "816954641",
+   "len_m": 30,
+   "a": [
+    -6.9567719,
+    107.5819029
+   ],
+   "b": [
+    -6.9569157,
+    107.5821362
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "destination": "Soreang",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "motorcycle": "yes",
+    "name": "Jalan Akses Tol Kopo",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "852252736",
+   "len_m": 90,
+   "a": [
+    -6.9562561,
+    107.5812756
+   ],
+   "b": [
+    -6.9567719,
+    107.5819029
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "destination": "Kopo;Soreang",
+    "highway": "motorway_link",
+    "lanes": "3",
+    "motorcycle": "yes",
+    "name": "Jalan Akses Tol Kopo",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "852252737",
+   "len_m": 125,
+   "a": [
+    -6.9564589,
+    107.5812167
+   ],
+   "b": [
+    -6.9558562,
+    107.5802572
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "destination": "Soroja;Pasteur;Padalarang;Mohammad Toha;Buah Batu;Cileunyi",
+    "destination:ref": "AH2",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "motorcycle": "no",
+    "motor_vehicle": "yes",
+    "name": "Jalan Akses Tol Kopo",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "1112049725",
+   "len_m": 69,
+   "a": [
+    -6.9567101,
+    107.5822904
+   ],
+   "b": [
+    -6.9562265,
+    107.5826744
+   ],
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "oneway": "yes",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K"
+   }
+  },
+  {
+   "id": "1112049726",
+   "len_m": 83,
+   "a": [
+    -6.958054,
+    107.5813811
+   ],
+   "b": [
+    -6.957429,
+    107.5817846
+   ],
+   "tags": {
+    "avgspeed": "30",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "oneway": "yes",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K"
+   }
+  },
+  {
+   "id": "1112071390",
+   "len_m": 45,
+   "a": [
+    -6.9560634,
+    107.580914
+   ],
+   "b": [
+    -6.9562561,
+    107.5812756
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "destination": "Kopo;Soreang",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "motorcycle": "no",
+    "name": "Jalan Akses Tol Kopo",
+    "oneway": "yes",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "1112071391",
+   "len_m": 10,
+   "a": [
+    -6.9570847,
+    107.5821282
+   ],
+   "b": [
+    -6.9570355,
+    107.5820558
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "destination": "Soroja;Pasteur;Padalarang;Moh. Toha;Buah Batu;Cileunyi",
+    "highway": "primary_link",
+    "lanes": "2",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "1243078983",
+   "len_m": 106,
+   "a": [
+    -6.9606386,
+    107.5828206
+   ],
+   "b": [
+    -6.9607216,
+    107.5837791
+   ],
+   "tags": {
+    "highway": "residential",
+    "name": "Taman Kopo Melati 3"
+   }
+  },
+  {
+   "id": "1300561205",
+   "len_m": 28,
+   "a": [
+    -6.9569157,
+    107.5821362
+   ],
+   "b": [
+    -6.9567101,
+    107.5822904
+   ],
+   "tags": {
+    "access": "no",
+    "avgspeed": "30",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "oneway": "yes",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "id": "1300561206",
+   "len_m": 10,
+   "a": [
+    -6.9569157,
+    107.5821362
+   ],
+   "b": [
+    -6.9569734,
+    107.5822054
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "destination": "Soreang",
+    "highway": "primary_link",
+    "lanes": "2",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "1300561207",
+   "len_m": 7,
+   "a": [
+    -6.9569734,
+    107.5822054
+   ],
+   "b": [
+    -6.9570306,
+    107.5821688
+   ],
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "oneway": "yes",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K"
+   }
+  },
+  {
+   "id": "1300561208",
+   "len_m": 136,
+   "a": [
+    -6.9570847,
+    107.5821282
+   ],
+   "b": [
+    -6.958054,
+    107.5813811
+   ],
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "oneway": "yes",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K"
+   }
+  },
+  {
+   "id": "1300561209",
+   "len_m": 7,
+   "a": [
+    -6.9570306,
+    107.5821688
+   ],
+   "b": [
+    -6.9570847,
+    107.5821282
+   ],
+   "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "oneway": "yes",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K"
+   }
+  },
+  {
+   "id": "1300561211",
+   "len_m": 16,
+   "a": [
+    -6.9570355,
+    107.5820558
+   ],
+   "b": [
+    -6.9569157,
+    107.5821362
+   ],
+   "tags": {
+    "access": "no",
+    "avgspeed": "30",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "oneway": "yes",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "id": "1300561212",
+   "len_m": 34,
+   "a": [
+    -6.9570355,
+    107.5820558
+   ],
+   "b": [
+    -6.9568531,
+    107.581801
+   ],
+   "tags": {
+    "avgspeed": "40",
+    "destination": "Soroja;Pasteur;Padalarang;Moh. Toha;Buah Batu;Cileunyi",
+    "highway": "motorway_link",
+    "lanes": "2",
+    "motorcycle": "yes",
+    "name": "Jalan Akses Tol Kopo",
+    "oneway": "yes",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "id": "1334970305",
+   "len_m": 162,
+   "a": [
+    -6.9552637,
+    107.5797254
+   ],
+   "b": [
+    -6.9560634,
+    107.580914
+   ],
+   "tags": {
+    "highway": "motorway_link",
+    "name": "Jalan Akses Tol Kopo",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "1334970306",
+   "len_m": 159,
+   "a": [
+    -6.9552637,
+    107.5797254
+   ],
+   "b": [
+    -6.9560634,
+    107.580914
+   ],
+   "tags": {
+    "highway": "motorway_link",
+    "name": "Jalan Akses Tol Kopo",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "1436608600",
+   "len_m": 254,
+   "a": [
+    -6.9620754,
+    107.5784989
+   ],
+   "b": [
+    -6.9602106,
+    107.5798512
+   ],
+   "tags": {
+    "avgspeed": "30",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "ref": "106"
+   }
+  },
+  {
+   "id": "1467679873",
+   "len_m": 29,
+   "a": [
+    -6.957429,
+    107.5817846
+   ],
+   "b": [
+    -6.9572181,
+    107.5819373
+   ],
+   "tags": {
+    "avgspeed": "30",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kopo Sayati",
+    "oneway": "yes",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K"
+   }
+  },
+  {
+   "id": "306586886",
+   "len_m": 231,
+   "a": [
+    -6.945791,
+    107.5841436
+   ],
+   "b": [
+    -6.9437109,
+    107.5843556
+   ],
+   "tags": {
+    "destination:lanes": "Pasir Koja;Babakan Ciparay|Babakan Ciparay;Kopo",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Babakan Ciparay",
+    "oneway": "yes",
+    "turn:lanes": "slight_left;through|through;sharp_right"
+   }
+  },
+  {
+   "id": "318231960",
+   "len_m": 814,
+   "a": [
+    -6.9473494,
+    107.5885139
+   ],
+   "b": [
+    -6.9535253,
+    107.584475
+   ],
+   "tags": {
+    "alt_name": "Jalan Kopo",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kyai Haji Wahid Hasyim",
+    "name:etymology:wikidata": "Q981398",
+    "name:etymology:wikipedia": "id:Abdul Wahid Hasyim",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K"
+   }
+  },
+  {
+   "id": "331188291",
+   "len_m": 683,
+   "a": [
+    -6.9437034,
+    107.5782919
+   ],
+   "b": [
+    -6.945791,
+    107.5841436
+   ],
+   "tags": {
+    "avgspeed": "20",
+    "designation": "city_road",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Caringin",
+    "ref": "4022",
+    "source": "Bing"
+   }
+  },
+  {
+   "id": "718657214",
+   "len_m": 219,
+   "a": [
+    -6.9463521,
+    107.5860591
+   ],
+   "b": [
+    -6.945791,
+    107.5841436
+   ],
+   "tags": {
+    "avgspeed": "20",
+    "designation": "city_road",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Caringin",
+    "oneway": "yes",
+    "ref": "4022",
+    "source": "Bing"
+   }
+  },
+  {
+   "id": "1112041860",
+   "len_m": 402,
+   "a": [
+    -6.9527302,
+    107.5809132
+   ],
+   "b": [
+    -6.9535253,
+    107.584475
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "name": "Jalan Cibolerang"
+   }
+  },
+  {
+   "id": "56747488",
+   "len_m": 360,
+   "a": [
+    -6.9811838,
+    107.5922267
+   ],
+   "b": [
+    -6.9843218,
+    107.5929497
+   ],
+   "tags": {
+    "avgspeed": "15",
+    "highway": "tertiary",
+    "name": "Jalan Bojongsayang",
+    "ref": "092",
+    "source": "Yahoo hires"
+   }
+  },
+  {
+   "id": "56747502",
+   "len_m": 61,
+   "a": [
+    -6.9806302,
+    107.592239
+   ],
+   "b": [
+    -6.9811838,
+    107.5922267
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "name": "Jalan Bojongsayang",
+    "ref": "092",
+    "source": "Yahoo hires"
+   }
+  },
+  {
+   "id": "56747702",
+   "len_m": 10,
+   "a": [
+    -6.9850191,
+    107.5932345
+   ],
+   "b": [
+    -6.9851055,
+    107.5932659
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "name": "Jalan Bojongsayang",
+    "ref": "092",
+    "source": "Yahoo hires"
+   }
+  },
+  {
+   "id": "180720634",
+   "len_m": 83,
+   "a": [
+    -6.9843218,
+    107.5929497
+   ],
+   "b": [
+    -6.9850191,
+    107.5932345
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "name": "Jalan Bojongsayang",
+    "ref": "092",
+    "source": "Bing"
+   }
+  },
+  {
+   "id": "385559527",
+   "len_m": 342,
+   "a": [
+    -6.9851055,
+    107.5932659
+   ],
+   "b": [
+    -6.9848701,
+    107.5963606
+   ],
+   "tags": {
+    "avgspeed": "15",
+    "highway": "tertiary",
+    "name": "Jalan Katapang Andir",
+    "ref": "088",
+    "source": "Yahoo hires"
+   }
+  },
+  {
+   "id": "56747510",
+   "len_m": 962,
+   "a": [
+    -6.9727951,
+    107.5908461
+   ],
+   "b": [
+    -6.9804729,
+    107.5922455
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Sayuran",
+    "ref": "073",
+    "source": "Bing"
+   }
+  },
+  {
+   "id": "124818062",
+   "len_m": 837,
+   "a": [
+    -6.9725669,
+    107.5897907
+   ],
+   "b": [
+    -6.9655886,
+    107.5922093
+   ],
+   "tags": {
+    "avgspeed": "30",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Terusan Cibaduyut",
+    "source": "Bing"
+   }
+  },
+  {
+   "id": "331405578",
+   "len_m": 119,
+   "a": [
+    -6.9727951,
+    107.5908461
+   ],
+   "b": [
+    -6.9725669,
+    107.5897907
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "ref": "083",
+    "source": "Bing"
+   }
+  },
+  {
+   "id": "685613893",
+   "len_m": 19,
+   "a": [
+    -6.974628,
+    107.5950792
+   ],
+   "b": [
+    -6.9744916,
+    107.5949693
+   ],
+   "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Jalan Cisirung",
+    "ref": "083",
+    "source": "Bing"
+   }
+  },
+  {
+   "id": "685613894",
+   "len_m": 535,
+   "a": [
+    -6.9744916,
+    107.5949693
+   ],
+   "b": [
+    -6.9727951,
+    107.5908461
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Cisirung",
+    "ref": "083",
+    "source": "Bing"
+   }
+  },
+  {
+   "id": "1207378160",
+   "len_m": 166,
+   "a": [
+    -6.9725669,
+    107.5897907
+   ],
+   "b": [
+    -6.9722645,
+    107.5883114
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Sukamenak",
+    "ref": "083",
+    "source": "Bing"
+   }
+  },
+  {
+   "id": "1466282810",
+   "len_m": 142,
+   "a": [
+    -6.9722645,
+    107.5883114
+   ],
+   "b": [
+    -6.9720053,
+    107.5870446
+   ],
+   "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Sukamenak",
+    "source": "Bing"
+   }
+  },
+  {
+   "id": "1475162677",
+   "len_m": 17,
+   "a": [
+    -6.9804729,
+    107.5922455
+   ],
+   "b": [
+    -6.9806302,
+    107.592239
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Sayuran",
+    "ref": "073",
+    "source": "Bing"
+   }
+  },
+  {
+   "id": "385559524",
+   "len_m": 344,
+   "a": [
+    -6.9627318,
+    107.593435
+   ],
+   "b": [
+    -6.9655886,
+    107.5922093
+   ],
+   "tags": {
+    "avgspeed": "30",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Terusan Cibaduyut"
+   }
+  },
+  {
+   "id": "42796793",
+   "len_m": 25,
+   "a": [
+    -6.9624483,
+    107.5936332
+   ],
+   "b": [
+    -6.9624646,
+    107.5934091
+   ],
+   "tags": {
+    "avgspeed": "70",
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "80",
+    "motorcycle": "no",
+    "name": "Jalan Tol Padalarang\u2013Cileunyi",
+    "oneway": "yes",
+    "operator": "PT Jasa Marga",
+    "ref": "4",
+    "short_name": "Jalan Tol Padaleunyi",
+    "surface": "asphalt",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "166752499",
+   "len_m": 34,
+   "a": [
+    -6.9623365,
+    107.5933969
+   ],
+   "b": [
+    -6.9623195,
+    107.5937036
+   ],
+   "tags": {
+    "avgspeed": "70",
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "80",
+    "motorcycle": "no",
+    "name": "Jalan Tol Padalarang\u2013Cileunyi",
+    "oneway": "yes",
+    "operator": "PT Jasa Marga",
+    "ref": "4",
+    "short_name": "Jalan Tol Padaleunyi",
+    "surface": "asphalt",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "331405573",
+   "len_m": 1502,
+   "a": [
+    -6.9486456,
+    107.5942998
+   ],
+   "b": [
+    -6.9617658,
+    107.5937757
+   ],
+   "tags": {
+    "avgspeed": "30",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Raya Cibaduyut"
+   }
+  },
+  {
+   "id": "340405401",
+   "len_m": 1281,
+   "a": [
+    -6.9616227,
+    107.6052772
+   ],
+   "b": [
+    -6.9624483,
+    107.5936332
+   ],
+   "tags": {
+    "avgspeed": "70",
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "80",
+    "motorcycle": "no",
+    "name": "Jalan Tol Padalarang\u2013Cileunyi",
+    "oneway": "yes",
+    "operator": "PT Jasa Marga",
+    "ref": "4",
+    "short_name": "Jalan Tol Padaleunyi",
+    "source": "Yahoo hires",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "568927660",
+   "len_m": 165,
+   "a": [
+    -6.9542917,
+    107.5878706
+   ],
+   "b": [
+    -6.9543476,
+    107.5893702
+   ],
+   "tags": {
+    "highway": "residential",
+    "name": "Jalan Kopo Bizpark"
+   }
+  },
+  {
+   "id": "1007369190",
+   "len_m": 716,
+   "a": [
+    -6.9621095,
+    107.5922972
+   ],
+   "b": [
+    -6.9622427,
+    107.5857899
+   ],
+   "tags": {
+    "alt_name": "\u96c5\u842c\u9ad8\u9435",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "level": "0",
+    "maxspeed": "200",
+    "name": "Jalur Kereta Cepat Jakarta\u2013Bandung",
+    "name:en": "Jakarta-Bandung high-speed railway",
+    "name:zh": "\u96c5\u52a0\u9054\uff0d\u842c\u9686\u9ad8\u901f\u9435\u8def",
+    "operator": "Kereta Cepat Indonesia China",
+    "railway": "rail",
+    "railway:ctcs": "3",
+    "usage": "main",
+    "voltage": "25000"
+   }
+  },
+  {
+   "id": "1007369191",
+   "len_m": 717,
+   "a": [
+    -6.9622793,
+    107.585784
+   ],
+   "b": [
+    -6.9621464,
+    107.5923002
+   ],
+   "tags": {
+    "alt_name": "\u96c5\u842c\u9ad8\u9435",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "level": "0",
+    "maxspeed": "200",
+    "name": "Jalur Kereta Cepat Jakarta\u2013Bandung",
+    "name:en": "Jakarta-Bandung high-speed railway",
+    "name:zh": "\u96c5\u52a0\u9054\uff0d\u842c\u9686\u9ad8\u901f\u9435\u8def",
+    "operator": "Kereta Cepat Indonesia China",
+    "railway": "rail",
+    "railway:ctcs": "3",
+    "usage": "main",
+    "voltage": "25000"
+   }
+  },
+  {
+   "id": "1007369193",
+   "len_m": 578,
+   "a": [
+    -6.9617173,
+    107.5975514
+   ],
+   "b": [
+    -6.9621095,
+    107.5922972
+   ],
+   "tags": {
+    "alt_name": "\u96c5\u842c\u9ad8\u9435",
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "2",
+    "level": "0",
+    "maxspeed": "200",
+    "name": "Jalur Kereta Cepat Jakarta\u2013Bandung",
+    "name:en": "Jakarta-Bandung high-speed railway",
+    "name:zh": "\u96c5\u52a0\u9054\uff0d\u842c\u9686\u9ad8\u901f\u9435\u8def",
+    "operator": "Kereta Cepat Indonesia China",
+    "railway": "rail",
+    "railway:ctcs": "3",
+    "usage": "main",
+    "voltage": "25000"
+   }
+  },
+  {
+   "id": "1007369195",
+   "len_m": 578,
+   "a": [
+    -6.9621464,
+    107.5923002
+   ],
+   "b": [
+    -6.9617635,
+    107.5975524
+   ],
+   "tags": {
+    "alt_name": "\u96c5\u842c\u9ad8\u9435",
+    "bridge": "yes",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "gauge": "1435",
+    "highspeed": "yes",
+    "layer": "2",
+    "level": "0",
+    "maxspeed": "200",
+    "name": "Jalur Kereta Cepat Jakarta\u2013Bandung",
+    "name:en": "Jakarta-Bandung high-speed railway",
+    "name:zh": "\u96c5\u52a0\u9054\uff0d\u842c\u9686\u9ad8\u901f\u9435\u8def",
+    "operator": "Kereta Cepat Indonesia China",
+    "railway": "rail",
+    "railway:ctcs": "3",
+    "usage": "main",
+    "voltage": "25000"
+   }
+  },
+  {
+   "id": "1057129058",
+   "len_m": 54,
+   "a": [
+    -6.9626586,
+    107.5934679
+   ],
+   "b": [
+    -6.9622006,
+    107.5936235
+   ],
+   "tags": {
+    "avgspeed": "30",
+    "flood_prone": "yes",
+    "highway": "secondary",
+    "lanes": "1",
+    "name": "Jalan Terusan Cibaduyut",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "1057129060",
+   "len_m": 54,
+   "a": [
+    -6.9622006,
+    107.5936235
+   ],
+   "b": [
+    -6.9626586,
+    107.5934679
+   ],
+   "tags": {
+    "avgspeed": "30",
+    "flood_prone": "yes",
+    "highway": "secondary",
+    "lanes": "1",
+    "name": "Jalan Terusan Cibaduyut",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "1185502260",
+   "len_m": 1023,
+   "a": [
+    -6.9623195,
+    107.5937036
+   ],
+   "b": [
+    -6.9616298,
+    107.602994
+   ],
+   "tags": {
+    "avgspeed": "70",
+    "bicycle": "no",
+    "destination:lanes": "Mohammad Toha;Banjaran|Buah Batu;Cileunyi|Garut;Cirebon",
+    "destination:ref:lanes": "136|4|4",
+    "foot": "no",
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "80",
+    "motorcycle": "no",
+    "name": "Jalan Tol Padalarang\u2013Cileunyi",
+    "oneway": "yes",
+    "operator": "PT Jasa Marga",
+    "ref": "4",
+    "short_name": "Jalan Tol Padaleunyi",
+    "toll": "yes"
+   }
+  },
+  {
+   "id": "1222515147",
+   "len_m": 51,
+   "a": [
+    -6.9617658,
+    107.5937757
+   ],
+   "b": [
+    -6.9622006,
+    107.5936235
+   ],
+   "tags": {
+    "avgspeed": "30",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Raya Cibaduyut"
+   }
+  },
+  {
+   "id": "1365088947",
+   "len_m": 9,
+   "a": [
+    -6.9626586,
+    107.5934679
+   ],
+   "b": [
+    -6.9627318,
+    107.593435
+   ],
+   "tags": {
+    "avgspeed": "30",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Terusan Cibaduyut"
+   }
+  },
+  {
+   "id": "4637816",
+   "len_m": 24,
+   "a": [
+    -6.9456911,
+    107.5895751
+   ],
+   "b": [
+    -6.945521,
+    107.5897088
+   ],
+   "tags": {
+    "avgspeed": "30",
+    "highway": "primary",
+    "lanes": "3",
+    "name": "Jalan Kyai Haji Wahid Hasyim",
+    "name:etymology:wikidata": "Q981398",
+    "name:etymology:wikipedia": "id:Abdul Wahid Hasyim",
+    "oneway": "yes",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K",
+    "turn:lanes": "through|through|right"
+   }
+  },
+  {
+   "id": "172898301",
+   "len_m": 228,
+   "a": [
+    -6.9452949,
+    107.5899199
+   ],
+   "b": [
+    -6.9435481,
+    107.5910269
+   ],
+   "tags": {
+    "alt_name": "Jalan Kopo",
+    "flood_prone": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kyai Haji Wahid Hasyim",
+    "name:etymology:wikidata": "Q981398",
+    "name:etymology:wikipedia": "id:Abdul Wahid Hasyim",
+    "oneway": "no",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K"
+   }
+  },
+  {
+   "id": "255736433",
+   "len_m": 140,
+   "a": [
+    -6.9477707,
+    107.5951636
+   ],
+   "b": [
+    -6.9486456,
+    107.5942998
+   ],
+   "tags": {
+    "avgspeed": "30",
+    "highway": "secondary",
+    "lanes": "4",
+    "lanes:backward": "2",
+    "lanes:forward": "2",
+    "name": "Jalan Raya Cibaduyut",
+    "turn:lanes:backward": "left;through|through;right"
+   }
+  },
+  {
+   "id": "255736436",
+   "len_m": 32,
+   "a": [
+    -6.9459422,
+    107.5894312
+   ],
+   "b": [
+    -6.9456911,
+    107.5895751
+   ],
+   "tags": {
+    "alt_name": "Jalan Kopo",
+    "destination:lanes": "Caringin;Pasir Koja;Holis;Cibeureum|Peta;Panjunan;Astana Anyar|Leuwipanjang;Cibaduyut;Mohammad Toha;Cibiru",
+    "highway": "primary",
+    "lanes": "3",
+    "name": "Jalan Kyai Haji Wahid Hasyim",
+    "name:etymology:wikidata": "Q981398",
+    "name:etymology:wikipedia": "id:Abdul Wahid Hasyim",
+    "oneway": "yes",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K",
+    "turn:lanes": "left;through|through|right"
+   }
+  },
+  {
+   "id": "306546658",
+   "len_m": 636,
+   "a": [
+    -6.9469287,
+    107.5887787
+   ],
+   "b": [
+    -6.9486456,
+    107.5942998
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "name": "Jalan Cibaduyut",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "318231958",
+   "len_m": 293,
+   "a": [
+    -6.9441848,
+    107.5863956
+   ],
+   "b": [
+    -6.9451811,
+    107.5888658
+   ],
+   "tags": {
+    "destination:lanes": "Kopo;Leuwipanjang;Cibaduyut|Caringin;Pasir Koja;Holis;Cibeureum",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Jalan Soekarno-Hatta",
+    "name:en": "Soekarno Hatta Boulevard",
+    "name:etymology:wikidata": "Q76127;Q29050",
+    "name:etymology:wikipedia": "id:Sukarno;id:Mohammad Hatta",
+    "oneway": "yes",
+    "ref": "11",
+    "turn:lanes": "through|through;reverse"
+   }
+  },
+  {
+   "id": "318231959",
+   "len_m": 172,
+   "a": [
+    -6.9458885,
+    107.5905372
+   ],
+   "b": [
+    -6.9464327,
+    107.5920057
+   ],
+   "tags": {
+    "destination": "Simpang Leuwipanjang",
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "Jalan Soekarno-Hatta",
+    "name:en": "Soekarno Hatta Boulevard",
+    "name:etymology:wikidata": "Q76127;Q29050",
+    "name:etymology:wikipedia": "id:Sukarno;id:Mohammad Hatta",
+    "oneway": "yes",
+    "ref": "11"
+   }
+  },
+  {
+   "id": "318487146",
+   "len_m": 29,
+   "a": [
+    -6.9456911,
+    107.5895751
+   ],
+   "b": [
+    -6.9455913,
+    107.5893262
+   ],
+   "tags": {
+    "destination": "Caringin;Pasir Koja;Holis;Cibeureum",
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Jalan Soekarno-Hatta",
+    "name:en": "Soekarno Hatta Boulevard",
+    "name:etymology:wikidata": "Q76127;Q29050",
+    "name:etymology:wikipedia": "id:Sukarno;id:Mohammad Hatta",
+    "oneway": "yes",
+    "ref": "11"
+   }
+  },
+  {
+   "id": "320628549",
+   "len_m": 68,
+   "a": [
+    -6.9470993,
+    107.5946801
+   ],
+   "b": [
+    -6.9469031,
+    107.5952184
+   ],
+   "tags": {
+    "destination": "Terminal Leuwipanjang;Peta;Astana Anyar",
+    "highway": "trunk_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "turn:lanes": "slight_left"
+   }
+  },
+  {
+   "id": "331405570",
+   "len_m": 87,
+   "a": [
+    -6.9462748,
+    107.5892156
+   ],
+   "b": [
+    -6.9469287,
+    107.5887787
+   ],
+   "tags": {
+    "alt_name": "Jalan Kopo",
+    "highway": "primary",
+    "lanes": "4",
+    "name": "Jalan Kyai Haji Wahid Hasyim",
+    "name:etymology:wikidata": "Q981398",
+    "name:etymology:wikipedia": "id:Abdul Wahid Hasyim",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K",
+    "turn:lanes:forward": "slight_left;through|through;right"
+   }
+  },
+  {
+   "id": "331405575",
+   "len_m": 27,
+   "a": [
+    -6.9458161,
+    107.589865
+   ],
+   "b": [
+    -6.9457186,
+    107.5896397
+   ],
+   "tags": {
+    "destination:lanes": "Caringin;Pasir Koja;Holis;Cibeureum|Caringin;Pasir Koja;Holis;Cibeureum|Peta;Panjunan;Astana Anyar",
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "Jalan Soekarno-Hatta",
+    "name:en": "Soekarno Hatta Boulevard",
+    "name:etymology:wikidata": "Q76127;Q29050",
+    "name:etymology:wikipedia": "id:Sukarno;id:Mohammad Hatta",
+    "oneway": "yes",
+    "ref": "11",
+    "turn:lanes": "through|through|right"
+   }
+  },
+  {
+   "id": "331405576",
+   "len_m": 128,
+   "a": [
+    -6.9471881,
+    107.5941295
+   ],
+   "b": [
+    -6.9469193,
+    107.592997
+   ],
+   "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "Jalan Soekarno-Hatta",
+    "name:en": "Soekarno Hatta Boulevard",
+    "name:etymology:wikidata": "Q76127;Q29050",
+    "name:etymology:wikipedia": "id:Sukarno;id:Mohammad Hatta",
+    "oneway": "yes",
+    "ref": "11"
+   }
+  },
+  {
+   "id": "331405577",
+   "len_m": 296,
+   "a": [
+    -6.9469193,
+    107.592997
+   ],
+   "b": [
+    -6.9460588,
+    107.5904505
+   ],
+   "tags": {
+    "destination:lanes": "||Terminal Leuwipanjang;Peta;Astana Anyar",
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "Jalan Soekarno-Hatta",
+    "name:en": "Soekarno Hatta Boulevard",
+    "name:etymology:wikidata": "Q76127;Q29050",
+    "name:etymology:wikipedia": "id:Sukarno;id:Mohammad Hatta",
+    "oneway": "yes",
+    "ref": "11",
+    "turn:lanes": "slight_left;through|through|right;reverse"
+   }
+  },
+  {
+   "id": "570897639",
+   "len_m": 156,
+   "a": [
+    -6.9521425,
+    107.5934577
+   ],
+   "b": [
+    -6.9523416,
+    107.5948593
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Indrayasa"
+   }
+  },
+  {
+   "id": "570897640",
+   "len_m": 335,
+   "a": [
+    -6.9526168,
+    107.5979009
+   ],
+   "b": [
+    -6.9523416,
+    107.5948593
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Indrayasa",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "571158615",
+   "len_m": 345,
+   "a": [
+    -6.9523416,
+    107.5948593
+   ],
+   "b": [
+    -6.9525156,
+    107.5979339
+   ],
+   "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Jalan Indrayasa",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "783819162",
+   "len_m": 521,
+   "a": [
+    -6.9522717,
+    107.5858098
+   ],
+   "b": [
+    -6.9522717,
+    107.5858098
+   ],
+   "tags": {
+    "addr:city": "Bandung",
+    "addr:full": "Jalan Kopo Cirangrang No.461 - 463",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Santosa Hospital",
+    "operator:type": "private",
+    "website": "https://shbk.santosa-hospital.com/index.php/en/"
+   }
+  },
+  {
+   "id": "897858468",
+   "len_m": 55,
+   "a": [
+    -6.9469287,
+    107.5887787
+   ],
+   "b": [
+    -6.9473494,
+    107.5885139
+   ],
+   "tags": {
+    "alt_name": "Jalan Kopo",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kyai Haji Wahid Hasyim",
+    "name:etymology:wikidata": "Q981398",
+    "name:etymology:wikipedia": "id:Abdul Wahid Hasyim",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K"
+   }
+  },
+  {
+   "id": "990491860",
+   "len_m": 1217,
+   "a": [
+    -6.9444457,
+    107.5868951
+   ],
+   "b": [
+    -6.9474857,
+    107.5974701
+   ],
+   "tags": {
+    "bridge": "yes",
+    "destination": "Mohammad Toha;Batununggal;Buahbatu;Cibiru",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Jalan Layang Kopo",
+    "oneway": "yes",
+    "ref": "11"
+   }
+  },
+  {
+   "id": "990491863",
+   "len_m": 1223,
+   "a": [
+    -6.947569,
+    107.5974922
+   ],
+   "b": [
+    -6.9445206,
+    107.5868628
+   ],
+   "tags": {
+    "bridge": "yes",
+    "destination": "Caringin;Pasir Koja;Holis;Cibeureum",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Jalan Layang Kopo",
+    "oneway": "yes",
+    "ref": "11"
+   }
+  },
+  {
+   "id": "1073713998",
+   "len_m": 24,
+   "a": [
+    -6.9455492,
+    107.5897693
+   ],
+   "b": [
+    -6.9456485,
+    107.5899638
+   ],
+   "tags": {
+    "destination": "Leuwipanjang;Cibaduyut;Mohammad Toha;Cibiru",
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "Jalan Soekarno-Hatta",
+    "name:en": "Soekarno Hatta Boulevard",
+    "name:etymology:wikidata": "Q76127;Q29050",
+    "name:etymology:wikipedia": "id:Sukarno;id:Mohammad Hatta",
+    "oneway": "yes",
+    "ref": "11"
+   }
+  },
+  {
+   "id": "1084971556",
+   "len_m": 34,
+   "a": [
+    -6.9454078,
+    107.5894219
+   ],
+   "b": [
+    -6.945521,
+    107.5897088
+   ],
+   "tags": {
+    "destination:lanes": "Leuwipanjang;Cibaduyut;Mohammad Toha;Cibiru|Leuwipanjang;Cibaduyut;Mohammad Toha;Cibiru|Purbaleunyi;Kopo Sayati;Lapangan Udara Sulaiman;Rancamanyar",
+    "destination:ref:lanes": "11|11|4;106;;",
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "Jalan Soekarno-Hatta",
+    "name:en": "Soekarno Hatta Boulevard",
+    "name:etymology:wikidata": "Q76127;Q29050",
+    "name:etymology:wikipedia": "id:Sukarno;id:Mohammad Hatta",
+    "oneway": "yes",
+    "ref": "11",
+    "turn:lanes": "through|through|right"
+   }
+  },
+  {
+   "id": "1113146910",
+   "len_m": 247,
+   "a": [
+    -6.9453883,
+    107.5887948
+   ],
+   "b": [
+    -6.9445286,
+    107.5867185
+   ],
+   "tags": {
+    "destination": "Simpang Caringin",
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "Jalan Soekarno-Hatta",
+    "name:en": "Soekarno Hatta Boulevard",
+    "name:etymology:wikidata": "Q76127;Q29050",
+    "name:etymology:wikipedia": "id:Sukarno;id:Mohammad Hatta",
+    "oneway": "yes",
+    "ref": "11"
+   }
+  },
+  {
+   "id": "1113146911",
+   "len_m": 63,
+   "a": [
+    -6.9455913,
+    107.5893262
+   ],
+   "b": [
+    -6.9453883,
+    107.5887948
+   ],
+   "tags": {
+    "destination": "Simpang Caringin",
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "Jalan Soekarno-Hatta",
+    "name:en": "Soekarno Hatta Boulevard",
+    "name:etymology:wikidata": "Q76127;Q29050",
+    "name:etymology:wikipedia": "id:Sukarno;id:Mohammad Hatta",
+    "oneway": "yes",
+    "ref": "11"
+   }
+  },
+  {
+   "id": "1197261991",
+   "len_m": 66,
+   "a": [
+    -6.9451811,
+    107.5888658
+   ],
+   "b": [
+    -6.9454078,
+    107.5894219
+   ],
+   "tags": {
+    "destination:lanes": "Peta;Panjunan;Astana Anyar|Leuwipanjang;Cibaduyut;Mohammad Toha;Cibiru|Purbaleunyi;Kopo Sayati;Lapangan Udara Sulaiman;Rancamanyar",
+    "destination:ref:lanes": "106|11|4;106;;",
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "Jalan Soekarno-Hatta",
+    "name:en": "Soekarno Hatta Boulevard",
+    "name:etymology:wikidata": "Q76127;Q29050",
+    "name:etymology:wikipedia": "id:Sukarno;id:Mohammad Hatta",
+    "oneway": "yes",
+    "ref": "11",
+    "turn:lanes": "slight_left;through|through|right"
+   }
+  },
+  {
+   "id": "1197261993",
+   "len_m": 34,
+   "a": [
+    -6.9453598,
+    107.5898972
+   ],
+   "b": [
+    -6.9456485,
+    107.5899638
+   ],
+   "tags": {
+    "destination": "Leuwipanjang;Cibaduyut;Mohammad Toha;Cibiru",
+    "destination:ref": "11",
+    "flood_prone": "yes",
+    "highway": "trunk_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "turn": "slight_left"
+   }
+  },
+  {
+   "id": "1197261994",
+   "len_m": 52,
+   "a": [
+    -6.9454078,
+    107.5894219
+   ],
+   "b": [
+    -6.9453375,
+    107.5898634
+   ],
+   "tags": {
+    "destination": "Peta;Panjunan;Astana Anyar",
+    "destination:ref": "106",
+    "flood_prone": "yes",
+    "highway": "trunk_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "turn": "slight_left"
+   }
+  },
+  {
+   "id": "1197261995",
+   "len_m": 44,
+   "a": [
+    -6.9458161,
+    107.589865
+   ],
+   "b": [
+    -6.9459067,
+    107.5894961
+   ],
+   "tags": {
+    "destination": "Purbaleunyi;Kopo Sayati;Lapangan Udara Sulaiman",
+    "destination:ref": "106",
+    "destination:sign": "motorway;;airport",
+    "highway": "trunk_link",
+    "lanes": "2",
+    "oneway": "yes",
+    "turn": "slight_left"
+   }
+  },
+  {
+   "id": "1197261996",
+   "len_m": 37,
+   "a": [
+    -6.9458867,
+    107.5894424
+   ],
+   "b": [
+    -6.9455913,
+    107.5893262
+   ],
+   "tags": {
+    "destination": "Caringin;Pasir Koja;Holis;Cibeureum",
+    "destination:ref": "11",
+    "highway": "trunk_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "turn": "slight_left"
+   }
+  },
+  {
+   "id": "1197845691",
+   "len_m": 70,
+   "a": [
+    -6.9460588,
+    107.5904505
+   ],
+   "b": [
+    -6.9458161,
+    107.589865
+   ],
+   "tags": {
+    "destination:lanes": "Purbaleunyi;Kopo Sayati;Lapangan Udara Sulaiman|Caringin;Pasir Koja;Holis;Cibeureum|Peta;Panjunan;Astana Anyar",
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "Jalan Soekarno-Hatta",
+    "name:en": "Soekarno Hatta Boulevard",
+    "name:etymology:wikidata": "Q76127;Q29050",
+    "name:etymology:wikipedia": "id:Sukarno;id:Mohammad Hatta",
+    "oneway": "yes",
+    "ref": "11",
+    "turn:lanes": "slight_left;through|through|through;right"
+   }
+  },
+  {
+   "id": "1213179577",
+   "len_m": 57,
+   "a": [
+    -6.9470993,
+    107.5946801
+   ],
+   "b": [
+    -6.9471897,
+    107.5951948
+   ],
+   "tags": {
+    "destination:lanes": "Inhoftank;Mohammad Toha;Batununggal;Cibiru|Inhoftank;Mohammad Toha;Batununggal;Cibiru|Cibaduyut;Cangkuang;Rancamanyar",
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "Jalan Soekarno-Hatta",
+    "name:en": "Soekarno Hatta Boulevard",
+    "name:etymology:wikidata": "Q76127;Q29050",
+    "name:etymology:wikipedia": "id:Sukarno;id:Mohammad Hatta",
+    "oneway": "yes",
+    "ref": "11",
+    "turn:lanes": "through|through|right"
+   }
+  },
+  {
+   "id": "1218976005",
+   "len_m": 163,
+   "a": [
+    -6.9464327,
+    107.5920057
+   ],
+   "b": [
+    -6.9468277,
+    107.5934341
+   ],
+   "tags": {
+    "destination:lanes": "||Kopo;Caringin;Pasir Koja",
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "Jalan Soekarno-Hatta",
+    "name:en": "Soekarno Hatta Boulevard",
+    "name:etymology:wikidata": "Q76127;Q29050",
+    "name:etymology:wikipedia": "id:Sukarno;id:Mohammad Hatta",
+    "oneway": "yes",
+    "ref": "11",
+    "turn:lanes": "through|through|through;reverse"
+   }
+  },
+  {
+   "id": "1218977139",
+   "len_m": 68,
+   "a": [
+    -6.9456485,
+    107.5899638
+   ],
+   "b": [
+    -6.9458885,
+    107.5905372
+   ],
+   "tags": {
+    "destination": "Simpang Leuwipanjang",
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "Jalan Soekarno-Hatta",
+    "name:en": "Soekarno Hatta Boulevard",
+    "name:etymology:wikidata": "Q76127;Q29050",
+    "name:etymology:wikipedia": "id:Sukarno;id:Mohammad Hatta",
+    "oneway": "yes",
+    "ref": "11"
+   }
+  },
+  {
+   "id": "1222414518",
+   "len_m": 96,
+   "a": [
+    -6.9469287,
+    107.5887787
+   ],
+   "b": [
+    -6.9467105,
+    107.5879339
+   ],
+   "tags": {
+    "avgspeed": "20",
+    "designation": "city_road",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Caringin",
+    "oneway": "yes",
+    "ref": "4022",
+    "source": "Bing"
+   }
+  },
+  {
+   "id": "1226049786",
+   "len_m": 8,
+   "a": [
+    -6.9452949,
+    107.5899199
+   ],
+   "b": [
+    -6.9453598,
+    107.5898972
+   ],
+   "tags": {
+    "alt_name": "Jalan Kopo",
+    "flood_prone": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kyai Haji Wahid Hasyim",
+    "name:etymology:wikidata": "Q981398",
+    "name:etymology:wikipedia": "id:Abdul Wahid Hasyim",
+    "oneway": "yes",
+    "ref": "106",
+    "turn:lanes": "through|through;right"
+   }
+  },
+  {
+   "id": "1226049787",
+   "len_m": 26,
+   "a": [
+    -6.945521,
+    107.5897088
+   ],
+   "b": [
+    -6.9453375,
+    107.5898634
+   ],
+   "tags": {
+    "alt_name": "Jalan Kopo",
+    "destination": "Peta;Panjunan;Astana Anyar",
+    "destination:ref": "106",
+    "flood_prone": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kyai Haji Wahid Hasyim",
+    "name:etymology:wikidata": "Q981398",
+    "name:etymology:wikipedia": "id:Abdul Wahid Hasyim",
+    "oneway": "yes",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K"
+   }
+  },
+  {
+   "id": "1226049788",
+   "len_m": 26,
+   "a": [
+    -6.9457186,
+    107.5896397
+   ],
+   "b": [
+    -6.9459067,
+    107.5894961
+   ],
+   "tags": {
+    "alt_name": "Jalan Kopo",
+    "destination": "Purbaleunyi;Kopo Sayati;Lapangan Udara Sulaiman",
+    "destination:ref": "106",
+    "highway": "primary",
+    "lanes": "3",
+    "name": "Jalan Kyai Haji Wahid Hasyim",
+    "name:etymology:wikidata": "Q981398",
+    "name:etymology:wikipedia": "id:Abdul Wahid Hasyim",
+    "oneway": "yes",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K"
+   }
+  },
+  {
+   "id": "1226049789",
+   "len_m": 24,
+   "a": [
+    -6.9455492,
+    107.5897693
+   ],
+   "b": [
+    -6.9457186,
+    107.5896397
+   ],
+   "tags": {
+    "avgspeed": "30",
+    "highway": "primary",
+    "lanes": "3",
+    "name": "Jalan Kyai Haji Wahid Hasyim",
+    "name:etymology:wikidata": "Q981398",
+    "name:etymology:wikipedia": "id:Abdul Wahid Hasyim",
+    "oneway": "yes",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K",
+    "turn:lanes": "through|through|right"
+   }
+  },
+  {
+   "id": "1226049790",
+   "len_m": 25,
+   "a": [
+    -6.9453598,
+    107.5898972
+   ],
+   "b": [
+    -6.9455492,
+    107.5897693
+   ],
+   "tags": {
+    "alt_name": "Jalan Kopo",
+    "flood_prone": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kyai Haji Wahid Hasyim",
+    "name:etymology:wikidata": "Q981398",
+    "name:etymology:wikipedia": "id:Abdul Wahid Hasyim",
+    "oneway": "yes",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K",
+    "turn:lanes:forward": "through|through;right"
+   }
+  },
+  {
+   "id": "1227189878",
+   "len_m": 8,
+   "a": [
+    -6.9457186,
+    107.5896397
+   ],
+   "b": [
+    -6.9456911,
+    107.5895751
+   ],
+   "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "Jalan Soekarno-Hatta",
+    "name:etymology:wikidata": "Q76127;Q29050",
+    "name:etymology:wikipedia": "id:Sukarno;id:Mohammad Hatta",
+    "oneway": "yes",
+    "ref": "11",
+    "turn:lanes": "slight_left;through|through|right"
+   }
+  },
+  {
+   "id": "1227189879",
+   "len_m": 7,
+   "a": [
+    -6.945521,
+    107.5897088
+   ],
+   "b": [
+    -6.9455492,
+    107.5897693
+   ],
+   "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "name": "Jalan Soekarno-Hatta",
+    "name:etymology:wikidata": "Q76127;Q29050",
+    "name:etymology:wikipedia": "id:Sukarno;id:Mohammad Hatta",
+    "oneway": "yes",
+    "ref": "11"
+   }
+  },
+  {
+   "id": "1234371435",
+   "len_m": 38,
+   "a": [
+    -6.9451811,
+    107.5888658
+   ],
+   "b": [
+    -6.9453883,
+    107.5887948
+   ],
+   "tags": {
+    "destination": "Caringin;Pasir Koja;Holis;Cibeureum",
+    "highway": "trunk_link",
+    "lanes": "1",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "1234371436",
+   "len_m": 33,
+   "a": [
+    -6.9460588,
+    107.5904505
+   ],
+   "b": [
+    -6.9458885,
+    107.5905372
+   ],
+   "tags": {
+    "highway": "trunk_link",
+    "oneway": "yes"
+   }
+  },
+  {
+   "id": "1234371437",
+   "len_m": 97,
+   "a": [
+    -6.9473417,
+    107.5950013
+   ],
+   "b": [
+    -6.9471881,
+    107.5941295
+   ],
+   "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "Jalan Soekarno-Hatta",
+    "name:en": "Soekarno Hatta Boulevard",
+    "name:etymology:wikidata": "Q76127;Q29050",
+    "name:etymology:wikipedia": "id:Sukarno;id:Mohammad Hatta",
+    "oneway": "yes",
+    "ref": "11"
+   }
+  },
+  {
+   "id": "1234371438",
+   "len_m": 140,
+   "a": [
+    -6.9468277,
+    107.5934341
+   ],
+   "b": [
+    -6.9470993,
+    107.5946801
+   ],
+   "tags": {
+    "destination:lanes": "||Kopo;Caringin;Pasir Koja",
+    "highway": "trunk",
+    "lanes": "3",
+    "name": "Jalan Soekarno-Hatta",
+    "name:en": "Soekarno Hatta Boulevard",
+    "name:etymology:wikidata": "Q76127;Q29050",
+    "name:etymology:wikipedia": "id:Sukarno;id:Mohammad Hatta",
+    "oneway": "yes",
+    "ref": "11",
+    "turn:lanes": "through|through|through;reverse"
+   }
+  },
+  {
+   "id": "1234371439",
+   "len_m": 35,
+   "a": [
+    -6.9469938,
+    107.5941765
+   ],
+   "b": [
+    -6.9471881,
+    107.5941295
+   ],
+   "tags": {
+    "destination": "Kopo;Caringin;Pasir Koja",
+    "highway": "trunk_link",
+    "lanes": "1",
+    "oneway": "yes",
+    "turn": "reverse"
+   }
+  },
+  {
+   "id": "1301227832",
+   "len_m": 8,
+   "a": [
+    -6.9459067,
+    107.5894961
+   ],
+   "b": [
+    -6.9459422,
+    107.5894312
+   ],
+   "tags": {
+    "alt_name": "Jalan Kopo",
+    "destination": "Purbaleunyi;Kopo Sayati;Lapangan Udara Sulaiman",
+    "destination:ref": "106",
+    "highway": "primary",
+    "lanes": "3",
+    "name": "Jalan Kyai Haji Wahid Hasyim",
+    "name:etymology:wikidata": "Q981398",
+    "name:etymology:wikipedia": "id:Abdul Wahid Hasyim",
+    "oneway": "yes",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K"
+   }
+  },
+  {
+   "id": "1301231966",
+   "len_m": 8,
+   "a": [
+    -6.9453375,
+    107.5898634
+   ],
+   "b": [
+    -6.9452949,
+    107.5899199
+   ],
+   "tags": {
+    "alt_name": "Jalan Kopo",
+    "destination": "Peta;Panjunan;Astana Anyar",
+    "destination:ref": "106",
+    "flood_prone": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Jalan Kyai Haji Wahid Hasyim",
+    "name:etymology:wikidata": "Q981398",
+    "name:etymology:wikipedia": "id:Abdul Wahid Hasyim",
+    "oneway": "yes",
+    "ref": "106"
+   }
+  },
+  {
+   "id": "1308268698",
+   "len_m": 203,
+   "a": [
+    -6.9467105,
+    107.5879339
+   ],
+   "b": [
+    -6.9463679,
+    107.5861181
+   ],
+   "tags": {
+    "avgspeed": "20",
+    "designation": "city_road",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Jalan Caringin",
+    "oneway": "yes",
+    "ref": "4022",
+    "source": "Bing"
+   }
+  },
+  {
+   "id": "1308268699",
+   "len_m": 7,
+   "a": [
+    -6.9463679,
+    107.5861181
+   ],
+   "b": [
+    -6.9463521,
+    107.5860591
+   ],
+   "tags": {
+    "avgspeed": "20",
+    "bridge": "yes",
+    "designation": "city_road",
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Jalan Caringin",
+    "oneway": "yes",
+    "ref": "4022",
+    "source": "Bing"
+   }
+  },
+  {
+   "id": "1475164108",
+   "len_m": 44,
+   "a": [
+    -6.9459422,
+    107.5894312
+   ],
+   "b": [
+    -6.9462748,
+    107.5892156
+   ],
+   "tags": {
+    "alt_name": "Jalan Kopo",
+    "highway": "primary",
+    "lanes": "4",
+    "name": "Jalan Kyai Haji Wahid Hasyim",
+    "name:etymology:wikidata": "Q981398",
+    "name:etymology:wikipedia": "id:Abdul Wahid Hasyim",
+    "ref": "106",
+    "reg_ref": "22-00-106-11K",
+    "turn:lanes:forward": "slight_left;through|through;right"
+   }
+  }
+ ],
+ "points": [
+  {
+   "id": "6441850173",
+   "ll": [
+    -6.967535,
+    107.5479376
+   ],
+   "tags": {
+    "barrier": "toll_booth",
+    "name": "Margaasih Timur"
+   }
+  },
+  {
+   "id": "6441864078",
+   "ll": [
+    -6.9676265,
+    107.5478964
+   ],
+   "tags": {
+    "barrier": "toll_booth",
+    "name": "Margaasih Timur"
+   }
+  },
+  {
+   "id": "5477099284",
+   "ll": [
+    -6.9665111,
+    107.5735337
+   ],
+   "tags": {
+    "addr:city": "Bandung, Jawa Barat",
+    "addr:housenumber": "8",
+    "addr:postcode": "40228",
+    "addr:street": "Jalan Taman Kopo Indah 1 Block C",
+    "amenity": "hospital",
+    "name": "Klinik Kasih jaya"
+   }
+  },
+  {
+   "id": "588189885",
+   "ll": [
+    -6.9556445,
+    107.5802822
+   ],
+   "tags": {
+    "barrier": "toll_booth",
+    "name": "Gerbang Tol Kopo"
+   }
+  },
+  {
+   "id": "5348639901",
+   "ll": [
+    -6.9552301,
+    107.5794644
+   ],
+   "tags": {
+    "barrier": "toll_booth",
+    "name": "Gerbang Tol Kopo"
+   }
+  },
+  {
+   "id": "12350468424",
+   "ll": [
+    -6.955695,
+    107.5802527
+   ],
+   "tags": {
+    "barrier": "toll_booth",
+    "name": "Gerbang Tol Kopo"
+   }
+  },
+  {
+   "id": "12350468428",
+   "ll": [
+    -6.9557378,
+    107.5802247
+   ],
+   "tags": {
+    "barrier": "toll_booth",
+    "name": "Gerbang Tol Kopo"
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+# maps-assetto: only the Assetto Corsa map projects are tracked (whitelist).
+/*
+!/.gitignore
+!/README.md
+!/bandung_asia_afrika/
+!/bandung_gedung_sate/
+!/kopo_area/
+
+# build outputs: regenerate on Windows (blends, FBX, KN5, renders, track folders)
+**/output/
+
+# Python caches
+**/__pycache__/
+*.pyc
+*.blend1
+
+# ambientCG CC0 source zips (~1.9 GB): re-download, see README
+**/assets/cc0/*.zip
+
+# third-party Trainz / Trasoft content (not ours, ~1 GB)
+bandung_asia_afrika/data/trainz_trasoft/
+
+# > 100 MB (GitHub limit): kopo.osm.gz is committed instead
+kopo_area/data/osm/kopo.osm
