@@ -15,9 +15,17 @@ import math
 import bpy
 
 
-def _build_mesh(name, geometry):
+def _build_mesh(name, geometry, materials=(), keep_none=True):
+    """Materials + per-face material indices go on BEFORE validate(): validate drops duplicate faces (e.g. a quad and
+    its reverse on the same verts, spoked_wheel spokes) and keeps per-face data aligned only if it is already set;
+    setting indices afterwards shifted every later face's material (2026-12-18: PKL bucket / stools wrong colours)."""
     mesh = bpy.data.meshes.new(name)
     mesh.from_pydata(geometry["verts"], [], geometry["faces"])
+    for mat in materials:
+        if keep_none or mat is not None:
+            mesh.materials.append(mat)
+    if "material_indices" in geometry and len(mesh.materials) > (0 if keep_none else 1):
+        mesh.polygons.foreach_set("material_index", geometry["material_indices"])
     uv_layer = mesh.uv_layers.new(name="UVMap")
     loop_vidx = [0] * len(mesh.loops)
     mesh.loops.foreach_get("vertex_index", loop_vidx)
@@ -32,15 +40,10 @@ def _build_mesh(name, geometry):
 def create_mesh_object(name, geometry, collection, material=None, properties=None, smooth=False):
     """Object with its own mesh. Vertices are in world coordinates (object at
     the origin), so vertex positions == local metres."""
-    mesh = _build_mesh(name + "_mesh", geometry)
+    mesh = _build_mesh(name + "_mesh", geometry, material if isinstance(material, (list, tuple)) else [material],
+                       keep_none=False)
     if smooth:
         mesh.shade_smooth()
-    for mat in (material if isinstance(material, (list, tuple)) else [material]):
-        if mat is not None:
-            mesh.materials.append(mat)
-    if "material_indices" in geometry and len(mesh.materials) > 1:
-        mesh.polygons.foreach_set("material_index", geometry["material_indices"])
-        mesh.update()
     obj = bpy.data.objects.new(name, mesh)
     collection.objects.link(obj)
     obj["bam_generated"] = True
@@ -52,12 +55,7 @@ def create_mesh_object(name, geometry, collection, material=None, properties=Non
 def create_shared_mesh(name, geometry, materials=(), smooth=False):
     """Mesh in local prop coordinates (origin at the base, +Y = facing).
     geometry may carry "material_indices" (one per face)."""
-    mesh = _build_mesh(name, geometry)
-    for mat in materials:
-        mesh.materials.append(mat)
-    if "material_indices" in geometry:
-        mesh.polygons.foreach_set("material_index", geometry["material_indices"])
-        mesh.update()
+    mesh = _build_mesh(name, geometry, materials)
     if smooth:
         mesh.shade_smooth()
     return mesh

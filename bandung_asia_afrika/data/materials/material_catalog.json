@@ -4842,7 +4842,7 @@
     "spbu_slab": {
       "generator": "pavers",
       "resolution": 2048,
-      "tile_m": 3.0,
+      "tile_m": 6.0,
       "stone_size_m": [
         1.5,
         1.5
@@ -4862,7 +4862,19 @@
       "roughness": 0.8,
       "normal_strength": 1.2,
       "grime_strength": 0.5,
-      "status": "SPBU forecourt: concrete slabs 1.5 m with saw-cut joints (user 2026-10-08: lantai pom dikasih texture)"
+      "status": "SPBU forecourt: concrete slabs 1.5 m with saw-cut joints (user 2026-10-08: lantai pom dikasih texture) | 2026-12-18 (user: lantai pom detail): 6 m tile, stack-bond slab grid, baked oil stains + drips + tyre scuffs (opaque, no decals)",
+      "bond": "stack",
+      "oil_spots": 7,
+      "oil_r_m": [
+        0.2,
+        0.75
+      ],
+      "oil_rgb": [
+        46,
+        43,
+        38
+      ],
+      "scuff": 0.6
     },
     "logo_ocbc_box": {
       "generator": "photo",
@@ -5055,16 +5067,16 @@
       "resolution": 1024,
       "tile_m": 2.5,
       "base_rgb": [
-        150,
-        160,
-        162
+        206,
+        209,
+        206
       ],
-      "alpha": 0.18,
+      "alpha": 0.42,
       "roughness": 0.1,
       "alpha_blend": true,
       "runs": 12,
       "leaves": 45,
-      "status": "1994 Coffee roof glass from below: dust film, drip runs, dead leaves (phase B 2026-10-10)",
+      "status": "1994 Coffee roof glass from below: dust film, drip runs, dead leaves (phase B 2026-10-10); 2026-12-17 milky polycarbonate look like the photos (alpha 0.42, light base)",
       "leaf_scale": 0.35
     },
     "puddle_water": {
@@ -5685,14 +5697,449 @@
       "status": "GT Kopo 1 (Street View 2024-06/07), make_banners.py 2026-10-20"
     },
     "toll_column_mustard": {
-      "untextured": true,
+      "generator": "pavers",
+      "bond": "stack",
+      "resolution": 1024,
+      "tile_m": 1.2,
+      "stone_size_m": [
+        0.6,
+        0.6
+      ],
+      "joint_m": 0.005,
       "base_rgb": [
         226,
         160,
         40
       ],
+      "joint_rgb": [
+        150,
+        108,
+        38
+      ],
+      "stone_variation": 0.05,
+      "roughness": 0.35,
+      "normal_strength": 0.6,
+      "grime_strength": 0.15,
+      "chip_threshold": 0.97,
+      "bevel_m": 0.004,
+      "status": "Canopy columns clad in mustard ceramic tiles (z4.jpg), GT Kopo 1 (Street View 2024-06/07, data/streetview/gt), kopo_area 2026-12-16"
+    },
+    "toll_rigid_pavement": {
+      "generator": "pavers",
+      "bond": "stack",
+      "resolution": 2048,
+      "tile_m": 7.0,
+      "stone_size_m": [
+        3.5,
+        3.5
+      ],
+      "joint_m": 0.012,
+      "base_rgb": [
+        132,
+        131,
+        126
+      ],
+      "joint_rgb": [
+        66,
+        64,
+        60
+      ],
+      "stone_variation": 0.08,
+      "roughness": 0.86,
+      "normal_strength": 1.0,
+      "grime_strength": 0.6,
+      "chip_threshold": 0.9,
+      "status": "Toll plaza rigid (concrete) pavement, saw-cut slab joints, GT Kopo 1 (Street View 2024-06/07, data/streetview/gt), kopo_area 2026-12-16"
+    },
+    "led_display_amber": {
+      "untextured": true,
+      "base_rgb": [
+        200,
+        90,
+        20
+      ],
+      "roughness": 0.2,
+      "status": "Exit-lane LED tariff display, orange digits (z4.jpg), GT Kopo 1 (Street View 2024-06/07, data/streetview/gt), kopo_area 2026-12-16"
+    },
+    "kopo_mowilex": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View 2026-11 crop - Mowilex Colour Design Center (PD Sentosa) facade sign, Kopo Sayati (kopo_area/scripts/frontage.py BRANDS)"
+    },
+    "kopo_avitex": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View 2026-11 crop - Avitex Catnya panel (cut at the photo edge), Kopo Sayati (kopo_area/scripts/frontage.py BRANDS)"
+    },
+    "kopo_bebek_om_aris": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View 2026-11 crop - Bebek Om Aris round pole sign, Kopo Sayati (kopo_area/scripts/frontage.py BRANDS)"
+    },
+    "kopo_aiko": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View 2026-11 crop - ai-ko pole billboard, Kopo Sayati (kopo_area/scripts/frontage.py BRANDS)"
+    },
+    "kopo_biznet": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View 2026-11 crop - Biznet billboard, Kopo Sayati (kopo_area/scripts/frontage.py BRANDS)"
+    },
+    "kopo_panin_atm": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View 2026-11 crop - ATM Panin pole sign, Kopo Sayati (kopo_area/scripts/frontage.py BRANDS)"
+    },
+    "kopo_sedaap_banner": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View 2026-11 crop - Patuhi rambu lalu lintas / Sedaap banner, Kopo Sayati (kopo_area/scripts/frontage.py BRANDS)"
+    },
+    "kopo_mcd": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View 2026-11 crop - McDonald's arches pole sign, Kopo Sayati (kopo_area/scripts/frontage.py BRANDS)"
+    },
+    "kopo_bquik": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View 2026-11 crop - B-Quik / Goodyear facade, Kopo Sayati (kopo_area/scripts/frontage.py BRANDS)"
+    },
+    "n94_dunia_fascia": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View crop - Dunia Garment Accessories fascia letters, Jl. Naripan (scripts/naripan_1994_styles.py)"
+    },
+    "n94_money_changer": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View crop - PT Trimarsa Mandiri MONEY CHANGER pole board, Jl. Naripan (scripts/naripan_1994_styles.py)"
+    },
+    "n94_classic_balcony": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View crop - Classic Gift and Florist balcony board, Jl. Naripan (scripts/naripan_1994_styles.py)"
+    },
+    "n94_classic_pole": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View crop - Classic pole sign, Jl. Naripan (scripts/naripan_1994_styles.py)"
+    },
+    "n94_garden_city": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View crop - GARDEN CITY board, Jl. Naripan (scripts/naripan_1994_styles.py)"
+    },
+    "n94_kalam_hidup": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View crop - KH Kalam Hidup facade board, Jl. Naripan (scripts/naripan_1994_styles.py)"
+    },
+    "n94_penerbit": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View crop - PENERBIT TOKO BUKU ROHANI red board, Jl. Naripan (scripts/naripan_1994_styles.py)"
+    },
+    "n94_cg_logo": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View crop - Citra Griya CG diamond logo panel, Jl. Naripan (scripts/naripan_1994_styles.py)"
+    },
+    "n94_dunia_blue": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View crop - DUNIA blue pole banner, Jl. Naripan (scripts/naripan_1994_styles.py)"
+    },
+    "n94_basecamp": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View crop - BASECAMP NARIPAN / TARASARE warung board, Jl. Naripan (scripts/naripan_1994_styles.py)"
+    },
+    "n94_citra_griya": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.4,
+      "uv_space": "0..1 over the panel",
+      "status": "text sign (make_text_signs.py) Citra Griya band"
+    },
+    "n94_denso": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View crop - DENSO board on the Frigia AC roof, Jl. Naripan (scripts/naripan_1994_styles.py)"
+    },
+    "n94_frigia_ac": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View crop - PT. FRIGIA AC board, Jl. Naripan (scripts/naripan_1994_styles.py)"
+    },
+    "n94_frigia_aircon": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View crop - PT FRIGIA AIRCONDITIONING plate, Jl. Naripan (scripts/naripan_1994_styles.py)"
+    },
+    "n94_biotest": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View crop - Biotest SEJAK 1980 facade letters, Jl. Naripan (scripts/naripan_1994_styles.py)"
+    },
+    "n94_n49_panel": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View crop - N49 gold cladding panel with letters + Garasi Autoworks, Jl. Naripan (scripts/naripan_1994_styles.py)"
+    },
+    "n94_dietgo": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "text sign (make_text_signs.py) dietGO"
+    },
+    "n94_kopi_klepon": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View crop - Kopi Klepon brown band, Jl. Naripan (scripts/naripan_1994_styles.py)"
+    },
+    "n94_workspace53": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "real shop sign, Street View crop - WORKSPACE 53 board, Jl. Naripan (scripts/naripan_1994_styles.py)"
+    },
+    "n94g_rokok_kopi": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.6,
+      "uv_space": "0..1 over the panel",
+      "status": "generated sign (Gemini, 2026-12-17) - vinyl banner ROKOK KOPI PULSA, Jl. Naripan (scripts/naripan_1994_styles.py)"
+    },
+    "n94g_jual_stb": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.6,
+      "uv_space": "0..1 over the panel",
+      "status": "generated sign (Gemini, 2026-12-17) - vinyl banner JUAL STB & PASANG ANTENA, Jl. Naripan (scripts/naripan_1994_styles.py)"
+    },
+    "n94g_lontong_kari": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.6,
+      "uv_space": "0..1 over the panel",
+      "status": "generated sign (Gemini, 2026-12-17) - vinyl banner LONTONG KARI SAPI, Jl. Naripan (scripts/naripan_1994_styles.py)"
+    },
+    "n94g_barbershop": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.6,
+      "uv_space": "0..1 over the panel",
+      "status": "generated sign (Gemini, 2026-12-17) - acrylic board BARBERSHOP, Jl. Naripan (scripts/naripan_1994_styles.py)"
+    },
+    "n94g_promo_hemat": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.6,
+      "uv_space": "0..1 over the panel",
+      "status": "generated sign (Gemini, 2026-12-17) - window poster PROMO HEMAT, Jl. Naripan (scripts/naripan_1994_styles.py)"
+    },
+    "n94g_service_ac": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.6,
+      "uv_space": "0..1 over the panel",
+      "status": "generated sign (Gemini, 2026-12-17) - wall poster SERVICE AC MOBIL, Jl. Naripan (scripts/naripan_1994_styles.py)"
+    },
+    "n94_door_sticker": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.35,
+      "uv_space": "0..1 over the panel",
+      "status": "text sign (make_text_signs.py) DORONG door sticker"
+    },
+    "n94g_cashier_alfamart": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "generated (Gemini, 2026-12-17) - cashier cut-out (fictional person, chroma-keyed), Naripan minimarkets",
+      "alpha_clip": true
+    },
+    "n94g_cashier_indomaret": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "generated (Gemini, 2026-12-17) - cashier cut-out (fictional person, chroma-keyed), Naripan minimarkets",
+      "alpha_clip": true
+    },
+    "n94g_products": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "generated (Gemini, 2026-12-17) - 8x4 product packs, fictional brands (look-alike cells replaced), Naripan minimarkets"
+    },
+    "n94g_cigarettes": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "generated (Gemini, 2026-12-17) - cigarette rack, real brands at the user's request (private map), tiled small behind the till"
+    },
+    "n94g_drinks": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "generated (Gemini, 2026-12-17) - drinks chiller contents, fictional brands, Naripan minimarkets"
+    },
+    "n94g_frozen": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "generated (Gemini, 2026-12-17) - frozen food freezer contents (nugget, sosis, bakso), fictional brands, Naripan minimarkets"
+    },
+    "n94g_icecream": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "generated (Gemini, 2026-12-17) - ice cream chest, top view, Naripan minimarkets"
+    },
+    "n94g_candy": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.45,
+      "uv_space": "0..1 over the panel",
+      "status": "generated (Gemini, 2026-12-17) - counter candy / impulse rack, fictional brands, Naripan minimarkets"
+    },
+    "n94_madame_board": {
+      "generator": "photo",
+      "tile_m": 1.0,
       "roughness": 0.5,
-      "status": "GT Kopo 1 (Street View 2024-06/07), make_banners.py 2026-10-20"
+      "uv_space": "0..1 over the panel",
+      "status": "real sign, Street View crop - Klinik Pratama Madame billboard (white, QR, GRATIS KONSULTASI), Jl. Naripan x Embong (scripts/naripan_1994_styles.py)"
+    },
+    "n94_madame_fascia": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.5,
+      "uv_space": "0..1 over the panel",
+      "status": "real sign, Street View crop - MADAME BEAUTY CLINIC black fascia band, Jl. Naripan x Embong (scripts/naripan_1994_styles.py)"
+    },
+    "n94_dokter_gigi": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.5,
+      "uv_space": "0..1 over the panel",
+      "status": "real sign, Street View crop - PRAKTIK DOKTER GIGI board, Jl. Naripan x Embong (scripts/naripan_1994_styles.py)"
+    },
+    "n94_jne_band": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.5,
+      "uv_space": "0..1 over the panel",
+      "status": "real sign, Street View crop - JNE NARIPAN balcony band, Jl. Naripan x Embong (scripts/naripan_1994_styles.py)"
+    },
+    "n94_jne_box": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.5,
+      "uv_space": "0..1 over the panel",
+      "status": "real sign, Street View crop - JNE light box on a pole, Jl. Naripan x Embong (scripts/naripan_1994_styles.py)"
+    },
+    "n94_disewa": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.5,
+      "uv_space": "0..1 over the panel",
+      "status": "real sign, Street View crop - DISEWA (for rent) banner, rental carport, Jl. Naripan x Embong (scripts/naripan_1994_styles.py)"
+    },
+    "plaster_lime_aged": {
+      "generator": "plaster",
+      "resolution": 1024,
+      "tile_m": 4.0,
+      "base_rgb": [
+        206,
+        214,
+        58
+      ],
+      "roughness": 0.9,
+      "streak_strength": 0.45,
+      "blotch_strength": 0.35,
+      "status": "PROCEDURAL (2026-12-17) lime-yellow painted compound wall at the Jl. Naripan x Embong SE corner (SV 003_x691 90 deg)"
+    },
+    "pkl_sticker_1": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.5,
+      "uv_space": "0..1 over the panel",
+      "status": "vinyl menu sticker on the PKL cart glass case (TEH MANIS / ES JERUK / KOPI), braga_geo.gerobak_pkl"
+    },
+    "pkl_sticker_2": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.5,
+      "uv_space": "0..1 over the panel",
+      "status": "vinyl menu sticker on the PKL cart glass case (GORENGAN / BALA BALA / CIRENG), braga_geo.gerobak_pkl"
+    },
+    "pkl_sticker_3": {
+      "generator": "photo",
+      "tile_m": 1.0,
+      "roughness": 0.5,
+      "uv_space": "0..1 over the panel",
+      "status": "vinyl menu sticker on the PKL cart glass case (NASI KUNING / LONTONG / KUPAT TAHU), braga_geo.gerobak_pkl"
     }
   }
 }

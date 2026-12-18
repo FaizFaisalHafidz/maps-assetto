@@ -1365,7 +1365,7 @@
       "normal": "assets\\textures\\spbu_slab_normal.png",
       "roughness": "assets\\textures\\spbu_slab_roughness.png"
     },
-    "status": "SPBU forecourt: concrete slabs 1.5 m with saw-cut joints (user 2026-10-08: lantai pom dikasih texture)"
+    "status": "SPBU forecourt: concrete slabs 1.5 m with saw-cut joints (user 2026-10-08: lantai pom dikasih texture) | 2026-12-18 (user: lantai pom detail): 6 m tile, stack-bond slab grid, baked oil stains + drips + tyre scuffs (opaque, no decals)"
   },
   "cafe_roof_glass": {
     "pixels": [
@@ -1377,7 +1377,7 @@
       "normal": "assets\\textures\\cafe_roof_glass_normal.png",
       "roughness": "assets\\textures\\cafe_roof_glass_roughness.png"
     },
-    "status": "1994 Coffee roof glass from below: dust film, drip runs, dead leaves (phase B 2026-10-10)"
+    "status": "1994 Coffee roof glass from below: dust film, drip runs, dead leaves (phase B 2026-10-10); 2026-12-17 milky polycarbonate look like the photos (alpha 0.42, light base)"
   },
   "puddle_water": {
     "pixels": [
@@ -1426,5 +1426,41 @@
       "roughness": "assets\\textures\\grime_rust_streak_roughness.png"
     },
     "status": "rust / dirt run-off below AC units and brackets (phase E 2026-10-10)"
+  },
+  "toll_column_mustard": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets\\textures\\toll_column_mustard_albedo.png",
+      "normal": "assets\\textures\\toll_column_mustard_normal.png",
+      "roughness": "assets\\textures\\toll_column_mustard_roughness.png"
+    },
+    "status": "Canopy columns clad in mustard ceramic tiles (z4.jpg), GT Kopo 1 (Street View 2024-06/07, data/streetview/gt), kopo_area 2026-12-16"
+  },
+  "toll_rigid_pavement": {
+    "pixels": [
+      2048,
+      2048
+    ],
+    "files": {
+      "albedo": "assets\\textures\\toll_rigid_pavement_albedo.png",
+      "normal": "assets\\textures\\toll_rigid_pavement_normal.png",
+      "roughness": "assets\\textures\\toll_rigid_pavement_roughness.png"
+    },
+    "status": "Toll plaza rigid (concrete) pavement, saw-cut slab joints, GT Kopo 1 (Street View 2024-06/07, data/streetview/gt), kopo_area 2026-12-16"
+  },
+  "plaster_lime_aged": {
+    "pixels": [
+      1024,
+      1024
+    ],
+    "files": {
+      "albedo": "assets/textures/plaster_lime_aged_albedo.png",
+      "normal": "assets/textures/plaster_lime_aged_normal.png",
+      "roughness": "assets/textures/plaster_lime_aged_roughness.png"
+    },
+    "status": "PROCEDURAL (2026-12-17) lime-yellow painted compound wall at the Jl. Naripan x Embong SE corner (SV 003_x691 90 deg)"
   }
 }

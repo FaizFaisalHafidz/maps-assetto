@@ -179,9 +179,10 @@ def main():
         open(tt, "w", newline="\r\n").write("\n".join(keep) + "\n")
         print(f"PACK trees: {dropped} Asia Afrika tree(s) removed from the SPBU lot")
     combine_maps()
-    lua = os.path.join(ext, "lua", "braga_crossing.lua")
-    s = open(lua, encoding="utf-8").read().replace(f'track_id = "{BR}"', f'track_id = "{OUT_ID}"')
-    open(lua, "w", encoding="utf-8", newline="\n").write(s)
+    for lua in (os.path.join(ext, "lua", "braga_crossing.lua"), os.path.join(ext, "lua", "naripan_stores.lua")):
+        if os.path.isfile(lua):
+            s = open(lua, encoding="utf-8").read().replace(f'track_id = "{BR}"', f'track_id = "{OUT_ID}"')
+            open(lua, "w", encoding="utf-8", newline="\n").write(s)
     merged = merge_ext(os.path.join(SRC_AA, "extension", "ext_config.ini"), os.path.join(SRC_BR, "extension", "ext_config.ini"))
     open(os.path.join(ext, "ext_config.ini"), "w", newline="\r\n").write(merged)
     print(f"PACK {DST}: models.ini (2 kn5), ext_config {merged.count('[LIGHT_')} lights, "

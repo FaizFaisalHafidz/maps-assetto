@@ -2952,7 +2952,7 @@ def lattice_block(F, s):
     """Two-storey block wrapped in a timber lattice screen on the upper floor, white rubble-stone ground floor."""
     L, H, dep = s["length"], s.get("height", 8.0), s.get("depth", 14.0)
     F.bx(0.0, L, -dep, -0.6, -0.4, H, "plaster_white_aged")
-    F.bx(0.0, L, -0.6, 0.0, -0.4, 3.6, "stone_batukali")
+    F.bx(0.0, L, -0.6, 0.0, -0.4, 3.6, "stone_blocks_light")          # white rubble stone (SV 002_x497 180): batukali read black
     F.bx(0.0, L, -0.6, 0.0, 3.6, 3.8, "concrete")
     for k in range(int(L / 0.6) + 1):
         uu = k * L / int(L / 0.6)

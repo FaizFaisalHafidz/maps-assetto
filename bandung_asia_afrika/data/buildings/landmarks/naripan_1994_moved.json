@@ -2,7 +2,9 @@
  "_readme": [
   "Naripan north x 400..630 rebuilt by the Braga pipeline (braga_row.json group NARIPAN_1994, 2026-10-10).",
   "2026-10-10: also the OSM boxes under the moved 1994 Coffee and the NARIPAN_1994 lots (grey blocks in the cafe).",
-  "w513238301: AA box at the Naripan x Tamblong NE corner (stood in front of NRP_CORNER_A_SIDE)."
+  "w513238301: AA box at the Naripan x Tamblong NE corner (stood in front of NRP_CORNER_A_SIDE).",
+  "2026-12-17: w513238187 (L-shaped box behind Alfamart / Kalam Hidup) replaced by the hero lots.",
+  "2026-12-17: east extension to Jl. Embong + view toward Jl. Sunda (x 646..962): OSM boxes under the new NARIPAN_1994 lots."
  ],
  "enabled": false,
  "buildings": [
@@ -32,6 +34,29 @@
   "w513238255",
   "w513238301",
   "w513238306",
-  "w513238307"
+  "w513238307",
+  "w513238187",
+  "w1082308995",
+  "w1082308996",
+  "w1082308999",
+  "w1082309000",
+  "w183364172",
+  "w381596221",
+  "w513014324",
+  "w513014327",
+  "w513014329",
+  "w513014330",
+  "w513238183",
+  "w513238210",
+  "w513238211",
+  "w513238212",
+  "w513238214",
+  "w513238215",
+  "w517376152",
+  "w517376153",
+  "w517376162",
+  "w517376175",
+  "w517376186",
+  "w517376189"
  ]
 }

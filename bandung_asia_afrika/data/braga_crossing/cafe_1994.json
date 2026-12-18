@@ -11,7 +11,11 @@
   "2026-10-10: kerb_d / ramp_run = back of walk / walk width at the real lot: concrete apron in the sidewalk cut (forecourts.json street_parking cafe1994), hex pavers only on the lot.",
   "2026-10-10 phase B: wet_decals [u, d, w, h, rot_deg, material] (puddles at the kerb / roof drip line, oil in the car bay).",
   "2026-10-10 user: rug larger (3.6 x 6.0) and moved inside the stanchion barrier; oil stains moved off the rug.",
-  "2026-10-10 user: planters smaller (r 0.9, was 1.35) to match the trunk and keep the driveway clear; trees 9 m so the trunk fits."
+  "2026-10-10 user: planters smaller (r 0.9, was 1.35) to match the trunk and keep the driveway clear; trees 9 m so the trunk fits.",
+  "2026-12-17 user (in-game): black patches on the forecourt floor = the dark alpha puddle / oil decals (they only read as wet with Blender reflections; ksPerPixel draws them as near-black blobs) - wet_decals emptied (CSP rain puddles cover wet weather). Slab joint / yellow line tops raised to 8 mm and the apron base box dropped 2 cm (no coplanar faces).",
+  "2026-12-17 user: 'harus detail banget ... atapnya belum sesuai': roof grid as dense as the photos (rafters 1.0 m, 7 purlins per slope), heavy gable frames, ridge cap, knee braces, column base plates; planters revolved with a bullnose lip + gravel; round wall lamps; skirting, coping and edge angles.",
+  "2026-12-17 user: 'bentuk kedua pohon ... sama persis seperti aslinya': tree_shapes = hand-shaped trunks / limbs / crowns (tree_generator.build_custom), local (u, d, z) from the trunk base; the AA map drops its two detected crowns here (tree_config zone cafe1994_driveway, now re-checked after the kerb nudge).",
+  "2026-12-17 user: east tree too central (cars could not reach the rug) -> u 12.9 by the east fence pillar; rug 3.9 x 5.4 (photo aspect, no stretch), texture 1488 x 2048 from user_1994_rug_hd.png (Lanczos 3x + sharpen + wool grain)."
  ],
  "origin_xy": [
   568.0,
@@ -39,8 +43,8 @@
    5.0,
    6.6
   ],
-  "grid_d": 1.25,
-  "purlins": 3,
+  "grid_d": 1.0,
+  "purlins": 7,
   "note": "glass gable: ridge front-to-back at mid width (user 2026-10-05)"
  },
  "kerb_d": -0.2,
@@ -51,7 +55,7 @@
    0.9
   ],
   [
-   11.2,
+   12.9,
    0.9
   ]
  ],
@@ -101,8 +105,8 @@
  "rug": {
   "u": 9.35,
   "d": 6.15,
-  "w": 3.6,
-  "l": 6.0
+  "w": 3.9,
+  "l": 5.4
  },
  "seating": [
   [
@@ -185,56 +189,7 @@
   ]
  ],
  "planter_r": 0.9,
- "wet_decals": [
-  [
-   3.0,
-   1.4,
-   2.4,
-   1.3,
-   12,
-   "puddle_water"
-  ],
-  [
-   12.6,
-   1.9,
-   1.6,
-   1.0,
-   -20,
-   "puddle_water"
-  ],
-  [
-   0.6,
-   6.5,
-   0.9,
-   2.2,
-   0,
-   "puddle_water"
-  ],
-  [
-   6.0,
-   3.1,
-   1.1,
-   0.7,
-   45,
-   "puddle_water"
-  ],
-  [
-   12.6,
-   4.2,
-   1.0,
-   0.7,
-   30,
-   "oil_stain"
-  ],
-  [
-   4.2,
-   3.6,
-   0.7,
-   0.5,
-   -10,
-   "oil_stain"
-  ]
- ],
+ "wet_decals": [],
  "stanchions": [
   [
    7.2,
@@ -248,5 +203,531 @@
    11.6,
    9.4
   ]
+ ],
+ "tree_shapes": [
+  {
+   "name": "west planter tree: forks ~2.5 m, one limb leans west over the warung, main stem up-east (SV 2023 user_1994_105)",
+   "flare": 1.45,
+   "card_m": 2.0,
+   "twigs": 5,
+   "stems": [
+    {
+     "pts": [
+      [
+       0,
+       0,
+       -0.2
+      ],
+      [
+       0.05,
+       0,
+       1.2
+      ],
+      [
+       0.15,
+       0.05,
+       2.5
+      ]
+     ],
+     "r": [
+      0.19,
+      0.16
+     ]
+    },
+    {
+     "pts": [
+      [
+       0.15,
+       0.05,
+       2.5
+      ],
+      [
+       -0.4,
+       0.15,
+       4.2
+      ],
+      [
+       -1.3,
+       0.3,
+       6.5
+      ],
+      [
+       -2.2,
+       0.2,
+       9.0
+      ],
+      [
+       -2.8,
+       0.0,
+       11.0
+      ]
+     ],
+     "r": [
+      0.13,
+      0.04
+     ]
+    },
+    {
+     "pts": [
+      [
+       0.15,
+       0.05,
+       2.5
+      ],
+      [
+       0.6,
+       0.2,
+       4.5
+      ],
+      [
+       1.3,
+       0.5,
+       7.0
+      ],
+      [
+       1.9,
+       1.0,
+       10.0
+      ],
+      [
+       2.2,
+       1.4,
+       13.0
+      ]
+     ],
+     "r": [
+      0.15,
+      0.04
+     ]
+    },
+    {
+     "pts": [
+      [
+       1.0,
+       0.35,
+       5.8
+      ],
+      [
+       2.2,
+       1.8,
+       7.6
+      ],
+      [
+       3.6,
+       3.6,
+       8.8
+      ],
+      [
+       4.6,
+       5.2,
+       9.4
+      ]
+     ],
+     "r": [
+      0.08,
+      0.03
+     ]
+    },
+    {
+     "pts": [
+      [
+       0.9,
+       0.3,
+       5.0
+      ],
+      [
+       1.3,
+       -1.2,
+       6.8
+      ],
+      [
+       1.6,
+       -3.0,
+       8.0
+      ],
+      [
+       1.4,
+       -4.5,
+       8.6
+      ]
+     ],
+     "r": [
+      0.08,
+      0.03
+     ]
+    },
+    {
+     "pts": [
+      [
+       -1.0,
+       0.25,
+       5.8
+      ],
+      [
+       -2.0,
+       -1.0,
+       7.5
+      ],
+      [
+       -3.2,
+       -2.0,
+       8.3
+      ]
+     ],
+     "r": [
+      0.06,
+      0.025
+     ]
+    }
+   ],
+   "crowns": [
+    {
+     "c": [
+      -2.6,
+      0.0,
+      10.6
+     ],
+     "r": [
+      2.64,
+      1.84
+     ],
+     "cards": 60
+    },
+    {
+     "c": [
+      2.0,
+      1.2,
+      12.4
+     ],
+     "r": [
+      3.08,
+      1.84
+     ],
+     "cards": 67
+    },
+    {
+     "c": [
+      4.4,
+      5.0,
+      9.8
+     ],
+     "r": [
+      2.64,
+      1.49
+     ],
+     "cards": 52
+    },
+    {
+     "c": [
+      1.4,
+      -4.2,
+      9.0
+     ],
+     "r": [
+      2.53,
+      1.49
+     ],
+     "cards": 45
+    },
+    {
+     "c": [
+      -3.0,
+      -2.0,
+      8.8
+     ],
+     "r": [
+      1.98,
+      1.26
+     ],
+     "cards": 33
+    },
+    {
+     "c": [
+      0.2,
+      0.3,
+      11.0
+     ],
+     "r": [
+      2.64,
+      1.72
+     ],
+     "cards": 52
+    },
+    {
+     "c": [
+      1.2,
+      -1.0,
+      7.6
+     ],
+     "r": [
+      2.2,
+      1.2
+     ],
+     "cards": 40
+    }
+   ]
+  },
+  {
+   "name": "east planter tree: thicker, forks ~3.3 m into a V (one stem leans over the courtyard roof, one up-east), street limb (SV 2023 + user_1994_side_tree)",
+   "flare": 1.45,
+   "card_m": 2.0,
+   "twigs": 5,
+   "stems": [
+    {
+     "pts": [
+      [
+       0,
+       0,
+       -0.2
+      ],
+      [
+       0.1,
+       0,
+       1.6
+      ],
+      [
+       0.3,
+       0.05,
+       3.3
+      ]
+     ],
+     "r": [
+      0.2,
+      0.17
+     ]
+    },
+    {
+     "pts": [
+      [
+       0.3,
+       0.05,
+       3.3
+      ],
+      [
+       -0.2,
+       0.6,
+       5.5
+      ],
+      [
+       -1.2,
+       1.6,
+       8.0
+      ],
+      [
+       -2.3,
+       2.6,
+       10.5
+      ],
+      [
+       -3.0,
+       3.2,
+       12.5
+      ]
+     ],
+     "r": [
+      0.14,
+      0.04
+     ]
+    },
+    {
+     "pts": [
+      [
+       0.3,
+       0.05,
+       3.3
+      ],
+      [
+       0.9,
+       0.1,
+       5.5
+      ],
+      [
+       1.7,
+       0.3,
+       8.0
+      ],
+      [
+       2.4,
+       0.4,
+       10.5
+      ],
+      [
+       2.8,
+       0.3,
+       12.8
+      ]
+     ],
+     "r": [
+      0.14,
+      0.04
+     ]
+    },
+    {
+     "pts": [
+      [
+       0.6,
+       0.07,
+       4.6
+      ],
+      [
+       0.9,
+       -1.4,
+       6.6
+      ],
+      [
+       0.9,
+       -3.2,
+       8.0
+      ],
+      [
+       0.6,
+       -4.6,
+       8.8
+      ]
+     ],
+     "r": [
+      0.09,
+      0.03
+     ]
+    },
+    {
+     "pts": [
+      [
+       -0.8,
+       1.2,
+       7.0
+      ],
+      [
+       -1.4,
+       3.2,
+       8.4
+      ],
+      [
+       -1.9,
+       5.6,
+       9.2
+      ],
+      [
+       -2.2,
+       7.4,
+       9.6
+      ]
+     ],
+     "r": [
+      0.08,
+      0.03
+     ]
+    },
+    {
+     "pts": [
+      [
+       0.5,
+       0.06,
+       4.0
+      ],
+      [
+       1.6,
+       -0.2,
+       5.6
+      ],
+      [
+       2.8,
+       -0.6,
+       6.8
+      ]
+     ],
+     "r": [
+      0.06,
+      0.025
+     ]
+    }
+   ],
+   "crowns": [
+    {
+     "c": [
+      -2.8,
+      3.0,
+      12.6
+     ],
+     "r": [
+      2.86,
+      1.72
+     ],
+     "cards": 67
+    },
+    {
+     "c": [
+      2.6,
+      0.3,
+      12.8
+     ],
+     "r": [
+      2.86,
+      1.72
+     ],
+     "cards": 67
+    },
+    {
+     "c": [
+      0.6,
+      -4.4,
+      9.2
+     ],
+     "r": [
+      2.53,
+      1.49
+     ],
+     "cards": 45
+    },
+    {
+     "c": [
+      -2.1,
+      7.2,
+      10.0
+     ],
+     "r": [
+      2.42,
+      1.38
+     ],
+     "cards": 45
+    },
+    {
+     "c": [
+      2.9,
+      -0.6,
+      7.4
+     ],
+     "r": [
+      1.65,
+      1.03
+     ],
+     "cards": 22
+    },
+    {
+     "c": [
+      0.0,
+      1.5,
+      11.2
+     ],
+     "r": [
+      2.75,
+      1.72
+     ],
+     "cards": 52
+    },
+    {
+     "c": [
+      0.4,
+      -1.2,
+      8.0
+     ],
+     "r": [
+      2.2,
+      1.2
+     ],
+     "cards": 40
+    }
+   ]
+  }
  ]
 }

@@ -240,6 +240,96 @@
       "height_m": 7.5,
       "crown_radius_m": 4.3,
       "status": "user 2026-10-02 + photo 46: low bushy tree just east of the JPO stands BEHIND the south sidewalk (construction lot) and only hangs over it; trunk position ESTIMATED"
+    },
+    "T0159": {
+      "xy": [
+        336.0,
+        34.8
+      ],
+      "preset": "palm",
+      "height_m": 14.0,
+      "crown_radius_m": 3.0,
+      "status": "user 2026-12-18 + SV 2024 x347..x353 (Tamblong south, Grand Preanger side): tall palms, not shade trees; CSP Palm_1 in game (wind sway)"
+    },
+    "T0222": {
+      "xy": [
+        333.9,
+        16.9
+      ],
+      "preset": "palm",
+      "height_m": 14.5,
+      "crown_radius_m": 3.0,
+      "status": "user 2026-12-18 + SV 2024 x347..x353 (Tamblong south, Grand Preanger side): tall palms, not shade trees; CSP Palm_1 in game (wind sway)"
+    },
+    "T0692": {
+      "xy": [
+        331.0,
+        -13.7
+      ],
+      "preset": "palm",
+      "height_m": 13.0,
+      "crown_radius_m": 3.0,
+      "status": "user 2026-12-18 + SV 2024 x347..x353 (Tamblong south, Grand Preanger side): tall palms, not shade trees; CSP Palm_1 in game (wind sway)"
+    },
+    "T0874": {
+      "xy": [
+        329.2,
+        -22.9
+      ],
+      "preset": "palm",
+      "height_m": 12.0,
+      "crown_radius_m": 3.0,
+      "status": "user 2026-12-18 + SV 2024 x347..x353 (Tamblong south, Grand Preanger side): tall palms, not shade trees; CSP Palm_1 in game (wind sway)"
+    },
+    "T1235": {
+      "xy": [
+        337.5,
+        25.7
+      ],
+      "preset": "palm",
+      "height_m": 11.5,
+      "crown_radius_m": 3.0,
+      "status": "user 2026-12-18 + SV 2024 x347..x353 (Tamblong south, Grand Preanger side): tall palms, not shade trees; CSP Palm_1 in game (wind sway)"
+    },
+    "T1681": {
+      "xy": [
+        332.1,
+        26.3
+      ],
+      "preset": "palm",
+      "height_m": 10.5,
+      "crown_radius_m": 3.0,
+      "status": "user 2026-12-18 + SV 2024 x347..x353 (Tamblong south, Grand Preanger side): tall palms, not shade trees; CSP Palm_1 in game (wind sway)"
+    },
+    "T1728": {
+      "xy": [
+        341.9,
+        60.8
+      ],
+      "preset": "palm",
+      "height_m": 11.0,
+      "crown_radius_m": 3.0,
+      "status": "user 2026-12-18 + SV 2024 x347..x353 (Tamblong south, Grand Preanger side): tall palms, not shade trees; CSP Palm_1 in game (wind sway)"
+    },
+    "T1981": {
+      "xy": [
+        335.4,
+        8.0
+      ],
+      "preset": "palm",
+      "height_m": 12.5,
+      "crown_radius_m": 3.0,
+      "status": "user 2026-12-18 + SV 2024 x347..x353 (Tamblong south, Grand Preanger side): tall palms, not shade trees; CSP Palm_1 in game (wind sway)"
+    },
+    "T2010": {
+      "xy": [
+        326.8,
+        -56.4
+      ],
+      "preset": "palm",
+      "height_m": 12.0,
+      "crown_radius_m": 3.0,
+      "status": "user 2026-12-18 + SV 2024 x347..x353 (Tamblong south, Grand Preanger side): tall palms, not shade trees; CSP Palm_1 in game (wind sway)"
     }
   }
 }

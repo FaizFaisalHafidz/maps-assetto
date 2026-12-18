@@ -1,0 +1,101 @@
+{
+ "toll_to_junction": {
+  "pano": "CpVSBfFVP_ddqh51m7GeKA",
+  "date": "2026-11",
+  "pano_xy": [
+   203.9,
+   -121.0
+  ],
+  "yaw": 123
+ },
+ "junction_right_miko": {
+  "pano": "WO7mkqAKxj3Hky7mK-OjBA",
+  "date": "2026-11",
+  "pano_xy": [
+   239.8,
+   -155.8
+  ],
+  "yaw": 211
+ },
+ "junction_left_cibolerang": {
+  "pano": "tHbAB3E3fUg0mkszp25w9Q",
+  "date": "2026-11",
+  "pano_xy": [
+   239.9,
+   -130.5
+  ],
+  "yaw": 37
+ },
+ "junction_showroom": {
+  "pano": "ICNAUSEKhcdXMrYhm12ong",
+  "date": "2026-11",
+  "pano_xy": [
+   224.0,
+   -142.6
+  ],
+  "yaw": 100
+ },
+ "from_cibolerang": {
+  "pano": "8l8YJYoW7XsU05bJG16GcA",
+  "date": "2026-11",
+  "pano_xy": [
+   285.3,
+   -74.0
+  ],
+  "yaw": 216
+ },
+ "westbound_start": {
+  "pano": "uUMOGN2xsOQEDkW3P-dBog",
+  "date": "2026-11",
+  "pano_xy": [
+   210.2,
+   -176.6
+  ],
+  "yaw": 340
+ },
+ "uturn_from_west": {
+  "pano": "JuB59goOQC-CKPn_mCs2Uw",
+  "date": "2026-11",
+  "pano_xy": [
+   151.9,
+   -103.7
+  ],
+  "yaw": 315
+ },
+ "uturn_from_exit": {
+  "pano": "t8y13mjdpeOMkdX9i1PsYQ",
+  "date": "2026-11",
+  "pano_xy": [
+   114.1,
+   -56.7
+  ],
+  "yaw": 147
+ },
+ "dual_left": {
+  "pano": "GXPeTYkMXpH1kZBNfNfMJw",
+  "date": "2026-11",
+  "pano_xy": [
+   163.1,
+   -91.7
+  ],
+  "yaw": 43
+ },
+ "dual_right": {
+  "pano": "GXPeTYkMXpH1kZBNfNfMJw",
+  "date": "2026-11",
+  "pano_xy": [
+   163.1,
+   -91.7
+  ],
+  "yaw": 223
+ },
+ "dual_ahead": {
+  "pano": "GXPeTYkMXpH1kZBNfNfMJw",
+  "date": "2026-11",
+  "pano_xy": [
+   163.1,
+   -91.7
+  ],
+  "yaw": 133
+ }
+}

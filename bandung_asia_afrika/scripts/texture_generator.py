@@ -156,7 +156,7 @@ def gen_asphalt(p, size, rng):
 
 
 def gen_pavers(p, size, rng):
-    """Rectangular stone pavers in running bond with mortar joints."""
+    """Rectangular stone pavers in running bond (or "bond": "stack") with mortar joints."""
     h, w = size
     stone_w, stone_h = p["stone_size_m"]
     tile = p["tile_m"]
@@ -167,7 +167,7 @@ def gen_pavers(p, size, rng):
     joint = max(1.0, p["joint_m"] * w / tile)
     yy, xx = np.mgrid[0:h, 0:w].astype(np.float64)
     row = np.floor(yy / sh).astype(int)
-    offset = (row % 2) * sw / 2.0
+    offset = 0.0 if p.get("bond") == "stack" else (row % 2) * sw / 2.0   # stack: slab grid (rigid pavement, tiles)
     xs = (xx + offset) % w
     col = np.floor(xs / sw).astype(int)
     in_joint = ((yy % sh) < joint) | ((xs % sw) < joint)
@@ -201,6 +201,29 @@ def gen_pavers(p, size, rng):
         + 0.0012 * fbm(size, rng, beta=1.5, low_cut=8.0)
     height = height - 0.002 * chips
     rough = np.where(in_joint, 0.97, p["roughness"] + 0.12 * (grime - 0.5) + 0.05 * (1 - bev))
+    if p.get("oil_spots"):                                    # SPBU forecourt: dark oil stains (soft, ragged, glossy),
+        tile_px = w / tile                                    # drip clusters and faint tyre scuffs; wrapped -> tileable
+        rag = fbm(size, rng, beta=2.2, low_cut=3.0)
+        for _ in range(p["oil_spots"]):
+            cx, cy = rng.uniform(0, w), rng.uniform(0, h)
+            r = rng.uniform(*p.get("oil_r_m", (0.15, 0.7))) * tile_px
+            dx = np.minimum(np.abs(xx - cx), w - np.abs(xx - cx))
+            dy = np.minimum(np.abs(yy - cy), h - np.abs(yy - cy))
+            d = np.sqrt(dx * dx + (dy * rng.uniform(0.6, 1.4)) ** 2) / r
+            mask = np.clip((1.0 - d) * 1.6 + (rag - 0.5) * 1.2, 0, 1) ** 1.3 * rng.uniform(0.35, 0.8)
+            alb = alb * (1.0 - mask[..., None]) + srgb(p.get("oil_rgb", [40, 38, 34])) * mask[..., None]
+            rough = rough - 0.35 * mask
+            for _k in range(rng.integers(3, 9)):              # drips around the stain
+                ex_, ey_ = cx + rng.normal(0, r * 0.9), cy + rng.normal(0, r * 0.9)
+                rr_ = rng.uniform(0.01, 0.04) * tile_px
+                dd = np.sqrt(np.minimum(np.abs(xx - ex_) % w, w - np.abs(xx - ex_) % w) ** 2
+                             + np.minimum(np.abs(yy - ey_) % h, h - np.abs(yy - ey_) % h) ** 2) / rr_
+                dm = np.clip(1.0 - dd, 0, 1) * 0.6
+                alb = alb * (1.0 - dm[..., None]) + srgb(p.get("oil_rgb", [40, 38, 34])) * dm[..., None]
+                rough = rough - 0.3 * dm
+        scuff = np.clip((fbm(size, rng, beta=3.2, low_cut=1.0) - 0.62) * 3.0, 0, 1) * p.get("scuff", 0.0)
+        alb *= (1.0 - 0.25 * scuff)[..., None]
+        rough = np.clip(rough, 0.25, 1.0)
     return alb, rough, height
 
 

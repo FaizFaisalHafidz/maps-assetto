@@ -6,20 +6,14 @@
   "trees / shadows over the kerb). Lane counts from OSM. carriageway = kerb to kerb per direction (dual) or total (undivided)."
  ],
  "segments": [
-  {"s": [0, 120], "road": "Jalan Akses Tol Kopo (toll plaza exit)", "type": "plaza", "carriageway_m": 22.0, "lanes": "4-6 + booths",
-   "median_m": 0, "sidewalk_m": [0, 0], "confidence": "low", "note": "booth islands; plaza fans out, modelled from the OSM booth nodes"},
-  {"s": [120, 300], "road": "Jalan Akses Tol Kopo", "type": "dual", "carriageway_m": [10.5, 10.5], "lanes": [3, 3],
-   "median_m": 3.0, "sidewalk_m": [0, 0], "shoulder_m": 1.0, "confidence": "medium", "note": "grass median, guard rail both sides"},
-  {"s": [300, 1580], "road": "Jalan Kopo Sayati", "type": "undivided", "carriageway_m": 14.0, "lanes": [2, 2],
-   "median_m": 0, "sidewalk_m": [1.5, 1.5], "confidence": "medium",
-   "note": "dashed centre line, no median; shop fronts 20-23 m apart; under Tol Padaleunyi (~s 830) and near the Whoosh viaduct"},
-  {"s": [1580, 3080], "road": "Jalan Taman Kopo Indah 1", "type": "undivided", "carriageway_m": 9.0, "lanes": [1, 1],
-   "median_m": 0, "sidewalk_m": [1.2, 1.2], "confidence": "low", "note": "housing boulevard edge; parked cars narrow it"},
-  {"s": [3080, 3680], "road": "Jalan Taman Kopo Indah 2", "type": "dual", "carriageway_m": [7.0, 7.0], "lanes": [2, 2],
-   "median_m": 7.0, "sidewalk_m": [1.5, 1.5], "confidence": "medium", "note": "tree median; Bunderan TKI 2 roundabout ~s 3600"},
-  {"s": [3680, 5150], "road": "Jalan Taman Kopo Indah 3", "type": "dual", "carriageway_m": [7.0, 7.0], "lanes": [2, 2],
-   "median_m": 8.0, "sidewalk_m": [1.5, 1.5], "confidence": "medium", "note": "wide tree median, terraced houses on the west"},
-  {"s": [5150, 5410], "road": "TKI 3 end at RS Maranatha", "type": "dual", "carriageway_m": [8.0, 8.0], "lanes": [2, 2],
-   "median_m": 4.0, "sidewalk_m": [2.0, 2.0], "confidence": "low", "note": "hospital forecourt side"}
+  {"s": [-330, 0], "road": "Jalan Akses Tol Kopo (exit link from Tol Padaleunyi, before the plaza)", "type": "undivided", "carriageway_m": 9.0, "lanes": [2], "median_m": 0, "sidewalk_m": [0, 0], "confidence": "low", "note": "one-way, OSM lanes 2 (w46141320); width estimated from SV d/h.jpg (2 lanes + shoulders), not measured"},
+  {"s": [0, 120], "road": "Jalan Akses Tol Kopo (toll plaza exit)", "type": "plaza", "carriageway_m": 22.0, "lanes": "4-6 + booths", "median_m": 0, "sidewalk_m": [0, 0], "confidence": "low", "note": "booth islands; plaza fans out, modelled from the OSM booth nodes"},
+  {"s": [120, 250], "road": "Jalan Akses Tol Kopo", "type": "dual", "carriageway_m": [11.0, 11.0], "lanes": [3, 3], "median_m": 2.2, "sidewalk_m": [0, 0], "shoulder_m": 1.0, "confidence": "medium", "note": "SV 2026-11 + Esri (data/widths/junction_sat.png; re-measured 2026-12-17 on data/widths/tiles): carriageways ~11 m (eastbound 3 lanes + parking edge), the gap between them follows median_profile [s, m]: grass island with tree and yellow-black kerb at the westbound split (s 120-145), the OSM U-turn loop w166752488 around the tip of the median island (s 145-160), island narrowing to a 2.2 m grass median from s 205; westbound carriageway starts at s 250 (links from Kopo Sayati)", "median_profile": [[120, 12.0], [140, 12.0], [150, 13.0], [165, 11.0], [180, 9.0], [192, 5.0], [205, 2.2], [250, 2.2]]},
+  {"s": [250, 300], "road": "Jalan Akses Tol Kopo (exit carriageway, right turn into Kopo Sayati)", "type": "undivided", "carriageway_m": 10.5, "lanes": [3], "median_m": 0, "sidewalk_m": [0, 0], "confidence": "medium", "note": "inside of the turn: triangular island + link lane to the westbound carriageway (build_kopo.build_junction)"},
+  {"s": [300, 1580], "road": "Jalan Kopo Sayati", "type": "undivided", "carriageway_m": 14.0, "lanes": [2, 2], "median_m": 0, "sidewalk_m": [1.5, 1.5], "confidence": "medium", "note": "dashed centre line, no median; shop fronts 20-23 m apart; under Tol Padaleunyi (~s 830) and near the Whoosh viaduct"},
+  {"s": [1580, 3080], "road": "Jalan Taman Kopo Indah 1", "type": "undivided", "carriageway_m": 9.0, "lanes": [1, 1], "median_m": 0, "sidewalk_m": [1.2, 1.2], "confidence": "low", "note": "housing boulevard edge; parked cars narrow it"},
+  {"s": [3080, 3680], "road": "Jalan Taman Kopo Indah 2", "type": "dual", "carriageway_m": [7.0, 7.0], "lanes": [2, 2], "median_m": 7.0, "sidewalk_m": [1.5, 1.5], "confidence": "medium", "note": "tree median; Bunderan TKI 2 roundabout ~s 3600"},
+  {"s": [3680, 5150], "road": "Jalan Taman Kopo Indah 3", "type": "dual", "carriageway_m": [7.0, 7.0], "lanes": [2, 2], "median_m": 8.0, "sidewalk_m": [1.5, 1.5], "confidence": "medium", "note": "wide tree median, terraced houses on the west"},
+  {"s": [5150, 5410], "road": "TKI 3 end at RS Maranatha", "type": "dual", "carriageway_m": [8.0, 8.0], "lanes": [2, 2], "median_m": 4.0, "sidewalk_m": [2.0, 2.0], "confidence": "low", "note": "hospital forecourt side"}
  ]
 }

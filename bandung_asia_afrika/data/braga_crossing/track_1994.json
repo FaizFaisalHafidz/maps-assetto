@@ -7,11 +7,12 @@
   "cones_side: +1 = left of the line direction; cones stand on the drivable (inner) side.",
   "2026-10-08 (user): own light map - clip_box cuts the Asia Afrika / Braga KN5s to the area (scripts/tools/clip_kn5.py); VAO baked on the clipped KN5s (output/vao/bandung_1994_*.vao-patch); no train script, lights / trees outside dropped.",
   "2026-10-10: 1994 Coffee moved to its real place (x ~568..582 on Naripan north); area extended east to x 630, Naripan east cut at x 612, Jl. Saad closed.",
-  "2026-10-10 in-game test: clip_box widened (Braga north, Asia Afrika west and Lengkong views were empty)."
+  "2026-10-10 in-game test: clip_box widened (Braga north, Asia Afrika west and Lengkong views were empty).",
+  "2026-12-17 (user): area extended east to the Jl. Embong junction (x ~700, hero lots x 646..738); Naripan east cut moved to x ~706, Jl. Embong + the north lane closed; Jl. Sunda crossing stays visible (lots to x 962, clip_box to x 990)."
  ],
  "track_id": "bandung_1994_creative_space",
  "name": "1994 Creative Space Bandung",
- "description": "SPBU Pertamina 34-40127 (Naripan x Tamblong) to 1994 Coffee and Creative Space, Jl. Naripan 59. Free-roam cruise spot, roads closed with water barriers.",
+ "description": "SPBU Pertamina 34-40127 (Naripan x Tamblong) along Jl. Naripan past 1994 Coffee and Creative Space to the Jl. Embong junction. Free-roam cruise spot, roads closed with water barriers.",
  "pits_uv": [
   [
    25.5,
@@ -63,12 +64,12 @@
    "name": "naripan_east",
    "line": [
     [
-     612.0,
-     38.0
+     705.0,
+     22.5
     ],
     [
-     612.0,
-     62.0
+     707.6,
+     37.8
     ]
    ],
    "cones_side": 1.0
@@ -114,6 +115,34 @@
     ]
    ],
    "cones_side": 1.0
+  },
+  {
+   "name": "embong_south",
+   "line": [
+    [
+     689.2,
+     19.2
+    ],
+    [
+     700.8,
+     16.2
+    ]
+   ],
+   "cones_side": 1.0
+  },
+  {
+   "name": "lane_north_701",
+   "line": [
+    [
+     697.4,
+     43.0
+    ],
+    [
+     707.2,
+     41.2
+    ]
+   ],
+   "cones_side": -1.0
   }
  ],
  "clear_trees_boxes": [
@@ -156,15 +185,15 @@
  ],
  "map_box": [
   294.0,
-  30.0,
-  616.0,
+  14.0,
+  712.0,
   155.0
  ],
  "map_px_per_m": 4,
  "preview": "output/preview_renders/CAFE1994_STREET_night.png",
  "clip_box": [
   150.0,
-  720.0,
+  990.0,
   -60.0,
   420.0
  ],

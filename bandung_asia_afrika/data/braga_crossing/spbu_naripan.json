@@ -10,7 +10,8 @@
     "white price pylon at the corner, 2-storey grey building with red fascia at the back, small shop / office on the west side,",
     "Bright Gas LPG cage, white-blue kiosk by Tamblong. Sizes ESTIMATED from the photos (+-1 m).",
     "2026-10-04 (user photos 49-54): no building at the back - a tall boundary wall of rough grey concrete bays in a white frame, the main canopy roof runs onto it; small motorbike canopy (island 3) on the west side; Dex tank, LPG cage, lane sign on a black-white pole, full pylon face from the user's photo.",
-    "2026-10-04 (user photos 55-66): detailed dispensers + island sign boxes + column rings, motorbike canopy against the wall (island 3, one pump), 2-storey office at the west end, white LED strip under the fascia, spot lights."
+    "2026-10-04 (user photos 55-66): detailed dispensers + island sign boxes + column rings, motorbike canopy against the wall (island 3, one pump), 2-storey office at the west end, white LED strip under the fascia, spot lights.",
+    "2026-12-18 (user): parked / queue motorbikes removed ('mengganggu'); yard.motorbikes and yard.queue_bikes left empty."
   ],
   "lot": {
     "origin": [
@@ -415,7 +416,7 @@
     "x_shift_m": -2.3,
     "y": [
       103.0,
-      200.0
+      240.0
     ],
     "width_m": 8.5,
     "sidewalk_m": 2.5,
@@ -701,82 +702,10 @@
         19.2
       ]
     ],
-    "motorbikes": [
-      [
-        22.4,
-        22.9,
-        0
-      ],
-      [
-        23.3,
-        22.9,
-        0
-      ],
-      [
-        24.2,
-        22.9,
-        0
-      ],
-      [
-        25.1,
-        22.9,
-        0
-      ],
-      [
-        31.0,
-        22.9,
-        0
-      ],
-      [
-        31.9,
-        22.9,
-        0
-      ]
-    ],
+    "motorbikes": [],
     "source": "user photos 2026-10-04: plants, parked cars against the wall, APAR, cones, chairs, motorbikes",
     "exit_note": "u 9-17 between the office and the motor canopy is the exit lane to Naripan: keep clear (user 2026-10-04)",
-    "queue_bikes": [
-      [
-        13.6,
-        19.0,
-        90
-      ],
-      [
-        13.5,
-        16.8,
-        90
-      ],
-      [
-        13.7,
-        14.6,
-        92
-      ],
-      [
-        13.4,
-        12.4,
-        88
-      ],
-      [
-        13.6,
-        10.2,
-        90
-      ],
-      [
-        28.2,
-        10.3,
-        0
-      ],
-      [
-        25.4,
-        14.7,
-        180
-      ],
-      [
-        30.8,
-        14.7,
-        180
-      ]
-    ],
+    "queue_bikes": [],
     "queue_posts": [
       [
         14.8,

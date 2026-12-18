@@ -438,6 +438,10 @@ def main():
         if o in animated or (o.parent and o.parent.name.startswith(("TRAIN_", "XING_GATE_"))):
             keep_anim.append(o)
             continue
+        if o.get("door_hinge") is not None:                     # Naripan shop doors: own name, swung by naripan_stores.lua
+            o["ac_alpha_blend"] = True                          # glass leaf (per-material TRANSPARENT in the .fbx.ini)
+            keep_anim.append(o)
+            continue
         if o.parent is not None:
             unparent_keep(o)
         if o.name.startswith(("XING_LAMP_", "SPBU_PYLON_TICKER", "VAR_")):   # VAR_: track variants keep their names
@@ -567,6 +571,34 @@ def lua_value(v, ind=""):
     return "{" + ", ".join(f"{k} = {lua_value(x)}" for k, x in v.items()) + "}"
 
 
+def write_stores_lua():
+    """naripan_stores.lua: door leaves (objects with door_hinge, naripan_1994_styles.mart_door) grouped per shop."""
+    stores = {}
+    for o in sorted(bpy.data.objects, key=lambda o: o.name):
+        if o.get("door_hinge") is None:
+            continue
+        h, f, n = list(o["door_hinge"]), list(o["door_free"]), list(o["door_in"])
+        r = (f[0] - h[0], f[1] - h[1])
+        sign = 1 if (-r[1]) * n[0] + r[0] * n[1] > 0 else -1     # CCW about Blender +Z = about AC +Y (proper axis map)
+        lot = o.name.rsplit("_DOOR", 1)[0]
+        st = stores.setdefault(lot, {"name": lot, "voice": f"welcome_{o['door_store']}.wav", "till": [round(c, 3) for c in to_ac(list(o["door_till"]))],
+                                     "inward": [round(n[0], 4), round(-n[1], 4)], "leaves": [], "_c": []})
+        st["_c"] += [h, f]
+        n_mat = len(o.data.materials)
+        st["leaves"].append({"name": o.name, "hinge": [round(c, 3) for c in to_ac(h)], "sign": sign,
+                             "meshes": [o.name] + [f"{o.name}_SUB{k}" for k in range(max(n_mat, 6))]})
+    for st in stores.values():
+        c = st.pop("_c")
+        st["centre"] = [round(v, 3) for v in to_ac([sum(p[i] for p in c) / len(c) for i in range(3)])]
+        st["centre"][1] += 1.0                                  # doorway centre at chest height
+    data = {"track_id": TRACK_ID, "stores": list(stores.values()), "chime_volume": 0.6, "voice_volume": 0.9}
+    tpl = open(os.path.join(ROOT, "scripts", "lua", "naripan_stores.lua"), encoding="utf-8").read()
+    assert "__DATA__" in tpl
+    open(os.path.join(TRACK_DIR, "extension", "lua", "naripan_stores.lua"), "w", encoding="utf-8", newline="\n").write(
+        tpl.replace("__DATA__", lua_value(data)))
+    log(f"naripan_stores.lua: {len(stores)} shop(s), {sum(len(s['leaves']) for s in stores.values())} door leaves")
+
+
 def write_track_folder(path_xy, rail_y, s_cross, vehicles, gates, lamps, headlight_mesh, trees, bells, street_lights, flood_lights):
     for sub in ("data", "ui", os.path.join("extension", "lua")):
         os.makedirs(os.path.join(TRACK_DIR, sub), exist_ok=True)
@@ -627,11 +659,12 @@ def write_track_folder(path_xy, rail_y, s_cross, vehicles, gates, lamps, headlig
     xangle = math.radians(t["crossing_angle_deg"])
     joint = (PARAMS["road"]["ROAD_WIDTH_AT_CROSSING"]["value"] / 2
              + PARAMS["rail"]["CROSSING_SURFACE_EXTRA_EACH_SIDE"]["value"]) / math.sin(xangle)
-    sfx_src = os.path.join(ROOT, "assets", "sfx_braga")
     sfx_dst = os.path.join(TRACK_DIR, "extension", "sfx")
     os.makedirs(sfx_dst, exist_ok=True)
-    for f in os.listdir(sfx_src):
-        shutil.copyfile(os.path.join(sfx_src, f), os.path.join(sfx_dst, f))
+    for sfx_src in (os.path.join(ROOT, "assets", "sfx_braga"), os.path.join(ROOT, "assets", "sfx_naripan")):
+        for f in os.listdir(sfx_src):
+            shutil.copyfile(os.path.join(sfx_src, f), os.path.join(sfx_dst, f))
+    write_stores_lua()
     sched = []
     for e in CFG["schedule"]["entries"]:
         if e["enabled"]:
@@ -695,7 +728,8 @@ def write_track_folder(path_xy, rail_y, s_cross, vehicles, gates, lamps, headlig
            f"SMOOTH_MATERIALS = {j('smooth')}", f"LINES_MATERIALS = {j('lines')}", "",
            "[BOUNCED_LIGHT]", "SUPPORTED = 1", f"SURFACE_MATERIALS = {j('bounce')}", "",
            "[TREES]", "ACTIVE = 1", "LIST_1 = trees\\trees.txt", "",
-           "[SCRIPT_...]", "SCRIPT = lua/braga_crossing.lua", ""]
+           "[SCRIPT_...]", "SCRIPT = lua/braga_crossing.lua", "",
+           "[SCRIPT_...]", "SCRIPT = lua/naripan_stores.lua", ""]
     for k, adj in enumerate(e["night_emissive"]):               # same blocks as ac_track_package.ext_config_text
         ext += [f"[MATERIAL_ADJUSTMENT_{k}]", "ACTIVE = 1", f"VISIBILITY_LEVEL = {adj.get('visibility', 8)}",
                 f"MATERIALS = {', '.join(adj['materials'])}", "KEY_0 = ksEmissive", f"VALUE_0 = {adj['value']}",

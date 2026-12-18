@@ -717,6 +717,10 @@ def build_trees(root, project, georef, terrain_grid, road_layouts, road_meta, co
             shift = (edge + 0.6 - abs(c["lateral"])) * (1.0 if c["lateral"] >= 0 else -1.0)   # trunk onto the sidewalk
             t = dict(t, x=t["x"] + nx * shift, y=t["y"] + ny * shift, status=t["status"] + "; trunk moved onto the sidewalk")
             c = props_gen.classify_point(t["x"], t["y"], roads)
+            z_info = zone_of(t["x"], t["y"])                     # the nudged trunk may land in a drop zone
+            if z_info and z_info.get("drop"):                     # (1994 Coffee driveway tree, user 2026-12-17)
+                drop("zone: " + z_info["name"])
+                continue
         if any(m["river_generator"]._inside(r, t["x"], t["y"]) for r in RIVER_RINGS):
             drop("in the river")
             continue

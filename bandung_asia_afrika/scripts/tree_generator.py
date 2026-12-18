@@ -132,3 +132,65 @@ def height_from_crown(preset, crown_r):
     a, b = preset["height_model"]
     lo, hi = preset.get("height_range_m", (4.0, 25.0))
     return max(lo, min(hi, a * crown_r + b))
+
+
+def _catmull(pts, sub=4):
+    """Smooth polyline through the control points (bent trunks, not kinked tubes)."""
+    out = []
+    P = [pts[0]] + list(pts) + [pts[-1]]
+    for i in range(1, len(P) - 2):
+        p0, p1, p2, p3 = P[i - 1], P[i], P[i + 1], P[i + 2]
+        for k in range(sub):
+            t = k / sub
+            out.append(tuple(0.5 * (2 * p1[j] + (-p0[j] + p2[j]) * t + (2 * p0[j] - 5 * p1[j] + 4 * p2[j] - p3[j]) * t * t
+                                    + (-p0[j] + 3 * p1[j] - 3 * p2[j] + p3[j]) * t ** 3) for j in range(3)))
+    out.append(tuple(pts[-1]))
+    return out
+
+
+def build_custom(spec, seed, bark, leaf, xf=lambda q: q):
+    """Hand-shaped tree from photos: spec = {"stems": [{"pts": [[x, y, z] ...], "r": [r0, r1]}], "crowns": [{"c": [x, y, z],
+    "r": [rxy, rz], "cards": n}], "card_m": s, "twigs": n per crown}. Coordinates relative to the trunk base (metres);
+    xf maps them (local street frame -> world-aligned offsets). Twigs grow from the nearest stem point into each crown."""
+    rnd = random.Random(seed)
+    parts, stem_pts = [], []
+    for st in spec["stems"]:
+        path = [xf(p) for p in _catmull(st["pts"])]
+        r0, r1 = st["r"]
+        sides = 9 if r0 > 0.12 else 6
+        parts.append(tube(path, r0, sides, 0, radius_end=r1))
+        stem_pts += [(p, r0 + (r1 - r0) * i / max(len(path) - 1, 1)) for i, p in enumerate(path)]
+    if spec.get("flare"):                                          # root flare into the planter gravel
+        r0 = spec["stems"][0]["r"][0]
+        parts.append(tube([xf((0, 0, -0.1)), xf((0, 0, 0.25)), xf((0, 0, 0.7))], r0 * spec["flare"], 9, 0, radius_end=r0 * 0.98))
+    cards = {"verts": [], "faces": [], "uvs": [], "material_indices": []}
+    for cr in spec["crowns"]:
+        c = xf(cr["c"])
+        rxy, rz = cr["r"]
+        for _ in range(spec.get("twigs", 5)):                      # twigs: stem -> into the crown
+            tip = (c[0] + rnd.uniform(-0.8, 0.8) * rxy, c[1] + rnd.uniform(-0.8, 0.8) * rxy, c[2] + rnd.uniform(-0.6, 0.5) * rz)
+            src, sr = min(stem_pts, key=lambda q: math.dist(q[0], tip) + (0.0 if q[1] > 0.04 else 3.0))
+            if math.dist(src, tip) < 0.4:
+                continue
+            mid = tuple((src[j] + tip[j]) / 2 + (0.25 if j == 2 else rnd.uniform(-0.2, 0.2)) for j in range(3))
+            parts.append(tube([src, mid, tip], min(sr * 0.6, 0.06), 4, 0, radius_end=0.012))
+        for _ in range(cr.get("cards", 30)):                       # leaf cards, biased to the outer shell
+            d = _norm([rnd.gauss(0, 1), rnd.gauss(0, 1), rnd.gauss(0.2, 1)])
+            f = 0.45 + 0.55 * rnd.random() ** 0.5
+            cc = [c[0] + d[0] * rxy * f, c[1] + d[1] * rxy * f, c[2] + d[2] * rz * f]
+            s = spec.get("card_m", 1.6) * rnd.uniform(0.75, 1.25)
+            nrm = _norm([d[0] + rnd.uniform(-0.5, 0.5), d[1] + rnd.uniform(-0.5, 0.5), d[2] * 0.6 + rnd.uniform(-0.3, 0.3)])
+            t = _cross([0.0, 0.0, 1.0], nrm)
+            t = _norm(t) if math.sqrt(sum(x * x for x in t)) > 1e-3 else [1.0, 0.0, 0.0]
+            b = _norm(_cross(nrm, t))
+            base = len(cards["verts"])
+            for su, sv in ((-0.5, -0.5), (0.5, -0.5), (0.5, 0.5), (-0.5, 0.5)):
+                cards["verts"].append(tuple(cc[k] + t[k] * s * su + b[k] * s * sv for k in range(3)))
+            cell = rnd.randrange(4)
+            u0, v0 = (cell % 2) * 0.5, (cell // 2) * 0.5
+            cards["uvs"] += [(u0 + 0.004, v0 + 0.004), (u0 + 0.496, v0 + 0.004), (u0 + 0.496, v0 + 0.496), (u0 + 0.004, v0 + 0.496)]
+            cards["faces"].append((base, base + 1, base + 2, base + 3))
+            cards["material_indices"].append(1)
+    geo = merge(parts + [cards])
+    geo["material_slots"] = [bark, leaf]
+    return geo

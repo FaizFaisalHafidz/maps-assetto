@@ -1686,28 +1686,28 @@
   },
   "cafe_rug": {
    "kind": "rectify",
-   "source": "data/references/photos/braga/user_1994_rug.webp",
+   "source": "data/references/photos/braga/user_1994_rug_hd.png",
    "corners_px": [
     [
      0,
      0
     ],
     [
-     488,
+     1488,
      0
     ],
     [
-     488,
-     670
+     1488,
+     2048
     ],
     [
      0,
-     670
+     2048
     ]
    ],
    "size": [
-    744,
-    1024
+    1488,
+    2048
    ],
    "roughness": 0.97,
    "status": "persian rug photo supplied by the user (2026-10-05), private map"
@@ -2910,6 +2910,1234 @@
    ],
    "roughness": 0.85,
    "status": "small carved tile beside the piano-key sign, Commons img 02 (CC BY-SA)"
+  },
+  "kopo_mowilex": {
+   "kind": "rectify",
+   "source": "../kopo_area/data/streetview/sayati/s340_ahead.jpg",
+   "corners_px": [
+    [
+     795,
+     227
+    ],
+    [
+     915,
+     195
+    ],
+    [
+     916,
+     266
+    ],
+    [
+     796,
+     279
+    ]
+   ],
+   "size": [
+    768,
+    384
+   ],
+   "roughness": 0.45,
+   "status": "Street View 2026-11 crop, rectified (Kopo Sayati, private map; brand owner rights): Mowilex Colour Design Center (PD Sentosa) facade sign (s340_ahead)"
+  },
+  "kopo_avitex": {
+   "kind": "rectify",
+   "source": "../kopo_area/data/streetview/sayati/s340_ahead.jpg",
+   "corners_px": [
+    [
+     913,
+     257
+    ],
+    [
+     1023,
+     241
+    ],
+    [
+     1023,
+     335
+    ],
+    [
+     913,
+     335
+    ]
+   ],
+   "size": [
+    512,
+    384
+   ],
+   "roughness": 0.45,
+   "status": "Street View 2026-11 crop, rectified (Kopo Sayati, private map; brand owner rights): Avitex Catnya panel (cut at the photo edge) (s340_ahead)"
+  },
+  "kopo_bebek_om_aris": {
+   "kind": "rectify",
+   "source": "../kopo_area/data/streetview/sayati/s610_ahead.jpg",
+   "corners_px": [
+    [
+     12,
+     48
+    ],
+    [
+     146,
+     48
+    ],
+    [
+     146,
+     180
+    ],
+    [
+     12,
+     180
+    ]
+   ],
+   "size": [
+    256,
+    256
+   ],
+   "roughness": 0.45,
+   "status": "Street View 2026-11 crop, rectified (Kopo Sayati, private map; brand owner rights): Bebek Om Aris round pole sign (s610_ahead)"
+  },
+  "kopo_aiko": {
+   "kind": "rectify",
+   "source": "../kopo_area/data/streetview/sayati/s610_ahead.jpg",
+   "corners_px": [
+    [
+     304,
+     158
+    ],
+    [
+     387,
+     160
+    ],
+    [
+     387,
+     219
+    ],
+    [
+     304,
+     216
+    ]
+   ],
+   "size": [
+    384,
+    256
+   ],
+   "roughness": 0.45,
+   "status": "Street View 2026-11 crop, rectified (Kopo Sayati, private map; brand owner rights): ai-ko pole billboard (s610_ahead)"
+  },
+  "kopo_biznet": {
+   "kind": "rectify",
+   "source": "../kopo_area/data/streetview/sayati/s580_ahead.jpg",
+   "corners_px": [
+    [
+     432,
+     137
+    ],
+    [
+     636,
+     143
+    ],
+    [
+     634,
+     248
+    ],
+    [
+     432,
+     247
+    ]
+   ],
+   "size": [
+    768,
+    384
+   ],
+   "roughness": 0.45,
+   "status": "Street View 2026-11 crop, rectified (Kopo Sayati, private map; brand owner rights): Biznet billboard (s580_ahead)"
+  },
+  "kopo_panin_atm": {
+   "kind": "rectify",
+   "source": "../kopo_area/data/streetview/sayati/s580_ahead.jpg",
+   "corners_px": [
+    [
+     733,
+     211
+    ],
+    [
+     773,
+     211
+    ],
+    [
+     773,
+     247
+    ],
+    [
+     733,
+     247
+    ]
+   ],
+   "size": [
+    128,
+    128
+   ],
+   "roughness": 0.45,
+   "status": "Street View 2026-11 crop, rectified (Kopo Sayati, private map; brand owner rights): ATM Panin pole sign (s580_ahead)"
+  },
+  "kopo_sedaap_banner": {
+   "kind": "rectify",
+   "source": "../kopo_area/data/streetview/sayati/s580_ahead.jpg",
+   "corners_px": [
+    [
+     753,
+     276
+    ],
+    [
+     936,
+     257
+    ],
+    [
+     936,
+     309
+    ],
+    [
+     753,
+     315
+    ]
+   ],
+   "size": [
+    768,
+    224
+   ],
+   "roughness": 0.45,
+   "status": "Street View 2026-11 crop, rectified (Kopo Sayati, private map; brand owner rights): Patuhi rambu lalu lintas / Sedaap banner (s580_ahead)"
+  },
+  "kopo_mcd": {
+   "kind": "rectify",
+   "source": "../kopo_area/data/streetview/sayati/s610_ahead.jpg",
+   "corners_px": [
+    [
+     655,
+     172
+    ],
+    [
+     705,
+     172
+    ],
+    [
+     705,
+     232
+    ],
+    [
+     655,
+     232
+    ]
+   ],
+   "size": [
+    128,
+    160
+   ],
+   "roughness": 0.45,
+   "status": "Street View 2026-11 crop, rectified (Kopo Sayati, private map; brand owner rights): McDonald's arches pole sign (s610_ahead)"
+  },
+  "kopo_bquik": {
+   "kind": "rectify",
+   "source": "../kopo_area/data/streetview/sayati/s340_ahead.jpg",
+   "corners_px": [
+    [
+     208,
+     232
+    ],
+    [
+     282,
+     250
+    ],
+    [
+     282,
+     298
+    ],
+    [
+     208,
+     298
+    ]
+   ],
+   "size": [
+    256,
+    192
+   ],
+   "roughness": 0.45,
+   "status": "Street View 2026-11 crop, rectified (Kopo Sayati, private map; brand owner rights): B-Quik / Goodyear facade (s340_ahead)"
+  },
+  "n94_dunia_fascia": {
+   "kind": "rectify",
+   "source": "data/references/sv_1994e/010_x576_y54_180.jpg",
+   "corners_px": [
+    [
+     818,
+     210
+    ],
+    [
+     998,
+     211
+    ],
+    [
+     998,
+     246
+    ],
+    [
+     818,
+     247
+    ]
+   ],
+   "size": [
+    1024,
+    192
+   ],
+   "roughness": 0.45,
+   "status": "Street View 2024/2026 crop, rectified (Naripan 1994 track, private map; brand owner rights): Dunia Garment Accessories fascia letters (010_x576_y54_180)"
+  },
+  "n94_money_changer": {
+   "kind": "rectify",
+   "source": "data/references/sv_1994e/010_x576_y54_180.jpg",
+   "corners_px": [
+    [
+     20,
+     267
+    ],
+    [
+     112,
+     268
+    ],
+    [
+     112,
+     312
+    ],
+    [
+     20,
+     313
+    ]
+   ],
+   "size": [
+    512,
+    256
+   ],
+   "roughness": 0.45,
+   "status": "Street View 2024/2026 crop, rectified (Naripan 1994 track, private map; brand owner rights): PT Trimarsa Mandiri MONEY CHANGER pole board (010_x576_y54_180)"
+  },
+  "n94_classic_balcony": {
+   "kind": "rectify",
+   "source": "data/references/sv_1994e/010_x576_y54_180.jpg",
+   "corners_px": [
+    [
+     290,
+     198
+    ],
+    [
+     400,
+     200
+    ],
+    [
+     400,
+     247
+    ],
+    [
+     290,
+     246
+    ]
+   ],
+   "size": [
+    512,
+    224
+   ],
+   "roughness": 0.45,
+   "status": "Street View 2024/2026 crop, rectified (Naripan 1994 track, private map; brand owner rights): Classic Gift and Florist balcony board (010_x576_y54_180)"
+  },
+  "n94_classic_pole": {
+   "kind": "rectify",
+   "source": "data/references/sv_1994e/010_x576_y54_180.jpg",
+   "corners_px": [
+    [
+     8,
+     196
+    ],
+    [
+     110,
+     201
+    ],
+    [
+     110,
+     243
+    ],
+    [
+     8,
+     242
+    ]
+   ],
+   "size": [
+    512,
+    224
+   ],
+   "roughness": 0.45,
+   "status": "Street View 2024/2026 crop, rectified (Naripan 1994 track, private map; brand owner rights): Classic pole sign (010_x576_y54_180)"
+  },
+  "n94_garden_city": {
+   "kind": "rectify",
+   "source": "data/references/sv_1994e/012_x626_y45_180.jpg",
+   "corners_px": [
+    [
+     258,
+     236
+    ],
+    [
+     372,
+     236
+    ],
+    [
+     372,
+     269
+    ],
+    [
+     258,
+     269
+    ]
+   ],
+   "size": [
+    512,
+    144
+   ],
+   "roughness": 0.45,
+   "status": "Street View 2024/2026 crop, rectified (Naripan 1994 track, private map; brand owner rights): GARDEN CITY board (012_x626_y45_180)"
+  },
+  "n94_kalam_hidup": {
+   "kind": "rectify",
+   "source": "data/references/sv_1994e/011_x606_y49_0.jpg",
+   "corners_px": [
+    [
+     592,
+     221
+    ],
+    [
+     684,
+     221
+    ],
+    [
+     684,
+     248
+    ],
+    [
+     592,
+     248
+    ]
+   ],
+   "size": [
+    512,
+    144
+   ],
+   "roughness": 0.45,
+   "status": "Street View 2024/2026 crop, rectified (Naripan 1994 track, private map; brand owner rights): KH Kalam Hidup facade board (011_x606_y49_0)"
+  },
+  "n94_penerbit": {
+   "kind": "rectify",
+   "source": "data/references/sv_1994e/011_x606_y49_0.jpg",
+   "corners_px": [
+    [
+     788,
+     237
+    ],
+    [
+     902,
+     240
+    ],
+    [
+     902,
+     280
+    ],
+    [
+     788,
+     281
+    ]
+   ],
+   "size": [
+    512,
+    192
+   ],
+   "roughness": 0.45,
+   "status": "Street View 2024/2026 crop, rectified (Naripan 1994 track, private map; brand owner rights): PENERBIT TOKO BUKU ROHANI red board (011_x606_y49_0)"
+  },
+  "n94_cg_logo": {
+   "kind": "rectify",
+   "source": "data/references/sv_1994e/009_x556_y58_180.jpg",
+   "corners_px": [
+    [
+     742,
+     2
+    ],
+    [
+     856,
+     2
+    ],
+    [
+     856,
+     86
+    ],
+    [
+     742,
+     86
+    ]
+   ],
+   "size": [
+    256,
+    192
+   ],
+   "roughness": 0.45,
+   "status": "Street View 2024/2026 crop, rectified (Naripan 1994 track, private map; brand owner rights): Citra Griya CG diamond logo panel (009_x556_y58_180)"
+  },
+  "n94_dunia_blue": {
+   "kind": "rectify",
+   "source": "data/references/sv_1994e/009_x556_y58_180.jpg",
+   "corners_px": [
+    [
+     160,
+     224
+    ],
+    [
+     275,
+     224
+    ],
+    [
+     275,
+     292
+    ],
+    [
+     160,
+     292
+    ]
+   ],
+   "size": [
+    384,
+    224
+   ],
+   "roughness": 0.45,
+   "status": "Street View 2024/2026 crop, rectified (Naripan 1994 track, private map; brand owner rights): DUNIA blue pole banner (009_x556_y58_180)"
+  },
+  "n94_basecamp": {
+   "kind": "rectify",
+   "source": "data/references/sv_1994e/009_x556_y58_0.jpg",
+   "corners_px": [
+    [
+     186,
+     264
+    ],
+    [
+     498,
+     268
+    ],
+    [
+     496,
+     312
+    ],
+    [
+     186,
+     312
+    ]
+   ],
+   "size": [
+    1024,
+    160
+   ],
+   "roughness": 0.45,
+   "status": "Street View 2024/2026 crop, rectified (Naripan 1994 track, private map; brand owner rights): BASECAMP NARIPAN / TARASARE warung board (009_x556_y58_0)"
+  },
+  "n94_denso": {
+   "kind": "rectify",
+   "source": "data/references/sv_1994/019_x427_y82_0.jpg",
+   "corners_px": [
+    [
+     110,
+     120
+    ],
+    [
+     300,
+     107
+    ],
+    [
+     300,
+     151
+    ],
+    [
+     110,
+     160
+    ]
+   ],
+   "size": [
+    1024,
+    256
+   ],
+   "roughness": 0.45,
+   "status": "Street View crop: DENSO board on the Frigia AC roof, Jl. Naripan (hero pass 2026-12-17)"
+  },
+  "n94_frigia_ac": {
+   "kind": "rectify",
+   "source": "data/references/sv_1994/019_x427_y82_0.jpg",
+   "corners_px": [
+    [
+     117,
+     285
+    ],
+    [
+     220,
+     285
+    ],
+    [
+     220,
+     302
+    ],
+    [
+     117,
+     302
+    ]
+   ],
+   "size": [
+    512,
+    96
+   ],
+   "roughness": 0.45,
+   "status": "Street View crop: PT. FRIGIA AC board, Jl. Naripan (hero pass 2026-12-17)"
+  },
+  "n94_frigia_aircon": {
+   "kind": "rectify",
+   "source": "data/references/sv_1994/019_x427_y82_0.jpg",
+   "corners_px": [
+    [
+     291,
+     195
+    ],
+    [
+     410,
+     193
+    ],
+    [
+     410,
+     208
+    ],
+    [
+     291,
+     210
+    ]
+   ],
+   "size": [
+    1024,
+    128
+   ],
+   "roughness": 0.45,
+   "status": "Street View crop: PT FRIGIA AIRCONDITIONING plate, Jl. Naripan (hero pass 2026-12-17)"
+  },
+  "n94_biotest": {
+   "kind": "rectify",
+   "source": "data/references/sv_1994/017_x407_y86_0.jpg",
+   "corners_px": [
+    [
+     455,
+     168
+    ],
+    [
+     590,
+     168
+    ],
+    [
+     590,
+     215
+    ],
+    [
+     455,
+     215
+    ]
+   ],
+   "size": [
+    512,
+    192
+   ],
+   "roughness": 0.45,
+   "status": "Street View crop: Biotest SEJAK 1980 facade letters, Jl. Naripan (hero pass 2026-12-17)"
+  },
+  "n94_n49_panel": {
+   "kind": "rectify",
+   "source": "data/references/sv_1994e/001_x477_y73_0.jpg",
+   "corners_px": [
+    [
+     452,
+     87
+    ],
+    [
+     610,
+     74
+    ],
+    [
+     610,
+     245
+    ],
+    [
+     452,
+     247
+    ]
+   ],
+   "size": [
+    384,
+    512
+   ],
+   "roughness": 0.45,
+   "status": "Street View crop: N49 gold cladding panel with letters + Garasi Autoworks, Jl. Naripan (hero pass 2026-12-17)"
+  },
+  "n94_kopi_klepon": {
+   "kind": "rectify",
+   "source": "data/references/sv_1994/021_x447_y79_0.jpg",
+   "corners_px": [
+    [
+     685,
+     241
+    ],
+    [
+     930,
+     240
+    ],
+    [
+     930,
+     276
+    ],
+    [
+     685,
+     277
+    ]
+   ],
+   "size": [
+    1024,
+    160
+   ],
+   "roughness": 0.45,
+   "status": "Street View crop: Kopi Klepon brown band, Jl. Naripan (hero pass 2026-12-17)"
+  },
+  "n94_workspace53": {
+   "kind": "rectify",
+   "source": "data/references/sv_1994e/002_x497_y69_0.jpg",
+   "corners_px": [
+    [
+     750,
+     215
+    ],
+    [
+     902,
+     215
+    ],
+    [
+     902,
+     236
+    ],
+    [
+     750,
+     236
+    ]
+   ],
+   "size": [
+    1024,
+    144
+   ],
+   "roughness": 0.45,
+   "status": "Street View crop: WORKSPACE 53 board, Jl. Naripan (hero pass 2026-12-17)"
+  },
+  "n94g_rokok_kopi": {
+   "kind": "rectify",
+   "source": "data/references/generated/n94g_rokok_kopi.png",
+   "corners_px": [
+    [
+     62,
+     55
+    ],
+    [
+     1525,
+     62
+    ],
+    [
+     1525,
+     470
+    ],
+    [
+     55,
+     468
+    ]
+   ],
+   "size": [
+    1024,
+    288
+   ],
+   "roughness": 0.6,
+   "status": "GENERATED (Google Gemini, user request 2026-12-17: generic, no real brand): vinyl banner ROKOK KOPI PULSA"
+  },
+  "n94g_jual_stb": {
+   "kind": "rectify",
+   "source": "data/references/generated/n94g_jual_stb.jpg",
+   "corners_px": [
+    [
+     0,
+     0
+    ],
+    [
+     1791,
+     0
+    ],
+    [
+     1791,
+     591
+    ],
+    [
+     0,
+     591
+    ]
+   ],
+   "size": [
+    1024,
+    336
+   ],
+   "roughness": 0.6,
+   "status": "GENERATED (Google Gemini, user request 2026-12-17: generic, no real brand): vinyl banner JUAL STB & PASANG ANTENA"
+  },
+  "n94g_lontong_kari": {
+   "kind": "rectify",
+   "source": "data/references/generated/n94g_lontong_kari.png",
+   "corners_px": [
+    [
+     60,
+     32
+    ],
+    [
+     1515,
+     35
+    ],
+    [
+     1515,
+     478
+    ],
+    [
+     58,
+     478
+    ]
+   ],
+   "size": [
+    1024,
+    320
+   ],
+   "roughness": 0.6,
+   "status": "GENERATED (Google Gemini, user request 2026-12-17: generic, no real brand): vinyl banner LONTONG KARI SAPI"
+  },
+  "n94g_barbershop": {
+   "kind": "rectify",
+   "source": "data/references/generated/n94g_barbershop.png",
+   "corners_px": [
+    [
+     55,
+     38
+    ],
+    [
+     1518,
+     40
+    ],
+    [
+     1520,
+     745
+    ],
+    [
+     52,
+     745
+    ]
+   ],
+   "size": [
+    1024,
+    496
+   ],
+   "roughness": 0.6,
+   "status": "GENERATED (Google Gemini, user request 2026-12-17: generic, no real brand): acrylic board BARBERSHOP"
+  },
+  "n94g_promo_hemat": {
+   "kind": "rectify",
+   "source": "data/references/generated/n94g_promo_hemat.png",
+   "corners_px": [
+    [
+     88,
+     85
+    ],
+    [
+     745,
+     85
+    ],
+    [
+     742,
+     985
+    ],
+    [
+     92,
+     985
+    ]
+   ],
+   "size": [
+    512,
+    704
+   ],
+   "roughness": 0.6,
+   "status": "GENERATED (Google Gemini, user request 2026-12-17: generic, no real brand): window poster PROMO HEMAT"
+  },
+  "n94g_service_ac": {
+   "kind": "rectify",
+   "source": "data/references/generated/n94g_service_ac.png",
+   "corners_px": [
+    [
+     262,
+     40
+    ],
+    [
+     1305,
+     40
+    ],
+    [
+     1305,
+     730
+    ],
+    [
+     265,
+     730
+    ]
+   ],
+   "size": [
+    1024,
+    672
+   ],
+   "roughness": 0.6,
+   "status": "GENERATED (Google Gemini, user request 2026-12-17: generic, no real brand): wall poster SERVICE AC MOBIL"
+  },
+  "n94g_cashier_alfamart": {
+   "kind": "resize",
+   "source": "data/references/generated/n94g_cashier_alfamart.png",
+   "size": [
+    352,
+    1024
+   ],
+   "roughness": 0.45,
+   "status": "GENERATED (Google Gemini, user request 2026-12-17): cashier cut-out (fictional person, chroma-keyed)"
+  },
+  "n94g_cashier_indomaret": {
+   "kind": "resize",
+   "source": "data/references/generated/n94g_cashier_indomaret.png",
+   "size": [
+    352,
+    1024
+   ],
+   "roughness": 0.45,
+   "status": "GENERATED (Google Gemini, user request 2026-12-17): cashier cut-out (fictional person, chroma-keyed)"
+  },
+  "n94g_products": {
+   "kind": "resize",
+   "source": "data/references/generated/n94g_products_clean.png",
+   "size": [
+    1024,
+    512
+   ],
+   "roughness": 0.45,
+   "status": "GENERATED (Google Gemini, user request 2026-12-17): 8x4 product packs, fictional brands (look-alike cells replaced)"
+  },
+  "n94g_cigarettes": {
+   "kind": "resize",
+   "source": "data/references/generated/n94g_cigarettes_real.png",
+   "size": [
+    1024,
+    512
+   ],
+   "roughness": 0.45,
+   "status": "GENERATED (Google Gemini, 2026-12-17): cigarette rack behind the till with REAL Indonesian brands (user 2026-12-17: 'pake merek asli aja biar real'); private map"
+  },
+  "n94g_drinks": {
+   "kind": "resize",
+   "source": "data/references/generated/n94g_drinks.png",
+   "size": [
+    512,
+    1024
+   ],
+   "roughness": 0.45,
+   "status": "GENERATED (Google Gemini, user request 2026-12-17): drinks chiller contents, fictional brands"
+  },
+  "n94g_frozen": {
+   "kind": "resize",
+   "source": "data/references/generated/n94g_frozen.png",
+   "size": [
+    512,
+    1024
+   ],
+   "roughness": 0.45,
+   "status": "GENERATED (Google Gemini, user request 2026-12-17): frozen food freezer contents (nugget, sosis, bakso), fictional brands"
+  },
+  "n94g_icecream": {
+   "kind": "resize",
+   "source": "data/references/generated/n94g_icecream.png",
+   "size": [
+    1024,
+    512
+   ],
+   "roughness": 0.45,
+   "status": "GENERATED (Google Gemini, user request 2026-12-17): ice cream chest, top view"
+  },
+  "n94g_candy": {
+   "kind": "resize",
+   "source": "data/references/generated/n94g_candy_clean.png",
+   "size": [
+    1024,
+    512
+   ],
+   "roughness": 0.45,
+   "status": "GENERATED (Google Gemini, user request 2026-12-17): counter candy / impulse rack, fictional brands"
+  },
+  "n94_madame_board": {
+   "kind": "rectify",
+   "source": "data/references/sv_1994f/002_x676_y35_180.jpg",
+   "corners_px": [
+    [
+     370,
+     50
+    ],
+    [
+     497,
+     44
+    ],
+    [
+     497,
+     226
+    ],
+    [
+     370,
+     228
+    ]
+   ],
+   "size": [
+    512,
+    768
+   ],
+   "roughness": 0.5,
+   "status": "Street View Oct 2026 crop, rectified (Naripan 1994 track east extension, private map; brand owner rights): Klinik Pratama Madame billboard (white, QR, GRATIS KONSULTASI) (002_x676_y35_180)"
+  },
+  "n94_madame_fascia": {
+   "kind": "rectify",
+   "source": "data/references/sv_1994f/002_x676_y35_180.jpg",
+   "corners_px": [
+    [
+     370,
+     228
+    ],
+    [
+     497,
+     226
+    ],
+    [
+     497,
+     262
+    ],
+    [
+     370,
+     262
+    ]
+   ],
+   "size": [
+    1024,
+    288
+   ],
+   "roughness": 0.5,
+   "status": "Street View Oct 2026 crop, rectified (Naripan 1994 track east extension, private map; brand owner rights): MADAME BEAUTY CLINIC black fascia band (002_x676_y35_180)"
+  },
+  "n94_dokter_gigi": {
+   "kind": "rectify",
+   "source": "data/references/sv_1994f/002_x676_y35_180.jpg",
+   "corners_px": [
+    [
+     296,
+     202
+    ],
+    [
+     352,
+     201
+    ],
+    [
+     352,
+     227
+    ],
+    [
+     296,
+     228
+    ]
+   ],
+   "size": [
+    512,
+    224
+   ],
+   "roughness": 0.5,
+   "status": "Street View Oct 2026 crop, rectified (Naripan 1994 track east extension, private map; brand owner rights): PRAKTIK DOKTER GIGI board (002_x676_y35_180)"
+  },
+  "n94_jne_band": {
+   "kind": "rectify",
+   "source": "data/references/sv_1994f/001_x657_y39_180.jpg",
+   "corners_px": [
+    [
+     243,
+     210
+    ],
+    [
+     358,
+     208
+    ],
+    [
+     358,
+     243
+    ],
+    [
+     243,
+     244
+    ]
+   ],
+   "size": [
+    1024,
+    320
+   ],
+   "roughness": 0.5,
+   "status": "Street View Oct 2026 crop, rectified (Naripan 1994 track east extension, private map; brand owner rights): JNE NARIPAN balcony band (001_x657_y39_180)"
+  },
+  "n94_jne_box": {
+   "kind": "rectify",
+   "source": "data/references/sv_1994f/001_x657_y39_180.jpg",
+   "corners_px": [
+    [
+     421,
+     218
+    ],
+    [
+     450,
+     221
+    ],
+    [
+     450,
+     282
+    ],
+    [
+     421,
+     280
+    ]
+   ],
+   "size": [
+    224,
+    448
+   ],
+   "roughness": 0.5,
+   "status": "Street View Oct 2026 crop, rectified (Naripan 1994 track east extension, private map; brand owner rights): JNE light box on a pole (001_x657_y39_180)"
+  },
+  "n94_disewa": {
+   "kind": "rectify",
+   "source": "data/references/sv_1994f/001_x657_y39_0.jpg",
+   "corners_px": [
+    [
+     238,
+     277
+    ],
+    [
+     316,
+     277
+    ],
+    [
+     316,
+     294
+    ],
+    [
+     238,
+     294
+    ]
+   ],
+   "size": [
+    768,
+    168
+   ],
+   "roughness": 0.5,
+   "status": "Street View Oct 2026 crop, rectified (Naripan 1994 track east extension, private map; brand owner rights): DISEWA (for rent) banner, rental carport (001_x657_y39_0) - phone line cropped off (private number)"
+  },
+  "pkl_sticker_1": {
+   "kind": "rectify",
+   "source": "data/references/photos/gemini/pkl_menu_stickers.jpeg",
+   "corners_px": [
+    [
+     31,
+     343
+    ],
+    [
+     403,
+     343
+    ],
+    [
+     403,
+     552
+    ],
+    [
+     31,
+     552
+    ]
+   ],
+   "size": [
+    768,
+    432
+   ],
+   "roughness": 0.5,
+   "status": "Gemini-generated fictional menu sticker (TEH MANIS / ES JERUK / KOPI), user-approved download 2026-12-18; PKL cart glass case"
+  },
+  "pkl_sticker_2": {
+   "kind": "rectify",
+   "source": "data/references/photos/gemini/pkl_menu_stickers.jpeg",
+   "corners_px": [
+    [
+     419,
+     343
+    ],
+    [
+     781,
+     343
+    ],
+    [
+     781,
+     552
+    ],
+    [
+     419,
+     552
+    ]
+   ],
+   "size": [
+    768,
+    432
+   ],
+   "roughness": 0.5,
+   "status": "Gemini-generated fictional menu sticker (GORENGAN / BALA BALA / CIRENG), user-approved download 2026-12-18; PKL cart glass case"
+  },
+  "pkl_sticker_3": {
+   "kind": "rectify",
+   "source": "data/references/photos/gemini/pkl_menu_stickers.jpeg",
+   "corners_px": [
+    [
+     796,
+     343
+    ],
+    [
+     1167,
+     343
+    ],
+    [
+     1167,
+     552
+    ],
+    [
+     796,
+     552
+    ]
+   ],
+   "size": [
+    768,
+    432
+   ],
+   "roughness": 0.5,
+   "status": "Gemini-generated fictional menu sticker (NASI KUNING / LONTONG / KUPAT TAHU), user-approved download 2026-12-18; PKL cart glass case"
   }
  }
 }

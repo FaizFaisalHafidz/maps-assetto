@@ -4866,6 +4866,87 @@
    "font": "C:/Windows/Fonts/ariblk.ttf",
    "roughness": 0.3,
    "status": "Braga east long row lettering, 2026-10-16"
+  },
+  "n94_citra_griya": {
+   "lines": [
+    [
+     "CITRA GRIYA",
+     0.62,
+     [
+      60,
+      70,
+      72
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    236,
+    236,
+    232
+   ],
+   "size": [
+    1024,
+    128
+   ],
+   "roughness": 0.4,
+   "status": "Citra Griya name band (SV 009_x556_y58_180), Jl. Naripan"
+  },
+  "n94_dietgo": {
+   "lines": [
+    [
+     "dietGO",
+     0.6,
+     [
+      34,
+      104,
+      66
+     ]
+    ],
+    [
+     "healthy diet catering",
+     0.18,
+     [
+      90,
+      110,
+      100
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    240,
+    242,
+    238
+   ],
+   "size": [
+    512,
+    256
+   ],
+   "roughness": 0.4,
+   "status": "dietGO sign (SV 001_x477_y73_180, pole hides the left half: re-set as text), Jl. Naripan"
+  },
+  "n94_door_sticker": {
+   "lines": [
+    [
+     "DORONG",
+     0.7,
+     [
+      200,
+      30,
+      36
+     ]
+    ]
+   ],
+   "bg_rgb": [
+    244,
+    244,
+    240
+   ],
+   "size": [
+    256,
+    96
+   ],
+   "roughness": 0.35,
+   "status": "door sticker on the Alfamart / Indomaret glass doors (opening inward), Jl. Naripan"
   }
  }
 }

@@ -52,6 +52,7 @@ import braga_props  # noqa: E402
 from asset_lamp_asia_afrika import build_lamp_braga  # noqa: E402
 from asset_street_furniture import stone_sphere  # noqa: E402
 from mesh_primitives import merge  # noqa: E402
+from braga_geo import sweep_miter, round_corners, dispenser_tatsuno, stool_plastic, bucket_plastic  # noqa: E402
 from braga_geo import (new_geo, add, rot_x, rot_y, shift, box, cylinder, ellipsoid, prism, frustum, signed_area, scooter,  # noqa: E402
                        photo_quad, chain_xf,
                        quad_facing, Line, bisect, side_of, point_in_poly)
@@ -1058,7 +1059,8 @@ def build():
             import suni_frontages
             if bd.get("uplights"):                                      # spot lights on the brand signs (night); set before the style runs, F.uplight() is a no-op otherwise
                 F.uplights_on = True
-            top_h = (getattr(brb, bd["style"], None) or getattr(suni_frontages, bd["style"]))(F, bd)
+            import naripan_1994_styles as n94                              # hero pass 2026-12-17
+            top_h = (getattr(brb, bd["style"], None) or getattr(n94, bd["style"], None) or getattr(suni_frontages, bd["style"]))(F, bd)
             if bd.get("photo") and not getattr(F, "photo_done", False):     # hybrid photo facade over a custom style
                 brb.photo_skin(F, bd)
                 top_h = max(top_h or 0.0, bd["height"])
@@ -1080,6 +1082,11 @@ def build():
             bprops["csp_lights"] = json.dumps([list(F.xf(tuple(q))) for q in bd["lights_udz"]])
             bprops["csp_light_cfg"] = json.dumps(bd["light_cfg"])
         place(nm, F.g, "BUILDINGS_HIGH", F.slots, uv="mixed", props=bprops)
+        for tag_, X_, pr_ in getattr(F, "own", []):                         # naripan_1994_styles.own: doors, walk floors
+            if pr_.get("walk"):
+                place(f"1SIDEWALK_{nm}_{tag_}", X_.g, "COLLISION", X_.slots, props={"ac_invisible": True})
+            else:
+                place(f"{nm}_{tag_}", X_.g, "BUILDINGS_HIGH", X_.slots, uv="mixed", props=pr_)
         ROW_SHRUBS.extend(getattr(F, "shrubs", []))
         STREET_REQ.extend(getattr(F, "street_req", []))
         if hasattr(F, "A"):                                                   # straight lots only (PathFac curves skip)
@@ -1103,6 +1110,12 @@ def build():
         if dec:
             place(nm + "_GRIME", merge(dec), "BUILDINGS_HIGH", list(facade_generator.SLOTS), uv="keep",
                   props={"note": "alpha-blended grime decals"})
+        for k_, (ring_, h_) in enumerate(getattr(F, "grime_boxes", [])):   # set-back hero walls (naripan_1994_styles)
+            ws_ = dict(wspec, cornices_z=[z_ for z_ in (4.0, 7.5, 11.0) if z_ < min(h_, 14.0) - 0.4])
+            d_ = facade_generator.weathering_geometry(ring_, F.gz, min(h_, 14.0), ws_, wcfg, seed=(zlib.crc32(nm.encode()) + k_) % 997)
+            if d_:
+                place(f"{nm}_GRIME{k_}", merge(d_), "BUILDINGS_HIGH", list(facade_generator.SLOTS), uv="keep",
+                      props={"note": "alpha-blended grime decals"})
         obstacles.append((nm, None, fp))
         REPORT["buildings"].append({"name": nm, "tier": "MODELLED", "height_m": round(top_h, 1), "height_status": "ESTIMATED",
                                     "flags": []})
@@ -2314,7 +2327,7 @@ def build():
         "braga_spbu_label_ptl", "braga_spbu_label_dex", "braga_spbu_num_1", "braga_spbu_num_2", "braga_spbu_num_3",
         "braga_spbu_num_4", "braga_spbu_num_5", "crossing_paint_black", "braga_spbu_island1", "braga_spbu_island2",
         "braga_spbu_island3", "braga_spbu_sidelabel", "braga_spbu_nosmoke", "metal_lamp_paint", "metal_box_grey",
-        "paint_green_aged", "zinc_corrugated"])}
+        "paint_green_aged", "zinc_corrugated", "sign_blue", "paint_orange"])}
 
     def canopy_geo(g, C, face_slots):
         cu0, cu1 = C["u"]
@@ -2327,17 +2340,23 @@ def build():
             if face == "N" and C.get("joins_wall"):
                 continue                                                               # merges with the back wall
             (ua, va), (ub, vb) = a_, b_
-            ex_u, ex_v = (0.15 if n_[1] else 0), (0.15 if n_[0] else 0)
-            ubox(g, min(ua, ub) - ex_u, max(ua, ub) + ex_u, min(va, vb) - ex_v, max(va, vb) + ex_v, zc, zc + fh, CS["barrier_paint_red"])
-            o_u, o_v = n_[0] * 0.16, n_[1] * 0.16                                   # white LED strip under the fascia
-            ubox(g, min(ua, ub) - ex_u + min(o_u, 0), max(ua, ub) + ex_u + max(o_u, 0),
-                 min(va, vb) - ex_v + min(o_v, 0), max(va, vb) + ex_v + max(o_v, 0), zc - 0.07, zc + 0.03, CS["spbu_led_white"])
-            mid = lw((ua + ub) / 2 + n_[0] * 0.16, (va + vb) / 2 + n_[1] * 0.16)
+            mid = lw((ua + ub) / 2 + n_[0] * 0.156, (va + vb) / 2 + n_[1] * 0.156)
             nw = (LU[0] * n_[0] + LV[0] * n_[1], LU[1] * n_[0] + LV[1] * n_[1])
-            if face in face_slots:
-                ln = face_slots[face][1] or math.dist((ua, va), (ub, vb)) + 0.3
-                photo_quad(g, (mid[0], mid[1], zc + 0.04 + (fh - 0.04) / 2), (-nw[1], nw[0], 0.0), (0, 0, 1), ln, fh - 0.08,
+            if face in face_slots:                                                     # lettered red face above the LED band
+                ln = face_slots[face][1] or math.dist((ua, va), (ub, vb)) - 0.6
+                photo_quad(g, (mid[0], mid[1], zc + 0.22 + (fh - 0.38) / 2), (-nw[1], nw[0], 0.0), (0, 0, 1), ln, fh - 0.38,
                            face_slots[face][0])
+        # fascia (2026-12-18, user: 'pom belum detail'): one swept profile with rounded plan corners (r 0.4), a rounded top
+        # edge, the white LED light band along the bottom of the face (user_spbu_66 night) and a soffit return underneath
+        ring_ = [((cu0 + cu1) / 2, cv1), (cu1, cv1), (cu1, cv0), (cu0, cv0), (cu0, cv1), ((cu0 + cu1) / 2, cv1)]
+        if C.get("joins_wall"):
+            ring_ = ring_[1:-1]
+        rr_ = 0.14
+        prof_ = [(0.15, -0.06), (0.15, 0.2), (0.15, fh - rr_)] + [
+            (0.15 - rr_ + rr_ * math.cos(math.radians(a_)), fh - rr_ + rr_ * math.sin(math.radians(a_))) for a_ in (30, 60, 90)] + [
+            (-0.45, fh), (-0.45, -0.06)]
+        mats_ = [CS["spbu_led_white"]] + [CS["barrier_paint_red"]] * 6 + [CS["spbu_soffit"]]
+        sweep_miter(g, round_corners(ring_, 0.4, 5), [(l_, zc + z_) for l_, z_ in prof_], mats_, xf=LF)
         quad_facing(g, LF((cu0, cv0, zc - 0.01)), LF((cu1, cv0, zc - 0.01)), LF((cu1, cv1, zc - 0.01)), LF((cu0, cv1, zc - 0.01)),
                     (0, 0, -1), CS["spbu_soffit"])
         k = 0                                                                          # slat lines of the soffit
@@ -2400,32 +2419,37 @@ def build():
             quad((sa0 + sa1) / 2, s * 0.145, zc - 0.51, face_n(s), sa1 - sa0 - 0.02, 0.96, CS[isl["sign"]])
         lo, hi = dl(a0 - iw / 2, -iw / 2), dl(a1 + iw / 2, iw / 2)
         wall_ring(min(lo[0], hi[0]), max(lo[0], hi[0]), min(lo[1], hi[1]), max(lo[1], hi[1]), zi - 0.3, zi + 2.4)
-        for k, ad in enumerate(isl["dispensers"]):
+        dm_ = {"steel": CS["train_stainless"], "white": CS["speaker_white"], "red": CS["barrier_paint_red"],
+               "dark": CS["metal_lamp_paint"], "grey": CS["metal_box_grey"], "rubber": CS["crossing_paint_black"],
+               "green": CS["paint_green_aged"], "face": CS["braga_spbu_disp_face"], "konsumen": CS["braga_spbu_konsumen"],
+               "side": CS["braga_spbu_sidelabel"]}
+        cs_ = -1 if along_v else 1                                                     # keep the local frame right-handed
+        for k, ad in enumerate(isl["dispensers"]):                                     # Tatsuno dispensers (2026-12-18)
             pump, label = isl["pumps"][k], isl["labels"][k]
-            def db(a_lo, a_hi, c_lo, c_hi, z0, z1, m):
-                ib(ad + a_lo, ad + a_hi, c_lo, c_hi, z0, z1, m)
             z_ = zi + 0.18
-            db(-0.55, 0.55, -0.3, 0.3, z_, z_ + 0.85, CS["speaker_white"])                    # white lower body
-            db(-0.56, 0.56, -0.31, 0.31, z_ + 0.85, z_ + 0.97, CS["metal_lamp_paint"])      # dark grille strip
-            db(-0.56, 0.56, -0.31, 0.31, z_ + 0.97, z_ + 1.9, CS["barrier_paint_red"])       # red upper body
-            db(-0.5, -0.46, -0.03, 0.03, z_ + 1.9, z_ + 2.55, CS["metal_lamp_paint"])        # posts + Hak Konsumen plate
-            db(0.46, 0.5, -0.03, 0.03, z_ + 1.9, z_ + 2.55, CS["metal_lamp_paint"])
-            db(-0.45, 0.45, -0.015, 0.015, z_ + 2.0, z_ + 2.5, CS["speaker_white"])
-            for s in (-1, 1):
-                n = face_n(s)
-                quad(ad, s * 0.316, z_ + 1.43, n, 1.08, 0.88, CS["braga_spbu_disp_face"])
-                quad(ad, s * 0.02, z_ + 2.25, n, 0.86, 0.46, CS["braga_spbu_konsumen"])
-                quad(ad - 0.22, s * 0.306, z_ + 0.78, n, 0.52, 0.07, CS["braga_spbu_label_" + label])
-                quad(ad + 0.28, s * 0.306, z_ + 0.55, n, 0.16, 0.2, CS["braga_spbu_num_%d" % pump])
-                for j, aj in enumerate((-0.32, 0.0, 0.32)):                             # holsters, nozzles, hoses
-                    db(aj - 0.07, aj + 0.07, s * 0.3, s * 0.4, z_ + 0.45, z_ + 0.7, CS["crossing_paint_black"])
-                    db(aj - 0.025, aj + 0.025, s * 0.38, s * 0.5, z_ + 0.62, z_ + 0.72,
-                       CS["paint_green_aged"] if (label == "dex" and j == 0) else CS["crossing_paint_black"])
-                    hp = [dl(ad + aj, s * 0.33), dl(ad + aj + 0.05, s * 0.62), dl(ad + aj + 0.03, s * 0.55), dl(ad + aj, s * 0.4)]
-                    hose = [LF((*hp[0], z_ + 1.85)), LF((*hp[1], z_ + 1.2)), LF((*hp[2], z_ + 0.55)), LF((*hp[3], z_ + 0.66))]
-                    extend(g, tube(hose, 0.016, 5, 0), CS["crossing_paint_black"])
-            for s in (-1, 1):                                                          # side panels with product labels
-                quad(ad + s * 0.566, 0, z_ + 0.55, along_n(s), 0.5, 0.75, CS["braga_spbu_sidelabel"])
+            dispenser_tatsuno(g, lambda q, ad=ad, z_=z_: LF((*dl(ad + q[0], cs_ * q[1]), z_ + q[2])), dm_,
+                              CS["braga_spbu_label_" + label], CS["braga_spbu_num_%d" % pump],
+                              nozzle_green=(0,) if label == "dex" else ())
+        # island kit (user_spbu_56 / 59 / 65): stainless bin with a swing lid, red APAR on the first pillar, squeegee
+        # bucket with its stick, orange plastic stool for the attendant
+        zt_ = zi + 0.18
+        bx_, by_ = lw(*dl(a0 + 0.05, 0))
+        cylinder(g, bx_, by_, zt_, zt_ + 0.62, 0.17, 16, CS["train_stainless"])
+        cylinder(g, bx_, by_, zt_ + 0.62, zt_ + 0.7, 0.18, 16, CS["train_stainless"], r_top=0.12)
+        cylinder(g, bx_, by_, zt_ + 0.7, zt_ + 0.72, 0.07, 12, CS["crossing_paint_black"])
+        ax_, ay_ = lw(*dl(cols[0], 0.33 * cs_))
+        cylinder(g, ax_, ay_, zi + 0.75, zi + 1.25, 0.075, 14, CS["barrier_paint_red"])     # APAR body + valve + hose
+        cylinder(g, ax_, ay_, zi + 1.25, zi + 1.33, 0.03, 8, CS["metal_lamp_paint"])
+        extend(g, tube([(ax_, ay_, zi + 1.3), (*lw(*dl(cols[0] + 0.08, 0.36 * cs_)), zi + 1.2),
+                        (*lw(*dl(cols[0] + 0.1, 0.37 * cs_)), zi + 0.9)], 0.012, 5, 0), CS["crossing_paint_black"])
+        qx_, qy_ = lw(*dl(a1 + 0.25, 0.85))
+        bucket_plastic(g, lambda q, qx_=qx_, qy_=qy_: (qx_ + q[0], qy_ + q[1], zp(a1 + 0.25, 0.85) + q[2]), CS["sign_blue"])
+        extend(g, tube([(qx_, qy_, zp(a1 + 0.25, 0.85) + 0.1), (qx_ + 0.15, qy_ + 0.1, zp(a1 + 0.25, 0.85) + 1.1)], 0.012, 5, 0),
+               CS["metal_box_grey"])
+        if isl is SP["islands"][0]:
+            sx_, sy_ = lw(*dl(isl["dispensers"][0] - 0.9, 0.95))
+            stool_plastic(g, lambda q, sx_=sx_, sy_=sy_, zz=zp(*dl(isl["dispensers"][0] - 0.9, 0.95)): (sx_ + q[0], sy_ + q[1], zz + q[2]),
+                          CS["paint_orange"])
 
     g = new_geo()
     C = SP["canopy"]
@@ -2511,14 +2535,25 @@ def build():
     place("SPBU_OFFICE_GLASS", gg, "BUILDINGS_HIGH", ["glass_clear"], uv="mixed",
           props={"status": "transparent shop glass (alpha blend)"})
     pj = OF["canopy_proj"]
-    ubox(g, ou0, ou1 + pj, ov0 - pj, ov0, zo + 3.0, zo + 3.55, 1)                       # red canopy band, S + E
-    ubox(g, ou1, ou1 + pj, ov0, ov1, zo + 3.0, zo + 3.55, 1)
+
+    def red_band(path_, z0_, depth_, z_red, z_top, slope_):
+        """Office fascia as built (user_spbu_55 / 62, 2026-12-18): grey aluminium louvre band, white trim line, then a red
+        mansard band whose upper face slopes back; swept along path_ (u, v) with the outside on the left."""
+        pth = round_corners(path_, 0.05, 1)
+        sweep_miter(g, pth, [(-0.1, z0_ - 0.02), (-0.1, z_red - 0.06), (-depth_, z_red - 0.06), (-depth_, z0_ - 0.02)], 4, xf=LF)
+        zz_ = z0_
+        while zz_ + 0.045 < z_red - 0.06:                                               # angled louvre slats
+            sweep_miter(g, pth, [(0.0, zz_), (0.0, zz_ + 0.02), (-0.08, zz_ + 0.045), (-0.08, zz_ + 0.025)], 11, xf=LF)
+            zz_ += 0.065
+        sweep_miter(g, pth, [(0.03, z_red - 0.06), (0.03, z_red), (-0.25, z_red), (-0.25, z_red - 0.06)], 0, xf=LF)
+        sweep_miter(g, pth, [(0.04, z_red), (0.04, z_red + 0.16), (0.04 - slope_, z_top), (-depth_, z_top), (-depth_, z_red)],
+                    [1, 1, 1, 1, 5], xf=LF)
+
+    red_band([(ou1 + pj, ov1), (ou1 + pj, ov0 - pj), (ou0, ov0 - pj)], zo + 3.0, pj, zo + 3.38, zo + 3.92, 0.42)
     quad_facing(g, LF((ou0, ov0 - pj, zo + 2.99)), LF((ou1 + pj, ov0 - pj, zo + 2.99)), LF((ou1 + pj, ov0, zo + 2.99)),
                 LF((ou0, ov0, zo + 2.99)), (0, 0, -1), 5)
     quad_facing(g, LF((ou1, ov0, zo + 2.99)), LF((ou1 + pj, ov0, zo + 2.99)), LF((ou1 + pj, ov1, zo + 2.99)),
                 LF((ou1, ov1, zo + 2.99)), (0, 0, -1), 5)
-    ubox(g, ou0 - 0.05, ou1 + pj + 0.05, ov0 - pj - 0.05, ov0 - pj + 0.03, zo + 2.92, zo + 3.0, 9)     # LED edge
-    ubox(g, ou1 + pj - 0.03, ou1 + pj + 0.05, ov0 - pj, ov1, zo + 2.92, zo + 3.0, 9)
     uo0, uo1, vo0 = ou0 + 0.6, ou1 - 0.5, max(ov0 + 0.7, OF.get("upper_v0", 0.0))      # upper floor glass box
     ubox(g, uo0, uo1, vo0, ov1, zo + 3.55, zo + 6.5, 3)
     for k in range(int((uo1 - uo0) / 1.3) + 1):
@@ -2527,11 +2562,15 @@ def build():
     for k in range(int((ov1 - vo0) / 1.3) + 1):
         vv = vo0 + k * (ov1 - vo0) / int((ov1 - vo0) / 1.3)
         ubox(g, uo1, uo1 + 0.06, vv - 0.05, vv + 0.05, zo + 3.55, zo + 6.5, 4)
-    ubox(g, uo0, uo1 + 0.06, vo0 - 0.06, ov1, zo + 4.95, zo + 5.05, 4)
-    ubox(g, uo0 - 0.7, uo1 + 0.7, vo0 - 0.7, ov1, zo + 6.5, zo + 7.0, 1)                 # red roof band
-    ubox(g, uo0 - 0.65, uo1 + 0.65, vo0 - 0.65, ov1, zo + 7.0, zo + 7.08, 0)
-    ubox(g, uo0 - 0.75, uo1 + 0.75, vo0 - 0.75, vo0 - 0.67, zo + 6.42, zo + 6.5, 9)
-    ubox(g, uo1 + 0.67, uo1 + 0.75, vo0 - 0.75, ov1, zo + 6.42, zo + 6.5, 9)
+    for zt_ in (zo + 3.95, zo + 4.95, zo + 5.95):                                       # transoms
+        ubox(g, uo0, uo1 + 0.06, vo0 - 0.06, ov1, zt_, zt_ + 0.08, 4)
+    ubox(g, uo0, uo1 + 0.08, vo0 - 0.08, ov1, zo + 3.55, zo + 3.75, 0)                  # sill band
+    ubox(g, uo0 - 0.7, uo1 + 0.7, vo0 - 0.7, ov1, zo + 6.48, zo + 6.5, 5)                # roof overhang soffit
+    ubox(g, uo0, uo1, vo0, ov1, zo + 6.5, zo + 7.3, 0)                                  # roof slab behind the mansard
+    red_band([(uo1 + 0.7, ov1), (uo1 + 0.7, vo0 - 0.7), (uo0 - 0.7, vo0 - 0.7), (uo0 - 0.7, ov1)], zo + 6.5, 0.7,
+             zo + 6.88, zo + 7.62, 0.5)
+    for (pu_, pv_) in ((uo1 + 0.12, vo0 + 0.3), (uo0 - 0.12, vo0 + 0.3)):               # rain downpipes
+        cylinder(g, *lw(pu_, pv_), zo + 3.9, zo + 6.5, 0.05, 10, 11)
     for (pu, pv) in OF["planters_uv"]:                                                # planter boxes with shrubs
         zq = zp(pu, pv)
         ubox(g, pu - 0.9, pu + 0.9, pv - 0.35, pv + 0.35, zq, zq + 0.45, 7)
@@ -2883,7 +2922,8 @@ def build():
         B0, B1 = tl.offset_point(sa, -hw), tl.offset_point(sb, -hw)
         za = z_aa(*pa) + 0.012                                         # flush with the AA road (5 cm + kerb max made a step, in-game 2026-10-10)
         zb = z_aa(*pb) + 0.012
-        quad_facing(g, (*A0, za), (*B0, za), (*B1, zb), (*A1, zb), (0, 0, 1), 0)
+        lift_ = lambda q: z_aa(*q) + (0.012 if q[1] < TB["y"][0] + 6.0 else 0.035)   # per vertex: AA pavers poked through the
+        quad_facing(g, (*A0, lift_(A0)), (*B0, lift_(B0)), (*B1, lift_(B1)), (*A1, lift_(A1)), (0, 0, 1), 0)   # edges (user 2026-12-18)
         for sd in (1, -1):
             if sd < 0 and (pa[1] + pb[1]) / 2 < TB.get("east_walk_from_y", -1e9):
                 continue                                              # NE corner: the rounded corner walk (corner_arc) takes over
@@ -2892,7 +2932,7 @@ def build():
             gap = sd > 0 and ent0 - 1 < (pa[1] + pb[1]) / 2 < ent1 + 1      # west side (left of travel north) = lot
             if gap:                                                   # driveway: asphalt ramp from the road edge up to the pad edge
                 e0, e1 = pad_edge(o0), pad_edge(o1)                   # (no bare-terrain dip between the stub and the lot)
-                quad_facing(gs, (*o0, za), (*e0[:2], e0[2]), (*e1[:2], e1[2]), (*o1, zb), (0, 0, 1), 3)
+                quad_facing(gs, (*o0, lift_(o0)), (*e0[:2], e0[2]), (*e1[:2], e1[2]), (*o1, lift_(o1)), (0, 0, 1), 3)
                 for (g0, g1) in TB["grating_lats"]:                      # flush steel gratings across the ramp
                     if not any(a_ <= (pa[1] + pb[1]) / 2 <= b_ for a_, b_ in TB["grating_y"]):
                         continue
@@ -2900,7 +2940,8 @@ def build():
                     def on(o_, zo, e_, lat):
                         f = lat / max(0.5, math.dist(o_, e_[:2]))
                         return (o_[0] + (e_[0] - o_[0]) * f, o_[1] + (e_[1] - o_[1]) * f, zo + (e_[2] - zo) * f + 0.006)
-                    quad_facing(gs, on(o0, za, e0, g0), on(o0, za, e0, g1), on(o1, zb, e1, g1), on(o1, zb, e1, g0), (0, 0, 1), 4)
+                    quad_facing(gs, on(o0, lift_(o0), e0, g0), on(o0, lift_(o0), e0, g1), on(o1, lift_(o1), e1, g1),
+                                on(o1, lift_(o1), e1, g0), (0, 0, 1), 4)
                 continue
             zt = kh
             quad_facing(gs, (*o0, za + zt), (*q0, za + zt), (*q1, zb + zt), (*o1, zb + zt), (0, 0, 1), 0)
@@ -3239,6 +3280,432 @@ def build():
         k += 0.9
     place("NARIPAN_FRONT_HOTEL_HEDGE", g, "STREET_FURNITURE", ["plaster_white_aged", "leaf_green", "plant_stem"], uv="mixed",
           props={"source": HT["source"], "status": "PATTERN"})
+    g = new_geo()                                                      # Naripan face: vertical sun fins + floor bands
+    xfh = lambda q: (pa_[0] + ux_ * q[0] + nx_ * q[1], pa_[1] + uy_ * q[0] + ny_ * q[1], gzh + q[2])   # (sv2024_naripan31)
+    u_ = 0.9
+    while u_ < Le_ - 0.9:
+        box(g, u_ - 0.07, u_ + 0.07, 0.0, 0.55, 3.8, 10.6, 0, xf=xfh)
+        u_ += 1.7
+    for zb_ in (3.65, 7.25):
+        box(g, -0.3, Le_ + 0.3, 0.0, 0.6, zb_, zb_ + 0.3, 0, xf=xfh)
+    box(g, -0.3, Le_ + 0.3, 0.0, 0.35, 0.0, 0.35, 1, xf=xfh)                                     # dark plinth
+    place("NARIPAN_FRONT_HOTEL_FINS", g, "BUILDINGS_HIGH", ["plaster_white_aged", "concrete_stained"], uv="mixed",
+          props={"source": HT["source"], "status": "MODELLED, spacing ESTIMATED"})
+    TN = NF.get("the_naripan")
+    if TN:
+        # THE NARIPAN hotel (OSM w513238293, west of the SPBU; covers the AA box): cream 4-storey, red-tile pent roofs over
+        # the ground and 1st floors, white balconies, blue glass bay on the SE corner, deep white roof fascia, ACs; low
+        # stone garden wall with the maroon logo + 'THE NARIPAN' letters and cacti (SV x276 / x300 2024; user 2026-12-18)
+        ring = [nodes[n] for n in ways[TN["osm_way"]]["nodes"][:-1]]
+        ring = ring if signed_area(ring) > 0 else ring[::-1]
+        ring = facade_generator.inset_ring(ring, -TN["grow_m"])
+        gz = min(z_aa(*p_) for p_ in ring) - 0.1
+        HS = ["plaster_cream_aged", "roof_tile_red", "window_frame_dark_wood", "window_glass", "window_lit_warm",
+              "glass_curtain_blue", "paint_white_iron", "speaker_white", "metal_dark", "stone_batukali", "awning_maroon",
+              "leaf_green", "roof_flat", "turf_green"]
+        S = {n_: i for i, n_ in enumerate(HS)}
+        g = new_geo()
+        FZ = TN["floors_z"]
+        Ht = FZ[-1]
+        n_ = len(ring)
+        add(g, [(x, y, gz - 0.5) for x, y in ring] + [(x, y, gz + Ht) for x, y in ring],
+            [(i, (i + 1) % n_, n_ + (i + 1) % n_, n_ + i) for i in range(n_)] + [tuple(range(n_, 2 * n_))], S["plaster_cream_aged"])
+        mid_ = ((ring[0][0] + ring[1][0]) / 2, (ring[0][1] + ring[1][1]) / 2)
+        loop_ = [mid_] + ring[1:] + [ring[0], mid_]                     # closed path for the swept bands (CCW: left = in)
+        sweep_miter(g, loop_, [(0.1, gz + FZ[1] - 0.15), (-1.3, gz + FZ[1] - 0.15), (-1.3, gz + FZ[1] + 1.0), (-1.1, gz + FZ[1] + 1.0),
+                               (-1.1, gz + FZ[1] + 0.1), (0.1, gz + FZ[1] + 0.1)], S["paint_white_iron"])   # wrap balcony, solid parapet
+        for zp_ in FZ[2:4]:                                            # steep red-tile skirts, brown fascia, white soffit
+            sweep_miter(g, loop_, [(0.1, gz + zp_ + 2.0), (-1.7, gz + zp_ + 0.55), (-1.7, gz + zp_ + 0.2), (0.1, gz + zp_ + 0.2)],
+                        [S["roof_tile_red"], S["window_frame_dark_wood"], S["paint_white_iron"], S["plaster_cream_aged"]])
+        sweep_miter(g, loop_, [(0.1, gz + Ht - 0.4), (-1.1, gz + Ht - 0.4), (-1.1, gz + Ht + 0.6), (0.4, gz + Ht + 0.6),
+                               (0.4, gz + Ht + 0.3), (0.1, gz + Ht + 0.3)], S["paint_white_iron"])   # deep roof fascia
+        lit_ = lambda key: (zlib.crc32(key.encode()) % 100) < 30
+        front_ = min(range(n_), key=lambda i: (ring[i][1] + ring[(i + 1) % n_][1]) / 2)   # Naripan face (south)
+        for e in range(n_):
+            A_, B_ = ring[e], ring[(e + 1) % n_]
+            L_ = math.dist(A_, B_)
+            if L_ < 3.0:
+                continue
+            t_ = ((B_[0] - A_[0]) / L_, (B_[1] - A_[1]) / L_)
+            o_ = (t_[1], -t_[0])                                       # outward (CCW: right of travel)
+            xf = lambda q, A_=A_, t_=t_, o_=o_: (A_[0] + t_[0] * q[0] + o_[0] * q[1], A_[1] + t_[1] * q[0] + o_[1] * q[1], gz + q[2])
+            bx = lambda u0, u1, d0, d1, z0, z1, m, xf=xf: box(g, u0, u1, d0, d1, z0, z1, S[m], xf=xf)
+            is_front = e == front_
+            bay_u1 = L_ - 0.4 if is_front else L_                      # glass bay: east end of the front
+            bay_u0 = bay_u1 - TN["glass_bay_m"] if is_front else L_
+            nb_ = max(1, int((bay_u0 - 1.0) / 3.1))
+            for k in range(1, len(FZ) - 1):                            # upper floors: framed windows, sills, ACs
+                z0_ = FZ[k] + (1.05 if k < 3 else 0.9)
+                for b in range(nb_):
+                    uc = 1.0 + (bay_u0 - 2.0) * (b + 0.5) / nb_
+                    w2 = 0.85
+                    bx(uc - w2, uc + w2, -0.02, 0.02, z0_, z0_ + 1.5, "window_lit_warm" if lit_(f"TN{e}{k}{b}") else "window_glass")
+                    for (a0, a1, c0, c1) in ((uc - w2 - 0.08, uc + w2 + 0.08, z0_ + 1.5, z0_ + 1.58), (uc - w2 - 0.08, uc - w2, z0_, z0_ + 1.5),
+                                             (uc + w2, uc + w2 + 0.08, z0_, z0_ + 1.5), (uc - 0.03, uc + 0.03, z0_, z0_ + 1.5),
+                                             (uc - w2, uc + w2, z0_ + 1.05, z0_ + 1.1)):
+                        bx(a0, a1, 0.0, 0.08, c0, c1, "window_frame_dark_wood")
+                    bx(uc - w2 - 0.12, uc + w2 + 0.12, 0.0, 0.16, z0_ - 0.1, z0_, "paint_white_iron")       # sill
+                    if not is_front and (b + k + e) % 3 == 0:          # split AC under the window
+                        bx(uc - 0.4, uc + 0.4, 0.0, 0.3, z0_ - 0.75, z0_ - 0.2, "speaker_white")
+                        bx(uc - 0.3, uc + 0.15, 0.3, 0.32, z0_ - 0.68, z0_ - 0.27, "metal_dark")
+            if is_front:                                               # ground floor: lobby glass + piers
+                for b in range(nb_):
+                    uc = 1.0 + (bay_u0 - 2.0) * (b + 0.5) / nb_
+                    bx(uc - 1.2, uc + 1.2, -0.02, 0.02, 0.3, 3.4, "window_lit_warm" if b % 2 else "window_glass")
+                    for uu in (uc - 1.2, uc, uc + 1.2):
+                        bx(uu - 0.05, uu + 0.05, 0.0, 0.08, 0.3, 3.4, "window_frame_dark_wood")
+                    bx(uc - 1.25, uc + 1.25, 0.0, 0.08, 3.4, 3.5, "window_frame_dark_wood")
+                bx(-0.3, bay_u0, 0.0, 0.25, -0.3, 0.3, "stone_batukali")       # plinth
+                bx(bay_u0, bay_u1 + 0.4, 0.0, 0.9, FZ[1] + 1.0, Ht - 0.5, "glass_curtain_blue")   # glass bay + mullions
+                for j in range(int(TN["glass_bay_m"] / 0.9) + 1):
+                    uu = bay_u0 + j * 0.9
+                    bx(uu - 0.03, uu + 0.03, 0.9, 0.95, FZ[1] + 1.0, Ht - 0.5, "metal_dark")
+                for zz in FZ[2:] + [FZ[1] + 1.0]:
+                    bx(bay_u0, bay_u1 + 0.4, 0.9, 0.97, zz - 0.06, zz + 0.06, "metal_dark")
+        # garden wall + letters + logo + cacti (parallel to the front face, on the property line)
+        A_, B_ = ring[front_], ring[(front_ + 1) % n_]
+        L_ = math.dist(A_, B_)
+        t_ = ((B_[0] - A_[0]) / L_, (B_[1] - A_[1]) / L_)
+        o_ = (t_[1], -t_[0])
+        dW = TN["garden_wall_d"]
+        u0w, u1w = TN["garden_wall_u"]
+        def xg(q):
+            x_, y_ = A_[0] + t_[0] * q[0] + o_[0] * q[1], A_[1] + t_[1] * q[0] + o_[1] * q[1]
+            return (x_, y_, z_aa(x_, y_) + q[2])
+        gg = new_geo()
+        for u in range(int(u0w), int(u1w)):                            # wall in 1 m pieces (follows the ground)
+            x_, y_, zz = xg((u + 0.5, dW, 0.0))
+            box(gg, -0.52, 0.52, -0.25, 0.25, -0.3, 0.75, S["stone_batukali"],
+                xf=lambda q, x_=x_, y_=y_, zz=zz: (x_ + t_[0] * q[0] + o_[0] * q[1], y_ + t_[1] * q[0] + o_[1] * q[1], zz + q[2]))
+        xl_, yl_, zl_ = xg((u0w + 1.4, dW, 0.75))
+        box(gg, -0.65, 0.65, -0.12, 0.12, 0.0, 1.6, S["awning_maroon"],
+            xf=lambda q: (xl_ + t_[0] * q[0] + o_[0] * q[1], yl_ + t_[1] * q[0] + o_[1] * q[1], zl_ + q[2]))      # 'N' logo block
+        tv_, tf_ = txt3d(TN.get("letters", "THE NARIPAN"), 0.85, 0.12, None)
+        xm_, ym_, zm_ = xg(((u0w + u1w) / 2 + 1.0, dW, 0.75))
+        for flip_ in (False, True):
+            add(gg, [(xm_ + t_[0] * v[0] + o_[0] * v[2], ym_ + t_[1] * v[0] + o_[1] * v[2], zm_ + v[1]) for v in tv_],
+                [tuple(reversed(fc)) if flip_ else tuple(fc) for fc in tf_], S["paint_white_iron"])
+        for k, (u, d) in enumerate(TN.get("cacti", [])):                 # columnar cacti (photo: tall clumps behind the wall)
+            cx_, cy_, cz_ = xg((u, d, 0.0))
+            for j in range(5):
+                a_ = j * 2.4
+                ox_, oy_ = 0.18 * math.cos(a_) * (j > 0), 0.18 * math.sin(a_) * (j > 0)
+                cylinder(gg, cx_ + ox_, cy_ + oy_, cz_, cz_ + 2.6 - 0.35 * j, 0.09, 8, S["leaf_green"])
+        for k in range(int(u0w) + 1, int(u1w) - 1):                    # shrubs behind the wall (photo: clipped hedge)
+            _shrub_seed[0] += 1
+            extend(gg, _shrub(xg((k + 0.5, dW - 0.6, 0.6)), 0.7, SHRUB, "LOD1", seed=_shrub_seed[0], slots={"stem": S["window_frame_dark_wood"], "leaf": S["leaf_green"]}))
+        zl0_ = TN.get("lawn_z", 0.55)                                   # raised lawn behind the wall, up to the facade
+        ul_ = [u0w + 0.0 + i for i in range(int(u1w - u0w) + 1)]
+        dl_ = [dW - 0.2 - j * (dW - 0.6) / 4 for j in range(5)]
+        lv_ = [xg((u, d, zl0_ + 0.25 * j / 4)) for u in ul_ for j, d in enumerate(dl_)]
+        nd_ = len(dl_)
+        add(gg, lv_, [(i * nd_ + j, (i + 1) * nd_ + j, (i + 1) * nd_ + j + 1, i * nd_ + j + 1)
+                      for i in range(len(ul_) - 1) for j in range(nd_ - 1)], S["turf_green"])
+        pp_ = tree_cfg["presets"]["palm"]                               # garden palms (meshes, like NF["trees"])
+        for k, (u, d) in enumerate(TN.get("palms", [])):
+            key = (pp_["name"], k % 3)
+            if key not in tree_meshes:
+                tg = tree_generator.build_tree(pp_, "LOD0", k % 3)
+                tree_meshes[key] = create_shared_mesh(f"TREE_{pp_['name'].upper()}_{k % 3}_MESH", tg, [mat(m) for m in tg["material_slots"]])
+            px_, py_, pz_ = xg((u, d, zl0_))
+            tobj = place(f"TREE_THE_NARIPAN_{k:02d}", None, "VEGETATION", [], loc=(px_, py_, pz_), mesh=tree_meshes[key],
+                         props={"status": "garden palm (SV 2024 x300)", "preset": pp_["name"], "tree_height_m": 6.5 + k})
+            sc_ = (6.5 + k) / pp_["ref_height_m"]
+            tobj.scale = (sc_, sc_, sc_)
+        place("NARIPAN_THE_NARIPAN_HOTEL", g, "BUILDINGS_HIGH", HS, uv="mixed",
+              props={"source": TN["source"], "status": "MODELLED, sizes ESTIMATED", "ac_wall_box": True})
+        place("NARIPAN_THE_NARIPAN_GARDEN", gg, "STREET_FURNITURE", HS, uv="mixed", props={"source": TN["source"]})
+    TNR = NF.get("tamblong_north")
+    if TNR:
+        # Jl. Tamblong north of the SPBU (behind the water barriers at y 151): the view up the street must not be empty
+        # (user 2026-12-18). SV 2024 x358..x369 / y135..y215: west = Dutch bungalows (cream, tiled hip roofs) behind grey
+        # graffiti walls, an office with a gate; east = KYMCO showroom, shop blocks, side street, fenced car parks with
+        # setback offices. Shade trees both sides. Simple worn shells: seen from behind the barrier, not driven past.
+        TS = ["plaster_cream_aged", "roof_tile_red", "paint_white_iron", "window_glass", "window_lit_warm", "metal_dark",
+              "plaster_grey", "graffiti_tags", "awning_maroon", "glass_curtain_blue", "shutter_grey", "iron_fence",
+              "concrete_stained", "speaker_white", "sign_red", "sign_blue", "plaster_white_aged", "floor_tiles_cream",
+              "plaster_peeling_white", "zinc_corrugated", "shutter_brown", "sign_board_yellow", "leaf_green", "plant_stem",
+              "planter_black", "lamp_glass", "sandstone_tan", "window_stained_dark"]
+        for b_ in TNR["lots"] + NF.get("tamblong_south", {}).get("lots", []):                                         # per-lot wall / shutter / sign materials
+            for m_ in (b_.get("wall"), b_.get("shutter"), b_.get("sign") if b_["type"] == "block" else None):   # showroom sign = text
+                if m_ and m_ not in TS:
+                    TS.append(m_)
+        S = {n_: i for i, n_ in enumerate(TS)}
+        g = new_geo()
+
+        def street_lots(line_, face_, lots_, tag_):                    # lots along a street line (also Tamblong south)
+            for k_, b in enumerate(lots_):
+                sd = 1 if b["side"] == "W" else -1
+                ya, yb = (b["y"][1], b["y"][0]) if sd > 0 else (b["y"][0], b["y"][1])   # u runs so (u, d, z) stays right-handed
+                sa_ = bisect(lambda s_: line_.at(s_)[1] - ya, 0, line_.length)
+                sb_ = bisect(lambda s_: line_.at(s_)[1] - yb, 0, line_.length)
+                A0, A1 = line_.offset_point(sa_, sd * face_[b["side"]]), line_.offset_point(sb_, sd * face_[b["side"]])
+                L = math.dist(A0, A1)
+                ux, uy = (A1[0] - A0[0]) / L, (A1[1] - A0[1]) / L
+                nx_, ny_ = -uy, ux                                         # d: toward the road
+                c_ = line_.at((sa_ + sb_) / 2)
+                if nx_ * (c_[0] - A0[0]) + ny_ * (c_[1] - A0[1]) < 0:
+                    nx_, ny_ = -nx_, -ny_
+                gz = min(z_aa(*A0), z_aa(*A1)) - 0.05
+                xf = lambda q, A0=A0, ux=ux, uy=uy, nx_=nx_, ny_=ny_, gz=gz: (A0[0] + ux * q[0] + nx_ * q[1], A0[1] + uy * q[0] + ny_ * q[1], gz + q[2])
+                assert ux * ny_ - uy * nx_ > 0                             # right-handed
+                bx = lambda u0, u1, d0, d1, z0, z1, m, xf=xf: box(g, u0, u1, d0, d1, z0, z1, S[m], xf=xf)
+                t_, H, sb = b["type"], b.get("h", 4.5), b.get("setback", 0.0)
+                lit = lambda key, k_=k_: (zlib.crc32(f"TNR{tag_}{k_}{key}".encode()) % 100) < 35
+
+                def win(u0, u1, d, z0, z1, key, frame="paint_white_iron"):
+                    bx(u0, u1, d - 0.02, d + 0.02, z0, z1, "window_lit_warm" if lit(key) else "window_glass")
+                    for (a0, a1, c0, c1) in ((u0 - 0.07, u1 + 0.07, z1, z1 + 0.07), (u0 - 0.07, u1 + 0.07, z0 - 0.1, z0),
+                                             (u0 - 0.07, u0, z0, z1), (u1, u1 + 0.07, z0, z1), ((u0 + u1) / 2 - 0.03, (u0 + u1) / 2 + 0.03, z0, z1)):
+                        bx(a0, a1, d, d + 0.07, c0, c1, frame)
+
+                def hip(u0, u1, d0, d1, z0, rise, m="roof_tile_red"):
+                    dm, r = (d0 + d1) / 2, min((d1 - d0) / 2, (u1 - u0) / 2 - 0.01)
+                    e = [xf((u0, d0, z0)), xf((u1, d0, z0)), xf((u1, d1, z0)), xf((u0, d1, z0))]
+                    R = [xf((u0 + r, dm, z0 + rise)), xf((u1 - r, dm, z0 + rise))]
+                    add(g, e + R, [(0, 1, 5, 4), (2, 3, 4, 5), (1, 2, 5), (3, 0, 4), (0, 3, 2, 1)], S[m])
+
+                def wall_fence(u0, u1, gate=None, graffiti=True, h=1.7):    # grey street wall, graffiti, steel gate
+                    for (p0, p1) in ([(u0, gate[0]), (gate[1], u1)] if gate else [(u0, u1)]):
+                        if p1 - p0 < 0.2:
+                            continue
+                        bx(p0, p1, -0.2, 0.0, -0.3, h, "plaster_grey")
+                        bx(p0 - 0.03, p1 + 0.03, -0.24, 0.04, h, h + 0.08, "concrete_stained")
+                        if graffiti and p1 - p0 > 2.0:
+                            bx(p0 + 0.3, min(p1 - 0.3, p0 + 3.2), 0.0, 0.01, 0.2, h - 0.2, "graffiti_tags")
+                    if gate:
+                        bx(gate[0], gate[1], -0.12, -0.06, 0.0, h + 0.1, "metal_dark")
+
+                if t_ == "house":                                          # Dutch bungalow behind its wall (SV y157 / y176 W)
+                    wall_fence(0.0, L, gate=b.get("gate"), graffiti=b.get("graffiti", True))
+                    u0, u1, d1, d0 = 1.0, L - 1.0, -sb, -sb - b.get("depth", 9.0)
+                    bx(u0, u1, d0, d1, -0.3, H, b.get("wall", "plaster_cream_aged"))
+                    bx(u0 - 0.05, u1 + 0.05, d1 - 0.02, d1 + 0.05, -0.3, 0.5, "concrete_stained")       # plinth
+                    nw = max(2, int((u1 - u0) / 2.2))
+                    for j in range(nw):
+                        uc = u0 + (u1 - u0) * (j + 0.5) / nw
+                        if j == nw // 2 and b.get("door", True):
+                            bx(uc - 0.55, uc + 0.55, d1, d1 + 0.04, 0.3, 2.6, "metal_dark")
+                        else:
+                            win(uc - 0.45, uc + 0.45, d1, 1.0, 2.6, f"h{j}")
+                    hip(u0 - 0.7, u1 + 0.7, d0 - 0.7, d1 + 0.8, H, b.get("rise", 2.6))
+                    if b.get("porch"):                                     # front porch roof on two posts
+                        pu0, pu1 = b["porch"]
+                        hip(pu0, pu1, d1, d1 + 2.2, 2.9, 0.7)
+                        for pu in (pu0 + 0.2, pu1 - 0.2):
+                            bx(pu - 0.08, pu + 0.08, d1 + 1.9, d1 + 2.06, 0.0, 2.9, "paint_white_iron")
+                elif t_ == "showroom":                                     # KYMCO / car showroom (SV y157 E)
+                    bx(0.0, L, -14.0, 0.0, 3.6, H, "awning_maroon")                  # upper floors
+                    bx(0.0, L, -14.0, -6.0, -0.3, 3.6, "awning_maroon")              # behind the open showroom
+                    for uu in (0.0, L - 0.4):
+                        bx(uu, uu + 0.4, -6.0, 0.0, -0.3, 3.6, "awning_maroon")      # side piers
+                    bx(0.4, L - 0.4, -6.0, -5.96, 0.0, 3.6, "plaster_white_aged")    # lit back wall, tiled floor, counter,
+                    bx(0.4, L - 0.4, -6.0, 0.0, -0.3, 0.03, "floor_tiles_cream")     # poster panel (no glass: a 10 m mirror
+                    bx(L * 0.15, L * 0.15 + 2.2, -5.0, -4.3, 0.0, 1.05, "awning_maroon")   # pane read as stripes, user 2026-12-18)
+                    bx(L * 0.15, L * 0.15 + 2.2, -5.05, -4.25, 1.05, 1.1, "paint_white_iron")
+                    bx(L * 0.45, L * 0.45 + 3.0, -5.95, -5.9, 1.2, 2.9, "sign_red")
+                    bx(0.6, L - 0.6, 0.0, 0.03, 4.4, H - 1.6, "glass_curtain_blue")
+                    for j in range(int((L - 1.2) / 1.5) + 1):
+                        uu = 0.6 + j * 1.5
+                        bx(uu - 0.04, uu + 0.04, 0.0, 0.06, 0.0, H - 1.6, "metal_dark")
+                    bx(-0.05, L + 0.05, 0.0, 0.6, 3.6, 4.4, "awning_maroon")
+                    tv_, tf_ = txt3d(b.get("sign", "KYMCO"), 0.9, 0.08, None)
+                    for flip_ in (False, True):
+                        add(g, [xf((L / 2 - v[0], 0.1 + v[2], H - 1.3 + v[1])) for v in tv_],
+                            [tuple(reversed(fc)) if flip_ else tuple(fc) for fc in tf_], S["paint_white_iron"])
+                    bx(L - 1.2, L - 0.2, 0.0, 0.3, 4.6, 8.2, "paint_white_iron")       # vertical blade sign
+                elif t_ == "block":                                        # 2-4 storey shop block, shutters, window rows, ACs
+                    bx(0.0, L, -12.0, -sb, -0.3, H, b.get("wall", "plaster_white_aged"))
+                    d1 = -sb
+                    bx(0.3, L - 0.3, d1, d1 + 0.05, 0.0, 3.3, b.get("shutter", "shutter_grey"))
+                    bx(-0.05, L + 0.05, d1, d1 + 0.7, 3.4, 3.7, "concrete_stained")
+                    fz = 4.2
+                    while fz + 1.6 < H - 0.4:
+                        nw = max(1, int(L / 2.6))
+                        for j in range(nw):
+                            uc = (j + 0.5) * L / nw
+                            win(uc - 0.7, uc + 0.7, d1, fz + 0.6, fz + 2.0, f"b{fz}{j}", "metal_dark")
+                            if (j + int(fz)) % 3 == 0:
+                                bx(uc - 0.38, uc + 0.38, d1, d1 + 0.3, fz + 0.05, fz + 0.5, "speaker_white")
+                        fz += 3.3
+                    bx(-0.05, L + 0.05, d1 - 0.2, d1 + 0.12, H, H + 0.5, b.get("wall", "plaster_white_aged"))
+                    if b.get("sign"):
+                        bx(0.4, L - 0.4, d1, d1 + 0.12, 3.75, 4.15, b["sign"])
+                elif t_ == "carpark":                                      # iron fence on concrete posts + setback office
+                    for j in range(int(L / 2.4) + 1):
+                        uu = min(L, j * 2.4)
+                        bx(uu - 0.15, uu + 0.15, -0.15, 0.15, -0.2, 1.5, "plaster_white_aged")
+                    for j in range(int(L / 0.14)):
+                        uu = j * 0.14
+                        if b.get("gate") and b["gate"][0] < uu < b["gate"][1]:
+                            continue
+                        bx(uu - 0.015, uu + 0.015, -0.05, -0.02, 0.3, 1.4, "iron_fence")
+                    bx(0.0, L, -0.08, 0.0, 0.0, 0.3, "plaster_white_aged")
+                    bx(0.0, L, -0.07, -0.0, 1.35, 1.42, "iron_fence")
+                    if b.get("guard"):
+                        gu = b["guard"]
+                        bx(gu, gu + 2.4, -3.2, -1.0, 0.0, 2.5, "plaster_white_aged")
+                        win(gu + 0.3, gu + 2.1, -1.0, 1.0, 2.1, "g", "metal_dark")
+                        bx(gu - 0.4, gu + 2.8, -3.6, -0.6, 2.5, 2.7, "concrete_stained")
+                    if b.get("office_h"):
+                        oh, od = b["office_h"], b.get("office_setback", 14.0)
+                        bx(0.5, L - 0.5, -od - 14.0, -od, -0.3, oh, b.get("wall", "plaster_grey"))
+                        fz = 0.6
+                        while fz + 1.8 < oh:
+                            bx(0.8, L - 0.8, -od, -od + 0.04, fz + 0.9, fz + 2.3, "glass_curtain_blue")
+                            fz += 3.4
+                        if b.get("tower"):
+                            bx(L * 0.6, L * 0.6 + 1.6, -od + 0.2, -od + 1.0, 0.0, oh + 4.0, "sign_red")
+                            bx(L * 0.6 + 1.6, L * 0.6 + 2.6, -od + 0.2, -od + 1.0, 0.0, oh + 3.0, "sign_blue")
+
+                elif t_ == "colonial":                                 # derelict colonial shophouse (SV x350 y63 / x347 y43 E)
+                    wl, dp = b.get("wall", "plaster_peeling_white"), b.get("depth", 10.0)
+                    bx(0.0, L, -dp, 0.0, -0.3, H, wl)
+                    bx(-0.05, L + 0.05, -0.1, 0.12, -0.3, 0.35, "concrete_stained")             # plinth
+                    bx(-0.05, L + 0.05, -0.1, 0.16, H - 1.0, H - 0.85, "concrete_stained")      # cornice line
+                    bx(-0.05, L + 0.05, -0.2, 0.1, H, H + 0.4, wl)                              # parapet
+                    bays = b.get("bays", ["boarded", "door", "window"])
+                    w_ = L / len(bays)
+                    for j, kind in enumerate(bays):
+                        u0, u1 = j * w_ + 0.3, (j + 1) * w_ - 0.3
+                        uc = (u0 + u1) / 2
+                        if kind == "boarded":                          # big opening shut with zinc sheets
+                            bx(u0, u1, -0.05, 0.03, 0.0, H - 1.5, "zinc_corrugated")
+                            bx(u0 - 0.08, u1 + 0.08, 0.0, 0.07, H - 1.5, H - 1.4, "metal_dark")
+                        elif kind == "door":                           # tall teak double door
+                            bx(uc - 0.75, uc + 0.75, -0.06, 0.02, 0.0, 3.1, "shutter_brown")
+                            bx(uc - 0.02, uc + 0.02, 0.0, 0.04, 0.0, 3.1, "metal_dark")
+                            bx(uc - 0.85, uc + 0.85, 0.0, 0.08, 3.1, 3.22, "paint_white_iron")
+                        elif kind == "window":
+                            win(uc - 0.45, uc + 0.45, 0.0, 1.3, 2.7, f"c{j}")
+                        elif kind == "kiosk":                          # small warung window + counter + tin awning
+                            bx(u0 + 0.2, u1 - 0.2, -0.04, 0.02, 1.0, 2.3, "window_lit_warm")
+                            bx(u0 + 0.1, u1 - 0.1, 0.0, 0.45, 0.0, 0.95, "plaster_white_aged")
+                            bx(u0 - 0.1, u1 + 0.1, 0.0, 1.0, 2.55, 2.62, "zinc_corrugated")
+                        if kind != "boarded":                          # high vent / transom
+                            bx(uc - 0.35, uc + 0.35, -0.03, 0.01, H - 1.65, H - 1.2, "window_stained_dark")
+                    if b.get("pediment"):                              # stepped art-deco gable over the parapet
+                        for lv, (fw, hh) in enumerate(((0.55, 0.5), (0.38, 0.5), (0.2, 0.45))):
+                            z0p = H + 0.4 + lv * 0.5
+                            bx(L * (0.5 - fw / 2), L * (0.5 + fw / 2), -0.25, 0.05, z0p, z0p + hh, wl)
+                    hip(-0.2, L + 0.2, -dp - 0.3, -0.5, H - 0.2, b.get("rise", 2.4))
+                    for a_ in b.get("ac", []):
+                        bx(a_ - 0.4, a_ + 0.4, 0.0, 0.3, H - 2.4, H - 1.85, "speaker_white")
+                    if b.get("banner"):
+                        bx(L - 2.6, L - 0.5, 0.0, 0.03, 1.4, 2.5, b["banner"])
+                    for j in range(b.get("roof_plants", 0)):            # weeds / saplings on the parapet
+                        _shrub_seed[0] += 1
+                        extend(g, _shrub(xf((L * (j + 0.5) / b["roof_plants"], -0.1, H + 0.35)), 0.6, SHRUB, "LOD1",
+                                         seed=_shrub_seed[0], slots={"stem": S["plant_stem"], "leaf": S["leaf_green"]}))
+                elif t_ == "planter_front":                            # Grand Preanger car entrance (SV x347 y43 W)
+                    gt = b.get("gate", (L, L))
+                    for (p0, p1) in ((0.0, gt[0]), (gt[1], L)):
+                        if p1 - p0 > 0.5:
+                            bx(p0, p1, -1.4, 0.0, -0.2, 1.25, "planter_black")
+                            for j in range(int((p1 - p0) / 1.1)):
+                                _shrub_seed[0] += 1
+                                extend(g, _shrub(xf((p0 + 0.55 + j * 1.1, -0.7, 1.2)), 0.65, SHRUB, "LOD1", seed=_shrub_seed[0],
+                                                 slots={"stem": S["plant_stem"], "leaf": S["leaf_green"]}))
+                    if b.get("billboard"):
+                        b0, b1 = b["billboard"]
+                        bx(b0, b1, -0.35, -0.15, 1.25, 3.6, "metal_dark")
+                        bx(b0 + 0.1, b1 - 0.1, -0.15, -0.12, 1.35, 3.5, b.get("billboard_mat", "sign_blue"))
+                    if b.get("awning"):                                 # red entrance canopy deeper in
+                        a0, a1 = b["awning"]
+                        bx(a0, a1, -16.0, -10.0, 3.0, 3.25, "awning_maroon")
+                        for uu in (a0 + 0.3, a1 - 0.3):
+                            bx(uu - 0.1, uu + 0.1, -10.4, -10.2, 0.0, 3.0, "metal_dark")
+                elif t_ == "hedge_front":                              # white low wall + hedge + globe lamps (SV x350 y63 W)
+                    bx(0.0, L, -0.9, 0.0, -0.2, 0.6, "plaster_white_aged")
+                    for j in range(int(L / 1.0)):
+                        _shrub_seed[0] += 1
+                        extend(g, _shrub(xf((0.5 + j, -0.5, 0.58)), 0.75, SHRUB, "LOD1", seed=_shrub_seed[0],
+                                         slots={"stem": S["plant_stem"], "leaf": S["leaf_green"]}))
+                    for j in range(int(L / 6.0)):
+                        uu = 3.0 + j * 6.0
+                        cylinder(g, *xf((uu, -0.45, 0.0))[:2], xf((uu, 0, 0))[2] + 0.6, xf((uu, 0, 0))[2] + 1.6, 0.04, 8, S["metal_dark"])
+                        ellipsoid(g, xf((uu, -0.45, 1.75)), 0.17, 0.17, 5, 10, S["lamp_glass"])
+                for (pu, pd) in b.get("palms", []):                    # palms for any lot (tree meshes)
+                    pp_ = tree_cfg["presets"]["palm"]
+                    key = (pp_["name"], int(pu) % 3)
+                    if key not in tree_meshes:
+                        tg = tree_generator.build_tree(pp_, "LOD0", int(pu) % 3)
+                        tree_meshes[key] = create_shared_mesh(f"TREE_{pp_['name'].upper()}_{int(pu) % 3}_MESH", tg, [mat(m) for m in tg["material_slots"]])
+                    px_, py_, pz_ = xf((pu, pd, 0.0))
+                    h_ = 9.0 + (zlib.crc32(f"palm{tag_}{k_}{pu}".encode()) % 60) / 10.0
+                    tobj = place(f"TREE_TB_{tag_}_{k_:02d}_{int(pu * 10)}", None, "VEGETATION", [], loc=(px_, py_, pz_), mesh=tree_meshes[key],
+                                 props={"status": "SV 2024 palm (PATTERN)", "preset": pp_["name"], "tree_height_m": h_})
+                    tobj.scale = (h_ / pp_["ref_height_m"],) * 3
+
+        street_lots(tl, {"W": hw + TB["sidewalk_m"] + 0.15, "E": hw + TB["sidewalk_m"] + 0.15}, TNR["lots"], "N")
+        place("TAMBLONG_NORTH_BUILDINGS", g, "BUILDINGS_HIGH", TS, uv="mixed",
+              props={"source": "SV 2024 x358..x369 y135..y215 (Jl. Tamblong north)", "status": "MODELLED shells, sizes ESTIMATED"})
+        tp_ = tree_cfg["presets"][TNR.get("tree_preset", "shade_spreading")]
+        yy_ = TNR["trees_y"][0]
+        k_ = 0
+        while yy_ < TNR["trees_y"][1]:
+            for sd in (1, -1):
+                st_ = bisect(lambda s_: tl.at(s_)[1] - (yy_ + (3.0 if sd < 0 else 0.0)), 0, tl.length)
+                q_ = tl.offset_point(st_, sd * (hw + 1.0))
+                key = (tp_["name"], k_ % 3)
+                if key not in tree_meshes:
+                    tg = tree_generator.build_tree(tp_, "LOD0", k_ % 3)
+                    tree_meshes[key] = create_shared_mesh(f"TREE_{tp_['name'].upper()}_{k_ % 3}_MESH", tg, [mat(m) for m in tg["material_slots"]])
+                h_ = 9.0 + (zlib.crc32(f"tt{k_}".encode()) % 50) / 10.0
+                tobj = place(f"TREE_TAMBLONG_N_{k_:02d}", None, "VEGETATION", [], loc=(q_[0], q_[1], z_aa(*q_)), mesh=tree_meshes[key],
+                             props={"status": "SV 2024 Tamblong shade trees (PATTERN)", "preset": tp_["name"], "tree_height_m": h_})
+                sc_ = h_ / tp_["ref_height_m"]
+                tobj.scale = (sc_, sc_, sc_)
+                k_ += 1
+            yy_ += TNR.get("tree_every_m", 12.0)
+        TSO = NF.get("tamblong_south")
+        if TSO:
+            # Jl. Tamblong south of Naripan toward Asia Afrika / Lengkong (behind the water barriers at y 78; user 2026-12-18
+            # "coba liat arah asia afrika lengkong" -> "Kerjakan"). AA map: plain boxes. SV 2024 x347..x353 y43..y85:
+            # E = derelict colonial shophouses (peeling white, tile roofs, zinc-boarded openings, ACs, weeds), W = Hotel New
+            # Naripan hedge, Grand Preanger car entrance (black planters, billboard, palms) and its tower; stone spheres + lamps.
+            tsp_ = sorted([nodes[n] for n in ways[TSO["osm_way"]]["nodes"] if n in nodes], key=lambda q: q[1])
+            ts_ = Line(tsp_)
+            g = new_geo()
+            street_lots(ts_, {"W": TSO["face_w"], "E": TSO["face_e"]}, TSO["lots"], "S")
+            TW = TSO.get("tower")
+            if TW and TW["osm_way"] in ways:                             # Grand Preanger tower (AA box is 8 m)
+                rg_ = [nodes[n] for n in ways[TW["osm_way"]]["nodes"][:-1] if n in nodes]
+                rg_ = rg_ if signed_area(rg_) > 0 else rg_[::-1]
+                rg_ = facade_generator.inset_ring(rg_, TW["inset_m"])
+                gzt = min(z_aa(*q) for q in rg_) - 0.3
+                nr_ = len(rg_)
+                add(g, [(x, y, gzt) for x, y in rg_] + [(x, y, gzt + TW["h"]) for x, y in rg_],
+                    [(i, (i + 1) % nr_, nr_ + (i + 1) % nr_, nr_ + i) for i in range(nr_)] + [tuple(range(nr_, 2 * nr_))], S["sandstone_tan"])
+                mid_ = ((rg_[0][0] + rg_[1][0]) / 2, (rg_[0][1] + rg_[1][1]) / 2)
+                lp_ = [mid_] + rg_[1:] + [rg_[0], mid_]
+                zf_ = TW.get("first_floor_m", 6.0)
+                while zf_ + 2.0 < TW["h"] - 1.0:                         # bronze ribbon windows (slightly proud)
+                    sweep_miter(g, lp_, [(0.05, gzt + zf_), (-0.08, gzt + zf_), (-0.08, gzt + zf_ + 1.9), (0.05, gzt + zf_ + 1.9)],
+                                S["window_stained_dark"])
+                    zf_ += 3.3
+                sweep_miter(g, lp_, [(0.05, gzt + TW["h"]), (-0.5, gzt + TW["h"]), (-0.5, gzt + TW["h"] + 1.2), (0.05, gzt + TW["h"] + 1.2)],
+                            S["sandstone_tan"])                         # crown band
+            place("TAMBLONG_SOUTH_BUILDINGS", g, "BUILDINGS_HIGH", TS, uv="mixed",
+                  props={"source": "SV 2024 sv_1994/004..006 (Jl. Tamblong south)", "status": "MODELLED shells, sizes ESTIMATED"})
+            hws_ = TSO["road_half_m"]
+            ss_ = bisect(lambda s_: ts_.at(s_)[1] - TSO["y"][0], 0, ts_.length)
+            se_ = bisect(lambda s_: ts_.at(s_)[1] - TSO["y"][1], 0, ts_.length)
+            kk_ = 0
+            st_ = ss_ + 2.0
+            while st_ < se_ - 1.0:                                       # stone spheres behind both kerbs, lamps every 5th
+                for sd in (1, -1):
+                    q_ = ts_.offset_point(st_, sd * (hws_["W" if sd > 0 else "E"] + 0.35))
+                    kk_ += 1
+                    o = create_instance(f"STONE_SPHERE_TB_S_{kk_:03d}", sph_mesh, COLL["STREET_FURNITURE"], (q_[0], q_[1], z_aa(*q_)), 0.0,
+                                        {"status": "PATTERN (SV 2024 Tamblong south)"})
+                    if kk_ % 10 in (1, 2):
+                        q_ = ts_.offset_point(st_ + 1.2, sd * (hws_["W" if sd > 0 else "E"] + 0.6))
+                        nrm = ts_.normal(st_)
+                        create_instance(f"STREET_LAMP_BRAGA_TB_S_{kk_:03d}", lamp_mesh, COLL["STREET_FURNITURE"],
+                                        (q_[0], q_[1], z_aa(*q_)), yaw_from_direction(-nrm[0] * sd, -nrm[1] * sd),
+                                        {"status": "PATTERN (Tamblong south)"})
+                st_ += TSO.get("sphere_every_m", 5.5)
     for bd in NF["boards"]:                                            # billboards on posts
         g = new_geo()
         if "posts" in bd:                                              # gantry over the road: a post on each sidewalk
@@ -3333,7 +3800,7 @@ def build():
            "iron_fence", "helmet_black", "helmet_white", "helmet_grey", "helmet_orange", "helmet_teal", "helmet_brown",
            "crossing_paint_black", "concrete_stained", "spbu_shop_interior", "cafe_visor", "cafe_tv", "leaf_green", "plant_stem",
            "cafe_wood_top", "cafe_roof_glass", "ac_unit_white", "ac_fan_grille", "copper_insulated", "puddle_water", "oil_stain",
-           "zinc_corrugated", "train_rubber", "metal_box_grey", "paint_teal", "cafe_halo"]
+           "zinc_corrugated", "train_rubber", "metal_box_grey", "paint_teal", "cafe_halo", "ballast_stone"]
     CI = {n: i for i, n in enumerate(CSL)}
     gC, gR, gF, gB, gG = new_geo(), new_geo(), new_geo(), new_geo(), new_geo()   # structure / glass / furniture / bulbs / floor
     gRF, gW = new_geo(), new_geo()                                       # roof glass / wet decals (puddles, oil)
@@ -3345,6 +3812,26 @@ def build():
     def cquad(gg, a, b, c, d, n, slot):                                # quad in local (u, d, z), facing local n
         nn = (cU[0] * n[0] + cN[0] * n[1], cU[1] * n[0] + cN[1] * n[1], n[2])
         quad_facing(gg, cxf(a), cxf(b), cxf(c), cxf(d), nn, CI[slot])
+
+    _ez, _rz = CF["roof"]["z"]
+    rzf0 = lambda u: _ez + (_rz - _ez) * (1.0 - abs(u - cW / 2) / (cW / 2))   # canopy glass line (gable, ridge at cW / 2)
+
+    def sbx(gg, u0, u1, d0, d1, z0, slot, off=-0.16, slab=None):
+        """Box whose top follows the canopy pitch (user 2026-12-17: buildings under the roof are not flat boxes).
+        z0 = bottom (or, with slab = thickness, a sloped slab hanging under the line)."""
+        cuts = [u0] + ([cW / 2] if u0 < cW / 2 < u1 else []) + [u1]
+        for ua, ub in zip(cuts, cuts[1:]):
+            ta, tb = rzf0(ua) + off, rzf0(ub) + off
+            ba, bb = (ta - slab, tb - slab) if slab else (z0, z0)
+            P = {(0, 0, 0): (ua, d0, ba), (1, 0, 0): (ub, d0, bb), (1, 1, 0): (ub, d1, bb), (0, 1, 0): (ua, d1, ba),
+                 (0, 0, 1): (ua, d0, ta), (1, 0, 1): (ub, d0, tb), (1, 1, 1): (ub, d1, tb), (0, 1, 1): (ua, d1, ta)}
+            q = lambda *ks: [P[k] for k in ks]
+            cquad(gg, *q((0, 0, 1), (1, 0, 1), (1, 1, 1), (0, 1, 1)), (0, 0, 1), slot)
+            cquad(gg, *q((0, 0, 0), (0, 1, 0), (1, 1, 0), (1, 0, 0)), (0, 0, -1), slot)
+            cquad(gg, *q((0, 0, 0), (1, 0, 0), (1, 0, 1), (0, 0, 1)), (0, -1, 0), slot)
+            cquad(gg, *q((0, 1, 0), (0, 1, 1), (1, 1, 1), (1, 1, 0)), (0, 1, 0), slot)
+            cquad(gg, *q((0, 0, 0), (0, 0, 1), (0, 1, 1), (0, 1, 0)), (-1, 0, 0), slot)
+            cquad(gg, *q((1, 0, 0), (1, 1, 0), (1, 1, 1), (1, 0, 1)), (1, 0, 0), slot)
 
     def cpanel(gg, u, d, z, w, h, slot, n):                            # photo panel on a wall facing local direction n
         rw = (cU[0] * -n[1] + cN[0] * n[0], cU[1] * -n[1] + cN[1] * n[0], 0.0)
@@ -3358,49 +3845,60 @@ def build():
         za, zb = (z_aa(*cxy(uu_, kd - run - 1.0)) - cgz - 0.004 for uu_ in (ua, ub))   # road level 1 m out (grid cell holds the kerb)
         cquad(gG, (ua, kd - run, za), (ub, kd - run, zb), (ub, kd, 0.0), (ua, kd, 0.0), (0, 0, 1), "concrete")   # apron in the kerb cut
         cquad(gG, (ua, kd, 0.0), (ub, kd, 0.0), (ub, 2.4, 0.0), (ua, 2.4, 0.0), (0, 0, 1), "cafe_hex_paver")
-    cbx(gG, -5.2, cW + 0.2, kd, 2.4, -0.6, -0.004, "concrete")
+    cbx(gG, -5.2, cW + 0.2, kd, 2.4, -0.6, -0.02, "concrete")             # 2 cm under the pavers: no z-fight in AC
     F = CF["floor"]
     cbx(gG, 0.0, cW, 2.4, F["band_d"], -0.6, 0.0, "concrete")          # light concrete band
     cbx(gG, 0.0, cW, F["band_d"], cD, -0.6, 0.0, "concrete_stained")  # car bay + courtyard slabs
     cbx(gG, bU, cW - 0.3, tD, cB, 0.0, 0.12, "concrete")               # seating terrace before the storefront
-    cbx(gC, 0.0, cW, F["band_d"] - 0.05, F["band_d"] + 0.05, 0.0, 0.006, "cafe_yellow_line")
+    cbx(gC, 0.0, cW, F["band_d"] - 0.05, F["band_d"] + 0.05, 0.0, 0.008, "cafe_yellow_line")
     cbx(gC, bU, cW - 0.3, tD - 0.05, tD + 0.05, 0.12, 0.126, "cafe_yellow_line")
-    cbx(gC, cW - 0.5, cW - 0.4, F["band_d"], tD, 0.0, 0.006, "cafe_yellow_line")
+    cbx(gC, cW - 0.5, cW - 0.4, F["band_d"], tD, 0.0, 0.008, "cafe_yellow_line")
     for uj in F["joints_u"]:                                           # slab joints
-        cbx(gC, uj - 0.012, uj + 0.012, F["band_d"] + 0.05, bD if uj < bU else tD, -0.01, 0.003, "crossing_paint_black")
+        cbx(gC, uj - 0.012, uj + 0.012, F["band_d"] + 0.05, bD if uj < bU else tD, -0.01, 0.008, "crossing_paint_black")
     for dj in F["joints_d"]:
-        cbx(gC, 0.0, cW - 0.5, dj - 0.012, dj + 0.012, -0.01, 0.003, "crossing_paint_black")
+        cbx(gC, 0.0, cW - 0.5, dj - 0.012, dj + 0.012, -0.01, 0.008, "crossing_paint_black")
     planters = []
     PR_ = CF.get("planter_r", 0.95)                                    # planter radius (trunk must fit, in-game 2026-10-10)
-    for (tu, td) in CF["trees"]:                                       # round planters, yellow / black striped rim
-        seg = 24
+    # round planters (user 2026-12-17: 'jangan kotak bulat'): revolved cast ring with a bullnose lip, painted yellow / black
+    # blocks outside + on the lip (photo user_1994_116_kerb), raw concrete inside, crushed-stone bed mounded to the trunk
+    PRF = [(0.0, -0.05), (0.0, 0.26), (-0.012, 0.3), (-0.04, 0.325), (-0.085, 0.332), (-0.13, 0.325), (-0.158, 0.3),
+           (-0.17, 0.26), (-0.17, 0.19)]                               # (dr from the outer face, z)
+    for (tu, td) in CF["trees"]:
+        seg, nstripe = 48, 14
         for s in range(seg):
             a0, a1 = 2 * math.pi * s / seg, 2 * math.pi * (s + 1) / seg
-            p0, p1 = (tu + PR_ * math.cos(a0), td + PR_ * math.sin(a0)), (tu + PR_ * math.cos(a1), td + PR_ * math.sin(a1))
-            sl_ = "cafe_yellow_line" if s % 2 else "crossing_paint_black"
-            cquad(gC, (*p0, 0.0), (*p1, 0.0), (*p1, 0.3), (*p0, 0.3), (math.cos((a0 + a1) / 2), math.sin((a0 + a1) / 2), 0), sl_)
-            q0, q1 = (tu + (PR_ - 0.2) * math.cos(a0), td + (PR_ - 0.2) * math.sin(a0)), (tu + (PR_ - 0.2) * math.cos(a1), td + (PR_ - 0.2) * math.sin(a1))
-            cquad(gC, (*p0, 0.3), (*p1, 0.3), (*q1, 0.3), (*q0, 0.3), (0, 0, 1), sl_)
-            cquad(gC, (*q0, 0.27), (*q1, 0.27), (tu, td, 0.27), (tu, td, 0.27), (0, 0, 1), "crossing_paint_black")
+            am = (a0 + a1) / 2
+            paint = "cafe_yellow_line" if (s * nstripe // seg) % 2 else "crossing_paint_black"
+            PQ_ = lambda a, pr: (tu + (PR_ + pr[0]) * math.cos(a), td + (PR_ + pr[0]) * math.sin(a), pr[1])
+            for i_ in range(len(PRF) - 1):
+                (r0, z0), (r1, z1) = PRF[i_], PRF[i_ + 1]
+                nr, nz = z1 - z0, -(r1 - r0)                           # outward / upward profile normal
+                cquad(gC, PQ_(a0, PRF[i_]), PQ_(a1, PRF[i_]), PQ_(a1, PRF[i_ + 1]), PQ_(a0, PRF[i_ + 1]),
+                      (nr * math.cos(am), nr * math.sin(am), nz), paint if i_ < 6 else "concrete_stained")
+            ri_ = PR_ - 0.17
+            for (ra, za, rb, zb) in ((ri_, 0.19, ri_ * 0.6, 0.235), (ri_ * 0.6, 0.235, 0.0, 0.25)):   # gravel mound
+                cquad(gC, (tu + ra * math.cos(a0), td + ra * math.sin(a0), za), (tu + ra * math.cos(a1), td + ra * math.sin(a1), za),
+                      (tu + rb * math.cos(a1), td + rb * math.sin(a1), zb), (tu + rb * math.cos(a0), td + rb * math.sin(a0), zb),
+                      (0, 0, 1), "ballast_stone")
         planters.append([[list(cxy(tu + PR_ * math.cos(a), td + PR_ * math.sin(a))) for a in [2 * math.pi * i / 8 for i in range(8)]],
                          cgz - 0.3, cgz + 0.3])
 
     # ---- walls: white slab at the street, beige side walls, hollow bar block, hollow storefront building ----
     cbx(gC, -0.35, 0.0, 0.2, 2.6, -0.3, 4.4, "plaster_white_aged")
-    cbx(gC, -0.3, 0.0, 2.6, cD, -0.3, 5.2, "cafe_wall_beige")
-    cbx(gC, cW, cW + 0.3, 1.2, cD, -0.3, 5.6, "cafe_wall_beige")
+    cbx(gC, -0.3, 0.0, 2.6, cD, -0.3, 5.05, "cafe_wall_beige")       # side walls stop at the eave
+    cbx(gC, cW, cW + 0.3, 1.2, cD, -0.3, 5.05, "cafe_wall_beige")
     t_ = 0.25
     dr0, dr1 = 1.3, 3.9                                                # bar door (opening into the lit bar)
-    cbx(gC, 0.0, dr0, bD, bD + t_, -0.3, bH, "cafe_wall_beige")
-    cbx(gC, dr1, bU, bD, bD + t_, -0.3, bH, "cafe_wall_beige")
-    cbx(gC, dr0, dr1, bD, bD + t_, 2.75, bH, "cafe_wall_beige")
+    sbx(gC, 0.0, dr0, bD, bD + t_, -0.3, "cafe_wall_beige")         # bar block = gable house under the canopy pitch
+    sbx(gC, dr1, bU, bD, bD + t_, -0.3, "cafe_wall_beige")
+    sbx(gC, dr0, dr1, bD, bD + t_, 2.75, "cafe_wall_beige")
     # east side of the bar block = one wide open bar front (user photo 2026-10-10): black fascia band, cashier counter
     # with a lit house-logo panel in the opening, pendant lamps, lit menu boards on the back wall, neon house logo above
     SD_ = CF.get("side_open", {"d": [0.45, 8.6], "h": 2.75})
     sd0, sd1, oh_ = bD + SD_["d"][0], bD + SD_["d"][1], SD_["h"]
-    cbx(gC, bU - t_, bU, bD, sd0, -0.3, bH, "cafe_wall_beige")
-    cbx(gC, bU - t_, bU, sd1, cD, -0.3, bH, "cafe_wall_beige")
-    cbx(gC, bU - t_, bU, sd0, sd1, oh_ + 0.45, bH, "cafe_wall_beige")
+    sbx(gC, bU - t_, bU, bD, sd0, -0.3, "cafe_wall_beige")
+    sbx(gC, bU - t_, bU, sd1, cD, -0.3, "cafe_wall_beige")
+    sbx(gC, bU - t_, bU, sd0, sd1, oh_ + 0.45, "cafe_wall_beige")
     cbx(gC, bU - t_ - 0.02, bU + 0.06, sd0 - 0.1, sd1 + 0.1, oh_, oh_ + 0.45, "cafe_steel_black")   # black fascia band
     for d_ in (sd0 - 0.1, sd1):                                         # black jambs
         cbx(gC, bU - t_ - 0.02, bU + 0.06, d_, d_ + 0.1, 0.0, oh_, "cafe_steel_black")
@@ -3428,8 +3926,9 @@ def build():
         box(gB, bU / 2 - 0.004, bU / 2 + 0.004, d_ - 0.004, d_ + 0.004, 2.45, 3.2, 0, xf=cxf)
         cylinder(gB, 0, 0, 0.0, 0.18, 0.16, 16, 0, xf=lambda q, d_=d_: cxf((bU / 2 + q[0], d_ + q[1], 2.3 + q[2])), r_top=0.05)
         blights_extra.append(list(cxf((bU / 2, d_, 2.2))))
-    cbx(gC, 0.0, bU, cD - t_, cD, -0.3, bH, "cafe_wall_beige")         # block back
-    cbx(gC, 0.0, bU, bD, cD, bH - 0.3, bH, "cafe_wall_beige")          # block roof slab
+    sbx(gC, 0.0, bU, cD - t_, cD, -0.3, "cafe_wall_beige")             # block back
+    sbx(gC, -0.3, bU, bD, cD, None, "cafe_wall_beige", off=-0.18, slab=0.2)   # sloped block roof slab
+    sbx(gC, -0.3, bU, max(bD, CF["roof"]["d"][1] + 0.1), cD + 0.15, None, "zinc_corrugated", off=-0.16, slab=0.02)   # roof sheet behind the canopy
     cbx(gC, 0.0, bU, bD + t_, cD - t_, 3.2, 3.3, "cafe_interior_dark")  # bar ceiling
     for (u0_, u1_) in ((dr0 - 0.1, dr0), (dr1, dr1 + 0.1)):            # black door frame
         cbx(gC, u0_, u1_, bD - 0.05, bD + t_, 0.0, 2.85, "cafe_steel_black")
@@ -3448,11 +3947,12 @@ def build():
         box(gB, *(lambda c: (c[0] - 0.004, c[0] + 0.004, c[1] - 0.004, c[1] + 0.004))((uu, bD + 2.9)), 2.4, 3.2, 0, xf=cxf)
         ellipsoid(gB, cxf((uu, bD + 2.9, 2.35)), 0.07, 0.09, 3, 8, 0)
     # storefront building: front wall above / beside the glass, lit room behind (tables, counter, TV)
-    cbx(gC, bU, cW, cB, cB + t_, 3.0, 6.2, "cafe_wall_beige")
+    sbx(gC, bU, cW, cB, cB + t_, 3.0, "cafe_wall_beige")              # storefront front wall up to the canopy pitch
     cbx(gC, cW - 0.2, cW, cB, cB + t_, -0.3, 3.0, "cafe_wall_beige")
-    cbx(gC, bU, cW, cD - t_, cD, -0.3, 6.2, "cafe_wall_beige")
+    sbx(gC, bU, cW, cD - t_, cD, -0.3, "cafe_wall_beige")
     cbx(gC, bU, cW, cB, cD, 3.3, 3.4, "cafe_interior_dark")            # ceiling
-    cbx(gC, bU, cW, cB, cD, 6.0, 6.2, "cafe_wall_beige")              # roof slab
+    sbx(gC, bU, cW + 0.3, cB, cD, None, "cafe_wall_beige", off=-0.18, slab=0.2)   # sloped roof slab
+    sbx(gC, bU, cW + 0.3, CF["roof"]["d"][1] + 0.1, cD + 0.15, None, "zinc_corrugated", off=-0.16, slab=0.02)
     cbx(gC, bU, cW, cB + t_, cD - t_, -0.3, 0.0, "cafe_wood_top")      # room floor
     cbx(gC, bU + 0.1, cW - 0.3, cD - t_ - 0.02, cD - t_, 0.0, 3.3, "cafe_interior_wall")
     cbx(gC, cW - 0.3, cW - 0.28, cB + t_, cD - t_, 0.0, 3.3, "cafe_interior_wall")
@@ -3462,6 +3962,23 @@ def build():
         cbx(gC, uk - 0.05, uk + 0.05, cB, cB + 0.14, 0.0, 3.0, "cafe_steel_black")
     cbx(gC, bU, cW, cB - 0.1, cB + 0.14, 3.0, 3.45, "cafe_steel_black")
     cbx(gC, bU + 0.3, cW - 0.2, cB, cB + 0.14, 0.0, 0.12, "cafe_steel_black")
+    cbx(gC, bU + 0.3, cW - 0.2, cB - 0.02, cB + 0.14, 2.38, 2.46, "cafe_steel_black")               # transom bar
+    for k in (2, 3):                                                   # pull handles on the middle doors
+        uk = bU + 0.3 + (cW - 0.5 - bU) * k / 5
+        for s_ in (-0.12, 0.12):
+            cbx(gC, uk + s_ - 0.015, uk + s_ + 0.015, cB - 0.09, cB - 0.06, 0.8, 1.6, "metal_box_grey")
+            cbx(gC, uk + s_ - 0.012, uk + s_ + 0.012, cB - 0.06, cB, 0.86, 0.9, "metal_box_grey")
+            cbx(gC, uk + s_ - 0.012, uk + s_ + 0.012, cB - 0.06, cB, 1.5, 1.54, "metal_box_grey")
+    # corners / edges: black skirting along both courtyard walls, steel coping on the wall tops, black edge on the street slab
+    cbx(gC, 0.0, 0.025, 2.6, cD, 0.0, 0.32, "cafe_steel_black")
+    cbx(gC, cW - 0.025, cW, 1.2, cB, 0.0, 0.32, "cafe_steel_black")
+    cbx(gC, cW - 0.2, cW - 0.18, cB - 0.025, cB, 0.0, 0.32, "cafe_steel_black")
+    cbx(gC, -0.34, 0.02, 2.58, cD, 5.05, 5.1, "cafe_steel_black")
+    cbx(gC, cW - 0.02, cW + 0.32, 1.18, cD, 5.05, 5.1, "cafe_steel_black")
+    cbx(gC, -0.37, 0.02, 0.18, 2.62, 4.4, 4.45, "cafe_steel_black")
+    for (eu0, eu1, ed0, ed1, ez1) in ((-0.37, -0.31, 0.16, 0.22, 4.45), (-0.03, 0.02, 0.16, 0.22, 4.45),
+                                      (cW - 0.03, cW + 0.33, 1.15, 1.21, 5.1)):   # rolled steel edge angles on the exposed wall ends
+        cbx(gC, eu0, eu1, ed0, ed1, -0.02, ez1, "cafe_steel_black")
     cbx(gC, cW - 3.6, cW - 0.6, cD - t_ - 0.7, cD - t_, 0.0, 1.05, "cafe_steel_black")   # counter
     cbx(gC, cW - 3.65, cW - 0.55, cD - t_ - 0.75, cD - t_, 1.05, 1.1, "cafe_wood_top")
     cbx(gC, bU + 1.0, bU + 2.6, cD - t_ - 0.05, cD - t_ - 0.02, 1.6, 2.5, "cafe_tv")
@@ -3473,9 +3990,12 @@ def build():
              (bU + 0.6, 2.2, cB, (0, -1)), (cW - 0.8, 2.2, cB, (0, -1)))
     for (lu, lz, ld, n) in lamps:
         cu_, cd_ = lu + n[0] * 0.08, ld + n[1] * 0.08
-        cbx(gC, cu_ - 0.06, cu_ + 0.06, cd_ - 0.06, cd_ + 0.06, lz, lz + 0.26, "cafe_steel_black")
-        cbx(gC, cu_ - 0.045, cu_ + 0.045, cd_ - 0.045, cd_ + 0.045, lz - 0.025, lz, "cafe_bulb_warm")
-        cbx(gC, cu_ - 0.045, cu_ + 0.045, cd_ - 0.045, cd_ + 0.045, lz + 0.26, lz + 0.285, "cafe_bulb_warm")
+        lx_ = lambda q, cu_=cu_, cd_=cd_: cxf((cu_ + q[0], cd_ + q[1], q[2]))
+        cylinder(gC, 0, 0, lz, lz + 0.26, 0.055, 16, CI["cafe_steel_black"], xf=lx_)           # up/down wall tube
+        cylinder(gC, 0, 0, lz - 0.012, lz, 0.045, 16, CI["cafe_bulb_warm"], xf=lx_)
+        cylinder(gC, 0, 0, lz + 0.26, lz + 0.272, 0.045, 16, CI["cafe_bulb_warm"], xf=lx_)
+        cbx(gC, lu - n[0] * 0.0, lu + n[0] * 0.03 + (0.02 if n[0] == 0 else 0), ld + n[1] * 0.03 - (0.02 if n[1] == 0 else 0),
+            ld + n[1] * 0.0 + (0.02 if n[1] == 0 else 0), lz + 0.1, lz + 0.16, "cafe_steel_black")   # wall arm
     cbx(gC, bU, bU + 0.3, bD + 0.2, bD + 0.55, 3.15, 3.55, "cafe_steel_black")   # speaker box
 
     def text_geo(gg, text, size, u0, z0, d_wall, slot, out=0.04, extrude=0.02, grow=1.0):
@@ -3582,19 +4102,31 @@ def build():
     nd_ = int(round((d1r - d0r) / RF["grid_d"]))
     for j in range(nd_ + 1):
         dj = d0r + (d1r - d0r) * j / nd_
-        w_, h_ = (0.12, 0.24) if j in (0, nd_) else (0.07, 0.14)
+        w_, h_ = (0.16, 0.32) if j in (0, nd_) else (0.08, 0.16)         # gable ends = heavy RHS frame (photos)
         for u_a in (0.0, cW):
             beam((u_a, dj, ez), (um, dj, rz), w_, h_)
     pf = [k / (RF["purlins"] + 1) for k in range(1, RF["purlins"] + 1)]
     pus = [um * f for f in pf] + [cW - um * f for f in pf]
     for uu in pus:
-        beam((uu, d0r, rzf(uu)), (uu, d1r, rzf(uu)), 0.05, 0.08)
+        beam((uu, d0r, rzf(uu)), (uu, d1r, rzf(uu)), 0.06, 0.1)
+    for sg_ in (-1, 1):                                                # folded ridge cap over the glass
+        cquad(gC, (um, d0r - 0.08, rz + 0.06), (um, d1r + 0.08, rz + 0.06), (um + sg_ * 0.22, d1r + 0.08, rzf(um + sg_ * 0.22) + 0.04),
+              (um + sg_ * 0.22, d0r - 0.08, rzf(um + sg_ * 0.22) + 0.04), (0, 0, 1), "cafe_steel_black")
+        cquad(gC, (um, d0r - 0.08, rz + 0.055), (um + sg_ * 0.22, d0r - 0.08, rzf(um + sg_ * 0.22) + 0.035),
+              (um + sg_ * 0.22, d1r + 0.08, rzf(um + sg_ * 0.22) + 0.035), (um, d1r + 0.08, rz + 0.055), (0, 0, -1), "cafe_steel_black")
+    for (uu, dj_) in ((0.0, d0r), (cW, d0r)):                          # knee braces at the front gable corners
+        sg_ = 1 if uu == 0.0 else -1
+        beam((uu, dj_, ez - 1.1), (uu + sg_ * 1.1, dj_, rzf(uu + sg_ * 1.1) - 0.3), 0.08, 0.08)
     for uu, w_, h_ in ((0.0, 0.16, 0.24), (cW, 0.16, 0.24), (um, 0.14, 0.22)):
         beam((uu, d0r, rzf(uu)), (uu, d1r, rzf(uu)), w_, h_)
     for uu in (0.12, cW - 0.12):
-        cbx(gC, uu - 0.09, uu + 0.09, d0r - 0.09, d0r + 0.09, 0.0, ez, "cafe_steel_black")
+        cbx(gC, uu - 0.11, uu + 0.11, d0r - 0.11, d0r + 0.11, 0.0, ez, "cafe_steel_black")
+        cbx(gC, uu - 0.17, uu + 0.17, d0r - 0.17, d0r + 0.17, 0.0, 0.012, "cafe_steel_black")   # base plate
+        for (bx_, by_) in ((-0.13, -0.13), (0.13, -0.13), (-0.13, 0.13), (0.13, 0.13)):        # anchor bolts
+            cylinder(gC, 0, 0, 0.012, 0.05, 0.012, 6, CI["metal_box_grey"], xf=lambda q, uu=uu, bx_=bx_, by_=by_: cxf((uu + bx_ + q[0], d0r + by_ + q[1], q[2])))
     blights = []
-    for uu in pus + [um]:
+    bus_ = [um * k / 4 for k in (1, 2, 3)] + [cW - um * k / 4 for k in (1, 2, 3)]   # bulb lines (sparser than the purlins)
+    for uu in bus_ + [um]:
         for j in range(nd_ + 1):
             dj = d0r + (d1r - d0r) * j / nd_
             if uu < bU and dj > bD:
@@ -3671,16 +4203,6 @@ def build():
         rings.append([[list(cxy(a0, b0)), list(cxy(a1, b0)), list(cxy(a1, b1)), list(cxy(a0, b1))], cgz - 0.5, cgz + 4.0])
     place("CAFE1994_FLOOR", gG, "ROAD", CSL, props=dict(cprops, note="physics: joins COLLISION_ROAD"))
     junction_roads.append("CAFE1994_FLOOR")
-    nseg_ = 16                                                         # walls meet the roof (photos: no gap under the glass)
-    for (d_w, u_a, u_b, z_top) in ((bD, 0.0, bU, bH), (cB, bU, cW, 6.2)):
-        for k in range(nseg_):
-            ua_, ub_ = u_a + (u_b - u_a) * k / nseg_, u_a + (u_b - u_a) * (k + 1) / nseg_
-            za_, zb_ = rzf(ua_) - 0.12, rzf(ub_) - 0.12
-            if max(za_, zb_) <= z_top:
-                continue
-            za_, zb_ = max(za_, z_top), max(zb_, z_top)
-            for dn_, dd_ in ((-1, d_w), (1, d_w + t_)):
-                cquad(gC, (ua_, dd_, z_top), (ub_, dd_, z_top), (ub_, dd_, zb_), (ua_, dd_, za_), (0, dn_, 0), "cafe_wall_beige")
     for ug_ in (0.0, cW):                                              # gutters along both low roof edges + downpipes
         sg_ = 1 if ug_ == 0.0 else -1
         cbx(gC, ug_ - sg_ * 0.02, ug_ + sg_ * 0.16, d0r - 0.1, d1r + 0.1, ez - 0.14, ez - 0.02, "cafe_steel_black")
@@ -3725,6 +4247,14 @@ def build():
     bl_["csp_light_cfg"] = json.dumps(CF["lights"])
     cpreset = tree_cfg["presets"]["shade_spreading"]
     for k, (tu, td) in enumerate(CF["trees"]):
+        if CF.get("tree_shapes"):                                      # hand-shaped from the photos (user 2026-12-17: 'sama persis')
+            sp_ = CF["tree_shapes"][k]
+            txf_ = lambda q: (cU[0] * q[0] + cN[0] * q[1], cU[1] * q[0] + cN[1] * q[1], q[2])
+            tg = tree_generator.build_custom(sp_, 1994 + k, cpreset["bark_material"], cpreset["leaf_material"], xf=txf_)
+            tme_ = create_shared_mesh(f"TREE_CAFE1994_{k:02d}_MESH", tg, [mat(m) for m in tg["material_slots"]])
+            place(f"TREE_CAFE1994_{k:02d}", None, "VEGETATION", [], loc=cxf((tu, td, 0.24)), mesh=tme_,
+                  props={"status": "1994 Coffee planter tree, hand-shaped from SV 2023 + user photos", "name": sp_.get("name", "")})
+            continue
         key = (cpreset["name"], k % 3)
         if key not in tree_meshes:
             tg = tree_generator.build_tree(cpreset, "LOD0", k % 3)
@@ -5004,6 +5534,89 @@ def build():
                              "result": "OK" if abs(total - P("train", "TRAIN_TOTAL_LENGTH_PROVISIONAL")) < 2 else "DIFFERS"})
     REPORT["checks"].append({"check": "panoramic position", "index": consist.index("PANORAMIC"),
                              "result": "OK (front: CC206, POWER_CAR, PANORAMIC)" if consist[:3] == ["CC206", "POWER_CAR", "PANORAMIC"] else "WRONG ORDER"})
+
+    # ---- NARIPAN NIGHT (2026-12-17, user: 'bangunan sekitarnya tidak ada lampu jadi jalannya kelihatan gelap'):
+    # galvanised single-arm LED PJU poles staggered on both walks (kerb 2.6 m in front of the property line, probed on the AA
+    # build) + warm gate / porch lamps on the property line wherever a lot has no light within 7 m. ----
+    sys.path.insert(0, os.path.join(ROOT, "scripts", "tools"))
+    import naripan_1994_lots as N94
+    gP, pju_l, gate_l = new_geo(), [], []
+    have_ = []
+    for o_ in bpy.data.objects:
+        if o_.get("csp_lights"):
+            have_ += [tuple(q_[:2]) for q_ in json.loads(o_["csp_lights"])]
+    obst_xy = [tuple(o_[1][:2]) for o_ in obstacles if len(o_) >= 2 and o_[1] is not None and len(o_[1]) >= 2]
+    PJU_SLOTS = ["metal_box_grey", "lamp_glass", "cafe_steel_black"]
+    no_pju = [(552.0, 590.0, 1)]                                       # 1994 Coffee driveway (north)
+
+    def walk_frame(x, side):
+        y0 = N94.interp(N94.NB if side > 0 else N94.SB, x)
+        y1 = N94.interp(N94.NB if side > 0 else N94.SB, x + 1.0)
+        tx, ty = 1.0, y1 - y0
+        L_ = math.hypot(tx, ty)
+        tx, ty = tx / L_, ty / L_
+        rd = (ty, -tx) if side > 0 else (-ty, tx)                     # unit vector from the property line toward the road
+        return (x, y0), rd
+    for side, xs_ in ((1, range(372, 968, 64)), (-1, range(404, 968, 64))):
+        for x in xs_:
+            if any(a_ <= x <= b_ and sd_ == side for a_, b_, sd_ in no_pju):
+                continue
+            for dx_ in (0.0, 3.0, -3.0, 6.0, -6.0):
+                (bx, by), rd = walk_frame(x + dx_, side)
+                px, py = bx + rd[0] * 2.2, by + rd[1] * 2.2
+                if all(math.dist((px, py), q_) > 2.0 for q_ in obst_xy):
+                    break
+            else:
+                continue
+            gz_ = z_aa(px, py)
+            cylinder(gP, px, py, gz_ - 0.3, gz_ + 0.4, 0.14, 10, 0)                    # cast base
+            cylinder(gP, px, py, gz_ + 0.4, gz_ + 8.0, 0.085, 10, 0, r_top=0.05)       # tapered galvanised shaft
+            ax_, ay_ = rd
+            arm = [(px, py, gz_ + 7.6), (px + ax_ * 0.6, py + ay_ * 0.6, gz_ + 7.95), (px + ax_ * 1.7, py + ay_ * 1.7, gz_ + 8.15)]
+            from mesh_primitives import tube as _tube
+            from braga_geo import extend as _extend
+            _extend(gP, _tube(arm, 0.04, 6, 0, radius_end=0.035))
+            hx, hy, hz = px + ax_ * 1.95, py + ay_ * 1.95, gz_ + 8.12                 # flat LED head
+            nx_, ny_ = -ay_, ax_
+            P_ = lambda a, b, z: (hx + ax_ * a + nx_ * b, hy + ay_ * a + ny_ * b, z)
+            for (za, zb, sl) in ((hz, hz + 0.09, 0),):
+                quad_facing(gP, P_(-0.32, -0.14, zb), P_(0.32, -0.14, zb), P_(0.32, 0.14, zb), P_(-0.32, 0.14, zb), (0, 0, 1), 0)
+                for (a0, b0, a1, b1) in ((-0.32, -0.14, 0.32, -0.14), (0.32, -0.14, 0.32, 0.14), (0.32, 0.14, -0.32, 0.14), (-0.32, 0.14, -0.32, -0.14)):
+                    quad_facing(gP, P_(a0, b0, za), P_(a1, b1, za), P_(a1, b1, zb), P_(a0, b0, zb), (a0 + a1, b0 + b1, 0), 0)
+            quad_facing(gP, P_(-0.28, -0.11, hz - 0.005), P_(-0.28, 0.11, hz - 0.005), P_(0.28, 0.11, hz - 0.005),
+                        P_(0.28, -0.11, hz - 0.005), (0, 0, -1), 1)                       # LED lens (night emissive)
+            pju_l.append([round(hx, 3), round(hy, 3), round(hz - 0.15, 3)])
+            obstacles.append((f"NARIPAN_PJU_{len(pju_l):02d}", (px, py)))
+    gG2 = new_geo()
+    for side in (1, -1):                                                  # gate / porch lamps where it is dark
+        for x in range(366, 968, 11):
+            (bx, by), rd = walk_frame(x, side)
+            if any(math.dist((bx, by), q_) < 7.0 for q_ in have_ + [tuple(q_[:2]) for q_ in pju_l]):
+                continue
+            if any(a_ <= x <= b_ and sd_ == side for a_, b_, sd_ in no_pju):
+                continue
+            lx, ly = bx + rd[0] * 0.12, by + rd[1] * 0.12
+            gz_ = z_aa(bx, by)
+            box(gG2, -0.07, 0.07, -0.07, 0.07, 2.35, 2.62, 2, xf=lambda q, lx=lx, ly=ly, gz_=gz_: (lx + q[0], ly + q[1], gz_ + q[2]))
+            box(gG2, -0.055, 0.055, -0.055, 0.055, 2.38, 2.58, 1, xf=lambda q, lx=lx, ly=ly, gz_=gz_: (lx + rd[0] * 0.003 + q[0], ly + rd[1] * 0.003 + q[1], gz_ + q[2]))
+            gate_l.append([round(lx + rd[0] * 0.3, 3), round(ly + rd[1] * 0.3, 3), round(gz_ + 2.4, 3)])
+            have_.append((bx, by))
+    if pju_l:
+        place("NARIPAN_PJU", gP, "STREET_FURNITURE", PJU_SLOTS, uv="mixed",
+              props={"status": "PATTERN: LED PJU every 64 m per side, staggered (positions ESTIMATED, user 2026-12-17)"})
+        o_ = bpy.data.objects.new("NARIPAN_PJU_LIGHTS", None)
+        COLL["STREET_FURNITURE"].objects.link(o_)
+        o_["csp_lights"] = json.dumps(pju_l)
+        o_["csp_light_cfg"] = json.dumps({"color": "1, 0.95, 0.86, 7", "range": 24, "fade_at": 450, "spec": 0.8,
+                                          "spot": 130, "sharp": 0.25, "dir": "0, -1, 0"})
+    if gate_l:
+        place("NARIPAN_GATE_LAMPS", gG2, "STREET_FURNITURE", PJU_SLOTS, uv="mixed",
+              props={"status": "gate / porch lamps on dark lots (PATTERN, user 2026-12-17)"})
+        o_ = bpy.data.objects.new("NARIPAN_GATE_LIGHTS", None)
+        COLL["STREET_FURNITURE"].objects.link(o_)
+        o_["csp_lights"] = json.dumps(gate_l)
+        o_["csp_light_cfg"] = json.dumps({"color": "1, 0.82, 0.58, 2.2", "range": 7, "fade_at": 250, "spec": 0.6})
+    REPORT.setdefault("checks", []).append({"check": "naripan night lights", "result": f"{len(pju_l)} PJU, {len(gate_l)} gate lamps"})
 
     # ---- SIGN LIGHTS (2026-10-08, user: semua tempelan pakai lampu halus kalau malam): every photo-textured sign / board /
     # banner / screen that has no CSP light within 4 m gets a soft light 1.2 m in front of it (two for wide boards). ----

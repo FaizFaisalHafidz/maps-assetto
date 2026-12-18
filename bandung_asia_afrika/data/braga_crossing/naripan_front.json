@@ -287,5 +287,432 @@
    "arm_m": 4.5
   }
  ],
- "signals_note": "in-game 2026-10-10 'kurang tiang lampu merah'; positions ESTIMATED at the walk corners, check in game"
+ "signals_note": "in-game 2026-10-10 'kurang tiang lampu merah'; positions ESTIMATED at the walk corners, check in game",
+ "the_naripan": {
+  "osm_way": "513238293",
+  "grow_m": 0.3,
+  "floors_z": [
+   0.0,
+   4.2,
+   7.4,
+   10.6,
+   13.8
+  ],
+  "glass_bay_m": 4.5,
+  "garden_wall_d": 9.3,
+  "garden_wall_u": [
+   1.0,
+   15.0
+  ],
+  "letters": "THE NARIPAN",
+  "cacti": [
+   [
+    3.2,
+    8.2
+   ],
+   [
+    12.5,
+    8.0
+   ],
+   [
+    16.5,
+    7.0
+   ]
+  ],
+  "source": "SV 2024 x276 / x300 (The Naripan hotel, Jl. Naripan): cream 4-storey, red-tile pent roofs, glass corner bay, garden letters; user 2026-12-18 'bangunan sekitar di bikin detail'",
+  "palms": [
+   [
+    2.0,
+    6.0
+   ],
+   [
+    9.0,
+    5.5
+   ],
+   [
+    18.0,
+    3.0
+   ]
+  ]
+ },
+ "tamblong_north": {
+  "source": "SV 2024 sv_1994/008..013 (x358..x369, y135..y215); user 2026-12-18: 'pemandangan dari arah tamblong masih kosong, harus terlihat meskipun ditutup water barrier'",
+  "lots": [
+   {
+    "side": "W",
+    "y": [
+     140.0,
+     151.0
+    ],
+    "type": "house",
+    "setback": 5.0,
+    "depth": 8.0,
+    "h": 4.2,
+    "gate": [
+     7.5,
+     10.0
+    ]
+   },
+   {
+    "side": "W",
+    "y": [
+     151.0,
+     166.0
+    ],
+    "type": "house",
+    "setback": 6.0,
+    "depth": 10.0,
+    "h": 4.6,
+    "gate": [
+     2.0,
+     5.5
+    ],
+    "porch": [
+     5.5,
+     9.5
+    ]
+   },
+   {
+    "side": "W",
+    "y": [
+     166.0,
+     181.0
+    ],
+    "type": "house",
+    "setback": 5.0,
+    "depth": 10.0,
+    "h": 4.8,
+    "gate": [
+     9.0,
+     13.0
+    ],
+    "wall": "plaster_white_aged"
+   },
+   {
+    "side": "W",
+    "y": [
+     181.0,
+     194.0
+    ],
+    "type": "house",
+    "setback": 7.0,
+    "depth": 9.0,
+    "h": 4.4,
+    "gate": [
+     1.0,
+     4.5
+    ],
+    "porch": [
+     6.0,
+     10.0
+    ]
+   },
+   {
+    "side": "W",
+    "y": [
+     194.0,
+     212.0
+    ],
+    "type": "carpark",
+    "gate": [
+     3.0,
+     9.0
+    ],
+    "office_h": 8.5,
+    "office_setback": 10.0,
+    "wall": "plaster_white_aged"
+   },
+   {
+    "side": "W",
+    "y": [
+     212.0,
+     240.0
+    ],
+    "type": "house",
+    "setback": 6.0,
+    "depth": 12.0,
+    "h": 5.0,
+    "gate": [
+     10.0,
+     14.0
+    ],
+    "porch": [
+     16.0,
+     21.0
+    ]
+   },
+   {
+    "side": "E",
+    "y": [
+     148.5,
+     160.0
+    ],
+    "type": "showroom",
+    "h": 11.5,
+    "sign": "KYMCO"
+   },
+   {
+    "side": "E",
+    "y": [
+     160.0,
+     167.0
+    ],
+    "type": "block",
+    "h": 13.0,
+    "wall": "plaster_green_aged",
+    "sign": "sign_blue"
+   },
+   {
+    "side": "E",
+    "y": [
+     176.0,
+     189.0
+    ],
+    "type": "block",
+    "h": 7.5,
+    "setback": 2.0,
+    "shutter": "shutter_brown",
+    "wall": "plaster_grey"
+   },
+   {
+    "side": "E",
+    "y": [
+     189.0,
+     206.0
+    ],
+    "type": "carpark",
+    "gate": [
+     6.0,
+     12.0
+    ],
+    "guard": 1.0,
+    "office_h": 11.0,
+    "office_setback": 12.0,
+    "tower": true,
+    "wall": "plaster_grey"
+   },
+   {
+    "side": "E",
+    "y": [
+     206.0,
+     222.0
+    ],
+    "type": "block",
+    "h": 10.0,
+    "shutter": "shutter_grey",
+    "sign": "sign_red"
+   },
+   {
+    "side": "E",
+    "y": [
+     222.0,
+     240.0
+    ],
+    "type": "block",
+    "h": 14.0,
+    "setback": 3.0,
+    "wall": "plaster_white_aged"
+   }
+  ],
+  "trees_y": [
+   150.0,
+   238.0
+  ],
+  "tree_every_m": 12.0,
+  "tree_preset": "shade_spreading"
+ },
+ "tamblong_south": {
+  "source": "SV 2024 sv_1994/004..006 (x347..x353, y43..y85, headings 90 / 180 / 270); AA ground resampled to y -60; user 2026-12-18 'arah asia afrika lengkong' -> 'Kerjakan'",
+  "osm_way": "174269805",
+  "y": [
+   -56.0,
+   76.0
+  ],
+  "face_e": 7.8,
+  "face_w": 9.6,
+  "road_half_m": {
+   "E": 5.5,
+   "W": 6.7
+  },
+  "sphere_every_m": 5.5,
+  "lots": [
+   {
+    "side": "E",
+    "y": [
+     61.0,
+     76.0
+    ],
+    "type": "colonial",
+    "h": 7.4,
+    "wall": "plaster_grey",
+    "bays": [
+     "door",
+     "door",
+     "window"
+    ],
+    "ac": [
+     6.0
+    ]
+   },
+   {
+    "side": "E",
+    "y": [
+     34.0,
+     61.0
+    ],
+    "type": "colonial",
+    "h": 7.6,
+    "bays": [
+     "boarded",
+     "window",
+     "window",
+     "boarded",
+     "door",
+     "window"
+    ],
+    "ac": [
+     6.0,
+     10.5,
+     21.0
+    ],
+    "roof_plants": 3
+   },
+   {
+    "side": "E",
+    "y": [
+     10.0,
+     34.0
+    ],
+    "type": "colonial",
+    "h": 7.2,
+    "pediment": true,
+    "bays": [
+     "kiosk",
+     "boarded",
+     "boarded",
+     "door"
+    ],
+    "banner": "sign_board_yellow",
+    "roof_plants": 2
+   },
+   {
+    "side": "E",
+    "y": [
+     -12.0,
+     10.0
+    ],
+    "type": "colonial",
+    "h": 7.4,
+    "wall": "plaster_stained_white",
+    "bays": [
+     "door",
+     "window",
+     "window",
+     "door",
+     "window"
+    ],
+    "ac": [
+     5.0
+    ]
+   },
+   {
+    "side": "E",
+    "y": [
+     -36.0,
+     -12.0
+    ],
+    "type": "colonial",
+    "h": 7.8,
+    "bays": [
+     "boarded",
+     "door",
+     "boarded",
+     "window"
+    ],
+    "roof_plants": 2
+   },
+   {
+    "side": "E",
+    "y": [
+     -56.0,
+     -36.0
+    ],
+    "type": "colonial",
+    "h": 7.3,
+    "pediment": true,
+    "wall": "plaster_stained_white",
+    "bays": [
+     "door",
+     "kiosk",
+     "door"
+    ],
+    "ac": [
+     12.0
+    ]
+   },
+   {
+    "side": "W",
+    "y": [
+     61.0,
+     92.0
+    ],
+    "type": "hedge_front",
+    "palms": [
+     [
+      8.0,
+      -3.0
+     ],
+     [
+      20.0,
+      -3.0
+     ]
+    ]
+   },
+   {
+    "side": "W",
+    "y": [
+     26.0,
+     61.0
+    ],
+    "type": "planter_front",
+    "gate": [
+     12.0,
+     21.0
+    ],
+    "billboard": [
+     2.0,
+     9.0
+    ],
+    "awning": [
+     12.0,
+     22.0
+    ],
+    "palms": [
+     [
+      1.0,
+      -2.5
+     ],
+     [
+      10.5,
+      -2.5
+     ],
+     [
+      23.0,
+      -2.5
+     ],
+     [
+      33.0,
+      -2.5
+     ]
+    ]
+   }
+  ],
+  "tower": {
+   "osm_way": "421572121",
+   "inset_m": 8.0,
+   "h": 36.0,
+   "first_floor_m": 6.0
+  },
+  "note": "2026-12-18: walls >= 7.2 m and face 0.3 m in front of the AA boxes (6.5-8 m tall, face at +8.1) - lower shells let the plain AA walls show; E lot 1 stops at y 76 (BRAGA_ROW_SRT_IDP holds the corner)"
+ }
 }

@@ -1,0 +1,38 @@
+{
+ "front_40": {
+  "pano": "Gs7RrL48masa9GwalXzv2Q",
+  "yaw": 127.6,
+  "pitch": -6,
+  "fov": 70
+ },
+ "front_25": {
+  "pano": "gbAhPmW3o2-j_Ar5uqmnsQ",
+  "yaw": 131,
+  "pitch": -12,
+  "fov": 90
+ },
+ "frames": {
+  "pano": "3PjuTe8PPIfZjj4LESHJWQ",
+  "yaw": 138.5,
+  "pitch": -8,
+  "fov": 60
+ },
+ "lane": {
+  "pano": "geRU1gCP23_Olm6Fmcf6TA",
+  "yaw": 123,
+  "pitch": 0,
+  "fov": 100
+ },
+ "lane_right": {
+  "pano": "geRU1gCP23_Olm6Fmcf6TA",
+  "yaw": 213,
+  "pitch": 0,
+  "fov": 100
+ },
+ "back": {
+  "pano": "m4MbPREk6abh3RPTeWzvSw",
+  "yaw": 303,
+  "pitch": -6,
+  "fov": 80
+ }
+}

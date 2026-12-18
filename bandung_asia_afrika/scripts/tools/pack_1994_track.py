@@ -403,8 +403,13 @@ def main():
     if not box:                                                     # the train / crossing script is not in the area map
         copies += [(os.path.join(pc.SRC_BR, "extension", "lua"), os.path.join(ext, "lua")),
                    (os.path.join(pc.SRC_BR, "extension", "sfx"), os.path.join(ext, "sfx"))]
-    elif os.path.isdir(os.path.join(ext, "lua")):
-        shutil.rmtree(os.path.join(ext, "lua"))
+    else:                                                           # area map: only the Naripan shop doors script
+        if os.path.isdir(os.path.join(ext, "lua")):
+            shutil.rmtree(os.path.join(ext, "lua"))
+        if os.path.isfile(os.path.join(pc.SRC_BR, "extension", "lua", "naripan_stores.lua")):
+            os.makedirs(os.path.join(ext, "lua"), exist_ok=True)
+            shutil.copyfile(os.path.join(pc.SRC_BR, "extension", "lua", "naripan_stores.lua"), os.path.join(ext, "lua", "naripan_stores.lua"))
+            copies.append((os.path.join(pc.SRC_BR, "extension", "sfx"), os.path.join(ext, "sfx")))
     for src, dst in copies:
         if os.path.isdir(src):
             shutil.copytree(src, dst, dirs_exist_ok=True)
@@ -437,10 +442,10 @@ def main():
             keep.append(line)
         open(tt, "w", newline="\r\n").write("\n".join(keep) + "\n")
     make_map()
-    lua = os.path.join(ext, "lua", "braga_crossing.lua")
-    if os.path.isfile(lua):
-        s = open(lua, encoding="utf-8").read().replace(f'track_id = "{pc.BR}"', f'track_id = "{CFG["track_id"]}"')
-        open(lua, "w", encoding="utf-8", newline="\n").write(s)
+    for lua in (os.path.join(ext, "lua", "braga_crossing.lua"), os.path.join(ext, "lua", "naripan_stores.lua")):
+        if os.path.isfile(lua):
+            s = open(lua, encoding="utf-8").read().replace(f'track_id = "{pc.BR}"', f'track_id = "{CFG["track_id"]}"')
+            open(lua, "w", encoding="utf-8", newline="\n").write(s)
     merged = pc.merge_ext(os.path.join(pc.SRC_AA, "extension", "ext_config.ini"), os.path.join(pc.SRC_BR, "extension", "ext_config.ini"))
     if box:                                                         # lights outside the area + the train script: dropped
         import re
@@ -454,7 +459,7 @@ def main():
                 cur[1].append(line)
         keep_, n_l = [], 0
         for name, lines in secs:
-            if name.startswith("SCRIPT"):
+            if name.startswith("SCRIPT") and not any("naripan_stores" in l for l in lines):
                 continue
             if name.startswith("LIGHT_") and name != "LIGHT_POLLUTION":
                 pos = next((l.split("=", 1)[1] for l in lines if l.strip().startswith("POSITION")), None)

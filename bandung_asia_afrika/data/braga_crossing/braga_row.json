@@ -10361,237 +10361,6 @@
    "extras": false
   },
   {
-   "name": "NRP_BIOTEST",
-   "A": [
-    423.27,
-    103.88
-   ],
-   "N": [
-    -0.1893,
-    -0.9819
-   ],
-   "length": 42.77,
-   "gz": 2.21,
-   "lit_pct": 45,
-   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
-   "uplights": true,
-   "weathering": false,
-   "group": "NARIPAN_1994",
-   "side": "N",
-   "x": [
-    379.0,
-    421.0
-   ],
-   "style": "shoprow",
-   "depth": 24.0,
-   "units": [
-    {
-     "w": 1,
-     "kind": "glass",
-     "frame": "metal_dark",
-     "interior": "cafe_interior_dark",
-     "shelves": false
-    },
-    {
-     "w": 1,
-     "kind": "glass",
-     "frame": "metal_dark",
-     "interior": "cafe_interior_dark",
-     "shelves": false
-    },
-    {
-     "w": 1,
-     "kind": "glass",
-     "frame": "metal_dark",
-     "interior": "cafe_interior_dark",
-     "shelves": false
-    },
-    {
-     "w": 1,
-     "kind": "glass",
-     "frame": "metal_dark",
-     "interior": "cafe_interior_dark",
-     "shelves": false
-    },
-    {
-     "w": 1,
-     "kind": "glass",
-     "frame": "metal_dark",
-     "interior": "cafe_interior_dark",
-     "shelves": false
-    }
-   ],
-   "height": 8.6,
-   "floors": 2,
-   "wall": "plaster_white_aged",
-   "upper": {
-    "kind": "windows",
-    "n": 10,
-    "frame": "metal_dark",
-    "u0": 1.0,
-    "u1": 1.0
-   },
-   "front_pad": 12.0,
-   "pad_slot": "sidewalk_andesite",
-   "letters": [
-    {
-     "text": "Biotest",
-     "u": 14.0,
-     "z": 6.1,
-     "size": 1.05,
-     "slot": "sign_red",
-     "out": 0.08
-    }
-   ],
-   "extras": true
-  },
-  {
-   "name": "NRP_FRIGIA_AC",
-   "A": [
-    441.0,
-    88.0
-   ],
-   "N": [
-    -0.2006,
-    -0.9797
-   ],
-   "length": 19.39,
-   "gz": 1.86,
-   "lit_pct": 45,
-   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
-   "uplights": true,
-   "weathering": true,
-   "group": "NARIPAN_1994",
-   "side": "N",
-   "x": [
-    422.0,
-    441.0
-   ],
-   "style": "shoprow",
-   "depth": 14.0,
-   "units": [
-    {
-     "w": 1,
-     "kind": "shutter",
-     "slot": "shutter_grey",
-     "rust": 0.3
-    },
-    {
-     "w": 1,
-     "kind": "glass",
-     "frame": "metal_dark",
-     "interior": "cafe_interior_dark",
-     "shelves": false
-    },
-    {
-     "w": 1,
-     "kind": "glass",
-     "frame": "metal_dark",
-     "interior": "cafe_interior_dark",
-     "shelves": false
-    },
-    {
-     "w": 1,
-     "kind": "glass",
-     "frame": "metal_dark",
-     "interior": "cafe_interior_dark",
-     "shelves": false
-    }
-   ],
-   "height": 7.8,
-   "floors": 2,
-   "wall": "plaster_stained_white",
-   "upper": {
-    "kind": "windows",
-    "n": 6,
-    "frame": "metal_dark"
-   },
-   "stripes": [
-    [
-     "sign_blue",
-     3.3,
-     3.5
-    ],
-    [
-     "sign_red",
-     3.5,
-     3.6
-    ]
-   ],
-   "letters": [
-    {
-     "text": "PT. FRIGIA AC",
-     "u": 15.5,
-     "z": 2.75,
-     "size": 0.38,
-     "slot": "sign_blue",
-     "out": 0.1
-    }
-   ],
-   "extras": true
-  },
-  {
-   "name": "NRP_KOPI_KLEPON",
-   "A": [
-    462.0,
-    83.79
-   ],
-   "N": [
-    -0.1966,
-    -0.9805
-   ],
-   "length": 20.4,
-   "gz": 1.63,
-   "lit_pct": 45,
-   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
-   "uplights": true,
-   "weathering": false,
-   "group": "NARIPAN_1994",
-   "side": "N",
-   "x": [
-    442.0,
-    462.0
-   ],
-   "style": "fenced_villa",
-   "depth": 16.0,
-   "fence": "white",
-   "gates": [
-    [
-     4.0,
-     2.4
-    ],
-    [
-     15.0,
-     2.4
-    ]
-   ],
-   "setback": 6.0,
-   "height": 4.6,
-   "house_depth": 11.0,
-   "roof_rise": 3.4,
-   "house_u": [
-    2.0,
-    18.0
-   ],
-   "trees": [
-    [
-     3.0,
-     "shade_round"
-    ]
-   ],
-   "letters": [
-    {
-     "text": "KOPI KLEPON",
-     "u": 10.0,
-     "z": 3.3,
-     "size": 0.45,
-     "slot": "cafe_logo_gold",
-     "out": 0.1
-    }
-   ],
-   "extras": true
-  },
-  {
    "name": "NRP_CARPARK",
    "A": [
     466.54,
@@ -10617,67 +10386,6 @@
    "depth": 22.0,
    "floors": 6,
    "floor_h": 3.0,
-   "extras": true
-  },
-  {
-   "name": "NRP_N49",
-   "A": [
-    481.0,
-    79.9
-   ],
-   "N": [
-    -0.2005,
-    -0.9797
-   ],
-   "length": 15.31,
-   "gz": 1.3,
-   "lit_pct": 45,
-   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
-   "uplights": true,
-   "weathering": true,
-   "group": "NARIPAN_1994",
-   "side": "N",
-   "x": [
-    466.0,
-    481.0
-   ],
-   "style": "shoprow",
-   "depth": 14.0,
-   "units": [
-    {
-     "w": 1,
-     "kind": "glass",
-     "frame": "metal_dark",
-     "interior": "cafe_interior_dark",
-     "shelves": false
-    },
-    {
-     "w": 1,
-     "kind": "shutter",
-     "slot": "shutter_grey",
-     "rust": 0.3
-    }
-   ],
-   "height": 14.0,
-   "floors": 4,
-   "wall": "plaster_dark_grey",
-   "upper": {
-    "kind": "windows",
-    "n": 4,
-    "frame": "metal_dark",
-    "u0": 0.6,
-    "u1": 0.6
-   },
-   "letters": [
-    {
-     "text": "N49",
-     "u": 5.0,
-     "z": 10.5,
-     "size": 1.2,
-     "slot": "plaster_white_aged",
-     "out": 0.1
-    }
-   ],
    "extras": true
   },
   {
@@ -10722,86 +10430,6 @@
    "extras": true
   },
   {
-   "name": "NRP_KIOSK_WORKSHOP",
-   "A": [
-    508.0,
-    74.53
-   ],
-   "N": [
-    -0.1942,
-    -0.981
-   ],
-   "length": 13.25,
-   "gz": 0.86,
-   "lit_pct": 45,
-   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
-   "uplights": true,
-   "weathering": false,
-   "group": "NARIPAN_1994",
-   "side": "N",
-   "x": [
-    495.0,
-    508.0
-   ],
-   "style": "warung_row",
-   "depth": 4.0,
-   "eave": 2.4,
-   "ridge": 3.0,
-   "banners": [],
-   "trees": [
-    [
-     4.0,
-     "shade_spreading"
-    ]
-   ],
-   "extras": false
-  },
-  {
-   "name": "NRP_BARBER_STB",
-   "A": [
-    531.0,
-    70.0
-   ],
-   "N": [
-    -0.193,
-    -0.9812
-   ],
-   "length": 22.42,
-   "gz": 0.66,
-   "lit_pct": 45,
-   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
-   "uplights": true,
-   "weathering": false,
-   "group": "NARIPAN_1994",
-   "side": "N",
-   "x": [
-    509.0,
-    531.0
-   ],
-   "style": "fenced_villa",
-   "depth": 16.0,
-   "fence": "white",
-   "gates": [
-    [
-     7.0,
-     2.4
-    ],
-    [
-     14.0,
-     2.4
-    ]
-   ],
-   "setback": 4.0,
-   "height": 4.2,
-   "house_depth": 11.0,
-   "roof_rise": 2.8,
-   "house_u": [
-    1.0,
-    21.0
-   ],
-   "extras": true
-  },
-  {
    "name": "NRP_WARUNG_BASECAMP",
    "A": [
     566.0,
@@ -10839,243 +10467,6 @@
     ]
    ],
    "extras": false
-  },
-  {
-   "name": "NRP_HOUSE_SLAT",
-   "A": [
-    597.0,
-    57.45
-   ],
-   "N": [
-    -0.1819,
-    -0.9833
-   ],
-   "length": 14.24,
-   "gz": -0.21,
-   "lit_pct": 45,
-   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
-   "uplights": true,
-   "weathering": false,
-   "group": "NARIPAN_1994",
-   "side": "N",
-   "x": [
-    583.0,
-    597.0
-   ],
-   "style": "fenced_villa",
-   "depth": 16.0,
-   "fence": "white",
-   "gates": [
-    [
-     6.0,
-     2.4
-    ]
-   ],
-   "setback": 4.0,
-   "height": 4.4,
-   "house_depth": 11.0,
-   "roof_rise": 2.8,
-   "house_u": [
-    1.0,
-    13.0
-   ],
-   "extras": true
-  },
-  {
-   "name": "NRP_ALFAMART",
-   "A": [
-    611.45,
-    62.93
-   ],
-   "N": [
-    -0.1812,
-    -0.9834
-   ],
-   "length": 13.22,
-   "gz": -0.28,
-   "lit_pct": 45,
-   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
-   "uplights": true,
-   "weathering": false,
-   "group": "NARIPAN_1994",
-   "side": "N",
-   "x": [
-    597.0,
-    610.0
-   ],
-   "style": "shoprow",
-   "depth": 14.0,
-   "units": [
-    {
-     "w": 1,
-     "kind": "mart",
-     "brand": "alfamart",
-     "door": "left",
-     "frame": "metal_box_grey",
-     "back": 11.0,
-     "terrace": [
-      [
-       0.6,
-       "boxes"
-      ]
-     ]
-    },
-    {
-     "w": 1,
-     "kind": "mart",
-     "brand": "alfamart",
-     "door": "right",
-     "frame": "metal_box_grey",
-     "back": 11.0,
-     "terrace": [
-      [
-       1.2,
-       "galon"
-      ]
-     ]
-    }
-   ],
-   "height": 8.4,
-   "floors": 2,
-   "gf": 3.4,
-   "wall": "plaster_stained_white",
-   "pier": 0.6,
-   "upper": {
-    "kind": "none"
-   },
-   "louvers": [
-    [
-     0.2,
-     12.8,
-     5.15,
-     6.6,
-     "metal_dark"
-    ]
-   ],
-   "fascia_segments": [
-    [
-     0.3,
-     12.7,
-     4.25,
-     5.1,
-     "sign_red",
-     "paint_yellow"
-    ]
-   ],
-   "signs": [
-    {
-     "u": 6.5,
-     "z": 4.72,
-     "w": 2.5,
-     "h": 0.8,
-     "mat": "logo_alfamart",
-     "box": "plaster_white_aged",
-     "out": 0.45
-    }
-   ],
-   "props": [
-    {
-     "type": "pylon",
-     "u": 0.6,
-     "d": 7.0,
-     "w": 3.0,
-     "h": 1.5,
-     "z": 5.4,
-     "mat": "logo_alfamart",
-     "round": true
-    },
-    {
-     "type": "flag_banner",
-     "u": 12.4,
-     "d": 1.2,
-     "slot": "sign_red"
-    }
-   ],
-   "pipe": true,
-   "front_pad": 8.0,
-   "pad_slot": "sidewalk_andesite",
-   "extras": true
-  },
-  {
-   "name": "NRP_KALAM_HIDUP",
-   "A": [
-    628.0,
-    51.75
-   ],
-   "N": [
-    -0.181,
-    -0.9835
-   ],
-   "length": 18.3,
-   "gz": -0.35,
-   "lit_pct": 45,
-   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
-   "uplights": true,
-   "weathering": true,
-   "group": "NARIPAN_1994",
-   "side": "N",
-   "x": [
-    610.0,
-    628.0
-   ],
-   "style": "shoprow",
-   "depth": 14.0,
-   "units": [
-    {
-     "w": 1,
-     "kind": "glass",
-     "frame": "metal_dark",
-     "interior": "cafe_interior_dark",
-     "shelves": false
-    },
-    {
-     "w": 1,
-     "kind": "glass",
-     "frame": "window_frame_white",
-     "interior": "cafe_interior_dark",
-     "shelves": false
-    },
-    {
-     "w": 1,
-     "kind": "shutter",
-     "slot": "shutter_grey",
-     "rust": 0.3
-    }
-   ],
-   "height": 6.2,
-   "floors": 1,
-   "wall": "plaster_stained_white",
-   "stripes": [
-    [
-     "sign_blue",
-     4.6,
-     4.9
-    ],
-    [
-     "sign_red",
-     5.6,
-     5.9
-    ]
-   ],
-   "letters": [
-    {
-     "text": "Kalam Hidup",
-     "u": 10.0,
-     "z": 4.95,
-     "size": 0.55,
-     "slot": "sign_red",
-     "out": 0.1
-    },
-    {
-     "text": "KH",
-     "u": 16.0,
-     "z": 5.2,
-     "size": 0.8,
-     "slot": "sign_red",
-     "out": 0.1
-    }
-   ],
-   "extras": true
   },
   {
    "name": "SRT_IDP",
@@ -11245,7 +10636,15 @@
    "depth": 4.0,
    "eave": 2.4,
    "ridge": 3.0,
-   "banners": [],
+   "banners": [
+    {
+     "u": 7.0,
+     "z": 1.85,
+     "w": 3.0,
+     "h": 0.94,
+     "mat": "n94g_lontong_kari"
+    }
+   ],
    "trees": [
     [
      3.0,
@@ -11342,81 +10741,6 @@
    "extras": true
   },
   {
-   "name": "SRT_DIETGO",
-   "A": [
-    469.0,
-    68.25
-   ],
-   "N": [
-    0.1992,
-    0.98
-   ],
-   "length": 17.35,
-   "gz": 1.26,
-   "lit_pct": 45,
-   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
-   "uplights": true,
-   "weathering": true,
-   "group": "NARIPAN_1994",
-   "side": "S",
-   "x": [
-    469.0,
-    486.0
-   ],
-   "style": "shoprow",
-   "depth": 14.0,
-   "units": [
-    {
-     "w": 1,
-     "kind": "glass",
-     "frame": "sign_green",
-     "interior": "cafe_interior_dark",
-     "shelves": false
-    },
-    {
-     "w": 1,
-     "kind": "glass",
-     "frame": "sign_green",
-     "interior": "cafe_interior_dark",
-     "shelves": false
-    },
-    {
-     "w": 1,
-     "kind": "glass",
-     "frame": "metal_dark",
-     "interior": "cafe_interior_dark",
-     "shelves": false
-    }
-   ],
-   "height": 13.2,
-   "floors": 4,
-   "wall": "plaster_stained_white",
-   "upper": {
-    "kind": "windows",
-    "n": 4,
-    "frame": "metal_dark",
-    "cols": 2
-   },
-   "stripes": [
-    [
-     "sign_green",
-     3.4,
-     4.0
-    ]
-   ],
-   "letters": [
-    {
-     "text": "dietGO",
-     "u": 6.0,
-     "z": 3.45,
-     "size": 0.45,
-     "slot": "plaster_white_aged",
-     "out": 0.16
-    }
-   ],
-   "extras": true
-  },
-  {
    "name": "SRT_LATTICE",
    "A": [
     487.0,
@@ -11444,6 +10768,677 @@
    "extras": true
   },
   {
+   "name": "NRP_RAISED_HOUSE",
+   "A": [
+    566.0,
+    67.49
+   ],
+   "N": [
+    -0.1889,
+    -0.982
+   ],
+   "length": 17.31,
+   "gz": 0.12,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    549.0,
+    566.0
+   ],
+   "walk_d": [
+    4.22,
+    4.22
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "n94_raised_house",
+   "raise_": 1.9,
+   "house_setback": 6.0
+  },
+  {
+   "name": "NRP_GABLE_HOUSE",
+   "A": [
+    593.0,
+    58.4
+   ],
+   "N": [
+    -0.1789,
+    -0.9839
+   ],
+   "length": 11.18,
+   "gz": -0.2,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    582.0,
+    593.0
+   ],
+   "walk_d": [
+    0.2,
+    0.17
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "n94_gable_house",
+   "gate": [
+    2.0,
+    6.2
+   ],
+   "house_u": [
+    0.8,
+    8.8
+   ],
+   "house_setback": 6.0,
+   "carport_w": 2.1
+  },
+  {
+   "name": "NRP_GREY_SHED",
+   "A": [
+    598.0,
+    57.27
+   ],
+   "N": [
+    -0.1821,
+    -0.9833
+   ],
+   "length": 5.49,
+   "gz": -0.26,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    592.6,
+    598.0
+   ],
+   "walk_d": [
+    0.0,
+    0.0
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "n94_grey_shed",
+   "house_setback": 10.0
+  },
+  {
+   "name": "NRP_ALFAMART",
+   "A": [
+    607.0,
+    55.61
+   ],
+   "N": [
+    -0.1814,
+    -0.9834
+   ],
+   "length": 9.15,
+   "gz": -0.29,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    598.0,
+    607.0
+   ],
+   "walk_d": [
+    -0.0,
+    0.0
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "n94_alfamart",
+   "house_setback": 15.0,
+   "pylon_u": 2.6,
+   "pylon_d": 1.0
+  },
+  {
+   "name": "NRP_KALAM_HIDUP",
+   "A": [
+    628.0,
+    58.6
+   ],
+   "N": [
+    -0.1961,
+    -0.9806
+   ],
+   "length": 21.42,
+   "gz": -0.34,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    607.0,
+    628.0
+   ],
+   "walk_d": [
+    6.68,
+    7.05
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "n94_kalam_hidup",
+   "west_w": 7.0,
+   "setback_w": 9.6,
+   "setback_e": 6.5
+  },
+  {
+   "name": "NRP_HOUSE69",
+   "A": [
+    646.0,
+    55.0
+   ],
+   "N": [
+    -0.1961,
+    -0.9806
+   ],
+   "length": 18.36,
+   "gz": -0.45,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    628.0,
+    646.0
+   ],
+   "walk_d": [
+    6.14,
+    6.68
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "n94_house69",
+   "house_setback": 6.0
+  },
+  {
+   "name": "SRT_CITRA_GRIYA",
+   "A": [
+    539.5,
+    41.5
+   ],
+   "N": [
+    0.1835,
+    0.983
+   ],
+   "length": 15.26,
+   "gz": 0.25,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "S",
+   "x": [
+    539.5,
+    554.5
+   ],
+   "walk_d": [
+    12.58,
+    12.46
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "s94_citra_griya",
+   "indo_u": [
+    1.0,
+    9.4
+   ]
+  },
+  {
+   "name": "SRT_GLASS_DARK",
+   "A": [
+    554.5,
+    39.35
+   ],
+   "N": [
+    0.1867,
+    0.9824
+   ],
+   "length": 10.18,
+   "gz": 0.04,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "S",
+   "x": [
+    554.5,
+    564.5
+   ],
+   "walk_d": [
+    11.81,
+    11.81
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "s94_glass_dark"
+  },
+  {
+   "name": "SRT_DUNIA",
+   "A": [
+    564.5,
+    38.2
+   ],
+   "N": [
+    0.1886,
+    0.9821
+   ],
+   "length": 12.73,
+   "gz": -0.07,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "S",
+   "x": [
+    564.5,
+    577.0
+   ],
+   "walk_d": [
+    11.07,
+    11.15
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "s94_dunia",
+   "banner_u": 0.8
+  },
+  {
+   "name": "SRT_GREY_SHUTTER",
+   "A": [
+    577.0,
+    35.8
+   ],
+   "N": [
+    0.1961,
+    0.9806
+   ],
+   "length": 4.08,
+   "gz": -0.17,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "S",
+   "x": [
+    577.0,
+    581.0
+   ],
+   "walk_d": [
+    11.13,
+    11.19
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "s94_grey_shutter"
+  },
+  {
+   "name": "SRT_CLASSIC",
+   "A": [
+    581.0,
+    34.1
+   ],
+   "N": [
+    0.1875,
+    0.9823
+   ],
+   "length": 11.2,
+   "gz": -0.2,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "S",
+   "x": [
+    581.0,
+    592.0
+   ],
+   "walk_d": [
+    12.1,
+    12.16
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "s94_classic"
+  },
+  {
+   "name": "SRT_MONEY_CHANGER",
+   "A": [
+    592.0,
+    32.0
+   ],
+   "N": [
+    0.1843,
+    0.9829
+   ],
+   "length": 8.14,
+   "gz": -0.26,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "S",
+   "x": [
+    592.0,
+    600.0
+   ],
+   "walk_d": [
+    12.17,
+    12.19
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "s94_money_changer"
+  },
+  {
+   "name": "SRT_HOUSES_E",
+   "A": [
+    601.0,
+    31.0
+   ],
+   "N": [
+    0.1835,
+    0.983
+   ],
+   "length": 15.26,
+   "gz": -0.31,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "S",
+   "x": [
+    601.0,
+    616.0
+   ],
+   "walk_d": [
+    11.52,
+    11.56
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "s94_houses_e",
+   "house_setback": 4.0,
+   "garden": false
+  },
+  {
+   "name": "SRT_GARDEN_CITY",
+   "A": [
+    624.0,
+    29.6
+   ],
+   "N": [
+    0.1832,
+    0.9831
+   ],
+   "length": 22.38,
+   "gz": -0.42,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "S",
+   "x": [
+    624.0,
+    646.0
+   ],
+   "walk_d": [
+    8.73,
+    9.08
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "s94_houses_e",
+   "house_setback": 5.0
+  },
+  {
+   "name": "NRP_BIOTEST",
+   "A": [
+    421.0,
+    92.09
+   ],
+   "N": [
+    -0.1894,
+    -0.9819
+   ],
+   "length": 42.77,
+   "gz": 2.21,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    379.0,
+    421.0
+   ],
+   "walk_d": [
+    -0.0,
+    -0.0
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "n94_biotest",
+   "house_setback": 16.0
+  },
+  {
+   "name": "NRP_FRIGIA_AC",
+   "A": [
+    441.0,
+    88.0
+   ],
+   "N": [
+    -0.2006,
+    -0.9797
+   ],
+   "length": 19.39,
+   "gz": 1.86,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    422.0,
+    441.0
+   ],
+   "walk_d": [
+    -0.0,
+    -0.0
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "n94_frigia",
+   "west_w": 8.0,
+   "house_setback": 4.5
+  },
+  {
+   "name": "NRP_KOPI_KLEPON",
+   "A": [
+    462.0,
+    83.79
+   ],
+   "N": [
+    -0.1966,
+    -0.9805
+   ],
+   "length": 20.4,
+   "gz": 1.63,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    442.0,
+    462.0
+   ],
+   "walk_d": [
+    -0.0,
+    -0.0
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "n94_kopi_klepon",
+   "house_setback": 7.0
+  },
+  {
+   "name": "NRP_N49",
+   "A": [
+    481.0,
+    79.9
+   ],
+   "N": [
+    -0.2005,
+    -0.9797
+   ],
+   "length": 15.31,
+   "gz": 1.3,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    466.0,
+    481.0
+   ],
+   "walk_d": [
+    0.0,
+    -0.0
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "n94_n49",
+   "house_setback": 6.0,
+   "gold_u": [
+    3.0,
+    9.6
+   ]
+  },
+  {
+   "name": "NRP_KIOSK_WORKSHOP",
+   "A": [
+    508.0,
+    74.53
+   ],
+   "N": [
+    -0.1939,
+    -0.981
+   ],
+   "length": 13.25,
+   "gz": 0.86,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    495.0,
+    508.0
+   ],
+   "walk_d": [
+    0.0,
+    -0.0
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "n94_workshop",
+   "house_setback": 6.5
+  },
+  {
+   "name": "NRP_BARBER_STB",
+   "A": [
+    531.0,
+    70.0
+   ],
+   "N": [
+    -0.1931,
+    -0.9812
+   ],
+   "length": 22.42,
+   "gz": 0.66,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    509.0,
+    531.0
+   ],
+   "walk_d": [
+    -0.0,
+    -0.0
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "n94_barber_stb",
+   "house_setback": 4.0,
+   "barber_w": 10.0
+  },
+  {
+   "name": "SRT_DIETGO",
+   "A": [
+    469.0,
+    68.25
+   ],
+   "N": [
+    0.1989,
+    0.98
+   ],
+   "length": 17.35,
+   "gz": 1.26,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "S",
+   "x": [
+    469.0,
+    486.0
+   ],
+   "walk_d": [
+    0.0,
+    0.0
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "s94_dietgo",
+   "house_setback": 5.0
+  },
+  {
    "name": "SRT_HOUSE_GRAFFITI",
    "A": [
     504.0,
@@ -11455,8 +11450,8 @@
    ],
    "length": 16.3,
    "gz": 0.73,
-   "lit_pct": 45,
-   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
    "uplights": true,
    "weathering": false,
    "group": "NARIPAN_1994",
@@ -11465,163 +11460,613 @@
     504.0,
     520.0
    ],
+   "walk_d": [
+    0.0,
+    0.0
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "s94_graffiti_house",
+   "house_setback": 4.0
+  },
+  {
+   "name": "NRP_RENTAL",
+   "A": [
+    652.5,
+    47.54
+   ],
+   "N": [
+    -0.1815,
+    -0.9834
+   ],
+   "length": 6.61,
+   "gz": -0.55,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    646.0,
+    652.5
+   ],
+   "walk_d": [
+    -0.0,
+    0.0
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "n94_rental_garage"
+  },
+  {
+   "name": "NRP_GREY_VILLA",
+   "A": [
+    667.0,
+    44.78
+   ],
+   "N": [
+    -0.187,
+    -0.9824
+   ],
+   "length": 14.76,
+   "gz": -0.6,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    652.5,
+    667.0
+   ],
+   "walk_d": [
+    0.0,
+    -0.0
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "n94_grey_villa",
+   "house_setback": 4.5
+  },
+  {
+   "name": "NRP_BROWN_HOUSE",
+   "A": [
+    683.0,
+    41.73
+   ],
+   "N": [
+    -0.1873,
+    -0.9823
+   ],
+   "length": 16.29,
+   "gz": -0.72,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    667.0,
+    683.0
+   ],
+   "walk_d": [
+    0.0,
+    0.0
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "n94_brown_house",
+   "house_setback": 5.0
+  },
+  {
+   "name": "NRP_PALM_HOUSE",
+   "A": [
+    697.3,
+    39.0
+   ],
+   "N": [
+    -0.1875,
+    -0.9823
+   ],
+   "length": 14.56,
+   "gz": -0.85,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    683.0,
+    697.3
+   ],
+   "walk_d": [
+    -0.0,
+    0.0
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "n94_palm_house",
+   "house_setback": 6.0
+  },
+  {
+   "name": "NRP_CORNER_BLOCK",
+   "A": [
+    722.0,
+    34.28
+   ],
+   "N": [
+    -0.1879,
+    -0.9822
+   ],
+   "length": 16.49,
+   "gz": -1.04,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    705.8,
+    722.0
+   ],
+   "walk_d": [
+    0.0,
+    -0.0
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "n94_corner_block"
+  },
+  {
+   "name": "SRT_JNE",
+   "A": [
+    646.5,
+    31.15
+   ],
+   "N": [
+    0.1772,
+    0.9842
+   ],
+   "length": 17.78,
+   "gz": -0.55,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "S",
+   "x": [
+    646.5,
+    664.0
+   ],
+   "walk_d": [
+    3.45,
+    3.44
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "s94_jne",
+   "jne_w": 8.5
+  },
+  {
+   "name": "SRT_SHOPS_E",
+   "A": [
+    664.0,
+    27.0
+   ],
+   "N": [
+    0.1783,
+    0.984
+   ],
+   "length": 16.26,
+   "gz": -0.69,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "S",
+   "x": [
+    664.0,
+    680.0
+   ],
+   "walk_d": [
+    4.43,
+    4.43
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "s94_shops_e"
+  },
+  {
+   "name": "SRT_MADAME",
+   "A": [
+    680.0,
+    23.6
+   ],
+   "N": [
+    0.1783,
+    0.984
+   ],
+   "length": 13.01,
+   "gz": -0.82,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "S",
+   "x": [
+    680.0,
+    692.8
+   ],
+   "walk_d": [
+    4.92,
+    4.92
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "s94_madame",
+   "tower_r": 2.4
+  },
+  {
+   "name": "SRT_GREEN_WALL",
+   "A": [
+    701.5,
+    24.7
+   ],
+   "N": [
+    0.1858,
+    0.9826
+   ],
+   "length": 37.15,
+   "gz": -1.0,
+   "lit_pct": 55,
+   "source": "Street View 2024/2026 sv_1994e, hero pass 2026-12-17 (pano positions +2.5 m north); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "S",
+   "x": [
+    701.5,
+    738.0
+   ],
+   "walk_d": [
+    0.0,
+    0.0
+   ],
+   "depth": 14.0,
+   "extras": false,
+   "style": "s94_green_wall",
+   "side_d": 14.0
+  },
+  {
+   "name": "NRP_CCB",
+   "A": [
+    741.0,
+    30.63
+   ],
+   "N": [
+    -0.1888,
+    -0.982
+   ],
+   "length": 18.84,
+   "gz": -1.2,
+   "lit_pct": 45,
+   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": true,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    722.5,
+    741.0
+   ],
+   "style": "shoprow",
+   "depth": 14.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    }
+   ],
+   "height": 11.0,
+   "floors": 3,
+   "wall": "plaster_white_aged",
+   "upper": {
+    "kind": "windows",
+    "n": 6,
+    "frame": "metal_dark"
+   },
+   "letters": [
+    {
+     "text": "CCB",
+     "u": 9.0,
+     "z": 4.3,
+     "size": 0.7,
+     "slot": "sign_blue",
+     "out": 0.12
+    }
+   ],
+   "extras": true
+  },
+  {
+   "name": "NRP_MURNI_TEGUH",
+   "A": [
+    801.7,
+    28.12
+   ],
+   "N": [
+    -0.1888,
+    -0.982
+   ],
+   "length": 59.06,
+   "gz": -1.39,
+   "lit_pct": 45,
+   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    742.0,
+    800.0
+   ],
+   "style": "shoprow",
+   "depth": 30.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    }
+   ],
+   "height": 20.0,
+   "floors": 6,
+   "wall": "plaster_white_aged",
+   "upper": {
+    "kind": "windows",
+    "n": 16,
+    "frame": "metal_dark",
+    "glass": "window_glass"
+   },
+   "letters": [
+    {
+     "text": "MURNI TEGUH",
+     "u": 30.0,
+     "z": 4.4,
+     "size": 1.0,
+     "slot": "sign_blue",
+     "out": 0.12
+    },
+    {
+     "text": "IGD",
+     "u": 44.0,
+     "z": 4.4,
+     "size": 0.9,
+     "slot": "sign_red",
+     "out": 0.12
+    }
+   ],
+   "extras": true
+  },
+  {
+   "name": "NRP_CHURCH_SD",
+   "A": [
+    824.0,
+    14.67
+   ],
+   "N": [
+    -0.1888,
+    -0.982
+   ],
+   "length": 23.42,
+   "gz": -1.99,
+   "lit_pct": 45,
+   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    801.0,
+    824.0
+   ],
+   "style": "a_frame_resto",
+   "depth": 18.0,
+   "height": 10.0,
+   "setback": 6.0,
+   "extras": false
+  },
+  {
+   "name": "NRP_BRI",
+   "A": [
+    847.13,
+    16.33
+   ],
+   "N": [
+    -0.1888,
+    -0.982
+   ],
+   "length": 20.37,
+   "gz": -2.39,
+   "lit_pct": 45,
+   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    826.0,
+    846.0
+   ],
+   "style": "shoprow",
+   "depth": 14.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    }
+   ],
+   "height": 10.0,
+   "floors": 3,
+   "wall": "plaster_white_aged",
+   "upper": {
+    "kind": "windows",
+    "n": 6,
+    "frame": "metal_dark",
+    "glass": "window_glass"
+   },
+   "letters": [
+    {
+     "text": "BRI",
+     "u": 10.0,
+     "z": 4.2,
+     "size": 0.8,
+     "slot": "sign_blue",
+     "out": 0.12
+    }
+   ],
+   "extras": true
+  },
+  {
+   "name": "NRP_HOUSE_850",
+   "A": [
+    867.0,
+    6.41
+   ],
+   "N": [
+    -0.1888,
+    -0.982
+   ],
+   "length": 20.37,
+   "gz": -2.73,
+   "lit_pct": 45,
+   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    847.0,
+    867.0
+   ],
    "style": "fenced_villa",
    "depth": 16.0,
    "fence": "white",
    "gates": [
     [
      5.0,
-     2.4
-    ],
-    [
-     11.0,
-     2.4
+     2.6
     ]
    ],
-   "setback": 4.0,
-   "height": 4.0,
+   "setback": 5.0,
+   "height": 4.4,
    "house_depth": 11.0,
    "roof_rise": 2.8,
    "house_u": [
     1.0,
-    15.0
+    18.0
    ],
    "extras": true
   },
   {
-   "name": "SRT_INDOMARET_CITRA",
+   "name": "NRP_SHOPS_870",
    "A": [
-    541.04,
-    48.9
+    889.0,
+    2.18
    ],
    "N": [
-    0.1914,
-    0.9815
+    -0.1888,
+    -0.982
    ],
-   "length": 14.26,
-   "gz": 0.21,
-   "lit_pct": 45,
-   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
-   "uplights": true,
-   "weathering": false,
-   "group": "NARIPAN_1994",
-   "side": "S",
-   "x": [
-    542.0,
-    556.0
-   ],
-   "style": "shoprow",
-   "depth": 14.0,
-   "units": [
-    {
-     "w": 1,
-     "kind": "mart",
-     "brand": "indomaret",
-     "door": "right",
-     "frame": "metal_box_grey",
-     "back": 12.0,
-     "lintel": 0.4,
-     "awning": {
-      "kind": "slab",
-      "depth": 1.4,
-      "slot": "sign_blue"
-     },
-     "terrace": [
-      [
-       1.0,
-       "galon"
-      ],
-      [
-       9.0,
-       "boxes"
-      ]
-     ]
-    }
-   ],
-   "height": 14.0,
-   "floors": 4,
-   "wall": "plaster_stained_white",
-   "upper": {
-    "kind": "windows",
-    "n": 4,
-    "frame": "metal_dark"
-   },
-   "stripes": [
-    [
-     "sign_red",
-     5.1,
-     5.6
-    ],
-    [
-     "sign_blue",
-     5.6,
-     6.1
-    ],
-    [
-     "sign_board_yellow",
-     6.1,
-     6.5
-    ]
-   ],
-   "signs": [
-    {
-     "u": 7.0,
-     "z": 4.35,
-     "w": 2.6,
-     "h": 0.91,
-     "mat": "logo_indomaret",
-     "box": "plaster_white_aged",
-     "out": 0.25
-    }
-   ],
-   "props": [
-    {
-     "type": "pylon",
-     "u": 13.0,
-     "d": 4.6,
-     "w": 2.6,
-     "h": 1.3,
-     "z": 5.0,
-     "mat": "logo_indomaret",
-     "round": false
-    }
-   ],
-   "letters": [
-    {
-     "text": "CITRA GRIYA",
-     "u": 7.0,
-     "z": 9.0,
-     "size": 0.5,
-     "slot": "paint_teal",
-     "out": 0.1
-    }
-   ],
-   "pipe": true,
-   "front_pad": 5.0,
-   "pad_slot": "sidewalk_andesite",
-   "extras": true
-  },
-  {
-   "name": "SRT_GLASS_DARK",
-   "A": [
-    557.0,
-    50.88
-   ],
-   "N": [
-    0.1851,
-    0.9827
-   ],
-   "length": 9.16,
-   "gz": 0.01,
+   "length": 21.38,
+   "gz": -3.07,
    "lit_pct": 45,
    "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
    "uplights": true,
    "weathering": true,
    "group": "NARIPAN_1994",
-   "side": "S",
+   "side": "N",
    "x": [
-    557.0,
-    566.0
+    868.0,
+    889.0
    ],
    "style": "shoprow",
    "depth": 14.0,
@@ -11634,46 +12079,231 @@
     },
     {
      "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
      "kind": "shutter",
      "slot": "shutter_grey",
      "rust": 0.3
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
     }
    ],
-   "height": 11.0,
+   "height": 10.0,
    "floors": 3,
-   "wall": "plaster_dark_grey",
+   "wall": "plaster_stained_white",
    "upper": {
     "kind": "windows",
-    "n": 3,
+    "n": 6,
     "frame": "metal_dark"
    },
    "extras": true
   },
   {
-   "name": "SRT_DUNIA",
+   "name": "NRP_TABURAI",
    "A": [
-    567.0,
-    49.0
+    904.0,
+    -0.77
    ],
    "N": [
-    0.1819,
-    0.9833
+    -0.1932,
+    -0.9812
    ],
-   "length": 15.25,
-   "gz": -0.09,
+   "length": 14.27,
+   "gz": -3.43,
    "lit_pct": 45,
    "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
    "uplights": true,
    "weathering": true,
    "group": "NARIPAN_1994",
-   "side": "S",
+   "side": "N",
    "x": [
-    567.0,
-    582.0
+    890.0,
+    904.0
    ],
    "style": "shoprow",
    "depth": 14.0,
    "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    }
+   ],
+   "height": 5.0,
+   "floors": 1,
+   "wall": "plaster_white_aged",
+   "letters": [
+    {
+     "text": "WARUNG TABURAI",
+     "u": 7.0,
+     "z": 3.6,
+     "size": 0.5,
+     "slot": "sign_red",
+     "out": 0.12
+    }
+   ],
+   "extras": true
+  },
+  {
+   "name": "NRP_NOBU",
+   "A": [
+    922.0,
+    -4.33
+   ],
+   "N": [
+    -0.194,
+    -0.981
+   ],
+   "length": 17.33,
+   "gz": -3.57,
+   "lit_pct": 45,
+   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": true,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    905.0,
+    922.0
+   ],
+   "style": "shoprow",
+   "depth": 14.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    }
+   ],
+   "height": 11.0,
+   "floors": 3,
+   "wall": "plaster_white_aged",
+   "upper": {
+    "kind": "windows",
+    "n": 5,
+    "frame": "metal_dark",
+    "glass": "window_glass"
+   },
+   "letters": [
+    {
+     "text": "NOBU NATIONAL BANK",
+     "u": 8.5,
+     "z": 4.2,
+     "size": 0.55,
+     "slot": "sign_red",
+     "out": 0.12
+    }
+   ],
+   "extras": true
+  },
+  {
+   "name": "NRP_OLD_HOUSES_E",
+   "A": [
+    943.0,
+    -8.48
+   ],
+   "N": [
+    -0.194,
+    -0.981
+   ],
+   "length": 20.39,
+   "gz": -3.72,
+   "lit_pct": 45,
+   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    923.0,
+    943.0
+   ],
+   "style": "fenced_villa",
+   "depth": 16.0,
+   "fence": "white",
+   "gates": [
+    [
+     4.0,
+     2.4
+    ]
+   ],
+   "setback": 5.0,
+   "height": 4.4,
+   "house_depth": 11.0,
+   "roof_rise": 2.8,
+   "house_u": [
+    1.0,
+    19.0
+   ],
+   "extras": true
+  },
+  {
+   "name": "NRP_LOTEK_CORNER",
+   "A": [
+    962.0,
+    -12.24
+   ],
+   "N": [
+    -0.194,
+    -0.981
+   ],
+   "length": 18.35,
+   "gz": -3.9,
+   "lit_pct": 45,
+   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": true,
+   "group": "NARIPAN_1994",
+   "side": "N",
+   "x": [
+    944.0,
+    962.0
+   ],
+   "style": "shoprow",
+   "depth": 14.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
     {
      "w": 1,
      "kind": "shutter",
@@ -11694,38 +12324,28 @@
      "shelves": false
     }
    ],
-   "height": 10.5,
-   "floors": 3,
-   "wall": "plaster_stained_white",
+   "height": 7.5,
+   "floors": 2,
+   "wall": "plaster_white_aged",
    "upper": {
     "kind": "windows",
     "n": 5,
     "frame": "metal_dark"
    },
-   "letters": [
-    {
-     "text": "DUNIA",
-     "u": 7.5,
-     "z": 3.6,
-     "size": 0.55,
-     "slot": "metal_dark",
-     "out": 0.1
-    }
-   ],
    "extras": true
   },
   {
-   "name": "SRT_CLASSIC",
+   "name": "SRT_SUZUKI",
    "A": [
-    582.27,
-    42.11
+    738.87,
+    11.53
    ],
    "N": [
-    0.1819,
-    0.9833
+    0.1888,
+    0.982
    ],
-   "length": 17.29,
-   "gz": -0.21,
+   "length": 20.37,
+   "gz": -1.37,
    "lit_pct": 45,
    "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
    "uplights": true,
@@ -11733,8 +12353,8 @@
    "group": "NARIPAN_1994",
    "side": "S",
    "x": [
-    583.0,
-    600.0
+    740.0,
+    760.0
    ],
    "style": "shoprow",
    "depth": 14.0,
@@ -11749,7 +12369,7 @@
     {
      "w": 1,
      "kind": "glass",
-     "frame": "window_frame_dark_wood",
+     "frame": "metal_dark",
      "interior": "cafe_interior_dark",
      "shelves": false
     },
@@ -11763,38 +12383,99 @@
    ],
    "height": 8.0,
    "floors": 2,
-   "wall": "plaster_stained_white",
-   "upper": {
-    "kind": "windows",
-    "n": 5,
-    "frame": "metal_dark"
-   },
+   "wall": "plaster_white_aged",
    "letters": [
     {
-     "text": "Classic",
-     "u": 8.5,
-     "z": 3.4,
-     "size": 0.6,
-     "slot": "plaster_white_aged",
-     "out": 0.1
+     "text": "SUZUKI",
+     "u": 10.0,
+     "z": 4.4,
+     "size": 0.7,
+     "slot": "sign_blue",
+     "out": 0.12
     }
    ],
-   "front_pad": 4.0,
-   "pad_slot": "sidewalk_andesite",
    "extras": true
   },
   {
-   "name": "SRT_MONEY_CHANGER",
+   "name": "SRT_MAYBANK",
    "A": [
-    601.0,
-    42.72
+    759.68,
+    6.51
    ],
    "N": [
-    0.181,
-    0.9835
+    0.1888,
+    0.982
    ],
-   "length": 11.18,
-   "gz": -0.31,
+   "length": 21.38,
+   "gz": -1.59,
+   "lit_pct": 45,
+   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "S",
+   "x": [
+    761.0,
+    782.0
+   ],
+   "style": "shoprow",
+   "depth": 14.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_grey",
+     "rust": 0.3
+    }
+   ],
+   "height": 9.0,
+   "floors": 2,
+   "wall": "plaster_white_aged",
+   "letters": [
+    {
+     "text": "Maybank Finance",
+     "u": 7.0,
+     "z": 3.7,
+     "size": 0.55,
+     "slot": "lettering_dark",
+     "out": 0.12
+    }
+   ],
+   "stripes": [
+    [
+     "paint_yellow",
+     3.4,
+     4.3
+    ]
+   ],
+   "extras": true
+  },
+  {
+   "name": "SRT_SHOP_RED_E",
+   "A": [
+    783.0,
+    9.15
+   ],
+   "N": [
+    0.1888,
+    0.982
+   ],
+   "length": 24.44,
+   "gz": -1.81,
    "lit_pct": 45,
    "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
    "uplights": true,
@@ -11802,8 +12483,69 @@
    "group": "NARIPAN_1994",
    "side": "S",
    "x": [
-    601.0,
-    612.0
+    783.0,
+    807.0
+   ],
+   "style": "shoprow",
+   "depth": 14.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_grey",
+     "rust": 0.3
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_grey",
+     "rust": 0.3
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_grey",
+     "rust": 0.3
+    }
+   ],
+   "height": 11.0,
+   "floors": 3,
+   "wall": "plaster_white_aged",
+   "upper": {
+    "kind": "windows",
+    "n": 7,
+    "frame": "metal_dark"
+   },
+   "extras": true
+  },
+  {
+   "name": "SRT_INA_COOKIES",
+   "A": [
+    807.06,
+    -0.56
+   ],
+   "N": [
+    0.1888,
+    0.982
+   ],
+   "length": 22.4,
+   "gz": -2.1,
+   "lit_pct": 45,
+   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "S",
+   "x": [
+    808.0,
+    830.0
    ],
    "style": "shoprow",
    "depth": 14.0,
@@ -11822,38 +12564,33 @@
      "rust": 0.3
     }
    ],
-   "height": 7.0,
-   "floors": 2,
-   "wall": "plaster_dark_grey",
-   "upper": {
-    "kind": "windows",
-    "n": 3,
-    "frame": "metal_dark"
-   },
+   "height": 5.5,
+   "floors": 1,
+   "wall": "plaster_cream_aged",
    "letters": [
     {
-     "text": "MONEY CHANGER",
-     "u": 5.5,
-     "z": 3.3,
-     "size": 0.32,
-     "slot": "plaster_white_aged",
-     "out": 0.1
+     "text": "ina COOKIES",
+     "u": 11.0,
+     "z": 3.7,
+     "size": 0.55,
+     "slot": "sign_red",
+     "out": 0.12
     }
    ],
    "extras": true
   },
   {
-   "name": "SRT_HOUSES_E",
+   "name": "SRT_WIJAYA",
    "A": [
-    613.0,
-    40.51
+    829.87,
+    -5.97
    ],
    "N": [
-    0.181,
-    0.9835
+    0.1888,
+    0.982
    ],
-   "length": 15.25,
-   "gz": -0.37,
+   "length": 21.38,
+   "gz": -2.47,
    "lit_pct": 45,
    "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
    "uplights": true,
@@ -11861,15 +12598,77 @@
    "group": "NARIPAN_1994",
    "side": "S",
    "x": [
-    613.0,
-    628.0
+    831.0,
+    852.0
+   ],
+   "style": "shoprow",
+   "depth": 14.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    }
+   ],
+   "height": 10.0,
+   "floors": 2,
+   "wall": "plaster_grey",
+   "letters": [
+    {
+     "text": "WIJAYA MANDIRI MOTOR",
+     "u": 10.5,
+     "z": 6.5,
+     "size": 0.6,
+     "slot": "sign_red",
+     "out": 0.12
+    }
+   ],
+   "extras": true
+  },
+  {
+   "name": "SRT_OLD_856",
+   "A": [
+    853.0,
+    -4.3
+   ],
+   "N": [
+    0.1888,
+    0.982
+   ],
+   "length": 19.35,
+   "gz": -2.83,
+   "lit_pct": 45,
+   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": false,
+   "group": "NARIPAN_1994",
+   "side": "S",
+   "x": [
+    853.0,
+    872.0
    ],
    "style": "fenced_villa",
    "depth": 16.0,
    "fence": "white",
    "gates": [
     [
-     7.0,
+     3.0,
      2.4
     ]
    ],
@@ -11879,8 +12678,202 @@
    "roof_rise": 2.8,
    "house_u": [
     1.0,
-    14.0
+    18.0
    ],
+   "extras": true
+  },
+  {
+   "name": "SRT_ROW_875",
+   "A": [
+    873.0,
+    -8.15
+   ],
+   "N": [
+    0.1916,
+    0.9815
+   ],
+   "length": 31.59,
+   "gz": -3.15,
+   "lit_pct": 45,
+   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": true,
+   "group": "NARIPAN_1994",
+   "side": "S",
+   "x": [
+    873.0,
+    904.0
+   ],
+   "style": "shoprow",
+   "depth": 14.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_grey",
+     "rust": 0.3
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_grey",
+     "rust": 0.3
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_grey",
+     "rust": 0.3
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    }
+   ],
+   "height": 13.0,
+   "floors": 4,
+   "wall": "plaster_white_aged",
+   "upper": {
+    "kind": "windows",
+    "n": 10,
+    "frame": "metal_dark"
+   },
+   "extras": true
+  },
+  {
+   "name": "SRT_LAROSA",
+   "A": [
+    905.0,
+    -14.4
+   ],
+   "N": [
+    0.1961,
+    0.9806
+   ],
+   "length": 20.4,
+   "gz": -3.57,
+   "lit_pct": 45,
+   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": true,
+   "group": "NARIPAN_1994",
+   "side": "S",
+   "x": [
+    905.0,
+    925.0
+   ],
+   "style": "shoprow",
+   "depth": 14.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_grey",
+     "rust": 0.3
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_grey",
+     "rust": 0.3
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_grey",
+     "rust": 0.3
+    }
+   ],
+   "height": 13.0,
+   "floors": 4,
+   "wall": "plaster_stained_white",
+   "upper": {
+    "kind": "windows",
+    "n": 6,
+    "frame": "metal_dark"
+   },
+   "letters": [
+    {
+     "text": "LAROSA",
+     "u": 6.0,
+     "z": 7.0,
+     "size": 0.7,
+     "slot": "sign_red",
+     "out": 0.12
+    }
+   ],
+   "extras": true
+  },
+  {
+   "name": "SRT_KINGLAND",
+   "A": [
+    926.0,
+    -18.6
+   ],
+   "N": [
+    0.1961,
+    0.9806
+   ],
+   "length": 18.36,
+   "gz": -3.75,
+   "lit_pct": 45,
+   "source": "Street View 2024-05 Naripan survey (1994 detail pass, 2026-10-10); sizes ESTIMATED",
+   "uplights": true,
+   "weathering": true,
+   "group": "NARIPAN_1994",
+   "side": "S",
+   "x": [
+    926.0,
+    944.0
+   ],
+   "style": "shoprow",
+   "depth": 14.0,
+   "units": [
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_grey",
+     "rust": 0.3
+    },
+    {
+     "w": 1,
+     "kind": "glass",
+     "frame": "metal_dark",
+     "interior": "cafe_interior_dark",
+     "shelves": false
+    },
+    {
+     "w": 1,
+     "kind": "shutter",
+     "slot": "shutter_grey",
+     "rust": 0.3
+    }
+   ],
+   "height": 11.0,
+   "floors": 3,
+   "wall": "concrete_stained",
+   "upper": {
+    "kind": "windows",
+    "n": 5,
+    "frame": "metal_dark"
+   },
    "extras": true
   }
  ]

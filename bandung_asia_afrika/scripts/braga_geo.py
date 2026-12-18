@@ -11,8 +11,15 @@ def new_geo():
 
 
 def add(g, verts, faces, mat=0):
+    verts, faces, seen = [tuple(v) for v in verts], [tuple(f) for f in faces], set()
+    for k, f in enumerate(faces):                     # back face on the same verts (double-sided quads): give it its own
+        key = frozenset(f)                            # verts, else Blender's mesh.validate() deletes it as a duplicate
+        if key in seen:
+            faces[k] = tuple(range(len(verts), len(verts) + len(f)))
+            verts += [verts[i] for i in f]
+        seen.add(key)
     b = len(g["verts"])
-    g["verts"] += [tuple(v) for v in verts]
+    g["verts"] += verts
     g["uvs"] += [(v[0], v[1] + v[2]) for v in verts]
     g["faces"] += [tuple(i + b for i in f) for f in faces]
     g["material_indices"] += [mat] * len(faces)
@@ -296,7 +303,7 @@ def photo_quad(g, center, right, up, w, h, mat=0):
     g["uvs"][-4:] = [(0.0, 0.0), (1.0, 0.0), (1.0, 1.0), (0.0, 1.0)]
 
 
-def wheel(g, xf, cx, cz, r, w, mat_tyre, mat_rim, seg=20):
+def wheel(g, xf, cx, cz, r, w, mat_tyre, mat_rim, seg=20, discs=True):
     """Wheel standing in the x-z plane (axle along y), local coords through xf: tyre tread + both side walls + rim disc."""
     tw = r * 0.28                                                     # tyre wall height (rim radius = r - tw)
     ang = [2 * math.pi * k / seg for k in range(seg)]
@@ -309,7 +316,7 @@ def wheel(g, xf, cx, cz, r, w, mat_tyre, mat_rim, seg=20):
         f += [(a, b, b + 1, a + 1),                                    # tread
               (a + 2, b + 2, b, a), (a + 1, b + 1, b + 3, a + 3)]       # side walls
     add(g, v, f, mat_tyre)
-    for y, s in ((-w / 2 + 0.01, -1), (w / 2 - 0.01, 1)):             # rim discs (5-spoke look via hub ring)
+    for y, s in ((-w / 2 + 0.01, -1), (w / 2 - 0.01, 1)) if discs else ():             # rim discs (5-spoke look via hub ring)
         rv = [xf((cx, y, cz))] + [P(r - tw, a, y) for a in ang]
         rf = [(0, 1 + (k + 1) % seg, 1 + k) if s > 0 else (0, 1 + k, 1 + (k + 1) % seg) for k in range(seg)]
         add(g, rv, rf, mat_rim)
@@ -450,7 +457,7 @@ def ac_outdoor(g, xf, m, pipe_up=1.2):
 
 def spoked_wheel(g, xf, cx, cz, r, m_tyre, m_rim, m_spoke, w=0.045, spokes=16):
     """Bicycle-type cart wheel (axle along y): rubber tyre, steel rim channel, hub, wire spokes, axle stub."""
-    wheel(g, xf, cx, cz, r, w, m_tyre, m_tyre, seg=24)                  # tyre (closed both sides = side walls)
+    wheel(g, xf, cx, cz, r, w, m_tyre, m_tyre, seg=24, discs=False)     # tyre ring only: the spokes stay visible
     ri = r - r * 0.28
     seg = 24
     for k in range(seg):                                                # rim band (inner face of the tyre, steel)
@@ -523,3 +530,295 @@ def gerobak(g, xf, m, L=1.6, D=0.62, roof=True):
     box(g, -L / 2 - 0.47, -L / 2 - 0.42, -D / 2 + 0.04, D / 2 - 0.04, zb + 0.17, zb + 0.22, m["steel"], xf=xf)
     cylinder(g, 0, 0, 0, 0.42, 0.13, 16, m["paint"], xf=lambda q: xf((-0.4 + q[0], D / 2 + 0.25 + q[1], q[2])))   # 3 kg gas
     box(g, 0.1, 0.6, D / 2 - 0.01, D / 2 + 0.3, zt - 0.05, zt - 0.02, m["steel"], xf=xf)    # wok shelf
+
+
+def gerobak_pkl(g, xf, m, L=1.7, D=0.66, roof=False, seed=0):
+    """Bandung street-food cart with a tall glass case (gerobak etalase, SV 003_x691 180 deg, Jl. Embong 2024).
+    Local: x = length (push handles + support legs at -x, two bicycle wheels near +x), y = depth (-y customer side,
+    +y seller side), z up. Painted wood frame (corner posts, rails) holding inset panels; counter-top plank; glass
+    case with mid shelf, sliding back panes and goods inside; LPG 3 kg + bucket on the seller shelf.
+    m keys: frame, panel, wood, glass, alu, tyre, steel, goods (list of slots), lpg, roof, sticker (optional photo slot)."""
+    import random
+    R = random.Random(seed)
+    B = lambda *a: box(g, *a[:6], a[6], xf=xf)
+    x0, x1, y0, y1 = -L / 2, L / 2, -D / 2, D / 2
+    zb, zt = 0.4, 0.9                                                    # cabinet bottom / counter top
+    zc = zt + 0.62                                                       # glass case top
+    p = 0.045                                                            # frame post size
+    # chassis: two steel rails, axle
+    for y in (y0 + 0.08, y1 - 0.08):
+        B(x0 - 0.05, x1, y - 0.02, y + 0.02, zb - 0.05, zb, m["steel"])
+    # cabinet frame + inset panels
+    for x in (x0, x1 - p):
+        for y in (y0, y1 - p):
+            B(x, x + p, y, y + p, zb, zt, m["frame"])
+    for (ya, yb) in ((y0, y0 + p), (y1 - p, y1)):                       # top / bottom rails, long sides
+        B(x0, x1, ya, yb, zb, zb + 0.05, m["frame"])
+        B(x0, x1, ya, yb, zt - 0.06, zt - 0.02, m["frame"])
+    for (xa, xb) in ((x0, x0 + p), (x1 - p, x1)):                       # rails, ends
+        B(xa, xb, y0, y1, zb, zb + 0.05, m["frame"])
+        B(xa, xb, y0, y1, zt - 0.06, zt - 0.02, m["frame"])
+    B(x0 + 0.01, x1 - 0.01, y0 + 0.012, y0 + 0.02, zb + 0.05, zt - 0.06, m["panel"])        # customer panel (inset)
+    for xm in (x0 + L / 3, x0 + 2 * L / 3):                                                    # mid stiles
+        B(xm - 0.02, xm + 0.02, y0, y0 + 0.02, zb + 0.05, zt - 0.06, m["frame"])
+    for xa in (x0 + 0.012, x1 - 0.02):                                                          # end panels
+        B(xa, xa + 0.008, y0 + 0.01, y1 - 0.01, zb + 0.05, zt - 0.06, m["panel"])
+    B(x0 + 0.02, x1 - 0.02, y0 + 0.02, y1 - 0.02, zb + 0.05, zb + 0.07, m["wood"])           # cabinet floor
+    B(x0 + 0.02, x1 - 0.02, y0 + 0.02, y1 - 0.02, zb + 0.27, zb + 0.29, m["wood"])           # mid shelf
+    for xa, xb in ((x0 + 0.05, -0.02), (0.02, x1 - 0.05)):                                     # seller doors (upper)
+        B(xa, xb, y1 - 0.02, y1 - 0.01, zb + 0.3, zt - 0.07, m["panel"])
+        B(xb - 0.09 if xa < 0 else xa + 0.06, xb - 0.06 if xa < 0 else xa + 0.09, y1 - 0.01, y1 + 0.005, zb + 0.4, zb + 0.43,
+          m["steel"])                                                                         # knob
+    cylinder(g, 0, 0, 0, 0.28, 0.13, 16, m["lpg"], xf=lambda q: xf((x0 + 0.3 + q[0], y1 - 0.2 + q[1], zb + 0.07 + q[2])))
+    cylinder(g, 0, 0, 0.28, 0.33, 0.13, 16, m["lpg"], r_top=0.06,
+             xf=lambda q: xf((x0 + 0.3 + q[0], y1 - 0.2 + q[1], zb + 0.07 + q[2])))           # LPG 3 kg shoulder
+    cylinder(g, 0, 0, 0.33, 0.37, 0.025, 8, m["steel"], xf=lambda q: xf((x0 + 0.3 + q[0], y1 - 0.2 + q[1], zb + 0.07 + q[2])))
+    B(x0 - 0.03, x1 + 0.03, y0 - 0.03, y1 + 0.03, zt - 0.02, zt + 0.015, m["wood"])           # counter plank
+    # glass case
+    zg = zt + 0.015
+    for x in (x0 + 0.02, x1 - 0.055):
+        for y in (y0 + 0.02, y1 - 0.055):
+            B(x, x + 0.035, y, y + 0.035, zg, zc, m["frame"])
+    for z in (zg, zc - 0.04):
+        B(x0 + 0.02, x1 - 0.02, y0 + 0.02, y0 + 0.055, z, z + 0.04, m["frame"])
+        B(x0 + 0.02, x1 - 0.02, y1 - 0.055, y1 - 0.02, z, z + 0.04, m["frame"])
+        B(x0 + 0.02, x0 + 0.055, y0 + 0.02, y1 - 0.02, z, z + 0.04, m["frame"])
+        B(x1 - 0.055, x1 - 0.02, y0 + 0.02, y1 - 0.02, z, z + 0.04, m["frame"])
+    zs = zg + 0.3
+    B(x0 + 0.02, x1 - 0.02, y0 + 0.02, y0 + 0.045, zs, zs + 0.03, m["alu"])                  # front mid rail
+    B(x0 + 0.04, x1 - 0.04, y0 + 0.03, y1 - 0.04, zs + 0.01, zs + 0.018, m["glass"])         # shelf glass
+    B(x0 + 0.055, x1 - 0.055, y0 + 0.032, y0 + 0.038, zg + 0.04, zc - 0.04, m["glass"])      # front glass
+    for xa in (x0 + 0.032, x1 - 0.038):
+        B(xa, xa + 0.006, y0 + 0.055, y1 - 0.055, zg + 0.04, zc - 0.04, m["glass"])          # end glass
+    for (xa, xb, dy) in ((x0 + 0.055, 0.03, 0.0), (-0.03, x1 - 0.055, 0.012)):              # sliding back panes
+        B(xa, xb, y1 - 0.045 + dy, y1 - 0.04 + dy, zg + 0.04, zc - 0.04, m["glass"])
+        B(xa, xb, y1 - 0.047 + dy, y1 - 0.038 + dy, zg + 0.04, zg + 0.06, m["alu"])
+    B(x0 + 0.005, x1 - 0.005, y0 + 0.005, y1 - 0.005, zc, zc + 0.02, m["wood"])               # case lid
+    if m.get("sticker") is not None:                                                          # vinyl menu sticker on the
+        c_, w_ = xf((0.0, y0 + 0.029, zs + 0.03 + (zc - 0.07 - zs) / 2)), (zc - 0.07 - zs) * 0.92   # front glass, upper pane
+        ex, ez = xf((1.0, y0 + 0.029, 0.0)), xf((0.0, y0 + 0.029, 1.0))
+        o_ = xf((0.0, y0 + 0.029, 0.0))
+        photo_quad(g, c_, tuple(ex[i] - o_[i] for i in range(3)), tuple(ez[i] - o_[i] for i in range(3)), w_ * 768 / 432, w_,
+                   m["sticker"])
+    for z_, n_ in ((zg + 0.01, 3), (zs + 0.02, 4)):                                             # goods: trays / jars / packs
+        for k in range(n_):
+            xc = x0 + 0.15 + (k + 0.5) * (L - 0.3) / n_ + R.uniform(-0.05, 0.05)
+            mt = m["goods"][R.randrange(len(m["goods"]))]
+            if R.random() < 0.4:
+                cylinder(g, xc, -0.02, z_, z_ + R.uniform(0.14, 0.22), 0.07, 12, m["glass"], xf=xf)        # jar
+                cylinder(g, xc, -0.02, z_ + 0.005, z_ + 0.1, 0.06, 10, mt, xf=xf)                          # contents
+            else:
+                hz = R.uniform(0.04, 0.12)
+                B(xc - 0.16, xc + 0.16, -0.15, 0.12, z_, z_ + hz, mt)                                       # tray / pack
+    if roof:                                                                                      # roof on 4 posts
+        zr = zc + 0.42
+        for x in (x0 + 0.03, x1 - 0.05):
+            for y in (y0 + 0.03, y1 - 0.05):
+                B(x, x + 0.02, y, y + 0.02, zc, zr, m["steel"])
+        B(x0 - 0.15, x1 + 0.15, y0 - 0.25, y1 + 0.15, zr, zr + 0.025, m["roof"])
+        B(x0 - 0.15, x1 + 0.15, y0 - 0.27, y0 - 0.25, zr - 0.16, zr + 0.025, m["frame"])         # menu fascia
+    # running gear: bicycle wheels near +x, support legs + push handles at -x
+    xw, rw = x1 - 0.3, 0.29                                              # 24" bicycle wheel
+    for y in (y0 - 0.05, y1 + 0.05):
+        spoked_wheel(g, lambda q, y=y: xf((q[0], q[1] + y, q[2])), xw, rw, rw, m["tyre"], m["steel"], m["steel"])
+    B(xw - 0.02, xw + 0.02, y0 - 0.09, y1 + 0.09, rw - 0.02, rw + 0.02, m["steel"])           # axle
+    for y in (y0 + 0.08, y1 - 0.08):
+        B(xw - 0.015, xw + 0.015, y - 0.015, y + 0.015, rw, zb - 0.05, m["steel"])             # axle hangers
+        B(x0 + 0.1, x0 + 0.13, y - 0.015, y + 0.015, 0.0, zb - 0.05, m["steel"])                # support legs
+        B(x0 + 0.07, x0 + 0.16, y - 0.04, y + 0.04, 0.0, 0.015, m["steel"])                     # leg feet
+        B(x0 - 0.5, x0, y - 0.015, y + 0.015, zb + 0.32, zb + 0.35, m["steel"])                  # push handles
+    cylinder(g, 0, 0, y0 + 0.05, y1 - 0.05, 0.02, 10, m["steel"], xf=lambda q: xf((x0 - 0.5 + q[0], q[2], zb + 0.335 + q[1])))
+
+
+def tarp_sag(g, xf, x0, x1, y_back, y_front, z_back, z_front, mat, sag=0.12, drop=0.28, seed=0, nx=12, ny=6):
+    """Plastic tarp (terpal) tied along a back line (wall top) and a front line (poles): sagging grid, wavy hanging
+    front edge (valance) and short side drapes. One face per quad with an upward normal: give it a double-sided
+    material so the underside reads lit / translucent like the real blue tarps."""
+    import random
+    R = random.Random(seed)
+    W = lambda u, v: R.uniform(-1, 1) * 0.015 * math.sin(math.pi * v)     # small wrinkles
+    rows = []
+    for j in range(ny + 1):
+        v = j / ny
+        row = []
+        for i in range(nx + 1):
+            u = i / nx
+            x = x0 + (x1 - x0) * u
+            y = y_back + (y_front - y_back) * v
+            z = z_back + (z_front - z_back) * v - sag * math.sin(math.pi * v) * (0.4 + 0.6 * math.sin(math.pi * u)) + W(u, v)
+            row.append((x, y, z))
+        rows.append(row)
+    for j in range(ny + 1):                                              # sides droop a little between ties
+        for i in (0, nx):
+            x, y, z = rows[j][i]
+            rows[j][i] = (x, y, z - 0.05 * math.sin(math.pi * j / ny))
+    hang = []                                                            # front valance, scalloped between ties
+    for i in range(nx + 1):
+        u = i / nx
+        x, y, z = rows[ny][i]
+        hang.append((x, y + 0.02, z - drop * (0.75 + 0.25 * abs(math.sin(math.pi * u * 3))) + R.uniform(-0.02, 0.02)))
+    v, f = [], []
+    for row in rows:
+        v += [xf(q) for q in row]
+    n = nx + 1
+    for j in range(ny):
+        for i in range(nx):
+            a = j * n + i
+            f.append((a, a + n, a + n + 1, a + 1))                       # CCW seen from +z when x->right, y->front
+    hb = len(v)
+    v += [xf(q) for q in hang]
+    for i in range(nx):
+        a = ny * n + i
+        f.append((a, a + 1, hb + i + 1, hb + i) if (x1 - x0) * (y_front - y_back) > 0 else (hb + i, hb + i + 1, a + 1, a))
+    if (x1 - x0) * (y_front - y_back) > 0:                               # keep the grid normal up
+        f[:nx * ny] = [q[::-1] for q in f[:nx * ny]]
+    add(g, v, f, mat)
+
+
+def stool_plastic(g, xf, mat):
+    """Low plastic stool (kursi plastik pendek, warung PKL): square seat with a skirt, four splayed legs."""
+    box(g, -0.14, 0.14, -0.14, 0.14, 0.38, 0.405, mat, xf=xf)
+    for (a, b, c, d) in ((-0.13, 0.13, -0.135, -0.125), (-0.13, 0.13, 0.125, 0.135), (-0.135, -0.125, -0.13, 0.13), (0.125, 0.135, -0.13, 0.13)):
+        box(g, a, b, c, d, 0.32, 0.38, mat, xf=xf)                       # skirt
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            cylinder(g, 0, 0, 0.0, 0.33, 0.024, 8, mat, r_top=0.018,
+                     xf=lambda q, sx=sx, sy=sy: xf((sx * (0.15 - q[2] * 0.12) + q[0], sy * (0.15 - q[2] * 0.12) + q[1], q[2])))
+
+
+def bucket_plastic(g, xf, mat, r=0.14, h=0.28):
+    """Plastic bucket: tapered wall (open top seen from above), rim lip, wire handle."""
+    cylinder(g, 0, 0, 0.0, h, r * 0.85, 16, mat, r_top=r, xf=xf)
+    cylinder(g, 0, 0, h - 0.025, h, r + 0.012, 16, mat, xf=xf)
+    box(g, -r, r, -0.003, 0.003, h, h + 0.1, mat, xf=lambda q: xf((q[0], q[1], h + (q[2] - h) * (1 - (q[0] / r) ** 2))))
+
+
+def round_corners(pts, r, seg=4):
+    """Open 2D polyline with every inner corner replaced by a circular arc of radius r (seg segments)."""
+    out = [pts[0]]
+    for i in range(1, len(pts) - 1):
+        a, b, c = pts[i - 1], pts[i], pts[i + 1]
+        d0 = (b[0] - a[0], b[1] - a[1]); l0 = math.hypot(*d0); d0 = (d0[0] / l0, d0[1] / l0)
+        d1 = (c[0] - b[0], c[1] - b[1]); l1 = math.hypot(*d1); d1 = (d1[0] / l1, d1[1] / l1)
+        turn = math.atan2(d0[0] * d1[1] - d0[1] * d1[0], d0[0] * d1[0] + d0[1] * d1[1])
+        t = min(r * math.tan(abs(turn) / 2), l0 / 2, l1 / 2)
+        if abs(turn) < 1e-3 or t <= 0:
+            out.append(b); continue
+        p0 = (b[0] - d0[0] * t, b[1] - d0[1] * t)
+        rr = t / math.tan(abs(turn) / 2)
+        sgn = 1 if turn > 0 else -1
+        cen = (p0[0] - d0[1] * rr * sgn, p0[1] + d0[0] * rr * sgn)
+        a0 = math.atan2(p0[1] - cen[1], p0[0] - cen[0])
+        for k in range(seg + 1):
+            a_ = a0 + turn * k / seg
+            out.append((cen[0] + rr * math.cos(a_), cen[1] + rr * math.sin(a_)))
+    out.append(pts[-1])
+    return out
+
+
+def sweep_miter(g, path, profile, mats, xf=None):
+    """Extrude a closed (lateral, z) profile along an open 2D path [(x, y), ...] with mitred joints (corners keep the
+    profile width, unlike sweep_path); lateral = left of travel. Ends capped. xf maps (x, y, z) -> world."""
+    n = len(profile)
+    mats = list(mats) if isinstance(mats, (list, tuple)) else [mats] * n
+    if signed_area(profile) > 0:
+        profile, mats = _reverse_closed(profile, mats)
+    X = xf or (lambda p: p)
+    rings = []
+    for i, p in enumerate(path):
+        dirs = []
+        for a, b in ((path[i - 1], p) if i > 0 else (p, path[1]), (p, path[i + 1]) if i < len(path) - 1 else (path[i - 1], p)):
+            L = math.hypot(b[0] - a[0], b[1] - a[1]) or 1.0
+            dirs.append((-(b[1] - a[1]) / L, (b[0] - a[0]) / L))
+        nx, ny = dirs[0][0] + dirs[1][0], dirs[0][1] + dirs[1][1]
+        L = math.hypot(nx, ny) or 1.0
+        nx, ny = nx / L, ny / L
+        s = 1.0 / max(0.3, nx * dirs[0][0] + ny * dirs[0][1])                 # mitre stretch 1 / cos(half angle)
+        rings.append([X((p[0] + nx * l * s, p[1] + ny * l * s, z)) for l, z in profile])
+    for i in range(len(path) - 1):
+        r0, r1 = rings[i], rings[i + 1]
+        for k in range(n):
+            k1 = (k + 1) % n
+            add(g, [r0[k], r1[k], r1[k1], r0[k1]], [(0, 1, 2, 3)], mats[k])
+    add(g, rings[0][::-1], [tuple(range(n))], mats[0])
+    add(g, rings[-1], [tuple(range(n))], mats[0])
+
+
+def rbox(g, xf, x0, x1, y0, y1, z0, z1, r, mat, seg=3):
+    """Box with rounded vertical edges (plan corner radius r), local coords through xf; closed (top + bottom caps)."""
+    r = min(r, (x1 - x0) / 2, (y1 - y0) / 2)
+    ring = []
+    for (cx, cy, a0) in ((x1 - r, y0 + r, -90), (x1 - r, y1 - r, 0), (x0 + r, y1 - r, 90), (x0 + r, y0 + r, 180)):
+        for k in range(seg + 1):
+            a = math.radians(a0 + 90 * k / seg)
+            ring.append((cx + r * math.cos(a), cy + r * math.sin(a)))
+    n = len(ring)
+    v = [xf((x, y, z0)) for x, y in ring] + [xf((x, y, z1)) for x, y in ring]
+    f = [(i, (i + 1) % n, n + (i + 1) % n, n + i) for i in range(n)] + [tuple(range(n - 1, -1, -1)), tuple(range(n, 2 * n))]
+    add(g, v, f, mat)
+
+
+def dispenser_tatsuno(g, xf, m, label_slot, num_slot, nozzle_green=()):
+    """Pertamina twin-sided fuel dispenser as at SPBU 34-40127 (user_spbu_59 / 65, Tatsuno): stainless kick plate,
+    white lower body with two black holsters per side holding aluminium nozzles (spout, body, coloured grip, guard),
+    cup dish, red perforated grille band, red upper body with the display face (photo), grey top hood, 'Hak Konsumen'
+    plate on two posts; small black retractor pulleys at the upper sides, hoses hanging down the side edges into the
+    grips (user_spbu_56 / 61; user 2026-12-18: no tall masts, no loops across the face). Local: x along the island (+-0.56),
+    y = the two customer faces (+-0.31), z up from the island top. m keys: steel, white, red, dark, grey, rubber,
+    face, konsumen, side; label_slot / num_slot: product label + pump number photos; nozzle_green: nozzle indices
+    (0..2) with the green Dex grip."""
+    from mesh_primitives import tube
+
+    def pq(c, right, w, h, slot):                                         # photo quad in local coords
+        o = xf(c)
+        e = xf((c[0] + right[0], c[1] + right[1], c[2]))
+        u = xf((c[0], c[1], c[2] + 1.0))
+        photo_quad(g, o, tuple(e[i] - o[i] for i in range(3)), tuple(u[i] - o[i] for i in range(3)), w, h, slot)
+
+    box(g, -0.57, 0.57, -0.32, 0.32, 0.0, 0.08, m["steel"], xf=xf)                     # kick plate
+    rbox(g, xf, -0.55, 0.55, -0.3, 0.3, 0.08, 0.85, 0.05, m["white"])                   # lower body
+    rbox(g, xf, -0.555, 0.555, -0.305, 0.305, 0.85, 0.87, 0.05, m["dark"])              # grille band: dark backing ...
+    rbox(g, xf, -0.54, 0.54, -0.29, 0.29, 0.87, 0.96, 0.05, m["dark"])
+    for zb in (0.875, 0.9, 0.925, 0.95):                                                # ... with red perforated bars
+        rbox(g, xf, -0.552, 0.552, -0.302, 0.302, zb, zb + 0.012, 0.05, m["red"])
+    rbox(g, xf, -0.555, 0.555, -0.305, 0.305, 0.96, 1.9, 0.05, m["red"])                # red upper body
+    rbox(g, xf, -0.575, 0.575, -0.32, 0.32, 1.9, 2.0, 0.06, m["grey"])                  # top hood
+    for xp in (-0.48, 0.48):                                                            # plate posts
+        box(g, xp - 0.02, xp + 0.02, -0.02, 0.02, 2.0, 2.58, m["dark"], xf=xf)
+    box(g, -0.45, 0.45, -0.015, 0.015, 2.04, 2.54, m["white"], xf=xf)
+    for s in (-1, 1):
+        ys = s * 0.3
+        pq((0.0, s * 0.307, 1.43), (-s, 0, 0), 1.08, 0.88, m["face"])                   # display face (photo)
+        pq((0.0, s * 0.017, 2.29), (-s, 0, 0), 0.86, 0.46, m["konsumen"])
+        pq((-0.1, s * 0.306, 0.8), (-s, 0, 0), 0.4, 0.07, label_slot)
+        pq((0.13, s * 0.306, 0.6), (-s, 0, 0), 0.12, 0.16, num_slot)                     # pump number (photo 59)
+        box(g, -0.08, 0.02, min(ys, ys + s * 0.07), max(ys, ys + s * 0.07), 0.6, 0.62, m["steel"], xf=xf)   # cup dish
+        box(g, -0.08, 0.02, min(ys + s * 0.06, ys + s * 0.07), max(ys + s * 0.06, ys + s * 0.07), 0.62, 0.66, m["steel"], xf=xf)
+        Y = lambda d: ys + s * d                                                         # depth out of this face
+        for j, aj in enumerate((-0.36, 0.36)):                                          # two nozzles per face (photo 59)
+            box(g, aj - 0.08, aj + 0.08, min(Y(-0.005), Y(0.07)), max(Y(-0.005), Y(0.07)), 0.36, 0.7, m["dark"], xf=xf)  # holster
+            box(g, aj - 0.085, aj + 0.085, min(Y(0.06), Y(0.08)), max(Y(0.06), Y(0.08)), 0.66, 0.72, m["dark"], xf=xf)   # lip
+            grip = m["green"] if j in nozzle_green else m["rubber"]
+            extend(g, tube([xf((aj, Y(0.035), 0.46)), xf((aj, Y(0.04), 0.64)), xf((aj, Y(0.08), 0.73))], 0.014, 8, 0),
+                   m["steel"])                                                           # spout (in the holster)
+            box(g, aj - 0.034, aj + 0.034, min(Y(0.07), Y(0.18)), max(Y(0.07), Y(0.18)), 0.68, 0.79, m["steel"], xf=xf)  # body
+            box(g, aj - 0.036, aj + 0.036, min(Y(0.09), Y(0.17)), max(Y(0.09), Y(0.17)), 0.79, 0.81, grip, xf=xf)  # top cap
+            extend(g, tube([xf((aj, Y(0.16), 0.74)), xf((aj, Y(0.22), 0.64)), xf((aj, Y(0.24), 0.5))], 0.026, 10, 0),
+                   grip)                                                                 # handle grip
+            box(g, aj - 0.012, aj + 0.012, min(Y(0.09), Y(0.23)), max(Y(0.09), Y(0.23)), 0.59, 0.61, m["steel"], xf=xf)  # guard
+            box(g, aj - 0.01, aj + 0.01, min(Y(0.11), Y(0.17)), max(Y(0.11), Y(0.17)), 0.61, 0.68, m["steel"], xf=xf)    # lever
+            sx = 1 if aj > 0 else -1                                                     # hose (photos 56 / 61): small black
+            xp, yp, zp_ = sx * 0.63, s * 0.2, 2.12                                       # retractor pulley at the upper side
+            box(g, min(sx * 0.555, sx * 0.6), max(sx * 0.555, sx * 0.6), yp - 0.02, yp + 0.02, zp_ - 0.02, zp_ + 0.02,
+                m["dark"], xf=xf)                                                        # pulley arm
+            pul = lambda q, xp=xp, yp=yp: xf((xp + q[1], yp + q[2], zp_ + q[0]))         # wheel in the x-z plane
+            cylinder(g, 0, 0, -0.025, 0.025, 0.09, 18, m["rubber"], xf=pul)
+            cylinder(g, 0, 0, -0.032, 0.032, 0.03, 10, m["grey"], xf=pul)
+            P0, P3 = (xp + sx * 0.09, yp, zp_), (aj, Y(0.25), 0.48)                      # hangs down the side edge, small
+            P1 = (xp + sx * 0.1, yp + s * 0.04, 0.7)                                      # sag near the island top, into
+            P2 = (aj + sx * 0.12, Y(0.32), 0.12)                                         # the end of the grip
+            hose = [tuple((1 - t) ** 3 * P0[i] + 3 * (1 - t) ** 2 * t * P1[i] + 3 * (1 - t) * t * t * P2[i] + t ** 3 * P3[i]
+                          for i in range(3)) for t in (i_ / 16 for i_ in range(17))]
+            extend(g, tube([xf(q) for q in hose], 0.016, 8, 0), m["rubber"])
+    for s in (-1, 1):                                                                   # side panels with product labels
+        pq((s * 0.556, 0.0, 0.47), (0, s, 0), 0.5, 0.7, m["side"])
